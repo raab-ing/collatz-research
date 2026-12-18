@@ -87,5 +87,5 @@ margin `~1.18×` both sides.  ∎
 * `G_low` could be tightened (`V̌(y)≥1+cy`) to raise `R_low`, but
   unnecessary — `R_low≈0` already gives `M_ind≈b_low/G`.
 
-Script: `scratch/lower_rigorous.py` (+ refined `θ` scan inline).  No research
+Script: `archive/scratch/lower_rigorous.py` (+ refined `θ` scan inline).  No research
 wall — finite computations + standard renewal/Stirling bounds.

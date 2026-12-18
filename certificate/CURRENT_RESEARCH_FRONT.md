@@ -26,7 +26,7 @@ Track B closed at 99.66833%.
 6. GAP_MODULUS_EXPLORATION.md / ASTRA_ROUND3_BANKED.md — wall state
 
 ## Verification scripts (round 4)
-scratch/verify_unmarked.py (Wiener-Hopf exact 15/15), verify_factor.py
+certificate/verify_unmarked.py (Wiener-Hopf exact 15/15), verify_factor.py
 (rank-1 separability 5 decimals), verify_pinned38b.py (integer powers),
 verify_twist.py (twist ratio integer-power convergence), verify_renewal_bounds.py,
 verify_marked*.py (marked identity: single-term form fails, conventions open)

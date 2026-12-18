@@ -1,6 +1,6 @@
 # T3 scoping — the record-locking coupling, quantitative structure (2026-12-21)
 
-Numerical scoping of the boundary-sensitivity problem (scratch/boundary_sensitivity.py,
+Numerical scoping of the boundary-sensitivity problem (certificate/boundary_sensitivity.py,
 DP cross-validated against brute force). The object: pinned counts below the
 irrational staircase, exact integer arithmetic.
 

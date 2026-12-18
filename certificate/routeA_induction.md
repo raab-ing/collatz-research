@@ -10,7 +10,7 @@ input** — and produces computable constants.  It is the tractable alternative
 to the resolvent-edge lemma (P-LLT, `wh_pllt_memo.md` §4), which is the same
 statement at `γ=1` but hits the analytic-continuation wall.
 
-**Companion:** `scratch/routeA_upper_proof.md` — the rigorous write-up of the
+**Companion:** `certificate/routeA_upper_proof.md` — the rigorous write-up of the
 upper bound `c_{L,y}≤ML^{−3/2}G(y)` (`M≈2` safe / `≈0.9` sharp), with Lemma K
 (κ bound), the `J_0`-split induction, and the verified base cases.
 
@@ -328,7 +328,7 @@ correct one.)  Remaining formalization: the `W_{L,j}` Stirling asymptotic
 with `O(j/L)` error, the `F`-series convergence, and the bulk/tail `L^{−1/2}`
 estimates — all bounded by Lemma K + the two-sided `c` bound.
 
-**→ Rigorous writeup: `scratch/routeA_two_term_proof.md`.**  The clean proof is
+**→ Rigorous writeup: `certificate/routeA_two_term_proof.md`.**  The clean proof is
 the **Cauchy argument**: `d_{L,y}` is Cauchy along `θ`-fibers
 (`frac(Lρ)=const`) because `d_{L',y}−d_{L,y}` is dominated by the new
 `j∈[L,L')` series-tail `Σ_{j≥L}j^{−3/2}~L^{−1/2}`; shared `j<L` terms differ by
@@ -423,9 +423,9 @@ layer**, and `f_L(q)` depends on `L` only through the entrance factor
 The empirical `1/L` rate is faster than this `γ=½` bound (char-function
 cancellation among the `q`-layers); `γ=½` is the honest Route-A′ deliverable
 and already suffices.  **The only shared bottleneck is the §6 two-term `c`
-expansion — now ESSENTIALLY PROVED** (`scratch/routeA_two_term_proof.md`:
+expansion — now ESSENTIALLY PROVED** (`certificate/routeA_two_term_proof.md`:
 Cauchy argument + explicit `Φ(θ)=C_Φ r^{1−θ}` + `F` regularity).  The `ET`
-proof is written up in `scratch/routeA_ET_proof.md` — `f_L(q)` is a `c`-weighted
+proof is written up in `certificate/routeA_ET_proof.md` — `f_L(q)` is a `c`-weighted
 bridge average `Σ_s3^{−s}c_{L−q,s}κ_q(s→y)/c_{L,y}` inheriting the `c`
 `L^{−1/2}` rate directly.  Once `|r_{L,y}|≤M_rL^{−1/2}` is fully written, both
 `c`'s rate and

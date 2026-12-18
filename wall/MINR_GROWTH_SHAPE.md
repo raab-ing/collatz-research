@@ -52,7 +52,7 @@ typical to the MINIMUM being controlled, i.e. the randomness barrier of WALL_MAP
 
 ## Data provenance
 
-- Transition data: `data/cst-positive-inverse-floor-transitions-1e12.json`
+- Transition data: `verification/data/cst-positive-inverse-floor-transitions-1e12.json`
   (scan bound 1e12; `min_r` reliable while `< 1e12`, i.e. through N=547 where
   `min_r = 898696369947`). Beyond N~547 the least realizer censors past the scan
   bound — extending the evidence requires a scan beyond 1e12 (see below).

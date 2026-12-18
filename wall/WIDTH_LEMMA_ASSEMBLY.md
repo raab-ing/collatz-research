@@ -7,7 +7,7 @@ words w with W_t(w) >= floor(t gamma)+1 for all t <= L, W_t the odd-count.
 The excess-height process X_t = W_t - t gamma > 0. The count-deviation model
 walk H has increments +beta = alpha-1 with prob rho = gamma and -1 with prob
 1-gamma, zero mean, downward skip-free (the lattice model used throughout
-math/C8, mathSUB2/SL-E; the exact cone measure is the survival-conditioned
+math/C8, certificate/SL-E; the exact cone measure is the survival-conditioned
 version of this walk — same class, the renewal inputs transfer).
 
 Target functional at floor times: N_t = sum_{s odd, s<=t} 2^{-alpha X_s}.
@@ -57,7 +57,7 @@ O(t·2^{-alpha H0}) slack, controllable by choosing H0 = c·log t.]
 the noise contribution sum has an exponential tail with rate depending only
 on H0: P(contribution > z) <= exp(-c z^{delta}) uniformly.
 
-**Assembly.** SL-E (mathSUB2, merged: math/mathSUB2/SL-E.md) §1-2 proves for
+**Assembly.** SL-E (mathSUB2, merged: math/certificate/SL-E.md) §1-2 proves for
 the killed pinned walk on a finite boundary strip:
   * the weighted killed pinned kernel has a full additive asymptotic
     expansion in powers of 1/n;

@@ -24,7 +24,7 @@
 > `gamma = 1` rate bound `|A(k)-A_inf| <= C·k^{-1}` is now assembled: every
 > reduction proved/machine-verified, analytic content = proved sub-lemmas +
 > cited theorems + ONE flagged input (SL-E `lam~ = lam`, argued + numerically
-> confirmed, discharged by `mathSUB/irrational-bridge-U.md`'s method).  The C8
+> confirmed, discharged by `certificate/irrational-bridge-U.md`'s method).  The C8
 > certificate passes (`gamma=1, K_s=2000`, tail `2.79e-3 < slack 0.049`,
 > margin `17.5x`) through `k_last = 301994` (`dd_irr_scan.py`, DD-validated).
 > SL-E remains the single non-self-contained analytic input.

@@ -5,7 +5,7 @@ More generally images at -j*M for period M; find M and sign pattern.
 from math import comb
 from fractions import Fraction
 import sys
-sys.path.insert(0,'F:/.dev/math/scratch/cycle_lemma')
+sys.path.insert(0,'math/scratch/cycle_lemma')
 from images import Kgen, U
 
 def Kstrict(n,h,p,q): return Kgen(n,0,h,p,q,strict=True)

@@ -3,7 +3,7 @@
 Follow-up to ASTRA_ROUND4_BANKED.md. Reading of arXiv:2610.33612 (Tarasov,
 "Asymptotic expansions for random walks conditioned to stay positive with
 arbitrary endpoints", Oct 2026) plus its predecessor arXiv:2401.09929
-(Denisov-Tarasov-Wachtel). Full text cached at scratch/tarasov2026.html.
+(Denisov-Tarasov-Wachtel). Full text cached at archive/scratch/tarasov2026.html.
 
 ## What Tarasov Theorem 1 states (the both-endpoints-near-boundary regime)
 
@@ -17,7 +17,7 @@ discrete polyharmonic functions in x,y) UNIFORMLY in x,y in the boundary
 region x,y = o(sqrt n)-ish. The leading coefficient FACTORIZES as product of
 the harmonic functions of the killed walk for the forward/reverse walk —
 exactly the V^-(x)V^+(y) structure we verified numerically
-(scratch/verify_factor.py: rank-1 separability to 5 decimals).
+(certificate/verify_factor.py: rank-1 separability to 5 decimals).
 
 KEY FACTS for the certificate:
   - Bernoulli-type increments have ALL moments -> the expansion exists to

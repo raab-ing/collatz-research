@@ -248,7 +248,7 @@ low heights. For the killed-walk meander of length t:
   * typical height is ~sqrt(t) — the mass lives far above floor;
   * occupation of height band [1, H] is t-INDEPENDENT in expectation
     (diffusive meander local-time scaling — the Denisov–Wachtel/Doney
-    estimates in mathSUB2/SL-E and math/C8 are exactly this class);
+    estimates in certificate/SL-E and math/C8 are exactly this class);
   * excess occupation of low bands — the only way noise gets large — is a
     floor-hugging large deviation with exponential cost per unit length,
     computable by the massive-kernel/renewal eigenvalue machinery (SL-E's

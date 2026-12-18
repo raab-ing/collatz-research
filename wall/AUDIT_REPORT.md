@@ -1,11 +1,11 @@
 # Independent audit of the Collatz proof tree
 
 Audit date: 2026-12-16  
-Audited source tree: `F:\.dev\math` (read-only)  
-Working artifacts: `F:\.dev\mathSUB3`
+Audited source tree: `math` (read-only)  
+Working artifacts: `mathSUB3`
 > **Layout update (2026-12-16).** `mathSUB` and `mathSUB2` were merged into the
-> read-only source tree as `F:\.dev\math\mathSUB\` (the irrational-bridge engine
-> documents + `collatz-verify` Lean scaffold) and `F:\.dev\math\mathSUB2\`
+> read-only source tree as `math\mathSUB\` (the irrational-bridge engine
+> documents + `collatz-verify` Lean scaffold) and `math\mathSUB2\`
 > (`SL-E.md`, `verify_sl_e.py`). The standalone directories no longer exist;
 > `mathSUB3` remains the external re-verification mirror. Path references below
 > have been updated accordingly.
@@ -34,7 +34,7 @@ The audit is not entirely negative. Several pieces are sound as mathematics or e
 3. **The exact descent algebra is correct.** With `M=S/3^d`, `rho_k=2^k/3^d`, canonical realizer `x`, and image `y=(3^d x+S)/2^k`, one has
    `y=(x+M)/rho_k` and descent is equivalent to `x(rho_k-1)>M`, equivalently `x>S/D` (`archive/RESIDUE_REPULSION.md` lines 45-72 and 90-98).
 4. **The resonance/Fourier algebra is internally coherent.** The exact factorization into endpoint residues and memory terms is algebraically consistent, and the repository correctly identifies their joint distribution as unresolved (`archive/POWER_THREE_RESONANCE.md` lines 265-267).
-5. **The computational pipeline to `k=24727` is reproducible.** Running the copied `reproduce_certificate.py` in `mathSUB3/verify` regenerated the scan and assembly and printed:
+5. **The computational pipeline to `k=24727` is reproducible.** Running the copied `reproduce_certificate.py` in `wall/verify` regenerated the scan and assembly and printed:
    - increments strictly decreasing through 23 intervals;
    - exponent floor `2.0620`, final exponent `2.6742`;
    - last increment `1.0818e-05`;
@@ -119,7 +119,7 @@ The direct rate certificate uses
 
 with `C = sum_s |w_s|K_s = 843.6518` and `K_s=2000` (`PAPER.md` lines 209-224; `C8_FINAL_PROOF.md` lines 44-67).
 
-But `scratch/rate_bounds.json` line 18 states only:
+But `archive/scratch/rate_bounds.json` line 18 states only:
 
 > empirical sup `|Phi-Ls|*k ~36-62` over `k<=24727`; `K_s=2000` is a conservative proof-structure bound ... refinement ... is mechanical.
 
@@ -135,15 +135,15 @@ Even the softer Grama-Xiao route is explicitly nonconstructive. A statement of t
 
 ### 4.3 The square-root-edge argument is not directly applicable to the moving irrational lattice
 
-The project's own moving-pin analysis warns that fixed-displacement reasoning does not transfer to the irrational rotating lattice. `F:\.dev\math\mathSUB\irrational-bridge-ratio.md` lines 400-423 explain that the ordinary generating function for a moving pin has a natural-boundary obstruction, with rotation singularities dense on the unit circle. This does not disprove all subsequential asymptotics, but it does invalidate the simple fixed-endpoint isolated-square-root-singularity intuition used in `PAPER.md` lines 137-149 unless a much more delicate moving-boundary proof is supplied.
+The project's own moving-pin analysis warns that fixed-displacement reasoning does not transfer to the irrational rotating lattice. `math\mathSUB\irrational-bridge-ratio.md` lines 400-423 explain that the ordinary generating function for a moving pin has a natural-boundary obstruction, with rotation singularities dense on the unit circle. This does not disprove all subsequential asymptotics, but it does invalidate the simple fixed-endpoint isolated-square-root-singularity intuition used in `PAPER.md` lines 137-149 unless a much more delicate moving-boundary proof is supplied.
 
 ### 4.4 The smooth-mark route is also incomplete
 
-`PAPER.md` lines 177-186 says the direct smooth-mark route has an open Gronwall/bootstrap step: “the error recursion as written is not contractive; a defective FK-return-kernel repair is plausible but not yet written.” `F:\.dev\math\mathSUB\irrational-bridge-smooth.md` lines 244-252 presents a repeated-bootstrap argument, but the top-level paper still acknowledges that the needed contraction/repair is absent. In any event, this route is not a completed proof.
+`PAPER.md` lines 177-186 says the direct smooth-mark route has an open Gronwall/bootstrap step: “the error recursion as written is not contractive; a defective FK-return-kernel repair is plausible but not yet written.” `math\mathSUB\irrational-bridge-smooth.md` lines 244-252 presents a repeated-bootstrap argument, but the top-level paper still acknowledges that the needed contraction/repair is absent. In any event, this route is not a completed proof.
 
 ### 4.5 The published citations do not directly cover the moving irrational pinned problem
 
-The internal derivation `F:\.dev\math\mathSUB\irrational-bridge-U.md` correctly warns at lines 3-5 that it is not a claim that a published theorem covers the model. Denisov-Tarasov-Wachtel and Tarasov are integer/fixed-lattice results in the forms cited; the rotating `(1,1-rho)` cosets and moving record endpoints are exactly the hard feature of this problem. Applying them per rational approximant and then transferring to the irrational walk would require uniform control in triangular arrays with growing denominators; no such uniformity theorem is supplied.
+The internal derivation `math\mathSUB\irrational-bridge-U.md` correctly warns at lines 3-5 that it is not a claim that a published theorem covers the model. Denisov-Tarasov-Wachtel and Tarasov are integer/fixed-lattice results in the forms cited; the rotating `(1,1-rho)` cosets and moving record endpoints are exactly the hard feature of this problem. Applying them per rational approximant and then transferring to the irrational walk would require uniform control in triangular arrays with growing denominators; no such uniformity theorem is supplied.
 
 Grama-Xiao is the closest relevant cited theorem because it treats affine `(h,a)`-lattices, but its error constant is nonconstructive for present purposes and therefore cannot close the numerical certificate.
 
@@ -166,7 +166,7 @@ Neither is presently complete.
 
 This is not just a theoretical objection. The repository's own extended assembly data contradict the model immediately:
 
-- `A(24727)` is recorded in `data/cst-assembly-track-ext2.json` lines 140-145;
+- `A(24727)` is recorded in `certificate/data/cst-assembly-track-ext2.json` lines 140-145;
 - `A(75235)` in lines 146-151;
 - the actual increment is approximately `2.234514e-4`.
 
@@ -192,7 +192,7 @@ from `reproduce_certificate.py` is not justified even conditionally, unless C8 i
 
 ### 6.1 Reproduction to `k=24727` succeeds
 
-The copied one-command pipeline completed successfully in `mathSUB3/verify`. The regenerated scan was byte-identical to the source scan in the overlap, the numpy cross-check passed, and the assembly track matched exactly. This is genuine reproducibility.
+The copied one-command pipeline completed successfully in `wall/verify`. The regenerated scan was byte-identical to the source scan in the overlap, the numpy cross-check passed, and the assembly track matched exactly. This is genuine reproducibility.
 
 However, reproducibility only means the same finite algorithm gives the same result. It does not certify the proof logic.
 
@@ -208,7 +208,7 @@ with ordinary double-precision logarithms. Thus they are independent implementat
 
 ### 6.3 Deep-scan validation has a concrete integrity failure
 
-On the overlap rows, the deep double-double scan `data/cst-memory-family-scan-ext2.csv` matches the certified scan in `char_real` and `char_imag` to about `2e-15`, but not in `exact_weight_probability`.
+On the overlap rows, the deep double-double scan `certificate/data/cst-memory-family-scan-ext2.csv` matches the certified scan in `char_real` and `char_imag` to about `2e-15`, but not in `exact_weight_probability`.
 
 At `(k,s)=(24727,3)`:
 

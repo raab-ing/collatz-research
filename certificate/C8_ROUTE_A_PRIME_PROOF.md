@@ -3,7 +3,7 @@
 **Status: essentially complete.** Every analytic step is proved or reduced to a
 finite, explicitly-stated writeup; the effective constants are quantified and
 close the `γ=0.49` certificate with ~4–7× margin at proof-loose values
-(`scratch/routeA_constants.md`). This document states the theorem, the full
+(`certificate/routeA_constants.md`). This document states the theorem, the full
 proof chain, and the honest status of each link. Detailed derivations live in
 the companion files cited per section.
 
@@ -62,8 +62,8 @@ coset,*
 
 **Proof.** Cycle-lemma / Spitzer–Baxter decomposition of a positive path at
 its last `k`-step positive segment. **Status: VERIFIED** to `3.5e-15` on 300
-random `(L,w)`, `L ≤ 60` (`scratch/routeA_induction.md` §1,
-`scratch/routeA_crec_check.py`). ∎
+random `(L,w)`, `L ≤ 60` (`certificate/routeA_induction.md` §1,
+`archive/scratch/routeA_crec_check.py`). ∎
 
 **Lemma 2 (kernel bound).** *`κ(k,i) ≤ A·k^{−1/2}·r^i` with `A ≈ 0.83`,
 `r ≈ 0.6`.*
@@ -72,7 +72,7 @@ random `(L,w)`, `L ≤ 60` (`scratch/routeA_induction.md` §1,
 large-deviation edge `⌈kρ⌉/k → ρ = argmax` of the binomial mass; the `i`-sum
 is a convergent geometric tail since the overshoot costs a fixed factor per
 unit. **Status: proved modulo routine Stirling write-up** (standard local CLT
-for the binomial at its mode; numerically tight — `scratch/routeA_induction.md`
+for the binomial at its mode; numerically tight — `certificate/routeA_induction.md`
 §2, Lemma K). ∎
 
 ---
@@ -97,9 +97,9 @@ as the only relaxation; it is stated for `L ≥ L_0 = 2000` because `d/G` at
 `y ≈ 8.35` ramps with `L` (`0.03 → 0.80`), with exact prefix `j < L_0` and
 induction for `j ≥ L_0`. Constants: upper `M_ind = 1.15`, `M = 2` safe;
 lower `M_ind = 0.552` vs base inf `0.7666` → `m = 0.65`.
-**Status: RIGOROUS** — `scratch/routeA_upper_proof.md` (base cases
+**Status: RIGOROUS** — `certificate/routeA_upper_proof.md` (base cases
 `L ≤ 210` verified `sup c·L^{3/2}/G = 0.8255`) and
-`scratch/routeA_lower_proof.md` + `lower_rigorous.py` (base `L ∈ [2000,4000)`
+`certificate/routeA_lower_proof.md` + `lower_rigorous.py` (base `L ∈ [2000,4000)`
 verified exactly, `inf = 0.7666`). ∎
 
 ---
@@ -132,13 +132,13 @@ corrections are identical in `W_{L,j}` and `W_{L',j}` and only their
 `1/(L−j)` magnitudes differ, contributing `O(L^{−1})` to `C_2`, never `C_1`.
 Tightened by the orbit-average `Φ̄ ≈ 1.5` (vs `Φ_max = 2`):
 `M_r ~ 6·d_max ~ 14–52` for `M ∈ [0.9, 2]` (empirical `M_r ≈ 3`,
-`scratch/routeA_Mr_probe.py`). `F` regularity: `θ`-continuous (uniform
+`archive/scratch/routeA_Mr_probe.py`). `F` regularity: `θ`-continuous (uniform
 convergence on fibers), `G`-profile via the killing `d_{j,y'} = 0` for
 `y' ≤ 0` truncating the `i`-sum at `i ≤ y`.
-**Status: PROOF COMPLETE** — `scratch/routeA_two_term_proof.md` (Cauchy
+**Status: PROOF COMPLETE** — `certificate/routeA_two_term_proof.md` (Cauchy
 argument + explicit `Φ(θ) = C_Φ·r^{1−θ}`, `C_Φ ≈ 1.992`, `r ≈ 0.585`,
 verified 1.4%; `F` regularity §4.4). **Effective bound proved:**
-`M_r ≤ 55` (`scratch/routeA_Mr_writeup.md` — `c_S` fiber cancellation exact,
+`M_r ≤ 55` (`certificate/routeA_Mr_writeup.md` — `c_S` fiber cancellation exact,
 three-region decomposition, closed-form constants). ∎
 
 ---
@@ -160,7 +160,7 @@ only on the clearance `s` at the split, so
 is a **`c`-weighted `q`-step bridge average** — its entire `L`-dependence is
 through `c_{L−q,s}` and `c_{L,y}`, both converging at the Lemma-4 rate
 `L^{−1/2}` (verified profile `f_L(q)` decays `0.46 → 0.05` over `q ~ 30`,
-`scratch/routeA_endlayer.py`). The `q`-step bridge kernel `κ_q(s→y)` has
+`archive/scratch/routeA_endlayer.py`). The `q`-step bridge kernel `κ_q(s→y)` has
 **compact `s`-support of width exactly `q`** (clearance steps `−ρ` stay or
 `+1−ρ` up ⟹ `s ∈ [y−(1−ρ)q, y+ρq]`, integer-spaced), so the `s`-sum is a
 finite `O(q)`-term sum, `|κ_q| ≤ (2/μ)^q` bounded. `ET_L = E[Π_p a(S_p)]`
@@ -170,18 +170,18 @@ localizes to start+end boundary layers (`TW·O(1)` width) since bulk factors
 `q`-sum: `κ_q(s→y) ~ C(θ,s)/q^{3/2}` (edge kernel `q^{−1/2}` × bridge
 survival `f_q ~ c/q` above the `O(1)`-depth wall — killed-bridge
 `q^{−3/2}` meander+return rate, `C` quasi-periodic —
-`scratch/routeA_kappaq_probe.py` extended to `q=800`), so
+`archive/scratch/routeA_kappaq_probe.py` extended to `q=800`), so
 `B_q = Σ_s 3^{−s}|κ_q| ~ q^{−1.3…−1.5}` and `Σ_q B_q` **converges**
 (`Σ_{q≤400} ≈ 2.11`; tail cuts at `q ~ √L` where `S_{L−q}` leaves the
 `O(1)` clearance regime).
-Empirical `K_ET = 2.9–4.6` per `s` (`scratch/routeA_ET_rate.py`).
-**Status: PROOF COMPLETE** — `scratch/routeA_ET_proof.md` (all four §4
+Empirical `K_ET = 2.9–4.6` per `s` (`archive/scratch/routeA_ET_rate.py`).
+**Status: PROOF COMPLETE** — `certificate/routeA_ET_proof.md` (all four §4
 details resolved; the earlier `κ_z`-renewal route was refuted and replaced
 by this local-time argument). **Pending:** effectiveness of the
 survival constant `C_M(θ)` in `f_q ≤ C_M(θ)/q` (classical
 cycle-lemma/Kemperman bound; the `q^{−3/2}` exponent itself is verified
-to `q=800`) — `scratch/routeA_kappaq_writeup.md`,
-`scratch/routeA_constants.md` §"B_q/κ_q". ∎
+to `q=800`) — `certificate/routeA_kappaq_writeup.md`,
+`certificate/routeA_constants.md` §"B_q/κ_q". ∎
 
 ---
 
@@ -191,8 +191,8 @@ to `q=800`) — `scratch/routeA_kappaq_writeup.md`,
 
     |Φ_{k,s} − L_s|  ≤  K'_s · k^{−1/2} ,   K'_s ≈ K_ET(s) = TW·M_Λ'(s) .
 
-**Proof.** Two exact steps (`scratch/routeA_assembly.md` §2,
-`scratch/smooth_reduction_verified.md`, `verify_Gtn.py` diff `~1e-13`):
+**Proof.** Two exact steps (`certificate/routeA_assembly.md` §2,
+`archive/scratch/smooth_reduction_verified.md`, `verify_Gtn.py` diff `~1e-13`):
 
 (a) **Telescoping factorization.** The clock identity `V_v = S_{u_v−1}` and
 the sum `Σ_{up} 3^{−V} = (3/4)Σ_{all} 3^{−Z} + endpoint` give, with
@@ -213,7 +213,7 @@ Every quasi-periodic input freezes; the only `L`-dependent remainder is the
 Lemma-4 `r ~ L^{−1/2}` propagated through `f_L(q)` → `ET` → `Φ`, giving
 `|Φ_{k,s} − L_s| ≤ K'_s·k^{−1/2}`.
 **Status: PROOF COMPLETE** — record specialization written
-(`scratch/routeA_record_writeup.md`: `L_s = phase_{*,s}·ET_∞(θ_{*,s},y_{*,s})`
+(`certificate/routeA_record_writeup.md`: `L_s = phase_{*,s}·ET_∞(θ_{*,s},y_{*,s})`
 frozen per `s`; `x_{*,s}`, `y_{*,s}` closed forms and the empirical `L_s`
 table recorded). ∎
 
@@ -221,7 +221,7 @@ table recorded). ∎
 
 ## 6. Constants and certificate closure
 
-The constant chain, each link quantified (`scratch/routeA_constants.md`):
+The constant chain, each link quantified (`certificate/routeA_constants.md`):
 
     M_r ≈ C_1 ≈ 3.5·Q_max + 2.83·d_max ,  Q_max ≈ 2.0·d_max ,  d_max = M·G_max
     M_Λ' ≈ M_r · (Σ_q B_q)/F_min ,   Σ_q B_q ≈ 2.5  (convergent, `q^{−3/2}` bridges)
@@ -250,19 +250,19 @@ Empirical `K_s(0.5) ∈ [4.7,5.8]`, `C(0.5) = 1.99`, margin `13.5×`
 
 **Status: QUANTIFIED.** `M_r ≤ 55` effective (`routeA_Mr_writeup.md`,
 certificate margin `~3.7×`). All five writeups now exist:
-(i) `M_r` — `scratch/routeA_Mr_writeup.md`;
-(ii) `κ_q ≤ C(θ,s)/q^{3/2}` — `scratch/routeA_kappaq_writeup.md` (two-factor
+(i) `M_r` — `certificate/routeA_Mr_writeup.md`;
+(ii) `κ_q ≤ C(θ,s)/q^{3/2}` — `certificate/routeA_kappaq_writeup.md` (two-factor
 decomposition proved — edge kernel `q^{−1/2}` × bridge survival
 `f_q ≤ C_M(θ)/q`; reduced to effectiveness of the classical survival
 constant — the only open analytic input);
-(iii) `F_min ≥ 0.65·G` — `scratch/routeA_Fmin_writeup.md` (one line from
+(iii) `F_min ≥ 0.65·G` — `certificate/routeA_Fmin_writeup.md` (one line from
 Lemma 3; `0.8·G` used above is the sharper empirical floor);
-(iv) record specialization — `scratch/routeA_record_writeup.md`
+(iv) record specialization — `certificate/routeA_record_writeup.md`
 (`L_s = phase_{*,s}·ET_∞(θ_{*,s},y_{*,s})` frozen per `s`, empirical table);
-(v) base cases — `scratch/routeA_basecase_writeup.md` +
-`scratch/routeA_basecase.py` (both tables reproduced exactly:
+(v) base cases — `certificate/routeA_basecase_writeup.md` +
+`archive/scratch/routeA_basecase.py` (both tables reproduced exactly:
 `sup = 0.8255`, `inf = 0.7666`). No research obstruction —
-`scratch/routeA_constants.md`. ∎
+`certificate/routeA_constants.md`. ∎
 
 ---
 

@@ -2,7 +2,7 @@ import re, os
 from pathlib import Path
 from collections import defaultdict
 
-root = Path(r'F:\.dev\math')
+root = Path(r'math')
 dev = Path(r'F:\.dev')
 SKIP = {'.git', '.pytest_cache', 'node_modules', '__pycache__', 'literature'}
 

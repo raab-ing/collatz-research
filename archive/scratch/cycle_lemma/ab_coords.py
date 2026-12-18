@@ -7,7 +7,7 @@ Check: q*B - p*A = (k-d)w0 - d(L-w0) = k w0 - L d = T_end.  Same T!
 import sys
 from math import comb
 from fractions import Fraction
-sys.path.insert(0, 'F:/.dev/math/scratch/cycle_lemma')
+sys.path.insert(0, 'math/scratch/cycle_lemma')
 from exact_dp import C_exact
 
 def count_above(A, B, p, q):

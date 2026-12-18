@@ -2,9 +2,9 @@
 
 GPT-6.3 Astra round 4 (uniform rational-meander asymptotics, twist perturbation,
 smooth subset sums). Every load-bearing claim verified numerically BEFORE banking,
-per protocol. Verification scripts: `scratch/verify_unmarked.py`,
-`scratch/verify_marked*.py`, `scratch/verify_pinned38*.py`, `scratch/verify_factor.py`,
-`scratch/verify_renewal_bounds.py`.
+per protocol. Verification scripts: `certificate/verify_unmarked.py`,
+`archive/scratch/verify_marked*.py`, `archive/scratch/verify_pinned38*.py`, `certificate/verify_factor.py`,
+`certificate/verify_renewal_bounds.py`.
 
 ## VERDICT: the strongest round yet. The route is structurally sound; the
 ## certificate now reduces to ONE precise analytic target, sharper than ever before.
@@ -21,7 +21,7 @@ For the integer mean-zero walk {+2,-1} w.p. (1/3,2/3), killed weakly below 0:
 with U^± the space-time renewal measures of strict-descending / weak-ascending
 ladder epochs — verified to exact rational arithmetic on all 15 test cases
 (n=1..5, x,y in {0,1,2}). The fluctuation factorization is REAL and exact.
-(scratch/verify_unmarked.py)
+(certificate/verify_unmarked.py)
 
 ### (b) The pinned asymptotic factorization eq(38) — VERIFIED to 5 decimals
 The leading coefficient matrix a0(x,y) = lim K_n(x,y) n^{3/2} is rank-1
@@ -30,7 +30,7 @@ combinations. The endpoint profiles extracted:
   V^-(x) proportional to x+1 EXACTLY (the walk is skip-free downward —
   the descending renewal function is linear, as theory requires)
   V^+(y) nonlinear (upward jumps skip levels): 1, 1.5, 2.25, 2.875, 3.5625...
-(scratch/verify_factor.py)
+(certificate/verify_factor.py)
 
 ### (c) NO half-integer powers — the true expansion is integer-power (KEY)
 On each accessible lattice class, K_n n^{3/2} = a0 + a1/n + a2/n^2 + ... fits
@@ -65,7 +65,7 @@ conventions in the Spitzer exponent kernel need further pinning. HOWEVER:
 this identity is GPT's DERIVATION TOOL, not the consumed result. The result
 it feeds — the factorized asymptotic (38) — is independently verified (b).
 The derivation details are fixable homework; the endpoint is sound.
-(scratch/verify_marked*.py)
+(archive/scratch/verify_marked*.py)
 
 ## 3. THE scoping answer — the certificate-precision bottleneck (decisive)
 
@@ -145,7 +145,7 @@ formulations, no leverage.
 ## CORRECTION/UPDATE (same day, later): the marked identity is now VERIFIED EXACT
 
 The failure of eq(37) as written was real, but the corrected two-term form is
-now verified exactly (37/37, scratch/verify_marked4.py + verify_spitzer_measure.py):
+now verified exactly (37/37, certificate/verify_marked4.py + verify_spitzer_measure.py):
 
   nK_n(x,y) = T1 + T2 with
   T1 = sum_{l+m+j=n, m>=1} sum_{a1+a2<=x} U-_l(a1) B-_m(a2) U+_j(y-x+a1+a2)
@@ -153,10 +153,10 @@ now verified exactly (37/37, scratch/verify_marked4.py + verify_spitzer_measure.
 
 Key ingredients each verified separately:
   - Spitzer measure identity nU_n = sum_j U_j * B_{n-j} EXACT for both ladder
-    measures (15/15 descending, 29/29 ascending) � with sign conventions:
+    measures (15/15 descending, 29/29 ascending) � with sign conventions:
     strict-negative B for strict-descending, WEAK-positive B for weak-ascending
     (strict-positive fails exactly at zero-height atoms).
-  - the depth constraint a1+a2 <= x (killing) is essential � without it the
+  - the depth constraint a1+a2 <= x (killing) is essential � without it the
     identity overcounts.
 
 CONSEQUENCE: the direct-route foundation is now complete exact combinatorics:
@@ -165,4 +165,4 @@ verified. The remaining work is asymptotic analysis of pieces that are
 individually effective (free kernel Petrov expansion; renewal times with
 n^{-3/2} tails; skip-free descending triviality; ascending overshoot is a
 finite-state renewal chain). The direct route is now genuinely competitive
-with importing the Tarasov chain � see T1_EXTRACTION_PLAN.md.
+with importing the Tarasov chain � see T1_EXTRACTION_PLAN.md.

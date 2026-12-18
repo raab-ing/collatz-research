@@ -4,7 +4,7 @@
 round (refuted as circular), this round delivered **concrete, checkable
 mathematics, most of which verified exactly**. This document records what
 verified, what it changes, and what it does not do. Verification scripts:
-`scratch/verify_astra_*.py`.
+`archive/scratch/verify_astra_*.py`.
 
 ---
 

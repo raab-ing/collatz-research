@@ -215,7 +215,7 @@ The residue classes form a binary tree:
 
 If a node is certified, its descendants do not need to be examined: apart possibly from the already-convergent value \(1\), every member already has a proved descent. If it is not certified, split it into its two children and continue.
 
-The implementation in `collatz.py` generates this tree exactly. It does not use floating-point arithmetic. The affine coefficients are propagated by the recurrence in Section 5, and the implementation is checked against independent brute-force iteration in `tests/test_collatz.py`.
+The implementation in `collatz.py` generates this tree exactly. It does not use floating-point arithmetic. The affine coefficients are propagated by the recurrence in Section 5, and the implementation is checked against independent brute-force iteration in `verification/tests/test_collatz.py`.
 
 ### 6.1 Reproducible output
 
@@ -260,7 +260,7 @@ The measured growth of the sieve in this workspace is:
 | 24 | 0.982918441 | 0.017081559 |
 | 26 | 0.984541923 | 0.015458077 |
 
-The raw data are in `data/sieve-growth.csv`.
+The raw data are in `verification/data/sieve-growth.csv`.
 
 ## 7. Why this sieve does not prove the conjecture
 
@@ -335,7 +335,7 @@ The first is the coefficient stopping time problem; the second is a problem abou
 
 The focused follow-up document [`archive/CST_ATTACK.md`](archive/CST_ATTACK.md) develops this branch in detail. It reformulates the coefficient stopping time conjecture as a canonical descent sign condition and verifies that condition through coefficient-stopping layer 23.
 
-As a consistency check, `collatz.py` found no violation of \(\tau(n)=\chi(n)\) for \(2\le n<1{,}000{,}000\) (`data/coefficient-vs-ordinary-stopping-times.json`). This is not new evidence of research-grade strength — much larger checks exist in the literature — but it independently exercises the exact arithmetic in this workspace.
+As a consistency check, `collatz.py` found no violation of \(\tau(n)=\chi(n)\) for \(2\le n<1{,}000{,}000\) (`verification/data/coefficient-vs-ordinary-stopping-times.json`). This is not new evidence of research-grade strength — much larger checks exist in the literature — but it independently exercises the exact arithmetic in this workspace.
 
 ## 8. The cycle obstruction
 

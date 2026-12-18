@@ -1,7 +1,8 @@
 # SPINE — honest inventory of the Collatz program
 
-> **REORGANIZATION NOTE (2026-12-17 wind-down):** file paths in this document
-> refer to the pre-reorganization flat layout. Mapping: certificate-track docs
+> **REORGANIZATION NOTE (2026-12-17 wind-down):** path references in this
+> document were migrated to the reorganized layout at archival. For the record,
+> the pre-reorganization layout mapped as follows: Mapping: certificate-track docs
 > and `scratch/routeA*`/`rt_*` are now in `certificate/`; wall/attack docs in
 > `wall/`; `scratch/` is now `archive/scratch/`; `tests/` is `verification/tests/`;
 > `mathSUB/` memos are in `certificate/` and its Lean project in
@@ -28,19 +29,19 @@ statement, unproved) · **REFUTED** (argument known false, kept for record) ·
 
 | # | Result | Where | Verification |
 |---|--------|-------|--------------|
-| A1 | Route A′ two-term asymptotic: `c_{L,y} = L^{−3/2}[F(y,θ_L) + r]`, `|r| ≤ M_r L^{−1/2}` | `scratch/routeA_two_term_proof.md` | Cauchy argument; `c_S` cancels on θ-fibers |
-| A2 | `ET_L → ET_∞` at rate `L^{−1/2}` (γ = ½) | `scratch/routeA_ET_proof.md` | uses A1 + κ_q bound |
-| A3 | Killed-bridge bound `κ_q(s→y) ≤ C(θ)/q^{3/2}` (edge `q^{−1/2}` × survival `q^{−1/2}`) | `scratch/routeA_kappaq_writeup.md` | two-factor split PROVED; survival = classical fluctuation estimate (Kemperman/Dvoretzky–Motzkin), constant `C_M` not yet displayed |
-| A4 | `M_r ≤ 55` effective; certificate constant chain `M_r→M_Λ'→K_ET→K'_s→C` | `scratch/routeA_Mr_writeup.md`, `routeA_constants.md` | arithmetic, margins tabulated |
-| A6 | `F_min ≥ 0.65·G` | `scratch/routeA_Fmin_writeup.md` | one line from Lemma 3 |
-| A7 | Record freezing: `L_s = phase·ET_∞(θ_{*,s},y_{*,s})` per `s` | `scratch/routeA_record_writeup.md` | empirical table recorded |
-| A8 | Base-case tables reproduced exactly (`sup=0.8255`, `inf=0.7666`) | `scratch/routeA_basecase_writeup.md`, `routeA_basecase.py` | script, permanent |
-| A9 | **Certificate closes**: `C(0.49) ≈ 3.3`, margin ~4–7× at proof-loose `M_r` | `scratch/routeA_induction.md`, `C8_ROUTE_A_PRIME_PROOF.md` | full chain; **COND on A3's `C_M` only** |
+| A1 | Route A′ two-term asymptotic: `c_{L,y} = L^{−3/2}[F(y,θ_L) + r]`, `|r| ≤ M_r L^{−1/2}` | `certificate/routeA_two_term_proof.md` | Cauchy argument; `c_S` cancels on θ-fibers |
+| A2 | `ET_L → ET_∞` at rate `L^{−1/2}` (γ = ½) | `certificate/routeA_ET_proof.md` | uses A1 + κ_q bound |
+| A3 | Killed-bridge bound `κ_q(s→y) ≤ C(θ)/q^{3/2}` (edge `q^{−1/2}` × survival `q^{−1/2}`) | `certificate/routeA_kappaq_writeup.md` | two-factor split PROVED; survival = classical fluctuation estimate (Kemperman/Dvoretzky–Motzkin), constant `C_M` not yet displayed |
+| A4 | `M_r ≤ 55` effective; certificate constant chain `M_r→M_Λ'→K_ET→K'_s→C` | `certificate/routeA_Mr_writeup.md`, `routeA_constants.md` | arithmetic, margins tabulated |
+| A6 | `F_min ≥ 0.65·G` | `certificate/routeA_Fmin_writeup.md` | one line from Lemma 3 |
+| A7 | Record freezing: `L_s = phase·ET_∞(θ_{*,s},y_{*,s})` per `s` | `certificate/routeA_record_writeup.md` | empirical table recorded |
+| A8 | Base-case tables reproduced exactly (`sup=0.8255`, `inf=0.7666`) | `certificate/routeA_basecase_writeup.md`, `routeA_basecase.py` | script, permanent |
+| A9 | **Certificate closes**: `C(0.49) ≈ 3.3`, margin ~4–7× at proof-loose `M_r` | `certificate/routeA_induction.md`, `C8_ROUTE_A_PRIME_PROOF.md` | full chain; **COND on A3's `C_M` only** |
 | A10 | 81-run theorem: counterexample needs ≥82 maximal odd runs | `literature/cst-2026/terras-first-crossing-repo/research/EIGHTYONE_AUDIT.md` | independent reconstruction, 31-check verifier `verify_81_runs.py` |
 | A11 | **J\* exhaustiveness — `K < J*` PROVED** (582 shells unconditional) | same repo, `research/JSTAR_C6_CLOSURE.md`, `danger_direct.py` | direct finite enumeration; margin spectrum gap verified exactly |
 | A12 | Mechanical boundary word exists, coefficient-positive forever | `archive/EXCEPTIONAL_CYLINDER_SURVIVAL.md` | one-line proof (`3^{w_t} > 2^t`) |
 | A13 | Carry recurrence exact + endpoint/memory asymptotics (`M_t/w_t → 1/(6 log 2)`) | `archive/BOUNDARY_LIFT_ANALYSIS.md`, `cst_boundary_carry.py` | validated to length 512, zero failures |
-| A14 | Density literature ceiling: density-1 results cannot reach all nonconvergent starts | `scratch/ref_forward-density.md` | MAP — proven ceiling of that approach |
+| A14 | Density literature ceiling: density-1 results cannot reach all nonconvergent starts | `archive/scratch/ref_forward-density.md` | MAP — proven ceiling of that approach |
 | A15 | **`c_t` non-vanishing lemma — CLOSED, verified** | `archive/CT_NONVANISHING_CLOSURE.md` + `archive/WEAVER84_INDEPENDENT_CHECK.md` | `b` Sturmian slope `log_3 2` + Weaver's uniform prefix-source bound `m(w) ≥ 2^{N/2−7}` ⟹ no positive integer realizes `b`; Weaver Thm 1 line-by-line verified 2026-12-17 |
 | A16 | **Lemma BC — boundary coincidence at records**: at every certificate record `(k,d)`, irrational boundary `wα>n` and rational `wk>nd` have *identical* integer solutions `∀n≤k` ⟹ `A(k)=A_rat(k;d/k)` **exactly** | `archive/RATIONAL_EXACT_C8.md` §2–3 | proved for convergents (best-approximation argument, self-contained); **0 mismatches to k=301994** incl. semiconvergents (empirical; three-distance remark) — dissolves the `(h,a)` lattice obstruction, DTW applies verbatim, effective `C` trackable |
 | A17 | **Unconditional rate floor**: `|A(k)−A_∞| = O(k^{−γ})` at `γ<1/8` via published Grama–Xiao Thm 3.1 | `archive/CST_RATE_PROOF.md`, `archive/GRAMAXIAO_C8.md` | cited theorem, nonconstructive constant — citable unconditional floor independent of Route A′ |
@@ -55,8 +56,8 @@ statement, unproved) · **REFUTED** (argument known false, kept for record) ·
 | B1 | ~~**`c_t` cannot eventually vanish**~~ **CLOSED + VERIFIED** ⟺ `X = −Σ_j 2^{⌊j·log₂3⌋}/3^{j+1} ∉ Z_{≥0}` ⟺ no orbit has parity word `b` | `archive/CT_NONVANISHING_ANALYSIS.md` + `CT_NONVANISHING_CLOSURE.md` + `WEAVER84_INDEPENDENT_CHECK.md` | `b` is literally Weaver's lower mechanical word slope `β=log_3 2`, `ρ=0`; Weaver rStation-84 Thm 1 `|Φ(s)−y|₂ ≥ 2^{−14}y^{−2}` ⟹ no positive integer realizes `b`. **Independently verified 2026-12-17**: Lemmas 2–4 checked line-by-line (sound), residue formula `q_t=B(v)` matches exactly, rStation reviewer Accept + Fourier Wren no-gap inspection agree |
 | B2 | **Realizer floor** `r_W > q_W/D_W` (pointwise) | `archive/INVERSE_RENEWAL_BRIDGE.md`, `archive/CST_ATTACK.md` §8.2/§9.24, `archive/REALIZER_FLOOR_B2_ANALYSIS.md`, **`archive/B2_MINR_REDUCTION.md`** (2026-12-17) | **OPEN** — reduced to **(★) `min_r(N)` super-polynomial** (see D.5). Proved bridges: `r_W ≥ min_r(k−1)`; threshold `= M_k/(3^{{kγ}}−1) = O(k^{C+1})` (`M_k=O(k)` via `α_i≤i/γ`, `{kγ}≥k^{−C}` Baker). Bubble premise refuted (audit k≤26: tall bubbles safe, argmin = small-realizer words). Prior structure: rigid word class (`d=⌊kγ⌋`), dangerous = `log₂3` approximants (J*), Weaver Cor-6 `D_word=o(√k)`, §10 corridor `W_t ≥ tγ − O(log(t/n))`, λ≈1.92<2 |
 | B3 | **Pointwise bridge (Q1)**: distributional Fourier nonvanishing ⇒ extremal realizer floors | `archive/QUESTIONS_LANDSCAPE.md` Q1 | **OPEN** — "THE wall"; no document derives descent from it |
-| B4 | Harmonic-mass upper bound: "conflicting upper bound or new restriction on paired marks" | `scratch/ref_left-to-solve-hypotheses.md` (2880 lines) | **OPEN** — conditional lower bound proved (`c·log₂N` divergence if counterexample exists) |
-| B5 | Route A′ residual: display the classical constant `C_M` in the `κ_q ≤ C(θ)/q^{3/2}` survival bound | `scratch/routeA_kappaq_writeup.md` §3 | **ESSENTIALLY CLOSED 2026-12-17**: `C_M(C_g)` existence as finite `q`-independent constant is rigorous classical fluctuation theory (`P(bridge min≥−h)=C_M(h)/q·(1+o(1))`, `C_M=U(h)`·CLT-normalization, Feller/Spitzer/Baxter) → `κ_q≤C(θ,s)/q^{3/2}` unconditional, `ΣB_q` converges. Literal "O(1) good cyclic arrangements" claim was FALSE for real increments; correct object = expected bridge local time near min (`#good=#{S_k≤minS+C_g}`, `E[#good]→~12` for `C_g=1`). Only remaining refinement: displayed numerical `C_M` via Spitzer series (not a proof gap) |
+| B4 | Harmonic-mass upper bound: "conflicting upper bound or new restriction on paired marks" | `archive/scratch/ref_left-to-solve-hypotheses.md` (2880 lines) | **OPEN** — conditional lower bound proved (`c·log₂N` divergence if counterexample exists) |
+| B5 | Route A′ residual: display the classical constant `C_M` in the `κ_q ≤ C(θ)/q^{3/2}` survival bound | `certificate/routeA_kappaq_writeup.md` §3 | **ESSENTIALLY CLOSED 2026-12-17**: `C_M(C_g)` existence as finite `q`-independent constant is rigorous classical fluctuation theory (`P(bridge min≥−h)=C_M(h)/q·(1+o(1))`, `C_M=U(h)`·CLT-normalization, Feller/Spitzer/Baxter) → `κ_q≤C(θ,s)/q^{3/2}` unconditional, `ΣB_q` converges. Literal "O(1) good cyclic arrangements" claim was FALSE for real increments; correct object = expected bridge local time near min (`#good=#{S_k≤minS+C_g}`, `E[#good]→~12` for `C_g=1`). Only remaining refinement: displayed numerical `C_M` via Spitzer series (not a proof gap) |
 
 ## C. REFUTED / dead ends (kept for record — do not retry)
 
@@ -137,7 +138,7 @@ certificate to descent.  Result: **no document claims or contains a complete
 proof**, and **no document derives descent/CST from the assembly
 nonvanishing** — `INVERSE_RENEWAL_BRIDGE.md` states explicitly that
 "statistical Fourier cancellation alone cannot prove the required extremal
-realizer floors," and the Lean scaffold (`mathSUB/collatz-verify/`) has
+realizer floors," and the Lean scaffold (`verification/collatz-verify/`) has
 exactly one `sorry`: `collatz_odd_descent`, the descent statement itself.
 The certificate/distributional side is *further along than previously
 credited* (A16–A20: Lemma BC, unconditional `γ<1/8` rate, rational-slope C8,
@@ -149,7 +150,7 @@ source including the workspace's own honest-status notes.
 
 **Read first:** `README.md` → `COLLATZ_PROOF_PROGRAM.md` → this file.
 
-**Route A′ (renewal/certificate):** `scratch/routeA_induction.md` (master),
+**Route A′ (renewal/certificate):** `certificate/routeA_induction.md` (master),
 `routeA_two_term_proof.md`, `routeA_ET_proof.md`, `routeA_kappaq_writeup.md`,
 `routeA_Mr_writeup.md`, `routeA_Fmin_writeup.md`, `routeA_record_writeup.md`,
 `routeA_basecase_writeup.md`, `routeA_constants.md`,
@@ -168,14 +169,14 @@ source including the workspace's own honest-status notes.
 `SIBLING_PROJECT_1337.md` (1337-collatz mining vs our floor obligation).
 
 **Landscape:** `archive/QUESTIONS_LANDSCAPE.md`, `archive/INVERSE_RENEWAL_BRIDGE.md`,
-`scratch/ref_forward-density.md`, `scratch/ref_left-to-solve-hypotheses.md`,
-`scratch/ref_stopping-times.md`.
+`archive/scratch/ref_forward-density.md`, `archive/scratch/ref_left-to-solve-hypotheses.md`,
+`archive/scratch/ref_stopping-times.md`.
 
 **Companions:** `mathSUB/` (irrational-bridge method), `mathSUB2/` (SL-E
-lattice proof).  **Sibling project:** `F:/.dev/mathSUB3/external/1337-collatz`
+lattice proof).  **Sibling project:** `wall/1337-collatz`
 — descent/merger/density research repo with its own prior-art audit
 (docs/prior-art/, STATE.md); see `LITERATURE_SWEEP_2026-12.md` §1.
-**External mirror:** `F:/.dev/mathSUB3` (re-verification copy —
+**External mirror:** `mathSUB3` (re-verification copy —
 not part of this tree).
 
 **Verification:** `python -m unittest discover -s tests -q` (96 files);

@@ -2,7 +2,7 @@
 import sys, math
 from fractions import Fraction
 from math import comb
-sys.path.insert(0,'F:/.dev/math/scratch/cycle_lemma')
+sys.path.insert(0,'math/scratch/cycle_lemma')
 from exact_dp import C_exact
 
 def row(k,d,s):

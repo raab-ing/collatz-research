@@ -60,7 +60,7 @@ pathwise displacement <= L|p_k - gamma|, twist-product Lipschitz bounds).
 Bounded careful writing, some real delicacy in the reverse-direction windows.
 
 ### Layer 4 — the twist: STRUCTURE VERIFIED, analysis remaining
-Numerically verified (scratch/verify_twist.py): the twisted/untwisted ratio
+Numerically verified (certificate/verify_twist.py): the twisted/untwisted ratio
 converges with integer-power 1/n corrections (int fits beat half-power 8-13x),
 exactly the certificate structure. The Duhamel/Khasminskii architecture
 (GPT round-4 Q2) gives the proof shape: position-local summable insertions

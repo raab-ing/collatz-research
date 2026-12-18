@@ -144,7 +144,7 @@ Lean development (convolution, not closed form).  None yields the uniform
 `O(k^{-γ})` certificate bound more cheaply than the fluctuation approach.
 
 ### Reproduce
-Run from `F:/.dev/math`:
+Run from `math`:
 ```
 python scratch/cycle_lemma/exact_dp.py        # DP + brute-force validation
 python scratch/cycle_lemma/test_cycle.py      # naive formula refutation table

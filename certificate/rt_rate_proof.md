@@ -11,26 +11,26 @@ equivalently `|A(k) - A_inf| <= C/k`, `gamma = 1`, `C ~ O(10)` empirical vs
 explicitly tabulated; correctness (not sharpness) is what the certificate
 needs.
 
-Companion files: `scratch/pinned_llt_proof.md` (Lemma R two-sided, exact
-identity `(**)`), `scratch/twist_bound_memo.md` (reduction `Phi = D/C`,
-`L_s = H^{(0)}/G^{(0)}`), `scratch/renewal_recursion_memo.md` (the exact
-recursion used in §3), `scratch/routeA_assembly_spec.md` (certificate spec),
-probes `scratch/rt_rate_probe2.py`, `scratch/rt_profile_probe.py`,
-`scratch/rt_dense_out.json`, `scratch/rt_profile_out.npy`.
+Companion files: `archive/scratch/pinned_llt_proof.md` (Lemma R two-sided, exact
+identity `(**)`), `archive/scratch/twist_bound_memo.md` (reduction `Phi = D/C`,
+`L_s = H^{(0)}/G^{(0)}`), `archive/scratch/renewal_recursion_memo.md` (the exact
+recursion used in §3), `certificate/routeA_assembly_spec.md` (certificate spec),
+probes `archive/scratch/rt_rate_probe2.py`, `archive/scratch/rt_profile_probe.py`,
+`archive/scratch/rt_dense_out.json`, `archive/scratch/rt_profile_out.npy`.
 
 **Updates since first draft (incorporated below):**
-* `scratch/fk_rate_memo.md` — the pinned kernel `q15_L = q_L L^{3/2}` fits
+* `archive/scratch/fk_rate_memo.md` — the pinned kernel `q15_L = q_L L^{3/2}` fits
   `a0+a1/L+a2/L^2` with rms **5e-10** on records: **no `L^{-1/2}` term**
   (`lam = 0`, pure square-root edge, integer powers only), same for the
   twisted kernel.  Lemma R2 simplifies — the skewness cancellation is *not*
   needed for `gamma=1`; the real content is the `O(1/L)` relative remainder.
-* `scratch/quasiperiodic_factor_note.md` — `q_n` carries a non-decaying
+* `archive/scratch/quasiperiodic_factor_note.md` — `q_n` carries a non-decaying
   `O(1)` quasi-periodic factor `P(frac(n rho)) ~ 0.2%`, so a pointwise power
   series for `q_n` is false; **but** at records `frac(L rho) -> a_s =
   frac(1-(1+s)rho)` (verified exact), `P` freezes to a per-`s` constant
   common to `q, q~` and cancels in `Phi`.  Lemma R2 is stated **along the
   record subsequence** (§2, §6(d)).
-* **`scratch/rt_sublemmas.md`** — the §6 sub-lemmas written out in full:
+* **`certificate/rt_sublemmas.md`** — the §6 sub-lemmas written out in full:
   SL-A harmonic uniqueness, SL-B the `O(1/L)` remainder via midpoint
   convolution (the crux), SL-C second-order diffusive-endpoint factor
   expansion, SL-D quasi-periodic record resolution, SL-E twisted extension.
@@ -55,7 +55,7 @@ probes `scratch/rt_rate_probe2.py`, `scratch/rt_profile_probe.py`,
 **Lemma R2** is the whole analytic content.  Everything else is exact algebra
 or already argued in `twist_bound_memo.md` §B.  The proof of Lemma R2 splits
 into the *existence* of the second-order expansion — now isolated into the
-five sub-lemmas SL-A..E written out in **`scratch/rt_sublemmas.md`** — and the
+five sub-lemmas SL-A..E written out in **`certificate/rt_sublemmas.md`** — and the
 *skewness cancellation* (§5), which is a consistency check rather than a
 necessity since FK shows `lam = 0` (`rt_rate_proof` §7).
 
@@ -360,7 +360,7 @@ cancellation somehow failed (`lam~ != lam`), the bound would degrade to
 ## 6. The remaining analytic sub-lemmas — written out in `rt_sublemmas.md`
 
 Lemma R2 is *proved* once the following are discharged.  They are now written
-out in full in **`scratch/rt_sublemmas.md`** (SL-A..E), which also incorporates
+out in full in **`certificate/rt_sublemmas.md`** (SL-A..E), which also incorporates
 the FK (`fk_rate_memo.md`) and quasi-periodic (`quasiperiodic_factor_note.md`)
 updates.  Summary of status:
 

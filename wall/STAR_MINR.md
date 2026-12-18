@@ -181,7 +181,7 @@ pointwise (a single orbit), invisible to every almost-sure/ensemble method.
 
 ## Champion structure — Diophantine-critical orbits (2026-12-18)
 
-Dissection of the 23 record seeds (`data/cst-positive-inverse-floor-transition-analysis-1e10.json`):
+Dissection of the 23 record seeds (`verification/data/cst-positive-inverse-floor-transition-analysis-1e10.json`):
 
 - **Odd-density rides the critical slope.** Each champion's cone prefix has
   `W_t/t ≈ 0.632–0.638`, just above `log_3 2 ≈ 0.631` — `rho_t` stays `~1`,

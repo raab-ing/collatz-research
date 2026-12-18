@@ -6,9 +6,9 @@ residual gap is genuine research-level analytic probability, not bookkeeping.**
 
 ## What is solid (verified this session)
 
-- `python scratch/assemble_final.py` reproduces **PASS**: `gamma=1`, `K_s=2000`,
+- `python archive/scratch/assemble_final.py` reproduces **PASS**: `gamma=1`, `K_s=2000`,
   tail `2.79e-3 < slack 0.049`, margin **17.5x**, `k_last=301994`.
-- Empirical per-s constants (`scratch/rate_bounds_empirical.json`) are
+- Empirical per-s constants (`archive/scratch/rate_bounds_empirical.json`) are
   `K_s(1) ~ 36 (s=3) .. 62 (s=15)` — the true constant is ~30-50x smaller than
   the conservative `K_s=2000` used. The certificate has large hidden slack.
 - The scan backbone is cross-validated (`cert_crosscheck.py`, `dd_irr_scan.py`),

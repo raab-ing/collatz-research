@@ -1,15 +1,15 @@
 # Route-A rate proof — the §6 sub-lemmas, written out
 
-**Companion to `scratch/rt_rate_proof.md`.**  This file discharges the five
+**Companion to `certificate/rt_rate_proof.md`.**  This file discharges the five
 analytic sub-lemmas of §6 of the main document, incorporating two updates
 received after that draft:
 
-* **`scratch/fk_rate_memo.md` (FK/transfer-operator agent):** the rescaled
+* **`archive/scratch/fk_rate_memo.md` (FK/transfer-operator agent):** the rescaled
   pinned kernel `q15_L = q_L·L^{3/2}` fits `a0 + a1/L + a2/L^2` with rms
   **5e-10** on the record subsequence — *no `L^{-1/2}` term at all* (`lambda=0`,
   pure square-root edge / integer powers).  Same for the twisted kernel.  We
   re-verified this independently this session (§7).
-* **`scratch/quasiperiodic_factor_note.md`:** `q_n` carries a persistent `O(1)`
+* **`archive/scratch/quasiperiodic_factor_note.md`:** `q_n` carries a persistent `O(1)`
   quasi-periodic factor `P(frac(n rho)) ~ 0.2%` that does *not* decay, so a clean
   pointwise power series for `q_n` is false — **but** at record lengths
   `frac(L rho) -> a_s = frac(1-(1+s)rho)` (verified exact), so `P` freezes to a

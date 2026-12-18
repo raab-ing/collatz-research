@@ -1,13 +1,19 @@
 
-## Verification commands
+## Verification commands (post-reorganization layout)
 
-- Full Python suite: `python -m unittest discover -s tests -q`
-- Lean build: `cd lean_cst && ~/.elan/bin/lake build`
-- Current verified baseline: 338 Python tests passing (verified 2026-12-12).
+- Full Python suite: `cd verification && python -m unittest discover -s tests -q`
+  (338 tests passing, re-verified 2026-12-17 after reorganization)
+- Certificate reproduction: `cd certificate && python reproduce_certificate.py`
+  (verified 2026-12-17: crosscheck PASS, verdict VALID, margin 193x)
+- Lean build: `cd verification/lean_cst && lake build`
 
 ## Scan/assembly pipeline reproduction
 
-- Full extension pipeline: `python cst_scan_extend.py` — regenerates scan input, builds scanner (-Og ONLY: -O2 exposes latent UB/segfault), runs scan, computes assembly track, prints exponent analysis. Artifacts in data/cst-memory-family-scan-ext.csv and data/cst-assembly-track-ext.json.
+- Full extension pipeline: `cd certificate && python cst_scan_extend.py` —
+  regenerates scan input, builds scanner (use -static, see below), runs scan,
+  computes assembly track, prints exponent analysis. Artifacts in
+  certificate/data/cst-memory-family-scan-ext.csv and
+  certificate/data/cst-assembly-track-ext.json.
 - Assembly track alone from existing scan csv: see cst_scan_extend.py `assembly()`.
 
 ## Scanner build requirement (certification-critical)
@@ -79,18 +85,21 @@ diverges implementations from each other (different noise realizations), so
 agreement to 2.4e-15 certifies correctness in that range independent of any
 onset analysis.
 
-## mathSUB3 merge (2026-12-17) — navigation
+## mathSUB3 merge + wind-down reorganization (2026-12-17) — navigation
 
-mathSUB3/ is a complete parallel Collatz proof program, merged wholesale
-(internal cross-references intact). Key entry points:
-- mathSUB3/COLLATZ_MASTER.md — consolidated state of that track (reduction,
-  meander bounds, density bounds, status-tagged results)
-- mathSUB3/INVENTORY.md — hand-verified file-by-file inventory of the MATH
-  tree itself (2026-12-16) — capability map, flags the missing
+The mathSUB/mathSUB2/mathSUB3 sibling workspaces are fully dissolved into the
+topic layout (certificate/, wall/, verification/, archive/). Key entry points:
+- wall/COLLATZ_MASTER.md — consolidated state of the mathSUB3 parallel track
+  (reduction, meander bounds, density bounds, status-tagged results)
+- archive/session-notes/INVENTORY.md — hand-verified file-by-file inventory of
+  the pre-reorganization tree (2026-12-16); flags the missing
   assembly-positivity-to-descent implication
-- mathSUB3/external/1337-collatz/ — original parallel research project
-  (first-descent certs, CUDA verifier, Lau density constants); has own
-  AGENTS.md conventions (no tests/lean until proof; research/ layout)
-- mathSUB3/chim_verify/ — chimera verification suite; large scan .txt
-  outputs on disk untracked; analysis code/docs tracked
-- mathSUB3/OPENAI_MACHINERY.md — Witt-jet/adelic machinery assessment
+- 1337-collatz/ — original parallel research project (first-descent certs,
+  CUDA verifier, Lau density constants); has own AGENTS.md conventions
+  (no tests/lean until proof; research/ layout)
+- wall/chim_verify/ — chimera verification suite; large scan .txt outputs on
+  disk untracked; analysis code/docs tracked
+- wall/OPENAI_MACHINERY.md — Witt-jet/adelic machinery assessment
+- certificate/irrational-bridge-*.md, certificate/SL-E.md — the mathSUB/
+  mathSUB2 analytic inputs
+- verification/collatz-verify/ — the mathSUB Lean project

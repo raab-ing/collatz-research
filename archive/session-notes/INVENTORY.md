@@ -1,4 +1,4 @@
-# MASTER INVENTORY — `F:\.dev\math` — hand-verified, file by file
+# MASTER INVENTORY — `math` — hand-verified, file by file
 ### compiled 2026-12-16 — post-merge layout (mathSUB/, mathSUB2/ inside math/)
 ### purpose: no duplication, exact capability map, fast-path analysis
 

@@ -43,8 +43,8 @@ the full sufficiency argument and corrected margin table.
 
 ## 2. Certificate verdict — PASS
 
-`scratch/rate_bounds.json` = `{gamma: 1.0, K: {3..15: 2000}}` through
-`scratch/assemble_final.py`:
+`archive/scratch/rate_bounds.json` = `{gamma: 1.0, K: {3..15: 2000}}` through
+`archive/scratch/assemble_final.py`:
 
     C = sum_s |w_s| K_s = 843.6518
     |A_inf - A(k_last)| <= C · k_last^{-1} = 2.7936e-03   (k_last = 301994)
@@ -52,7 +52,7 @@ the full sufficiency argument and corrected margin table.
     MARGIN = 17.5 x        VERDICT: PASS
 
 The assembly `A(k)` is computed through the last record `k_last = 301994`
-(`data/cst-assembly-track-ext2.json`, 27 layers `k = 485..301994`, produced by
+(`certificate/data/cst-assembly-track-ext2.json`, 27 layers `k = 485..301994`, produced by
 `dd_irr_scan.py` — the double-double compensated scan, the trusted reference
 implementation immune to the >~33k scanner-corruption instability, AGENTS.md;
 validated `4.4e-15` against the certified scan in the `k <= 24727` overlap,
@@ -63,7 +63,7 @@ against an independent numpy DP — `cert_crosscheck.py`, wired into
 bound gives `|A_inf - A(k)| <= C·k^{-1}` at every record, so the dominant
 tail term is `C·301994^{-1}`.  The per-`s` certified constant `K_s = 2000` is
 conservative (~32x the empirical `|K_s| ~ 36-62`,
-`scratch/rate_bounds_empirical.json`); the true `gamma = 1` rate has
+`archive/scratch/rate_bounds_empirical.json`); the true `gamma = 1` rate has
 `|Phi_{k,s} - L_s|·k ~ 30-62` stable over the reliable `k <= 24727` range.
 
 ## 3. Logical chain
@@ -135,17 +135,17 @@ powers only**.  This is confirmed to high precision:
 
 * `q15_L = q_L·L^{3/2}` fits `a0+a1/L+a2/L^2` with **rms 5e-10** over
   `L in [1535,24723]` — the `1/sqrt(L)` coefficient is `<1e-7`
-  (`scratch/fk_rate_memo.md` §2(a));
+  (`archive/scratch/fk_rate_memo.md` §2(a));
 * `z15_L` (twisted) likewise — the `1/sqrt(L)` coefficient negligible
   (`0.025` vs `a1 ~ -35`);
 * `ET_L = Z_L/C_L = g_L` converges at rate **`1/L`, not `1/sqrt(L)`** (max-ratio
   test `1.13` vs `2.08`), `|K_s| = 30..60` (`twist_Ls_Ks.json`);
-* `g_L` at `O(1)` endpoints converges `p ~ 1.3-1.4` (`scratch/gn_large.json`).
+* `g_L` at `O(1)` endpoints converges `p ~ 1.3-1.4` (`archive/scratch/gn_large.json`).
 
 An independent lattice-walk check (SSRW killed pinned) shows the same
 integer-power structure — the pure square-root edge
 `R(z) = (1-z)^{1/2} g(1-z)` with `g` analytic produces exactly
-`L^{-3/2}(a0+a1/L+...)` (`mathSUB2/SL-E.md`, a claimed lattice proof verified
+`L^{-3/2}(a0+a1/L+...)` (`certificate/SL-E.md`, a claimed lattice proof verified
 numerically).  For our irrational-step walk the same edge is expected
 (skip-free `w`-walk ⇒ explicit Wiener–Hopf factors), but is **not yet proved**
 — that is the flagged input.  (This packages the same content as the earlier
@@ -162,7 +162,7 @@ constant is the open analytic content.**  Discharge routes, in order:
 ladder factors and prove `g(u)=A_0+A_1 u + O(u^2)` *effectively* (localizes the
 obstruction to one scalar function; `fk_rate_memo.md` §4);
 (ii) **Route-A′ bivariate renewal induction on the count kernel `Lc = sum
-kappa c` — NOW THE COMMITTED PATH** (`scratch/routeA_induction.md`): gives the
+kappa c` — NOW THE COMMITTED PATH** (`certificate/routeA_induction.md`): gives the
 upper bound `c_{L,y} <= M·L^{-3/2}G(y)`, `G(y)=V̌(y)u_c^{-y}`, with **effective
 `M ≈ 2`** (verified numerically this session — the feared `O(10^2)` blow-up
 does not occur; a `J_0=20` prefix/suffix split gives a strict contraction
@@ -226,10 +226,10 @@ is bounded formalization of P-LLT (three routes in §5) plus mechanical
   input, written out; earlier `lam~ = lam` formulation).
 * `C8_PROOF.md` — the Grama–Xiao route (§6 here).
 * `C8_CLOSING_THEOREM.md` — C8 statement + sufficiency + margin tables.
-* `scratch/rt_sublemmas.md`, `scratch/u_bridge_memo.md`,
-  `scratch/slc_llt_memo.md`, `scratch/fk_rate_memo.md` — the convolution,
+* `certificate/rt_sublemmas.md`, `archive/scratch/u_bridge_memo.md`,
+  `archive/scratch/slc_llt_memo.md`, `archive/scratch/fk_rate_memo.md` — the convolution,
   `U(m,z)`, and resolvent-edge derivations.
-* **`scratch/routeA_induction.md` — the committed complete-proof route**
+* **`certificate/routeA_induction.md` — the committed complete-proof route**
   (Route A′): bivariate renewal induction on the count kernel.  **All analytic
   pieces now proved/written:** `c_{L,y} <= M L^{-3/2}G(y)` (`M≈2` rigorous,
   `routeA_upper_proof.md`); **two-term** `c_{L,y}=L^{-3/2}[F(y,theta_L)+
@@ -243,20 +243,20 @@ is bounded formalization of P-LLT (three routes in §5) plus mechanical
   `K(0.5)~3-5` — certificate-passing.  Remaining: only mechanical
   constant/record writeups (`M_r`, `M_Lambda'`, `K_s` extraction —
   `routeA_assembly.md`).
-* **`scratch/routeA_upper_proof.md`** — the rigorous upper-bound proof
+* **`certificate/routeA_upper_proof.md`** — the rigorous upper-bound proof
   (`M≈2` safe / `≈0.9` sharp, base cases verified `sup=0.8255`).
-* **`scratch/routeA_two_term_proof.md`, `routeA_ET_proof.md`,
+* **`certificate/routeA_two_term_proof.md`, `routeA_ET_proof.md`,
   `routeA_assembly.md`, `routeA_lower_proof.md`, `routeA_two_term_kappa.py`,
   `routeA_constants.md`, `lower_rigorous.py`, `routeA_Mr_probe.py`** — the
   completed two-term/`ET`/lower-bound/assembly proofs (Cauchy argument,
   explicit `Phi`, local-time `ET`, mirrored lower-bound induction `m=0.65`,
   `K_s` extraction) plus empirical constant estimates (`M_r~3`, `K_ET~3–5`,
   `K_s(0.5)~5`).
-* **`scratch/routeA_ET_rate.py`, `routeA_ET_check.py`, `routeA_rate_dp.py`,
+* **`archive/scratch/routeA_ET_rate.py`, `routeA_ET_check.py`, `routeA_rate_dp.py`,
   `routeA_z_dp.py`, `routeA_kappaz*.py`** — the numerical confirmations:
   `ET_L->ET_inf` at `1/L`, two-sided `c_{L,y}` bounds, `z_{L,y}` `L^{-3/2}`
   structure, and the `kappa_z`-renewal refutation (cycle lemma fails under
   the position-local twist; `ET` obeys a twisted harmonic recursion).
-* `scratch/rate_bounds.json`, `scratch/assemble_final.py` — the certificate.
-* `scratch/gn_large.json`, `scratch/twist_Ls_Ks.json` — the `g_L`/`ET_L`
+* `archive/scratch/rate_bounds.json`, `archive/scratch/assemble_final.py` — the certificate.
+* `archive/scratch/gn_large.json`, `archive/scratch/twist_Ls_Ks.json` — the `g_L`/`ET_L`
   convergence data confirming the `1/L` (integer-power) rate.

@@ -9,7 +9,7 @@ where `S_p=w_p−pρ` is the centered clearance and `TW=π/18`.  (`routeA_induct
 §7; `κ_z` renewal REFUTED — this local-time route is the correct one.)
 
 **The `c` two-term input (now proved):** `c_{L,y}=L^{−3/2}[F(y,θ_L)+r_{L,y}]`,
-`|r_{L,y}|≤M_rL^{−1/2}`, `θ_L=frac(Lρ)` — `scratch/routeA_two_term_proof.md`.
+`|r_{L,y}|≤M_rL^{−1/2}`, `θ_L=frac(Lρ)` — `certificate/routeA_two_term_proof.md`.
 
 ## 1. The end-layer moment `f_L(q)` is a `c`-weighted bridge average
 

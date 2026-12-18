@@ -11,7 +11,7 @@ proofs — the last mechanical item in `routeA_induction.md` §8.
 | upper `c ≤ M L^{−3/2}G` | `L ∈ [1,210]` | `sup c·L^{3/2}/G` | **0.8255** | `(L,y) = (190, 0.123)` | `M ≥ 0.8255`; proof uses `M = 2` |
 | lower `c ≥ m L^{−3/2}G` | `L ∈ [2000,4000)` | `inf c·L^{3/2}/G` | **0.7666** | `(L,y) = (2006, 8.355)` | `m ≤ 0.7666`; proof uses `m = 0.65` |
 
-Induction-side constants (same run, `scratch/lower_rigorous.py`):
+Induction-side constants (same run, `archive/scratch/lower_rigorous.py`):
 
 - `M_ind = sup b_low/[(1−R_low)G] = 0.548` (lower bound closes for `m ≥ 0.548`)
 - upper induction closure `sup = 1.15` (κ-bound `b`; `routeA_upper_proof.md`)
@@ -24,8 +24,8 @@ consistent with the `d/G → [0.75,0.85]` asymptotic band.
 
 ## Reproduction
 
-    python scratch/routeA_basecase.py     # both tables, ~0.2 s (D to 4000)
-    python scratch/lower_rigorous.py      # lower-bound induction constant M_ind
+    python archive/scratch/routeA_basecase.py     # both tables, ~0.2 s (D to 4000)
+    python archive/scratch/lower_rigorous.py      # lower-bound induction constant M_ind
 
 `routeA_basecase.py` supersedes the transient `/tmp/basecase.py` cited in
 `routeA_upper_proof.md` — same DP, same `G`, same numbers (0.8255 at

@@ -101,7 +101,7 @@ For fixed `p ∈ (0,1)`, integers k, and bounded real s with `kp+s ∈ ℤ`, wri
 
 with remainder uniform in bounded s. (Uniform Stirling expansion of the three
 factorials, Taylor-expanded at `p`; numerically verified, residuals decaying
-like `k^{−2}` — `scratch/verify_astra_part2.py`.) At convergent record lengths
+like `k^{−2}` — `certificate/verify_astra_part2.py`.) At convergent record lengths
 `s ∈ {−θ, 1−θ}` is `O(1/k)` so the twist factor is `1 + O(1/k)` and the
 expansion is completely effective. **No irrationality-measure input anywhere.**
 
@@ -122,7 +122,7 @@ expansion is completely effective. **No irrationality-measure input anywhere.**
   - Odd-count squeeze (c): at k=27 all 312455 first-crossing words have exactly
     W_k = 17. ✓
 
-Scripts: `scratch/verify_astra_round3.py`, `verify_astra_part2.py`,
+Scripts: `certificate/verify_astra_round3.py`, `verify_astra_part2.py`,
 `verify_astra_exact.py`.
 
 ## Significance and honest scope

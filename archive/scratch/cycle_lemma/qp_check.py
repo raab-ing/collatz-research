@@ -5,7 +5,7 @@
 from math import comb, gcd
 from fractions import Fraction
 import sys
-sys.path.insert(0,'F:/.dev/math/scratch/cycle_lemma')
+sys.path.insert(0,'math/scratch/cycle_lemma')
 from ab_coords import count_above
 from images import Kgen
 

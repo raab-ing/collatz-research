@@ -3,7 +3,7 @@
 Follow-up exploration of the object introduced in ASTRA_ROUND3_BANKED.md §3.
 Verdict: **validated as a faithful reformulation with genuinely new structure,
 but the equidistribution wall reappears in the new variable — no leverage found.**
-Banked as thorough negative-with-structure. Scripts: `scratch/gapmod_*.py`.
+Banked as thorough negative-with-structure. Scripts: `archive/scratch/gapmod_*.py`.
 
 ## The object (all algebra verified exactly)
 

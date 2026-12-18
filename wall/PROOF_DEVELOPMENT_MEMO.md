@@ -1,8 +1,8 @@
 # Proof-development memo: the high-run realizer floor and inverse renewal
 
 Date: 2026-12-16
-Workspace: `F:\.dev\mathSUB3`
-Source tree: `F:\.dev\math` (read-only)
+Workspace: `mathSUB3`
+Source tree: `math` (read-only)
 
 ## 0. Executive assessment
 
@@ -84,7 +84,7 @@ The last inequality uses \(s\le d<k\).  Thus only polynomially large least reali
 
 ## 2. External constraints now available
 
-The external De Jesús manuscript in `mathSUB3/external/terras-first-crossing` was inspected.  Its companion verifier was run locally:
+The external De Jesús manuscript in `wall/terras-first-crossing` was inspected.  Its companion verifier was run locally:
 
 ```text
 python scripts/verify_81_runs.py
@@ -114,7 +114,7 @@ The resulting constraints on a counterexample are:
    This is a shallowness restriction; it does **not** by itself supply the realizer floor.
 6. Rozier–Terracol supplies the large finite verification range used in those arguments.  The exact statement and proof remain an external dependency to audit before final use.
 
-The chain decomposition of admissible/first-crossing words is also relevant.  Van Tol's formalized work, already archived under `F:\.dev\math\literature\cst-2026`, cuts admissible words at record lows into admissible blocks and proves a deficit budget depending only on block orders.  This structure has not yet been fully combined with the inverse-renewal realizer problem and is a promising underused constraint.
+The chain decomposition of admissible/first-crossing words is also relevant.  Van Tol's formalized work, already archived under `math\literature\cst-2026`, cuts admissible words at record lows into admissible blocks and proves a deficit budget depending only on block orders.  This structure has not yet been fully combined with the inverse-renewal realizer problem and is a promising underused constraint.
 
 ## 3. Quantitative inverse-freezing reduction
 
@@ -215,7 +215,7 @@ Thus only the terminal \(O(\log k)\) odd bits can remain modularly ambiguous.  E
 
 This is a rigorous quantification of the inverse-freezing phenomenon described in `archive/CST_ATTACK.md`; it is stronger than the qualitative statement that “only a sparse terminal suffix remains ambiguous.”
 
-The finite algebra behind the split alternative has been regression-tested in `inverse_freezing_reduction.py`: all 56 first-crossing words of length at most 12 and all 517 prefix/suffix splits satisfied the congruence, affine identity, nonnegative wrap digit, and exact/non-exact alternative with zero failures (`data/inverse-freezing-validation.json`).  This is only finite algebra validation, not evidence about the asymptotic theorem.
+The finite algebra behind the split alternative has been regression-tested in `inverse_freezing_reduction.py`: all 56 first-crossing words of length at most 12 and all 517 prefix/suffix splits satisfied the congruence, affine identity, nonnegative wrap digit, and exact/non-exact alternative with zero failures (`wall/scanners/data/inverse-freezing-validation.json`).  This is only finite algebra validation, not evidence about the asymptotic theorem.
 
 For asymptotic use, choose the cut at a position where the remaining suffix begins at an odd input and has exactly the desired terminal weight.  Such positions exist by scanning the odd inputs from the end; the prefix is nonempty whenever \(d>e\).
 

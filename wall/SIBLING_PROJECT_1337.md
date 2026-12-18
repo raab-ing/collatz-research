@@ -1,6 +1,6 @@
 # Sibling project mining — `1337-collatz` vs our floor obligation
 
-Date: 2026-12-17.  Source: `F:\.dev\mathSUB3\external\1337-collatz\`
+Date: 2026-12-17.  Source: `mathSUB3\external\1337-collatz\`
 (read-only mining; STATE.md + research threads + prior-art index).
 Purpose: determine whether their pointwise (descent/merger/realizer-floor)
 program closes, subsumes, or illuminates our open obligation

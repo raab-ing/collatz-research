@@ -2,7 +2,7 @@
 import sys
 from math import gcd, comb
 from fractions import Fraction
-sys.path.insert(0, 'F:/.dev/math/scratch/cycle_lemma')
+sys.path.insert(0, 'math/scratch/cycle_lemma')
 from ab_coords import count_above
 
 def paths_total(A,B):

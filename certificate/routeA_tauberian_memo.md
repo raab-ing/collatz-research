@@ -8,10 +8,10 @@ enter: only the *summability* of the fluctuation part of `H` is used. Result:
 `q_n = P_0(τ>n) = e^{h_0}/√π·n^{-1/2}·(1 + O(n^{-δ}))` with **explicit,
 trackable constants**, `δ=1/3` provable (empirically `δ=1/2`, i.e. `psi_n~n^{-1}`).
 
-Scripts/artifacts: `scratch/routeA_probe1{,b,c,d,e}.py`,
-`scratch/routeA_probe300k.py`, `scratch/pk_numba.py`,
-`scratch/routeA_probe300k.npz`, `scratch/pk_data_300k.npz`,
-`scratch/jfrac_probe{,2}.py`, `scratch/dwass_check.py`.
+Scripts/artifacts: `archive/scratch/routeA_probe1{,b,c,d,e}.py`,
+`archive/scratch/routeA_probe300k.py`, `archive/scratch/pk_numba.py`,
+`archive/scratch/routeA_probe300k.npz`, `archive/scratch/pk_data_300k.npz`,
+`archive/scratch/jfrac_probe{,2}.py`, `archive/scratch/dwass_check.py`.
 
 ---
 
@@ -134,7 +134,7 @@ covered by computed `e_j` to `K=3e5`).
 
 ## 4. Empirical confirmation (K=3e5)
 
-`scratch/routeA_probe300k.py` recomputed `e,g` (numba O(K²) recurrence, 48 s)
+`archive/scratch/routeA_probe300k.py` recomputed `e,g` (numba O(K²) recurrence, 48 s)
 and `psi` (FFT convolution) for `K=300000`; validated `e` against `pk_data`
 to `4e-15`.
 
@@ -172,7 +172,7 @@ to `4e-15`.
 
 ## 6. Sub-task 2 — J-fraction / periodic-skeleton sandwich (VERIFIED)
 
-`scratch/jfrac_probe{,2}.py`: 2000 random swap trials → **0 violations** of the
+`archive/scratch/jfrac_probe{,2}.py`: 2000 random swap trials → **0 violations** of the
 pathwise staircase monotonicity. Periodic approximant `p/q=53/84` to `ρ`
 (slope error `2.26e-5`). Sandwich `P^{per}(x−D) ≤ P^{sturm}(x) ≤ P^{per}(x+D)`
 **holds for all tested** `x∈{2.5,3,4,6}`, `n∈{5000,10000,20000}`. Bracket is
@@ -184,7 +184,7 @@ anchor this gives an independent two-sided bound with crude constants.
 
 ## 7. Sub-task 3 — Dwass–Takacs ballot identity (VERIFIED on annealed skeleton)
 
-`scratch/dwass_check.py`: symmetric lazy walk (`±1` w.p. `ρ(1−ρ)`). The identity
+`archive/scratch/dwass_check.py`: symmetric lazy walk (`±1` w.p. `ρ(1−ρ)`). The identity
 `P_L(τ>n) = Σ_{m>n} (L/m)·P(S_m=−L)` holds **exactly**; apparent `DP/Dwass`
 ratio `1.02→1.07` was pure `M=40000` truncation — the missing tail
 `Σ_{m>M}(L/m)p_{S_m}(−L) ≈ 1.169·L/√M = 0.0175` (local CLT, `σ̃²=2ρ(1−ρ)`)

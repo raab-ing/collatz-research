@@ -1,7 +1,7 @@
 import re
 from pathlib import Path
 
-root = Path(r'F:\.dev\math')
+root = Path(r'math')
 md_files = list(root.rglob('*.md'))
 print(f'{len(md_files)} markdown files')
 

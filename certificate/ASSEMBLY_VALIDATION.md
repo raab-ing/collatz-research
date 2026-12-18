@@ -6,10 +6,10 @@ expansion coefficients to 0.1% everywhere.
 
 ## The validation chain
 
-Measured (scratch/verify_factor.py): K_n(x,y) n^{3/2} -> a0(x,y), with a0
+Measured (certificate/verify_factor.py): K_n(x,y) n^{3/2} -> a0(x,y), with a0
 rank-1 separable to 5 decimals and endpoint profiles V- linear, V+ nonlinear.
 
-Independent exact computation (scratch/harmonic_exact.py):
+Independent exact computation (certificate/harmonic_exact.py):
   - forward harmonic function V(x) = x exactly (skip-free downward, undershoot 0)
   - reflected-walk harmonic function V*(y) = y + E[undershoot] via exact linear
     system for the undershoot expectation (finite Markov chain, increments in

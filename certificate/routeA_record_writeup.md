@@ -47,7 +47,7 @@ Then `routeA_assembly.md` §2c gives
 so `K_s(γ) = sup_j |Φ_{k_j,s}−L_s|·k_j^γ ≤ K'_s·sup_j k_j^{γ−1/2}` —
 finite for every `γ < ½`, and `K_s(0.49) ≤ K'_s`.
 
-## 3. Empirical anchor (`scratch/twist_Ls_Ks.json`)
+## 3. Empirical anchor (`archive/scratch/twist_Ls_Ks.json`)
 
 `L_s` was extracted numerically as `lim Φ_{k_j,s}` over records to
 `k = 15241`:

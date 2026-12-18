@@ -238,7 +238,7 @@ thread).  Define, for a binary word `w : Fin K → Bool`,
   *exactly* our positivity constraint `w_t·alpha > t` (Lemma BC boundary).
 * `ballotPosWeight K a` = ballot words with total ones `= a`.
 
-**Verified exactly** (`scratch/ballot_iso.py`): `ballotPosWeight(K,a) =
+**Verified exactly** (`archive/scratch/ballot_iso.py`): `ballotPosWeight(K,a) =
 C(K,a)` for all `K ≤ 12`, all `a` — the ballot count *is* the positive-path
 count, endpoint by endpoint.  `ballotWordCount K = Σ_a C(K,a)` is the free
 meander count.
@@ -255,7 +255,7 @@ The Lean library proves, axiom-clean (`propext/choice/Quot.sound` only):
   C·K^{-3/2}·2^{H2·K}` (free-count meander bound) via the `spitzExp`
   exponential-singularity method.
 
-Numerically (`scratch/bwc_endpoint.py`) the ballot endpoint clearance
+Numerically (`archive/scratch/bwc_endpoint.py`) the ballot endpoint clearance
 `a - K·rho` has O(1) spread (std ~2, `std/√K` shrinking), consistent with the
 `K^{-3/2}` free rate up to a slowly-varying factor.  **Gap for R1a:** the
 Lean bound is on the *free* `ballotWordCount`; R1a needs the *local*
@@ -320,12 +320,12 @@ so `Phi_{k,s} - L_s = O(1/L)` **provided** the height-started survival obeys
 with explicit `c`, `V`, and the `O`-constant — the *global* (height-started,
 non-pinned) survival asymptotic, far weaker than the pinned local CLT.
 
-**(*) verified numerically** (`survival_one_x.py`, `scratch/surv_x/`, refined
-`scratch/surv_x_fine/` + `surv_deep/`): for the two-valued walk
+**(*) verified numerically** (`survival_one_x.py`, `archive/scratch/surv_x/`, refined
+`archive/scratch/surv_x_fine/` + `surv_deep/`): for the two-valued walk
 `V_t = j_t - t rho`, `j_t ~ Bin(t,rho)`, the survival
 `P_x(tau>n) = P(j_t > t rho - x ∀ t<=n)` satisfies `P_x(tau>n)*sqrt(n) ~
 c*V(x)` for edge heights `x = O(1)` (the only heights the boundary-localized
-twist `F` probes).  **Correction (subagent A, `scratch/A_lite_survival_memo.md`):
+twist `F` probes).  **Correction (subagent A, `archive/scratch/A_lite_survival_memo.md`):
 the renewal function here is `V_desc` — the DESCENDING ladder heights of `S`
 (= ascending of `-S`), slope `1/E[H_desc]=2.477`, `E[H_desc]=0.4038` — NOT the
 ascending `V_tab` (slope 3.45) tabulated earlier.  With `V_desc` the ratio is
@@ -555,9 +555,9 @@ path to an effective `C`; Route B's floor (`gamma < 1/8`, ~9-12x) already
 closes C8 in rate.
 
 **Measured assembly track, extended scan COMPLETE (2026-12-15).**
-`dd_irr_scan.py` finished in 4784s -> `data/cst-memory-family-scan-ext2.csv`
+`dd_irr_scan.py` finished in 4784s -> `certificate/data/cst-memory-family-scan-ext2.csv`
 (952 rows, validated 4.4e-15 vs the certified scan); `assembly()` ->
-`data/cst-assembly-track-ext2.json`, 27 layers `k = 485 .. 301994`.
+`certificate/data/cst-assembly-track-ext2.json`, 27 layers `k = 485 .. 301994`.
 Increments `d_j = |A(k_{j+1})-A(k_j)|`:
 
 - Arithmetic run `485..24727` (spacing 1054): `d_j` falls `1.27e-2 -> 1.08e-5`,
@@ -611,11 +611,11 @@ Measured anyway for completeness: `|sigma_k-rho| <= 0.74/k` over all records,
 | Lemma A pinned asymptotics (Route B) | FOLLOWS from Inputs I/II |
 | Bridge = conditional killed walk (`|F|=1`) | PROVED |
 | Survival `P(tau>n)=Theta(n^{-1/2})` + rate | CITED (Grama–Xiao; sharper via Input II) |
-| Lemma B edge convergence + decorrelation (B1–B3) | **PROVED** — `scratch/lemmaB_rigorous_memo.md`: exact 3-way twist decomposition, pinned-kernel ratio `(R)`, middle-kernel factorization `K_m(a,b)=C_m V(a) checkV(b)(1+e)`; all steps displayed estimates from Input I; only routine inputs (moderate-deviation bound, `checkV` monotonicity/renewal growth — both classical) |
+| Lemma B edge convergence + decorrelation (B1–B3) | **PROVED** — `archive/scratch/lemmaB_rigorous_memo.md`: exact 3-way twist decomposition, pinned-kernel ratio `(R)`, middle-kernel factorization `K_m(a,b)=C_m V(a) checkV(b)(1+e)`; all steps displayed estimates from Input I; only routine inputs (moderate-deviation bound, `checkV` monotonicity/renewal growth — both classical) |
 | Uniform killed-walk local CLT over `sigma_k -> rho` (Route A R1) | Route A only — `Phi_{k,s}` is sigma-independent (combinatorial), so Route B needs NO such uniformity; needed only for explicit `C` |
 | Assembly -> `|A-A_inf|=O(k^{-gamma})` | **PROVED** at `gamma<1/8` via Lemma B (nonconstructive `C`) |
 
-**Bottom line (updated 2026-12-15 after Lemma B proof `scratch/lemmaB_rigorous_memo.md`).**
+**Bottom line (updated 2026-12-15 after Lemma B proof `archive/scratch/lemmaB_rigorous_memo.md`).**
 The rate lemma `|A(k)-A_inf| = O(k^{-gamma})` is now **RIGOROUSLY PROVED** at
 `gamma < 1/8` on the verbatim-cited Grama–Xiao theorem: Lemma B (the transfer
 to the twisted observable `Phi_{k,s}=E_L[F]`) is no longer a sketch — the memo
@@ -630,7 +630,7 @@ the certificate needs an *effective* `C <= C_max` (`C8_CLOSING_THEOREM.md` §6:
 entirely (Lemma BC is exact, `Phi_{k,s}` is sigma-independent — a pure
 combinatorial ratio) and is the identified path to an **effective** `C`.  The
 empirical rate is `gamma=1` (`U(L)=U_s+a_s/L` measured exactly, see
-`scratch/main_agent_verifications.md`), so Route A targets the strong `1/L`
+`archive/scratch/main_agent_verifications.md`), so Route A targets the strong `1/L`
 bridge-survival bound `|Phi_{k,s}-L_s| <= K_s/L`; with `C_max ~ 2e5` at
 `gamma=1` (`M=0.032`, `S(1)=7.9e-8` over the full CF tail), even crude effective
 constants suffice.  **C8 is now reduced to a single effective-constant lemma —
@@ -643,9 +643,9 @@ bounded technical work, not a research obstruction.**
 The Route-A target `|Phi_{k,s}-L_s| <= K_s k^{-gamma}` has been reduced through
 a chain of *exact, machine-verified* identities to a single clean remaining
 statement.  The sigma-chain obeys `log C(m,s) = sum_v log(g_v + mu_v)` (proved
-by induction, `scratch/pdet_proof_memo.md` §4.4) and the normalized pgf obeys an
+by induction, `archive/scratch/pdet_proof_memo.md` §4.4) and the normalized pgf obeys an
 affine Mobius cocycle `G_{v+1}=alpha_v G_v+beta_v` contracting uniformly on
-`|x|<0.768` (`scratch/mobius_cocycle_memo.md`).  PROVED/verified en route: the
+`|x|<0.768` (`archive/scratch/mobius_cocycle_memo.md`).  PROVED/verified en route: the
 `-3/2` log-exponent is universal (Fuss-Catalan solvability identity),
 `Lambda=mu^alpha` to 1e-9, `Q(m)` bounded (`|Q|<=~1.7`), the Diophantine
 record-freeze `{alpha m}->0.830075` at `O(1/m)`, and the frozen-environment
@@ -659,7 +659,7 @@ half the observed `~v^{-1.15}` rate, hence soft.
 equivalently polynomial ergodicity of the spine skew-product
 `(phi,sigma)->(phi+alpha,Unif{0..sigma+g(phi)-1})`, or convergence at the `x=1`
 singular point of the pgf cocycle.  A dedicated citation audit
-(`scratch/gwve_citation_memo.md`) confirms the sigma-chain is the Lukasiewicz
+(`archive/scratch/gwve_citation_memo.md`) confirms the sigma-chain is the Lukasiewicz
 available-slots process of plane trees with Sturmian-prescribed arity — *not* a
 GW/GWVE — so no branching-process Yaglom rate applies; the correct framework is
 a **critical operator cocycle over an irrational rotation** (second-order
@@ -674,7 +674,7 @@ formulation of the rate now reduces to the *same* fluctuation singularity —
 the square-root edge `(1-z)^{1/2}` of the recurrent-critical killed-walk
 resolvent/partition function (the source of both the `L^{-3/2}` exponent and
 the `1/v` quasi-stationary rate).  The most concrete handle is the
-Wiener–Hopf/resolvent route (`scratch/wh_resolvent_memo.md`, `fk_rate_memo.md`):
+Wiener–Hopf/resolvent route (`archive/scratch/wh_resolvent_memo.md`, `fk_rate_memo.md`):
 at records Lemma BC makes the walk an honest integer-lattice killed walk, the
 two-valued skip-free increments give *explicit* WH/ladder factors, and the
 pinned-kernel GF has a verified **pure** square-root edge

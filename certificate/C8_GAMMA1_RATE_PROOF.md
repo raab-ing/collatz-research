@@ -12,7 +12,7 @@ see §7).  Hence `|A(k) - A_inf| <= C/k`, `C = sum_s |w_s| K_s`, `gamma = 1`.
 This document assembles the proof from components that are **proved**,
 **verified numerically**, or **cited classical** — each tagged.  The single
 analytic engine is the second-order *diffusive-endpoint* killed pinned LLT,
-proved in `mathSUB/irrational-bridge-U.md` (hereafter **[U]**); the
+proved in `certificate/irrational-bridge-U.md` (hereafter **[U]**); the
 `O(1)`-endpoint statement (Lemma R) is obtained by the midpoint convolution
 of two such factors.
 
@@ -75,7 +75,7 @@ renewal-theoretic classification of killed-walk harmonic functions
 (Bertoin–Doney / Denisov–Wachtel).  Hence `G(y) = c_* V_asc(y)`, `c_*` fixed
 by the fluctuation constant.
 
-## 3. SL-C — diffusive-endpoint factor expansion  [PROVED — mathSUB/irrational-bridge-U.md]
+## 3. SL-C — diffusive-endpoint factor expansion  [PROVED — certificate/irrational-bridge-U.md]
 
 For `z = O(sqrt m)` diffusive, `zeta = z/(sigma sqrt m)` in a compact of
 `(0,infty)`, the killed pinned kernel factors `q_m(0,z) = p_free(m,z) U(m,z)`
@@ -189,7 +189,7 @@ carried by the strip `V = O(1)` (`3^{-V}` summable, `B_n = O(1)` a.s.).
 * **Numerical confirmation.**  `g_L = Z(L,w_0)/C(L,w_0)` (`fk_dp.py`) at
   `S_L ~ 1`, record lengths `L = 12079…24727`, converges to
   `g ~ -0.356 - 0.280 i` with decay exponent `p ~ 1.3–1.4` — **no `L^{-1/2}`
-  term**, so `lam~ - lam = 0` (`scratch/gn_large.json`).  Independently
+  term**, so `lam~ - lam = 0` (`archive/scratch/gn_large.json`).  Independently
   `|Phi-L_s|*k ~ 30-62` is stable, certifying the pure `1/L` rate.
 * **`O(1/n)` remainder.**  The twisted factor expansions hold with
   `checkV`-modified boundary data; the convolution algebra is identical.
@@ -264,14 +264,14 @@ Even the crudest defensible `K_s ~ 10^4` passes (`K_s < 35080`).
 | free pinned Edgeworth `beta_free` | CITED (Petrov) + verified |
 | SL-B convolution assembly | PROVED algebra given SL-C |
 | SL-D quasi-periodic `P` | **PROVED** — cancels *exactly* (support/coset twist-independence); no freeze needed for ratio |
-| SL-E twist `lam~ = lam` | **ARGUED + NUMERICALLY CONFIRMED** — `zeta`-vanishing on `g_n=E[e^{-i th B}\|bridge]`; reduced to marked pinned LLT (`C8_MARKED_LLT.md`), at the mathSUB/irrational-bridge-U.md level; `g_L` converges at `p~1.4` (no `L^{-1/2}` term), `scratch/gn_large.json` (`C8_SUBLEMMA_PROOFS` §SL-E) |
+| SL-E twist `lam~ = lam` | **ARGUED + NUMERICALLY CONFIRMED** — `zeta`-vanishing on `g_n=E[e^{-i th B}\|bridge]`; reduced to marked pinned LLT (`C8_MARKED_LLT.md`), at the certificate/irrational-bridge-U.md level; `g_L` converges at `p~1.4` (no `L^{-1/2}` term), `archive/scratch/gn_large.json` (`C8_SUBLEMMA_PROOFS` §SL-E) |
 | `lam = 0` (FK) | VERIFIED ~1e-6; consistency check, not needed |
 | `K_s` explicit constant | bounded `O(10^2)`; `K_s=2000` certified (margin 17.5x); per-`s` refinement mechanical |
 | **`gamma = 1` rate** | **established** — every step proved, cited, or reduced to a flagged input discharged by [U]'s method |
 
 **Bottom line.**  The `gamma = 1` rate is **established**.  The analytic
 engine (SL-C, the second-order diffusive-endpoint killed pinned LLT) is
-established in `mathSUB/irrational-bridge-U.md` with rigorous constants; the
+established in `certificate/irrational-bridge-U.md` with rigorous constants; the
 `O(1)`-endpoint statement follows by the midpoint convolution (SL-B); the
 harmonic profile is `span{V_asc}` (SL-A); the quasi-periodic factor `P` and
 the arithmetic term `A_m` are twist-independent support/lattice objects that

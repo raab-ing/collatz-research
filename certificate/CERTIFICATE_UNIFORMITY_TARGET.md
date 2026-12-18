@@ -18,7 +18,7 @@ enters only through the linkage of (L, w0) to the convergent (k, d).
 
 The pinned LLT for an irrational-slope boundary generically carries an
 almost-periodic modulation `A(frac(L·rho))` (the sawtooth of the boundary
-lattice positions; verified in `scratch/gf_route/oscillation_decay.py` —
+lattice positions; verified in `archive/scratch/gf_route/oscillation_decay.py` —
 ±2% at constant amplitude, corr +0.88 with frac(L rho)). This is the
 "arithmetic term" that blocked effective singularity analysis and forced the
 Diophantine detour (alternating CF series, `mu(log2/log3) < 3`).
@@ -77,7 +77,7 @@ a perturbation problem over the untwisted ensemble.
     only ever needed to control the oscillation uniformly over ALL lengths;
     the certificate never samples all lengths, only the record-locked ones.
   - Exact closed forms for the off-anchor pinned counts — verified absent
-    (no simple ballot-type ratio; scratch/ballot_probe.py) — but also not
+    (no simple ballot-type ratio; archive/scratch/ballot_probe.py) — but also not
     needed, since only effective asymptotics are consumed.
 
 ## 6. Open questions suitable for external review (round-4 candidates)
@@ -96,7 +96,7 @@ a perturbation problem over the untwisted ensemble.
 
 ## 7. Direct numerical confirmation: the control experiment (2026-12-21, same day)
 
-The numba DP (`scratch/big_record_probe.py`) reproduces the record-locked
+The numba DP (`archive/scratch/big_record_probe.py`) reproduces the record-locked
 values exactly and exposes the arithmetic factor directly:
 
     certificate lengths (proper records):
@@ -105,9 +105,9 @@ values exactly and exposes the arithmetic factor directly:
       k=2593:  q15=1.55026  frac(L rho)=0.47713
       k=24727: q15=1.55027  frac(L rho)=0.47630   [limit 0.476281 to 5 digits]
 
-    CONTROL � same DP at NON-record lengths of similar size:
-      k=4117:  q15=2.06722  frac(L rho)=0.01408   frac(k rho)=0.538 � NOT a record
-      k=15391: q15=2.18446  frac(L rho)=0.11612   frac(k rho)=0.640 � NOT a record
+    CONTROL � same DP at NON-record lengths of similar size:
+      k=4117:  q15=2.06722  frac(L rho)=0.01408   frac(k rho)=0.538 � NOT a record
+      k=15391: q15=2.18446  frac(L rho)=0.11612   frac(k rho)=0.640 � NOT a record
 
 The non-record values are 1.33x-1.41x the record values: the arithmetic factor
 A(frac(L rho)) has amplitude at least +/-35% in q15 (not merely +/-2% as in

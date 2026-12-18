@@ -325,7 +325,7 @@ which consolidates the two routes. Summary:
 2026-12-15).** Route B *argues* the rate at `gamma = 1/2` modulo the routine
 Lemma C extension (and at `gamma < 1/8` on the verbatim Grama–Xiao
 citation), but the twisted-observable step (Lemma B, B1–B3) is a proof
-sketch per `scratch/routeB_rigor_audit.md`, and `C` is nonconstructive.
+sketch per `archive/scratch/routeB_rigor_audit.md`, and `C` is nonconstructive.
 Route A is the path to an **effective** `C` — together with a rigorous
 Lemma B, the last steps to a fully certified certificate.
 
@@ -384,11 +384,11 @@ are empirical comfort, not certified bounds.
 
 **Update 2026-12-15 (Lemma B proved + Route A rate confirmed).** Two developments
 sharpen this: (i) **Lemma B is now rigorously proved** at `gamma<1/8`
-(`scratch/lemmaB_rigorous_memo.md`) — the rate `|A(k)-A_inf|=O(k^{-gamma})` is
+(`archive/scratch/lemmaB_rigorous_memo.md`) — the rate `|A(k)-A_inf|=O(k^{-gamma})` is
 established nonconstructively; (ii) the Route A target rate is **confirmed
 empirically as `gamma=1`**: the bridge survival `U(L)=C(L,w0)/binom(L,w0)·L`
 satisfies `U=U_s+a_s/L` essentially exactly (fit residual ~1e-5, see
-`scratch/main_agent_verifications.md`), so `|Phi_{k,s}-L_s|=O(1/L)=O(1/k)`.
+`archive/scratch/main_agent_verifications.md`), so `|Phi_{k,s}-L_s|=O(1/L)=O(1/k)`.
 At `gamma=1`, `S(1)=7.9e-8` over the full CF tail and `C_max = M/(2S) ≈ 2.0e5`;
 the effective bound `C = sum_s |w_s| K_s` with `sum|w_s|=0.42` therefore needs
 only crude `K_s ≲ 10^4` per `s` — enormous headroom. The remaining work is

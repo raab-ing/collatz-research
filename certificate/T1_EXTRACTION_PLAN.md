@@ -39,7 +39,7 @@ at every step (no optimization, no careful tracking of small losses).
 Because only the RATE with explicit constant is consumed (not the coefficients),
 it may be cheaper to prove the needed second-order remainder directly for the
 Bernoulli family via round-4's Wiener-Hopf route: the marked-kernel identity
-(once the strict/weak conventions are pinned — see scratch/verify_marked3.py
+(once the strict/weak conventions are pinned — see certificate/verify_marked3.py
 status) + renewal expansion to second order. The renewal measures for
 skip-free-descending are exactly linear (V-(x)=x+1 verified) and the ascending
 side is a finite-state renewal chain in the overshoot — both effective to all
@@ -54,7 +54,7 @@ the renewal objects are already numerically validated in this repo.
   T3 record-locking rigorous coupling: finite boundary agreement (Lemma BC) +
      elementary displacement/Lipschitz bounds (GPT round-4 section 4).
   T4 twist insertion bounds: Duhamel expansion with Layer-1 kernel controls;
-     structure verified numerically (scratch/verify_twist.py).
+     structure verified numerically (certificate/verify_twist.py).
 
 ## Direct-route validation log (2026-12-21, same day)
 
@@ -83,7 +83,7 @@ the only external input from the direct route: it is now fully self-contained.
 
 REMAINING direct-route work, final form:
   D1-ascending: overshoot chain — VERIFIED finite-state (strict ascending
-    ladder increments only in {1,2}, scratch/ascending_chain.py). Matrix-
+    ladder increments only in {1,2}, certificate/ascending_chain.py). Matrix-
     geometric exact expansion to be written out.
   D2: Stirling algebra (above) — no external input.
   D3: convolution assembly + cancellation — the one real analytic crux,

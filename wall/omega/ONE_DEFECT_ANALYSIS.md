@@ -3,7 +3,7 @@
 **Status of this document.** Everything in Sections 1–4 is rigorous mathematics, exact integer
 arithmetic, or explicitly-labeled heuristic. Section 5 quantifies exactly what current effective
 number theory can and cannot prove. Section 6 states the consequences for the Collatz program
-honestly. Written in `mathSUB3`; the source repository `F:\.dev\math` was used read-only.
+honestly. Written in `mathSUB3`; the source repository `math` was used read-only.
 
 ## 1. The exact reduction chain (what the folder already establishes)
 

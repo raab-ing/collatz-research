@@ -1,7 +1,7 @@
 # Agent handoff for mathSUB2
 
-Last updated: 2026-12-16. **Merged into `F:\.dev\math\mathSUB2\`** (was a
-sibling workspace `F:\.dev\mathSUB2`); now versioned inside the main math
+Last updated: 2026-12-16. **Merged into `math\mathSUB2\`** (was a
+sibling workspace `mathSUB2`); now versioned inside the main math
 repository.
 
 ## What to read first
@@ -13,7 +13,7 @@ Useful verification file:
 - `verify_sl_e.py` — numerical spot checks comparing the finite return-matrix formulas with direct dynamic-programming recursions. Run with `python verify_sl_e.py`.
 
 This directory is not a separate git repository; it is tracked inside the
-parent `F:\.dev\math` repository.
+parent `math` repository.
 
 ## Main conclusions recorded in `SL-E.md`
 

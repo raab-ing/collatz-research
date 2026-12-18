@@ -39,7 +39,7 @@ ladder-renewal/Wiener–Hopf method as [U]/DTW carried through the boundary
 weight.  Its single non-explicit step is the saddle-average cancellation
 `avg_{w'}[eps_1+eps_2] = 0` of §4.
 
-**Method.**  Adapt `mathSUB/irrational-bridge-U.md` (hereafter [U]) — the
+**Method.**  Adapt `certificate/irrational-bridge-U.md` (hereafter [U]) — the
 rigorous second-order diffusive-endpoint killed pinned LLT, now confirmed by
 the published Denisov–Tarasov–Wachtel / Tarasov expansions of §0 — to the
 boundary-weighted kernel.  The whole argument rests on ONE structural fact,
@@ -158,7 +158,7 @@ w' = F_1 F_2 g_1 g_2 ,
 against the same saddle `z* ~ 0.34 sqrt n` (`zeta_1 ~ zeta_2 ~ zeta*`).
 
 **Cancellation.**  Write `eps_i(zeta) = g_i^{(1)}(zeta)/g_i(zeta)`; numerically
-(`scratch/test_g1.py`) `g^{(1)}(zeta)` is complex and roughly `zeta`-linear —
+(`archive/scratch/test_g1.py`) `g^{(1)}(zeta)` is complex and roughly `zeta`-linear —
 OVERSHOOT-dominated (`K zeta`-type), NOT `kappa_3 H_3`-shaped — so NO
 pointwise `eps_1 + eps_2 = 0` holds.  What `lam~ = lam` requires is only the
 SADDLE AVERAGE
@@ -264,11 +264,11 @@ not a general lemma.)
 | `g_1 = g_2` reversal invariance | PROVED (symmetry of `B`) |
 | `beta` `kappa_3`-odd cancellation (uses `lam = 0`) | PROVED given `lam = 0` (itself argued + verified ~1e-6) |
 | `avg_{w'}[eps_1+eps_2] = 0` (mark-response saddle cancellation) | ARGUED — split `eps_i = kappa_3 A_i + R_i`: `kappa_3`-odd part cancels exactly (`kappa_3^{dual}=-kappa_3`, `A_1=A_2`); `kappa_3`-even `R_1+R_2` cancels by reversal-invariance of `B` (`B_1+B_2=B`, tilted renewal constants keep forward<->dual relations). NOT pointwise (`g^{(1)}` is overshoot-`zeta`-linear, measured) — cancellation is at the saddle average; discharged by [U]'s method |
-| `g_n = g[1+O(n^{-1})]` at `O(1)` `y` | iff `lam~ = lam` (the `(lam~-lam)` constant vanishes); NUMERICALLY CONFIRMED (`g_L` converges `p~1.4`, `scratch/gn_large.json`) |
+| `g_n = g[1+O(n^{-1})]` at `O(1)` `y` | iff `lam~ = lam` (the `(lam~-lam)` constant vanishes); NUMERICALLY CONFIRMED (`g_L` converges `p~1.4`, `archive/scratch/gn_large.json`) |
 
 **Numerical confirmation.**  `g_L = Z(L,w_0)/C(L,w_0)` (`fk_dp.py`) at
 `S_L ~ 1`, record `L = 12079…24727`, converges at exponent `p ~ 1.3–1.4` —
-no `L^{-1/2}` term (`scratch/gn_large.json`), i.e. `lam~ - lam = 0`.
+no `L^{-1/2}` term (`archive/scratch/gn_large.json`), i.e. `lam~ - lam = 0`.
 
 **Bottom line.**  `lam~ = lam` is reduced to the `y`-independent constant
 `lam~ - lam = sqrt(2) · avg_{w'}[eps_1+eps_2]` vanishing — the marked pinned

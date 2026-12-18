@@ -7,7 +7,7 @@ Prove, for every record `(k,d)` (k a CF upper-record length) and every
     |Phi_{k,s} - L_s|  <=  K_s / k          (k >= k_min)
 
 with EXPLICIT constants `K_s`, where `L_s = E_inf[F]` is the meander limit
-(computed: `scratch/twist_Ls_Ks.json`).  Then
+(computed: `archive/scratch/twist_Ls_Ks.json`).  Then
 
     |A(k) - A_inf|  <=  sum_s |w_s| K_s / k  =  C / k ,   gamma = 1.
 
@@ -79,21 +79,21 @@ suffices on ext2!  gamma=1 needs the skewness-cancellation refinement.
     |Phi-L_s|*L bounded ~[29,31] for s=3, stable/decreasing at deep records.
 
 ## Ingredients (subagents) — STATUS (updated)
-1. survival V_desc effective bound   -> scratch/survival_effective_proof.md   DELIVERED
+1. survival V_desc effective bound   -> archive/scratch/survival_effective_proof.md   DELIVERED
    two-sided 0.49..4.55 * V_desc n^-1/2 (x in (0,20], n>=1e5) + q_n=c n^-1/2(1+O(n^-1/3))
-2. pinned-count bridge LLT C(L,w0)   -> scratch/pinned_llt_proof.md           DELIVERED
+2. pinned-count bridge LLT C(L,w0)   -> archive/scratch/pinned_llt_proof.md           DELIVERED
    EXACT identity C=mu^L u_c^-x_c q_L(0,x_c); Gaussian factor g_n identified
-3. twist D(k,h_s) / E_L[F] convergence -> scratch/twist_bound_memo.md        DONE
-4. RATE skeleton                    -> scratch/rt_rate_proof.md + rt_sublemmas.md  DONE
+3. twist D(k,h_s) / E_L[F] convergence -> archive/scratch/twist_bound_memo.md        DONE
+4. RATE skeleton                    -> certificate/rt_rate_proof.md + rt_sublemmas.md  DONE
    gamma=1 reduced to sub-lemmas SL-A..E; convolution assembly PROVED algebra;
    only SL-C remains (see below).
-5. Feynman-Kac / WH                  -> scratch/fk_rate_memo.md + wh_pllt_memo.md  DONE
+5. Feynman-Kac / WH                  -> archive/scratch/fk_rate_memo.md + wh_pllt_memo.md  DONE
    lambda=0 (pure sqrt edge, NO L^-1/2 term); ladder WH factors VERIFIED 1e-16;
    reduced to same SL.
-6. Determinant / sigma-chain         -> scratch/det_rate_memo.md + det_pllt_memo.md + cfe_pinned_periodic_memo.md  DONE
+6. Determinant / sigma-chain         -> archive/scratch/det_rate_memo.md + det_pllt_memo.md + cfe_pinned_periodic_memo.md  DONE
    C=det[binom(E_j-j+1,i-j+1)] EXACT (354 cases); frozen-env theorem VERIFIED
    (deadlines=alpha-mechanical word, all 37 records); reduces to (P-DET).
-7. SL-C second-order diffusive LLT  -> scratch/slc_proof_memo.md              DONE (reduction)
+7. SL-C second-order diffusive LLT  -> archive/scratch/slc_proof_memo.md              DONE (reduction)
    beta_U~K(1/zeta-zeta), K=0.349=E[H^2]/(2E[H]sig) VERIFIED; reduces to
    quasi-lattice DW extension.
 

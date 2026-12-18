@@ -2,8 +2,8 @@
 import math, sys
 from fractions import Fraction
 from math import comb
-sys.path.insert(0, 'F:/.dev/math')
-sys.path.insert(0, 'F:/.dev/math/scratch/cycle_lemma')
+sys.path.insert(0, 'math')
+sys.path.insert(0, 'math/scratch/cycle_lemma')
 from exact_dp import C_exact, record_list
 
 def analyze(k, d, smax=10):

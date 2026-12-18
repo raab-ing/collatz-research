@@ -1,9 +1,9 @@
 # G1 repair: strip defective-renewal for the smooth potential
 
-**Status: derivation note (repair of `mathSUB/irrational-bridge-smooth.md`
+**Status: derivation note (repair of `certificate/irrational-bridge-smooth.md`
 (S8); hereafter `smooth.md`).**
 This replaces the non-contractive bare-kernel Gronwall in smooth.md §3 by the
-defective first-return renewal of `mathSUB/irrational-bridge-ratio.md`
+defective first-return renewal of `certificate/irrational-bridge-ratio.md`
 §4–5 (hereafter `ratio.md`). The
 contraction is a *walk* property (`η<1`) independent of the weight, so it
 applies verbatim to the smooth truncated potential. Target rate `γ≥1/2`

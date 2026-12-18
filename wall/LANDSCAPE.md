@@ -5,13 +5,13 @@ public GitHub repository, not on this machine.
 
 ## 1. The find
 
-`F:\.dev\math\scratch\collatz_STATE_ref.md` is a byte-identical copy (modulo CRLF) of
+`math\scratch\collatz_STATE_ref.md` is a byte-identical copy (modulo CRLF) of
 `docs/STATE.md` in **github.com/1337isnot1337/collatz** (author: Cinna Davis, MIT license,
 ~2,500 commits, actively developed by multiple agent lanes — README mentions "8 Opus lanes").
 
 Its `../research/*.md` links resolve to that repo's `research/` directory. All 20 cited files
 exist there; none exist anywhere under `F:\.dev`. Full clone copied to
-`mathSUB3/external/1337-collatz/` (23 MB: research/ 41,786 lines, docs/, scripts/, results/,
+`wall/` (23 MB: research/ 41,786 lines, docs/, scripts/, results/,
 verification/).
 
 | doc | lines | role |

@@ -232,7 +232,7 @@ genuinely new analytic content; it is *not* a coefficient-matching problem
   certificate-safe).  Empirically $ET_L\to ET_\infty$ at the faster $1/L$,
   $K(1)\sim37$–$73$, $K(0.5)\sim3$–$5$ — certificate-passing at $\gamma=0.49$.
   All constants effective; remaining work is mechanical constant/record
-  writeup.  Full proofs: `scratch/routeA_two_term_proof.md`,
+  writeup.  Full proofs: `certificate/routeA_two_term_proof.md`,
   `routeA_ET_proof.md`, `routeA_lower_proof.md`, `routeA_assembly.md`.
 
 Both routes isolate the same phenomenon: the boundary-localized mark is
@@ -256,8 +256,8 @@ tail bound (C8, floor 2.0): 2.538e-04   slack: 0.049   margin: 193.1x
 CONDITIONAL CERTIFICATE VALID — conditional on Conjecture C8 only
 ```
 
-**(b) Rate-bound certificate** (`scratch/assemble_final.py` +
-`scratch/rate_bounds.json`): with the certified per-$s$ constant $K_s=2000$
+**(b) Rate-bound certificate** (`archive/scratch/assemble_final.py` +
+`archive/scratch/rate_bounds.json`): with the certified per-$s$ constant $K_s=2000$
 (conservative; empirical $|K_s|\sim36$–$62$) and $\gamma=1$,
 
 ```
@@ -305,7 +305,7 @@ Two bounded pieces separate this from a self-contained theorem:
    endpoints with effective constants (equivalently
    $g(u)=A_0+A_1u+O(u^2)$ at the resolvent's square-root edge).  The committed
    route is **Route-A′ bivariate renewal induction** on the count kernel
-   $Lc=\sum\kappa c$ (`scratch/routeA_induction.md`): the bound
+   $Lc=\sum\kappa c$ (`certificate/routeA_induction.md`): the bound
    $c_{L,y}\le M L^{-3/2}G(y)$ is established with **effective
    $M\approx2$** and the matching lower bound $0.6\,L^{-3/2}G\le c_{L,y}$ is
    numerically confirmed (a $J_0$-split gives a strict contraction on the
@@ -348,7 +348,7 @@ holds with $\Lambda_L=\sum_p 3^{-S_p}$ a finite boundary local time
   Petrov Edgeworth expansions; Bertoin–Doney renewal harmonic functions.
 
 *Reproducibility:* `python -m unittest discover -s tests -q` (338 tests),
-`python reproduce_certificate.py`, `python scratch/assemble_final.py`.
+`python reproduce_certificate.py`, `python archive/scratch/assemble_final.py`.
 Companion analytic derivations and audits are in `mathSUB/` and `mathSUB2/`
 (merged into this workspace) and `../mathSUB3/` (external re-verification
 mirror, outside this tree), plus `scratch/`.

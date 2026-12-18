@@ -686,7 +686,7 @@ WHAT WOULD ACTUALLY MOVE IT (ranked by novelty):
 2. Effective irrationality measure improvement: math/ target is only
    min_r > N^{14.3}; true growth 2^{1.44 sqrt N} exceeds it for N>~10^4 by
    astronomic margin -- but proving even N^{14} is the same wall.
-3. S-unit / Furstenberg x2x3 machinery (sibling projects mathSUB2/3 are on
+3. S-unit / Furstenberg x2x3 machinery (sibling projects certificate/3 are on
    this, also stuck) -- the realizer formula IS an S-unit-type sum.
 
 ### REALIZER STRATIFICATION + LEAD CLOSURES (2026-12-19, REALIZER_STRATIFICATION.md)

@@ -54,7 +54,7 @@ def one_defect_parity(U, q, V):
 if __name__ == '__main__':
     # control: one-defect words, compare with cst_one_defect.m
     import sys
-    sys.path.insert(0, 'F:/.dev/math')
+    sys.path.insert(0, 'math')
     from cst_one_defect import one_defect_realizer
     print('=== control: one-defect (U,q,V) -> parity realizer vs one_defect_realizer.m ===')
     for (U,q,V) in [(11,5,5),(1,3,1),(3,4,1),(2,4,2),(5,8,3)]:

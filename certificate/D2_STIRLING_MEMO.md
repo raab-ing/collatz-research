@@ -52,7 +52,7 @@ of a bounded exponent. Constants explicit throughout.
 The coefficients c_j(v) depend on the residue class of v through delta's
 fractional structure â€” the same lattice-class oscillation as everywhere else.
 On a FIXED accessible class the expansion is exactly integer-power in 1/n.
-(Consistent with the kernel numerics â€” scratch/verify_pinned38b.py.)
+(Consistent with the kernel numerics â€” archive/scratch/verify_pinned38b.py.)
 
 ## Constant budget (crude but explicit)
 
@@ -69,7 +69,7 @@ version with the explicit worst-case constants the certificate needs (they
 can be crude â€” tail margin 188x).
 
 
-## D2 coefficients — DERIVED AND NUMERICALLY VERIFIED (sympy + exact binomial)
+## D2 coefficients ï¿½ DERIVED AND NUMERICALLY VERIFIED (sympy + exact binomial)
 
 For the {+2,-1} walk (p=1/3), eps = 1/n, delta = v/3:
 
@@ -82,18 +82,18 @@ Structural facts (matter downstream):
   - leading term matches span-corrected Gaussian exactly: 3/(2 sqrt(pi n))
     = span/sqrt(2 pi sigma^2 n) with span 3, sigma^2 = 2.
   - c1 has NO cubic term; degrees grow one order per level (c_j max degree j+1).
-  - c2(0) = 0 — constant terms alternate in ways tied to lattice parity.
+  - c2(0) = 0 ï¿½ constant terms alternate in ways tied to lattice parity.
   - the Stirling 1/(12m) corrections supply exactly the -7/24 constant of c1:
     1/12 - 1/4 - 1/8 over 12n -> -7/(24n). Fully explicit source.
 
 Verification (exact lgamma arithmetic vs expansion):
   remainder after 1/n term, scaled by n^2: converges (v=3: 4.470 -> 4.496
-  over n = 300..2400) — exactly O(1/n^2).
-  remainder after 1/n^2 term, scaled by n^3: converges (v=0: ~0.08) — exactly
+  over n = 300..2400) ï¿½ exactly O(1/n^2).
+  remainder after 1/n^2 term, scaled by n^3: converges (v=0: ~0.08) ï¿½ exactly
   O(1/n^3).
   The expansion is correct at every order tested and the Robbins remainder
-  chain is explicit — D2 is now a writeup, not a derivation.
+  chain is explicit ï¿½ D2 is now a writeup, not a derivation.
 
 NOTE for assembly: v = y-x+a-b takes bounded O(1) values in the certificate
-regime, so delta = O(1) throughout — no tail analysis needed for our use;
+regime, so delta = O(1) throughout ï¿½ no tail analysis needed for our use;
 the Gaussian factor is absorbed in the expansion itself as designed.

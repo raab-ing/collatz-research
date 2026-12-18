@@ -145,7 +145,7 @@ complete asymptotic — no other singularity contributes at any order.
 
 ## 6. Machine verification record
 
-All tests run against the current artifact (F:\.dev\math), python unittest
+All tests run against the current artifact (math), python unittest
 suite green at 338/338 throughout.
 
 1. Root identity r=(1−s)/(1+s) vs quadratic root: diff ≤ 3.9e-16 at z ∈ {0.1,...,0.99}.

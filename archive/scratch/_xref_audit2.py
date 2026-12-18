@@ -1,7 +1,7 @@
 import re
 from pathlib import Path
 
-root = Path(r'F:\.dev\math')
+root = Path(r'math')
 md_files = [f for f in root.rglob('*.md') if '.pytest_cache' not in str(f) and 'node_modules' not in str(f)]
 print(f'{len(md_files)} markdown files')
 
