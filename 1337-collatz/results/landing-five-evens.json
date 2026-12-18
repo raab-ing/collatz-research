@@ -1,0 +1,47 @@
+{
+  "exact": [
+    {
+      "even_count": 4,
+      "odd_threshold": 7,
+      "modulus": 2187,
+      "length_period": 1458,
+      "classes_examined": 243,
+      "words": {
+        "5": "FFFGFGGGGGG"
+      }
+    },
+    {
+      "even_count": 5,
+      "odd_threshold": 9,
+      "modulus": 19683,
+      "length_period": 13122,
+      "classes_examined": 2187,
+      "words": {
+        "5": "FFFFFGGGGGGGGG",
+        "2921": "FFFGFGGGGGGFGG",
+        "4115": "FFFGFGFGGGGGGG",
+        "4379": "FFFGFGGGGGGGFG",
+        "6323": "FFFGFGGGGGFGGG",
+        "8591": "FFFGFGGGGFGGGG",
+        "10103": "FFFGFGGGFGGGGG",
+        "10625": "FFFGFGGFGGGGGG"
+      }
+    }
+  ],
+  "cumulative_five_classes": [
+    5,
+    1463,
+    2921,
+    4115,
+    4379,
+    5837,
+    6323,
+    7295,
+    8591,
+    8753,
+    10103,
+    10211,
+    10625,
+    11669
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "width": 617121811,
+  "k": 158902582196,
+  "cap_upper": "29084/10000",
+  "power_upper": "48831/2000",
+  "fixed_pair_price_upper": 596,
+  "old_overlap_numerator": 132832910945,
+  "new_overlap_numerator": 147092481761,
+  "overlap_lattice_bits": 64,
+  "legal_mass_lower": "q/2^47",
+  "next_numerator_misses": true,
+  "exponent_gain_lower": "245M",
+  "floor_slope_slack": 12312949136809729792,
+  "R": 155424987777795688688,
+  "annular_coefficient": "72569/10000000"
+}

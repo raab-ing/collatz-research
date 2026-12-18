@@ -1,0 +1,11 @@
+{
+  "width": 1214000000,
+  "k": 404932468647,
+  "R": 779148572409028914031,
+  "selector_relative_lower": "47/1000",
+  "overlap_relative_upper": "42/1000",
+  "retained_relative_lower": "1/200",
+  "overlap_units": "13/2^39",
+  "height_gain_in_M": ">9",
+  "count_factor": "33/10"
+}

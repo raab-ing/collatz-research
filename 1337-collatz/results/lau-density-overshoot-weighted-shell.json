@@ -1,0 +1,11 @@
+{
+  "witness_pairs": 121,
+  "overshoot_weighted_moment_at_135_over_100_upper": "168/5",
+  "finite_upper": "126423125/1048576",
+  "weighted_sum_upper": "24393/200",
+  "shell_charge": "3*(24393/200)^3",
+  "weak_K_upper": "(226099/50000)*2^33",
+  "annular_coefficient_at_first_hit_181_over_5": 3672,
+  "annular_coefficient_at_first_hit_55_over_2": 5268,
+  "log2_addend": 158
+}

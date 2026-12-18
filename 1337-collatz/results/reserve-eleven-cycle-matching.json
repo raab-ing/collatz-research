@@ -1,0 +1,1790 @@
+{
+  "limit": 20000,
+  "rows": [
+    {
+      "d": -16,
+      "s": 2,
+      "min_core": 8,
+      "cycle_word": "FFFGGGFGGGG",
+      "checks": [
+        {
+          "remainder": 0,
+          "first_deep_reserve": 17,
+          "clock": 39,
+          "odds": 16,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 1,
+          "first_deep_reserve": 17,
+          "clock": 40,
+          "odds": 16,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 2,
+          "first_deep_reserve": 17,
+          "clock": 41,
+          "odds": 16,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 3,
+          "first_deep_reserve": 17,
+          "clock": 42,
+          "odds": 16,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 4,
+          "first_deep_reserve": 17,
+          "clock": 43,
+          "odds": 17,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 5,
+          "first_deep_reserve": 17,
+          "clock": 33,
+          "odds": 11,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 6,
+          "first_deep_reserve": 17,
+          "clock": 34,
+          "odds": 12,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 7,
+          "first_deep_reserve": 17,
+          "clock": 35,
+          "odds": 12,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 8,
+          "first_deep_reserve": 17,
+          "clock": 36,
+          "odds": 13,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 9,
+          "first_deep_reserve": 17,
+          "clock": 37,
+          "odds": 14,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 10,
+          "first_deep_reserve": 17,
+          "clock": 38,
+          "odds": 15,
+          "clears_max_offset": true
+        }
+      ]
+    },
+    {
+      "d": -16,
+      "s": 6,
+      "min_core": 12,
+      "cycle_word": "FFFGGGFGGGG",
+      "checks": [
+        {
+          "remainder": 0,
+          "first_deep_reserve": 17,
+          "clock": 28,
+          "odds": 13,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 1,
+          "first_deep_reserve": 17,
+          "clock": 29,
+          "odds": 13,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 2,
+          "first_deep_reserve": 17,
+          "clock": 30,
+          "odds": 13,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 3,
+          "first_deep_reserve": 17,
+          "clock": 31,
+          "odds": 13,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 4,
+          "first_deep_reserve": 17,
+          "clock": 32,
+          "odds": 14,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 5,
+          "first_deep_reserve": 17,
+          "clock": 33,
+          "odds": 15,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 6,
+          "first_deep_reserve": 17,
+          "clock": 34,
+          "odds": 16,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 7,
+          "first_deep_reserve": 17,
+          "clock": 35,
+          "odds": 16,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 8,
+          "first_deep_reserve": 17,
+          "clock": 36,
+          "odds": 17,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 9,
+          "first_deep_reserve": 17,
+          "clock": 26,
+          "odds": 11,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 10,
+          "first_deep_reserve": 17,
+          "clock": 27,
+          "odds": 12,
+          "clears_max_offset": true
+        }
+      ]
+    },
+    {
+      "d": -24,
+      "s": 2,
+      "min_core": 8,
+      "cycle_word": "GFFFGGGFGGG",
+      "checks": [
+        {
+          "remainder": 0,
+          "first_deep_reserve": 17,
+          "clock": 39,
+          "odds": 16,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 1,
+          "first_deep_reserve": 17,
+          "clock": 40,
+          "odds": 17,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 2,
+          "first_deep_reserve": 17,
+          "clock": 41,
+          "odds": 17,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 3,
+          "first_deep_reserve": 17,
+          "clock": 42,
+          "odds": 17,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 4,
+          "first_deep_reserve": 17,
+          "clock": 43,
+          "odds": 17,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 5,
+          "first_deep_reserve": 17,
+          "clock": 33,
+          "odds": 11,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 6,
+          "first_deep_reserve": 17,
+          "clock": 34,
+          "odds": 12,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 7,
+          "first_deep_reserve": 17,
+          "clock": 35,
+          "odds": 13,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 8,
+          "first_deep_reserve": 17,
+          "clock": 36,
+          "odds": 13,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 9,
+          "first_deep_reserve": 17,
+          "clock": 37,
+          "odds": 14,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 10,
+          "first_deep_reserve": 17,
+          "clock": 38,
+          "odds": 15,
+          "clears_max_offset": true
+        }
+      ]
+    },
+    {
+      "d": -24,
+      "s": 5,
+      "min_core": 12,
+      "cycle_word": "GFFFGGGFGGG",
+      "checks": [
+        {
+          "remainder": 0,
+          "first_deep_reserve": 17,
+          "clock": 28,
+          "odds": 12,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 1,
+          "first_deep_reserve": 17,
+          "clock": 29,
+          "odds": 13,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 2,
+          "first_deep_reserve": 17,
+          "clock": 30,
+          "odds": 13,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 3,
+          "first_deep_reserve": 17,
+          "clock": 31,
+          "odds": 13,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 4,
+          "first_deep_reserve": 17,
+          "clock": 32,
+          "odds": 13,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 5,
+          "first_deep_reserve": 17,
+          "clock": 33,
+          "odds": 14,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 6,
+          "first_deep_reserve": 17,
+          "clock": 34,
+          "odds": 15,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 7,
+          "first_deep_reserve": 17,
+          "clock": 35,
+          "odds": 16,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 8,
+          "first_deep_reserve": 17,
+          "clock": 36,
+          "odds": 16,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 9,
+          "first_deep_reserve": 17,
+          "clock": 37,
+          "odds": 17,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 10,
+          "first_deep_reserve": 17,
+          "clock": 27,
+          "odds": 11,
+          "clears_max_offset": true
+        }
+      ]
+    },
+    {
+      "d": -36,
+      "s": 4,
+      "min_core": 12,
+      "cycle_word": "GGFFFGGGFGG",
+      "checks": [
+        {
+          "remainder": 0,
+          "first_deep_reserve": 17,
+          "clock": 28,
+          "odds": 11,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 1,
+          "first_deep_reserve": 17,
+          "clock": 29,
+          "odds": 12,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 2,
+          "first_deep_reserve": 17,
+          "clock": 30,
+          "odds": 13,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 3,
+          "first_deep_reserve": 17,
+          "clock": 31,
+          "odds": 13,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 4,
+          "first_deep_reserve": 17,
+          "clock": 32,
+          "odds": 13,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 5,
+          "first_deep_reserve": 17,
+          "clock": 33,
+          "odds": 13,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 6,
+          "first_deep_reserve": 17,
+          "clock": 34,
+          "odds": 14,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 7,
+          "first_deep_reserve": 17,
+          "clock": 35,
+          "odds": 15,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 8,
+          "first_deep_reserve": 17,
+          "clock": 36,
+          "odds": 16,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 9,
+          "first_deep_reserve": 17,
+          "clock": 37,
+          "odds": 16,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 10,
+          "first_deep_reserve": 17,
+          "clock": 38,
+          "odds": 17,
+          "clears_max_offset": true
+        }
+      ]
+    },
+    {
+      "d": -36,
+      "s": 5,
+      "min_core": 14,
+      "cycle_word": "GGFFFGGGFGG",
+      "checks": [
+        {
+          "remainder": 0,
+          "first_deep_reserve": 17,
+          "clock": 28,
+          "odds": 12,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 1,
+          "first_deep_reserve": 17,
+          "clock": 29,
+          "odds": 13,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 2,
+          "first_deep_reserve": 17,
+          "clock": 30,
+          "odds": 14,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 3,
+          "first_deep_reserve": 17,
+          "clock": 31,
+          "odds": 14,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 4,
+          "first_deep_reserve": 17,
+          "clock": 32,
+          "odds": 14,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 5,
+          "first_deep_reserve": 17,
+          "clock": 33,
+          "odds": 14,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 6,
+          "first_deep_reserve": 17,
+          "clock": 34,
+          "odds": 15,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 7,
+          "first_deep_reserve": 17,
+          "clock": 35,
+          "odds": 16,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 8,
+          "first_deep_reserve": 17,
+          "clock": 36,
+          "odds": 17,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 9,
+          "first_deep_reserve": 17,
+          "clock": 37,
+          "odds": 17,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 10,
+          "first_deep_reserve": 17,
+          "clock": 27,
+          "odds": 11,
+          "clears_max_offset": true
+        }
+      ]
+    },
+    {
+      "d": -36,
+      "s": 23,
+      "min_core": 42,
+      "cycle_word": "GGFFFGGGFGG",
+      "checks": [
+        {
+          "remainder": 0,
+          "first_deep_reserve": 53,
+          "clock": 97,
+          "odds": 51,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 1,
+          "first_deep_reserve": 53,
+          "clock": 98,
+          "odds": 52,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 2,
+          "first_deep_reserve": 53,
+          "clock": 99,
+          "odds": 53,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 3,
+          "first_deep_reserve": 53,
+          "clock": 100,
+          "odds": 53,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 4,
+          "first_deep_reserve": 53,
+          "clock": 101,
+          "odds": 53,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 5,
+          "first_deep_reserve": 53,
+          "clock": 102,
+          "odds": 53,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 6,
+          "first_deep_reserve": 53,
+          "clock": 92,
+          "odds": 47,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 7,
+          "first_deep_reserve": 53,
+          "clock": 93,
+          "odds": 48,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 8,
+          "first_deep_reserve": 53,
+          "clock": 94,
+          "odds": 49,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 9,
+          "first_deep_reserve": 53,
+          "clock": 95,
+          "odds": 49,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 10,
+          "first_deep_reserve": 53,
+          "clock": 96,
+          "odds": 50,
+          "clears_max_offset": true
+        }
+      ]
+    },
+    {
+      "d": -36,
+      "s": 49,
+      "min_core": 80,
+      "cycle_word": "GGFFFGGGFGG",
+      "checks": [
+        {
+          "remainder": 0,
+          "first_deep_reserve": 161,
+          "clock": 337,
+          "odds": 161,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 1,
+          "first_deep_reserve": 161,
+          "clock": 327,
+          "odds": 155,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 2,
+          "first_deep_reserve": 161,
+          "clock": 328,
+          "odds": 156,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 3,
+          "first_deep_reserve": 161,
+          "clock": 329,
+          "odds": 156,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 4,
+          "first_deep_reserve": 161,
+          "clock": 330,
+          "odds": 156,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 5,
+          "first_deep_reserve": 161,
+          "clock": 331,
+          "odds": 156,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 6,
+          "first_deep_reserve": 161,
+          "clock": 332,
+          "odds": 157,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 7,
+          "first_deep_reserve": 161,
+          "clock": 333,
+          "odds": 158,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 8,
+          "first_deep_reserve": 161,
+          "clock": 334,
+          "odds": 159,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 9,
+          "first_deep_reserve": 161,
+          "clock": 335,
+          "odds": 159,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 10,
+          "first_deep_reserve": 161,
+          "clock": 336,
+          "odds": 160,
+          "clears_max_offset": true
+        }
+      ]
+    },
+    {
+      "d": -54,
+      "s": 9,
+      "min_core": 18,
+      "cycle_word": "GGGFFFGGGFG",
+      "checks": [
+        {
+          "remainder": 0,
+          "first_deep_reserve": 53,
+          "clock": 119,
+          "odds": 51,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 1,
+          "first_deep_reserve": 53,
+          "clock": 120,
+          "odds": 52,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 2,
+          "first_deep_reserve": 53,
+          "clock": 121,
+          "odds": 53,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 3,
+          "first_deep_reserve": 53,
+          "clock": 111,
+          "odds": 47,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 4,
+          "first_deep_reserve": 53,
+          "clock": 112,
+          "odds": 47,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 5,
+          "first_deep_reserve": 53,
+          "clock": 113,
+          "odds": 47,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 6,
+          "first_deep_reserve": 53,
+          "clock": 114,
+          "odds": 47,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 7,
+          "first_deep_reserve": 53,
+          "clock": 115,
+          "odds": 48,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 8,
+          "first_deep_reserve": 53,
+          "clock": 116,
+          "odds": 49,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 9,
+          "first_deep_reserve": 53,
+          "clock": 117,
+          "odds": 50,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 10,
+          "first_deep_reserve": 53,
+          "clock": 118,
+          "odds": 50,
+          "clears_max_offset": true
+        }
+      ]
+    },
+    {
+      "d": -54,
+      "s": 13,
+      "min_core": 26,
+      "cycle_word": "GGGFFFGGGFG",
+      "checks": [
+        {
+          "remainder": 0,
+          "first_deep_reserve": 53,
+          "clock": 108,
+          "odds": 48,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 1,
+          "first_deep_reserve": 53,
+          "clock": 109,
+          "odds": 49,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 2,
+          "first_deep_reserve": 53,
+          "clock": 110,
+          "odds": 50,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 3,
+          "first_deep_reserve": 53,
+          "clock": 111,
+          "odds": 51,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 4,
+          "first_deep_reserve": 53,
+          "clock": 112,
+          "odds": 51,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 5,
+          "first_deep_reserve": 53,
+          "clock": 113,
+          "odds": 51,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 6,
+          "first_deep_reserve": 53,
+          "clock": 114,
+          "odds": 51,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 7,
+          "first_deep_reserve": 53,
+          "clock": 115,
+          "odds": 52,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 8,
+          "first_deep_reserve": 53,
+          "clock": 116,
+          "odds": 53,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 9,
+          "first_deep_reserve": 53,
+          "clock": 106,
+          "odds": 47,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 10,
+          "first_deep_reserve": 53,
+          "clock": 107,
+          "odds": 47,
+          "clears_max_offset": true
+        }
+      ]
+    },
+    {
+      "d": -54,
+      "s": 20,
+      "min_core": 38,
+      "cycle_word": "GGGFFFGGGFG",
+      "checks": [
+        {
+          "remainder": 0,
+          "first_deep_reserve": 53,
+          "clock": 97,
+          "odds": 48,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 1,
+          "first_deep_reserve": 53,
+          "clock": 98,
+          "odds": 49,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 2,
+          "first_deep_reserve": 53,
+          "clock": 99,
+          "odds": 50,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 3,
+          "first_deep_reserve": 53,
+          "clock": 100,
+          "odds": 51,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 4,
+          "first_deep_reserve": 53,
+          "clock": 101,
+          "odds": 51,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 5,
+          "first_deep_reserve": 53,
+          "clock": 102,
+          "odds": 51,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 6,
+          "first_deep_reserve": 53,
+          "clock": 103,
+          "odds": 51,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 7,
+          "first_deep_reserve": 53,
+          "clock": 104,
+          "odds": 52,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 8,
+          "first_deep_reserve": 53,
+          "clock": 105,
+          "odds": 53,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 9,
+          "first_deep_reserve": 53,
+          "clock": 95,
+          "odds": 47,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 10,
+          "first_deep_reserve": 53,
+          "clock": 96,
+          "odds": 47,
+          "clears_max_offset": true
+        }
+      ]
+    },
+    {
+      "d": -81,
+      "s": 11,
+      "min_core": 24,
+      "cycle_word": "GGGGFFFGGGF",
+      "checks": [
+        {
+          "remainder": 0,
+          "first_deep_reserve": 53,
+          "clock": 119,
+          "odds": 53,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 1,
+          "first_deep_reserve": 53,
+          "clock": 109,
+          "odds": 47,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 2,
+          "first_deep_reserve": 53,
+          "clock": 110,
+          "odds": 48,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 3,
+          "first_deep_reserve": 53,
+          "clock": 111,
+          "odds": 49,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 4,
+          "first_deep_reserve": 53,
+          "clock": 112,
+          "odds": 50,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 5,
+          "first_deep_reserve": 53,
+          "clock": 113,
+          "odds": 50,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 6,
+          "first_deep_reserve": 53,
+          "clock": 114,
+          "odds": 50,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 7,
+          "first_deep_reserve": 53,
+          "clock": 115,
+          "odds": 50,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 8,
+          "first_deep_reserve": 53,
+          "clock": 116,
+          "odds": 51,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 9,
+          "first_deep_reserve": 53,
+          "clock": 117,
+          "odds": 52,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 10,
+          "first_deep_reserve": 53,
+          "clock": 118,
+          "odds": 53,
+          "clears_max_offset": true
+        }
+      ]
+    },
+    {
+      "d": -40,
+      "s": 4,
+      "min_core": 12,
+      "cycle_word": "FGGGGFFFGGG",
+      "checks": [
+        {
+          "remainder": 0,
+          "first_deep_reserve": 17,
+          "clock": 28,
+          "odds": 11,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 1,
+          "first_deep_reserve": 17,
+          "clock": 29,
+          "odds": 11,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 2,
+          "first_deep_reserve": 17,
+          "clock": 30,
+          "odds": 12,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 3,
+          "first_deep_reserve": 17,
+          "clock": 31,
+          "odds": 13,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 4,
+          "first_deep_reserve": 17,
+          "clock": 32,
+          "odds": 14,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 5,
+          "first_deep_reserve": 17,
+          "clock": 33,
+          "odds": 15,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 6,
+          "first_deep_reserve": 17,
+          "clock": 34,
+          "odds": 15,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 7,
+          "first_deep_reserve": 17,
+          "clock": 35,
+          "odds": 15,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 8,
+          "first_deep_reserve": 17,
+          "clock": 36,
+          "odds": 15,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 9,
+          "first_deep_reserve": 17,
+          "clock": 37,
+          "odds": 16,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 10,
+          "first_deep_reserve": 17,
+          "clock": 38,
+          "odds": 17,
+          "clears_max_offset": true
+        }
+      ]
+    },
+    {
+      "d": -40,
+      "s": 9,
+      "min_core": 18,
+      "cycle_word": "FGGGGFFFGGG",
+      "checks": [
+        {
+          "remainder": 0,
+          "first_deep_reserve": 53,
+          "clock": 119,
+          "odds": 51,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 1,
+          "first_deep_reserve": 53,
+          "clock": 120,
+          "odds": 51,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 2,
+          "first_deep_reserve": 53,
+          "clock": 121,
+          "odds": 52,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 3,
+          "first_deep_reserve": 53,
+          "clock": 122,
+          "odds": 53,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 4,
+          "first_deep_reserve": 53,
+          "clock": 112,
+          "odds": 47,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 5,
+          "first_deep_reserve": 53,
+          "clock": 113,
+          "odds": 48,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 6,
+          "first_deep_reserve": 53,
+          "clock": 114,
+          "odds": 48,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 7,
+          "first_deep_reserve": 53,
+          "clock": 115,
+          "odds": 48,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 8,
+          "first_deep_reserve": 53,
+          "clock": 116,
+          "odds": 48,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 9,
+          "first_deep_reserve": 53,
+          "clock": 117,
+          "odds": 49,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 10,
+          "first_deep_reserve": 53,
+          "clock": 118,
+          "odds": 50,
+          "clears_max_offset": true
+        }
+      ]
+    },
+    {
+      "d": -90,
+      "s": 8,
+      "min_core": 20,
+      "cycle_word": "GGFGGGGFFFG",
+      "checks": [
+        {
+          "remainder": 0,
+          "first_deep_reserve": 53,
+          "clock": 119,
+          "odds": 50,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 1,
+          "first_deep_reserve": 53,
+          "clock": 120,
+          "odds": 51,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 2,
+          "first_deep_reserve": 53,
+          "clock": 121,
+          "odds": 52,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 3,
+          "first_deep_reserve": 53,
+          "clock": 122,
+          "odds": 52,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 4,
+          "first_deep_reserve": 53,
+          "clock": 123,
+          "odds": 53,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 5,
+          "first_deep_reserve": 53,
+          "clock": 113,
+          "odds": 47,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 6,
+          "first_deep_reserve": 53,
+          "clock": 114,
+          "odds": 48,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 7,
+          "first_deep_reserve": 53,
+          "clock": 115,
+          "odds": 49,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 8,
+          "first_deep_reserve": 53,
+          "clock": 116,
+          "odds": 49,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 9,
+          "first_deep_reserve": 53,
+          "clock": 117,
+          "odds": 49,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 10,
+          "first_deep_reserve": 53,
+          "clock": 118,
+          "odds": 49,
+          "clears_max_offset": true
+        }
+      ]
+    },
+    {
+      "d": -90,
+      "s": 11,
+      "min_core": 24,
+      "cycle_word": "GGFGGGGFFFG",
+      "checks": [
+        {
+          "remainder": 0,
+          "first_deep_reserve": 53,
+          "clock": 119,
+          "odds": 53,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 1,
+          "first_deep_reserve": 53,
+          "clock": 109,
+          "odds": 47,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 2,
+          "first_deep_reserve": 53,
+          "clock": 110,
+          "odds": 48,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 3,
+          "first_deep_reserve": 53,
+          "clock": 111,
+          "odds": 48,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 4,
+          "first_deep_reserve": 53,
+          "clock": 112,
+          "odds": 49,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 5,
+          "first_deep_reserve": 53,
+          "clock": 113,
+          "odds": 50,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 6,
+          "first_deep_reserve": 53,
+          "clock": 114,
+          "odds": 51,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 7,
+          "first_deep_reserve": 53,
+          "clock": 115,
+          "odds": 52,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 8,
+          "first_deep_reserve": 53,
+          "clock": 116,
+          "odds": 52,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 9,
+          "first_deep_reserve": 53,
+          "clock": 117,
+          "odds": 52,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 10,
+          "first_deep_reserve": 53,
+          "clock": 118,
+          "odds": 52,
+          "clears_max_offset": true
+        }
+      ]
+    },
+    {
+      "d": -135,
+      "s": 8,
+      "min_core": 18,
+      "cycle_word": "GGGFGGGGFFF",
+      "checks": [
+        {
+          "remainder": 0,
+          "first_deep_reserve": 53,
+          "clock": 119,
+          "odds": 50,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 1,
+          "first_deep_reserve": 53,
+          "clock": 120,
+          "odds": 51,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 2,
+          "first_deep_reserve": 53,
+          "clock": 121,
+          "odds": 52,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 3,
+          "first_deep_reserve": 53,
+          "clock": 122,
+          "odds": 53,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 4,
+          "first_deep_reserve": 53,
+          "clock": 123,
+          "odds": 53,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 5,
+          "first_deep_reserve": 53,
+          "clock": 113,
+          "odds": 47,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 6,
+          "first_deep_reserve": 53,
+          "clock": 114,
+          "odds": 48,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 7,
+          "first_deep_reserve": 53,
+          "clock": 115,
+          "odds": 49,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 8,
+          "first_deep_reserve": 53,
+          "clock": 116,
+          "odds": 50,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 9,
+          "first_deep_reserve": 53,
+          "clock": 117,
+          "odds": 50,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 10,
+          "first_deep_reserve": 53,
+          "clock": 118,
+          "odds": 50,
+          "clears_max_offset": true
+        }
+      ]
+    },
+    {
+      "d": -67,
+      "s": 8,
+      "min_core": 18,
+      "cycle_word": "FGGGFGGGGFF",
+      "checks": [
+        {
+          "remainder": 0,
+          "first_deep_reserve": 53,
+          "clock": 119,
+          "odds": 50,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 1,
+          "first_deep_reserve": 53,
+          "clock": 120,
+          "odds": 50,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 2,
+          "first_deep_reserve": 53,
+          "clock": 121,
+          "odds": 51,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 3,
+          "first_deep_reserve": 53,
+          "clock": 122,
+          "odds": 52,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 4,
+          "first_deep_reserve": 53,
+          "clock": 123,
+          "odds": 53,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 5,
+          "first_deep_reserve": 53,
+          "clock": 124,
+          "odds": 53,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 6,
+          "first_deep_reserve": 53,
+          "clock": 114,
+          "odds": 47,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 7,
+          "first_deep_reserve": 53,
+          "clock": 115,
+          "odds": 48,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 8,
+          "first_deep_reserve": 53,
+          "clock": 116,
+          "odds": 49,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 9,
+          "first_deep_reserve": 53,
+          "clock": 117,
+          "odds": 50,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 10,
+          "first_deep_reserve": 53,
+          "clock": 118,
+          "odds": 50,
+          "clears_max_offset": true
+        }
+      ]
+    },
+    {
+      "d": -67,
+      "s": 16,
+      "min_core": 32,
+      "cycle_word": "FGGGFGGGGFF",
+      "checks": [
+        {
+          "remainder": 0,
+          "first_deep_reserve": 53,
+          "clock": 108,
+          "odds": 51,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 1,
+          "first_deep_reserve": 53,
+          "clock": 109,
+          "odds": 51,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 2,
+          "first_deep_reserve": 53,
+          "clock": 110,
+          "odds": 52,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 3,
+          "first_deep_reserve": 53,
+          "clock": 111,
+          "odds": 53,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 4,
+          "first_deep_reserve": 53,
+          "clock": 101,
+          "odds": 47,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 5,
+          "first_deep_reserve": 53,
+          "clock": 102,
+          "odds": 47,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 6,
+          "first_deep_reserve": 53,
+          "clock": 103,
+          "odds": 48,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 7,
+          "first_deep_reserve": 53,
+          "clock": 104,
+          "odds": 49,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 8,
+          "first_deep_reserve": 53,
+          "clock": 105,
+          "odds": 50,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 9,
+          "first_deep_reserve": 53,
+          "clock": 106,
+          "odds": 51,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 10,
+          "first_deep_reserve": 53,
+          "clock": 107,
+          "odds": 51,
+          "clears_max_offset": true
+        }
+      ]
+    },
+    {
+      "d": -33,
+      "s": 13,
+      "min_core": 26,
+      "cycle_word": "FFGGGFGGGGF",
+      "checks": [
+        {
+          "remainder": 0,
+          "first_deep_reserve": 53,
+          "clock": 108,
+          "odds": 48,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 1,
+          "first_deep_reserve": 53,
+          "clock": 109,
+          "odds": 48,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 2,
+          "first_deep_reserve": 53,
+          "clock": 110,
+          "odds": 48,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 3,
+          "first_deep_reserve": 53,
+          "clock": 111,
+          "odds": 49,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 4,
+          "first_deep_reserve": 53,
+          "clock": 112,
+          "odds": 50,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 5,
+          "first_deep_reserve": 53,
+          "clock": 113,
+          "odds": 51,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 6,
+          "first_deep_reserve": 53,
+          "clock": 114,
+          "odds": 51,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 7,
+          "first_deep_reserve": 53,
+          "clock": 115,
+          "odds": 52,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 8,
+          "first_deep_reserve": 53,
+          "clock": 116,
+          "odds": 53,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 9,
+          "first_deep_reserve": 53,
+          "clock": 106,
+          "odds": 47,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 10,
+          "first_deep_reserve": 53,
+          "clock": 107,
+          "odds": 48,
+          "clears_max_offset": true
+        }
+      ]
+    },
+    {
+      "d": -33,
+      "s": 25,
+      "min_core": 44,
+      "cycle_word": "FFGGGFGGGGF",
+      "checks": [
+        {
+          "remainder": 0,
+          "first_deep_reserve": 53,
+          "clock": 97,
+          "odds": 53,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 1,
+          "first_deep_reserve": 53,
+          "clock": 98,
+          "odds": 53,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 2,
+          "first_deep_reserve": 53,
+          "clock": 99,
+          "odds": 53,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 3,
+          "first_deep_reserve": 53,
+          "clock": 89,
+          "odds": 47,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 4,
+          "first_deep_reserve": 53,
+          "clock": 90,
+          "odds": 48,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 5,
+          "first_deep_reserve": 53,
+          "clock": 91,
+          "odds": 49,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 6,
+          "first_deep_reserve": 53,
+          "clock": 92,
+          "odds": 49,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 7,
+          "first_deep_reserve": 53,
+          "clock": 93,
+          "odds": 50,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 8,
+          "first_deep_reserve": 53,
+          "clock": 94,
+          "odds": 51,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 9,
+          "first_deep_reserve": 53,
+          "clock": 95,
+          "odds": 52,
+          "clears_max_offset": true
+        },
+        {
+          "remainder": 10,
+          "first_deep_reserve": 53,
+          "clock": 96,
+          "odds": 53,
+          "clears_max_offset": true
+        }
+      ]
+    }
+  ]
+}

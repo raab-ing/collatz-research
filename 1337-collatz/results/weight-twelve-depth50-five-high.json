@@ -1,0 +1,17 @@
+{
+  "below_floor": 8313256,
+  "cap": 2000,
+  "descendant_clock_bound": 841,
+  "descendant_prefixes": 152153582,
+  "first": 50,
+  "floor": 2361183241434822606848,
+  "high": 5,
+  "literal_completions": 3150939105,
+  "literal_max": 841,
+  "literal_witness": 36696012851852740713963924284869024936412322064904526760117242200082439719499537068385704461627060811464775,
+  "merger_roots": 439,
+  "merger_slots": 2249,
+  "original_slots": 19244,
+  "roots": 993,
+  "visited_slots": 16995
+}

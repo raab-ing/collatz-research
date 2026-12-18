@@ -1,0 +1,88 @@
+{
+  "propagation": {
+    "name": "H24 Tier 1C with segmented terminal clocks",
+    "D0": "809000000000",
+    "delta_1": "99668800000",
+    "log2_delta_1_enclosure": [
+      "36.536422",
+      "36.536423"
+    ],
+    "d0": "908668800000",
+    "q_sel": 13,
+    "y_sel": 481580,
+    "log2_d0_enclosure": [
+      "39.724963",
+      "39.724964"
+    ],
+    "log2_1step_enclosure": [
+      "40.389446",
+      "40.389447"
+    ],
+    "E_1step": 43,
+    "M0_eff_lo": "6.71940e-4",
+    "H0_ub": "3.38608e+2",
+    "eps_A3_lo": "5.13984e-6",
+    "fix_4_1_neg_lc_knots_clamped": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "c_final_lo": "0.000517",
+    "Z_final_lo": "2.68170e-7",
+    "Jc": 1330,
+    "log2_d_Jc_enclosure": [
+      "102.6938",
+      "102.6939"
+    ],
+    "fix_4_2_log2_B_true_ub": "108.091272",
+    "B_bits": 109,
+    "fix_4_3_lemma_6_8_ratio_ub": "2.380e-12",
+    "fix_4_4_T_Jc_ub": "3.991e-12",
+    "fix_4_5_C_acc_ub": "169.8077",
+    "C_acc": 170,
+    "fix_4_5_C_ord_ub": "438.9464",
+    "C_ord": 439,
+    "prop_7_1_linear_excess_ub": "2.475e-13"
+  },
+  "seed": {
+    "tier": "3B",
+    "name": "Rounded 24-phase W1 integer-degree envelope with weak-L2 selector",
+    "L": "1559900000",
+    "k": "631202914162",
+    "d_crit_range": [
+      1104,
+      1871
+    ],
+    "integer_degree_buckets_including_crossing": 1666,
+    "last_beta_ge_one": "1.000587991247",
+    "first_beta_lt_one": "0.999543343267",
+    "max_margin_k": "642181087860",
+    "max_margin_lo": "7.92548e+7",
+    "margin_lo": "1.2659e-2",
+    "log2_3_DA_ub": "31.203256",
+    "E_target": 32,
+    "bits_saved_vs_lau": 131,
+    "D_A": "2^(2^(2^32))"
+  },
+  "count": {
+    "uniform_log2_addend": 206,
+    "seed_log2_discount": "1000432949292",
+    "terminal_mass_gt": "1/55000000"
+  },
+  "fourier_input": {
+    "A_b": "173/100",
+    "DF_b": 267293,
+    "DF_eff": "26729209545467/100000000",
+    "ladder": "H <= 26 zero-Case-3 B3, geometric lift + multi-threshold base case"
+  },
+  "window_input": {
+    "M0_lo": "349141/500000000",
+    "valid_for_D_ge": 343,
+    "source": "scripts/lau_density_window_ind.py"
+  }
+}

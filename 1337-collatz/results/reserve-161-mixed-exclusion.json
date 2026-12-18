@@ -1,0 +1,317 @@
+[
+  {
+    "clock": 163,
+    "q": 103,
+    "candidates": 30,
+    "earlier": 30,
+    "under": 0,
+    "wrong": 0,
+    "match": 0
+  },
+  {
+    "clock": 166,
+    "q": 105,
+    "candidates": 31,
+    "earlier": 31,
+    "under": 0,
+    "wrong": 0,
+    "match": 0
+  },
+  {
+    "clock": 168,
+    "q": 106,
+    "candidates": 31,
+    "earlier": 31,
+    "under": 0,
+    "wrong": 0,
+    "match": 0
+  },
+  {
+    "clock": 171,
+    "q": 108,
+    "candidates": 32,
+    "earlier": 32,
+    "under": 0,
+    "wrong": 0,
+    "match": 0
+  },
+  {
+    "clock": 174,
+    "q": 110,
+    "candidates": 32,
+    "earlier": 32,
+    "under": 0,
+    "wrong": 0,
+    "match": 0
+  },
+  {
+    "clock": 177,
+    "q": 112,
+    "candidates": 33,
+    "earlier": 33,
+    "under": 0,
+    "wrong": 0,
+    "match": 0
+  },
+  {
+    "clock": 179,
+    "q": 113,
+    "candidates": 33,
+    "earlier": 33,
+    "under": 0,
+    "wrong": 0,
+    "match": 0
+  },
+  {
+    "clock": 182,
+    "q": 115,
+    "candidates": 34,
+    "earlier": 34,
+    "under": 0,
+    "wrong": 0,
+    "match": 0
+  },
+  {
+    "clock": 185,
+    "q": 117,
+    "candidates": 34,
+    "earlier": 34,
+    "under": 0,
+    "wrong": 0,
+    "match": 0
+  },
+  {
+    "clock": 187,
+    "q": 118,
+    "candidates": 35,
+    "earlier": 35,
+    "under": 0,
+    "wrong": 0,
+    "match": 0
+  },
+  {
+    "clock": 190,
+    "q": 120,
+    "candidates": 35,
+    "earlier": 35,
+    "under": 0,
+    "wrong": 0,
+    "match": 0
+  },
+  {
+    "clock": 193,
+    "q": 122,
+    "candidates": 36,
+    "earlier": 36,
+    "under": 0,
+    "wrong": 0,
+    "match": 0
+  },
+  {
+    "clock": 196,
+    "q": 124,
+    "candidates": 36,
+    "earlier": 36,
+    "under": 0,
+    "wrong": 0,
+    "match": 0
+  },
+  {
+    "clock": 198,
+    "q": 125,
+    "candidates": 37,
+    "earlier": 37,
+    "under": 0,
+    "wrong": 0,
+    "match": 0
+  },
+  {
+    "clock": 201,
+    "q": 127,
+    "candidates": 37,
+    "earlier": 37,
+    "under": 0,
+    "wrong": 0,
+    "match": 0
+  },
+  {
+    "clock": 204,
+    "q": 129,
+    "candidates": 38,
+    "earlier": 38,
+    "under": 0,
+    "wrong": 0,
+    "match": 0
+  },
+  {
+    "clock": 206,
+    "q": 130,
+    "candidates": 38,
+    "earlier": 38,
+    "under": 0,
+    "wrong": 0,
+    "match": 0
+  },
+  {
+    "clock": 209,
+    "q": 132,
+    "candidates": 39,
+    "earlier": 39,
+    "under": 0,
+    "wrong": 0,
+    "match": 0
+  },
+  {
+    "clock": 212,
+    "q": 134,
+    "candidates": 39,
+    "earlier": 38,
+    "under": 1,
+    "wrong": 0,
+    "match": 0
+  },
+  {
+    "clock": 215,
+    "q": 136,
+    "candidates": 40,
+    "earlier": 39,
+    "under": 1,
+    "wrong": 0,
+    "match": 0
+  },
+  {
+    "clock": 217,
+    "q": 137,
+    "candidates": 40,
+    "earlier": 39,
+    "under": 1,
+    "wrong": 0,
+    "match": 0
+  },
+  {
+    "clock": 220,
+    "q": 139,
+    "candidates": 41,
+    "earlier": 40,
+    "under": 1,
+    "wrong": 0,
+    "match": 0
+  },
+  {
+    "clock": 223,
+    "q": 141,
+    "candidates": 41,
+    "earlier": 40,
+    "under": 1,
+    "wrong": 0,
+    "match": 0
+  },
+  {
+    "clock": 225,
+    "q": 142,
+    "candidates": 42,
+    "earlier": 41,
+    "under": 1,
+    "wrong": 0,
+    "match": 0
+  },
+  {
+    "clock": 228,
+    "q": 144,
+    "candidates": 42,
+    "earlier": 41,
+    "under": 1,
+    "wrong": 0,
+    "match": 0
+  },
+  {
+    "clock": 231,
+    "q": 146,
+    "candidates": 43,
+    "earlier": 42,
+    "under": 1,
+    "wrong": 0,
+    "match": 0
+  },
+  {
+    "clock": 234,
+    "q": 148,
+    "candidates": 43,
+    "earlier": 42,
+    "under": 1,
+    "wrong": 0,
+    "match": 0
+  },
+  {
+    "clock": 236,
+    "q": 149,
+    "candidates": 44,
+    "earlier": 43,
+    "under": 1,
+    "wrong": 0,
+    "match": 0
+  },
+  {
+    "clock": 239,
+    "q": 151,
+    "candidates": 44,
+    "earlier": 43,
+    "under": 1,
+    "wrong": 0,
+    "match": 0
+  },
+  {
+    "clock": 242,
+    "q": 153,
+    "candidates": 45,
+    "earlier": 44,
+    "under": 1,
+    "wrong": 0,
+    "match": 0
+  },
+  {
+    "clock": 244,
+    "q": 154,
+    "candidates": 45,
+    "earlier": 44,
+    "under": 1,
+    "wrong": 0,
+    "match": 0
+  },
+  {
+    "clock": 247,
+    "q": 156,
+    "candidates": 46,
+    "earlier": 45,
+    "under": 1,
+    "wrong": 0,
+    "match": 0
+  },
+  {
+    "clock": 250,
+    "q": 158,
+    "candidates": 46,
+    "earlier": 45,
+    "under": 1,
+    "wrong": 0,
+    "match": 0
+  },
+  {
+    "clock": 252,
+    "q": 159,
+    "candidates": 47,
+    "earlier": 46,
+    "under": 1,
+    "wrong": 0,
+    "match": 0
+  },
+  {
+    "clock": 255,
+    "q": 161,
+    "candidates": 47,
+    "earlier": 46,
+    "under": 1,
+    "wrong": 0,
+    "match": 0
+  }
+]

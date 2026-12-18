@@ -1,0 +1,404 @@
+{
+  "schema": "cst-positive-fourier-even-recursion/v1",
+  "theorem": "S_L(2c) = sum_{V in P_{L-1}} (1[3^(w+1)>=2^L]+1[3^w>=2^L]) exp(2pi i c x_{L-1}(V)/2^(L-1))",
+  "rows": [
+    {
+      "length": 4,
+      "c": 1,
+      "frequency": 2,
+      "abs_difference": 0.0,
+      "parent_multiplicity_counts": {
+        "0": 0,
+        "1": 1,
+        "2": 1
+      }
+    },
+    {
+      "length": 4,
+      "c": 2,
+      "frequency": 4,
+      "abs_difference": 4.532431118118384e-15,
+      "parent_multiplicity_counts": {
+        "0": 0,
+        "1": 1,
+        "2": 1
+      }
+    },
+    {
+      "length": 4,
+      "c": 3,
+      "frequency": 6,
+      "abs_difference": 9.42055475210265e-16,
+      "parent_multiplicity_counts": {
+        "0": 0,
+        "1": 1,
+        "2": 1
+      }
+    },
+    {
+      "length": 4,
+      "c": 5,
+      "frequency": 10,
+      "abs_difference": 3.611212654972683e-15,
+      "parent_multiplicity_counts": {
+        "0": 0,
+        "1": 1,
+        "2": 1
+      }
+    },
+    {
+      "length": 5,
+      "c": 1,
+      "frequency": 2,
+      "abs_difference": 3.3306690738754696e-16,
+      "parent_multiplicity_counts": {
+        "0": 0,
+        "1": 2,
+        "2": 1
+      }
+    },
+    {
+      "length": 5,
+      "c": 2,
+      "frequency": 4,
+      "abs_difference": 0.0,
+      "parent_multiplicity_counts": {
+        "0": 0,
+        "1": 2,
+        "2": 1
+      }
+    },
+    {
+      "length": 5,
+      "c": 3,
+      "frequency": 6,
+      "abs_difference": 5.1514826884791726e-15,
+      "parent_multiplicity_counts": {
+        "0": 0,
+        "1": 2,
+        "2": 1
+      }
+    },
+    {
+      "length": 5,
+      "c": 5,
+      "frequency": 10,
+      "abs_difference": 5.074338674593921e-15,
+      "parent_multiplicity_counts": {
+        "0": 0,
+        "1": 2,
+        "2": 1
+      }
+    },
+    {
+      "length": 6,
+      "c": 1,
+      "frequency": 2,
+      "abs_difference": 7.711855592701269e-16,
+      "parent_multiplicity_counts": {
+        "0": 0,
+        "1": 0,
+        "2": 4
+      }
+    },
+    {
+      "length": 6,
+      "c": 2,
+      "frequency": 4,
+      "abs_difference": 3.1401849173675502e-15,
+      "parent_multiplicity_counts": {
+        "0": 0,
+        "1": 0,
+        "2": 4
+      }
+    },
+    {
+      "length": 6,
+      "c": 3,
+      "frequency": 6,
+      "abs_difference": 3.4684476073050936e-15,
+      "parent_multiplicity_counts": {
+        "0": 0,
+        "1": 0,
+        "2": 4
+      }
+    },
+    {
+      "length": 6,
+      "c": 5,
+      "frequency": 10,
+      "abs_difference": 2.2644195468014703e-15,
+      "parent_multiplicity_counts": {
+        "0": 0,
+        "1": 0,
+        "2": 4
+      }
+    },
+    {
+      "length": 7,
+      "c": 1,
+      "frequency": 2,
+      "abs_difference": 9.930136612989092e-16,
+      "parent_multiplicity_counts": {
+        "0": 0,
+        "1": 3,
+        "2": 5
+      }
+    },
+    {
+      "length": 7,
+      "c": 2,
+      "frequency": 4,
+      "abs_difference": 8.473409486550036e-16,
+      "parent_multiplicity_counts": {
+        "0": 0,
+        "1": 3,
+        "2": 5
+      }
+    },
+    {
+      "length": 7,
+      "c": 3,
+      "frequency": 6,
+      "abs_difference": 6.695482516556429e-15,
+      "parent_multiplicity_counts": {
+        "0": 0,
+        "1": 3,
+        "2": 5
+      }
+    },
+    {
+      "length": 7,
+      "c": 5,
+      "frequency": 10,
+      "abs_difference": 4.324172596470543e-15,
+      "parent_multiplicity_counts": {
+        "0": 0,
+        "1": 3,
+        "2": 5
+      }
+    },
+    {
+      "length": 8,
+      "c": 1,
+      "frequency": 2,
+      "abs_difference": 1.4217791915866692e-15,
+      "parent_multiplicity_counts": {
+        "0": 0,
+        "1": 7,
+        "2": 6
+      }
+    },
+    {
+      "length": 8,
+      "c": 2,
+      "frequency": 4,
+      "abs_difference": 1.9860273225978185e-15,
+      "parent_multiplicity_counts": {
+        "0": 0,
+        "1": 7,
+        "2": 6
+      }
+    },
+    {
+      "length": 8,
+      "c": 3,
+      "frequency": 6,
+      "abs_difference": 5.617333549722722e-15,
+      "parent_multiplicity_counts": {
+        "0": 0,
+        "1": 7,
+        "2": 6
+      }
+    },
+    {
+      "length": 8,
+      "c": 5,
+      "frequency": 10,
+      "abs_difference": 7.381104677948019e-15,
+      "parent_multiplicity_counts": {
+        "0": 0,
+        "1": 7,
+        "2": 6
+      }
+    },
+    {
+      "length": 9,
+      "c": 1,
+      "frequency": 2,
+      "abs_difference": 2.0801873471034385e-15,
+      "parent_multiplicity_counts": {
+        "0": 0,
+        "1": 0,
+        "2": 19
+      }
+    },
+    {
+      "length": 9,
+      "c": 2,
+      "frequency": 4,
+      "abs_difference": 1.7763568394002505e-15,
+      "parent_multiplicity_counts": {
+        "0": 0,
+        "1": 0,
+        "2": 19
+      }
+    },
+    {
+      "length": 9,
+      "c": 3,
+      "frequency": 6,
+      "abs_difference": 4.463041323674983e-15,
+      "parent_multiplicity_counts": {
+        "0": 0,
+        "1": 0,
+        "2": 19
+      }
+    },
+    {
+      "length": 9,
+      "c": 5,
+      "frequency": 10,
+      "abs_difference": 1.9860273225978185e-15,
+      "parent_multiplicity_counts": {
+        "0": 0,
+        "1": 0,
+        "2": 19
+      }
+    },
+    {
+      "length": 10,
+      "c": 1,
+      "frequency": 2,
+      "abs_difference": 2.7465400791133423e-15,
+      "parent_multiplicity_counts": {
+        "0": 0,
+        "1": 12,
+        "2": 26
+      }
+    },
+    {
+      "length": 10,
+      "c": 2,
+      "frequency": 4,
+      "abs_difference": 5.1514826884791726e-15,
+      "parent_multiplicity_counts": {
+        "0": 0,
+        "1": 12,
+        "2": 26
+      }
+    },
+    {
+      "length": 10,
+      "c": 3,
+      "frequency": 6,
+      "abs_difference": 5.512120354514498e-15,
+      "parent_multiplicity_counts": {
+        "0": 0,
+        "1": 12,
+        "2": 26
+      }
+    },
+    {
+      "length": 10,
+      "c": 5,
+      "frequency": 10,
+      "abs_difference": 5.60415245948141e-15,
+      "parent_multiplicity_counts": {
+        "0": 0,
+        "1": 12,
+        "2": 26
+      }
+    },
+    {
+      "length": 11,
+      "c": 1,
+      "frequency": 2,
+      "abs_difference": 6.530527749616485e-15,
+      "parent_multiplicity_counts": {
+        "0": 0,
+        "1": 0,
+        "2": 64
+      }
+    },
+    {
+      "length": 11,
+      "c": 2,
+      "frequency": 4,
+      "abs_difference": 7.601582815929793e-15,
+      "parent_multiplicity_counts": {
+        "0": 0,
+        "1": 0,
+        "2": 64
+      }
+    },
+    {
+      "length": 11,
+      "c": 3,
+      "frequency": 6,
+      "abs_difference": 5.4025784115714076e-15,
+      "parent_multiplicity_counts": {
+        "0": 0,
+        "1": 0,
+        "2": 64
+      }
+    },
+    {
+      "length": 11,
+      "c": 5,
+      "frequency": 10,
+      "abs_difference": 1.8508453422483046e-14,
+      "parent_multiplicity_counts": {
+        "0": 0,
+        "1": 0,
+        "2": 64
+      }
+    },
+    {
+      "length": 12,
+      "c": 1,
+      "frequency": 2,
+      "abs_difference": 4.652682298944613e-15,
+      "parent_multiplicity_counts": {
+        "0": 0,
+        "1": 30,
+        "2": 98
+      }
+    },
+    {
+      "length": 12,
+      "c": 2,
+      "frequency": 4,
+      "abs_difference": 5.17892563931115e-15,
+      "parent_multiplicity_counts": {
+        "0": 0,
+        "1": 30,
+        "2": 98
+      }
+    },
+    {
+      "length": 12,
+      "c": 3,
+      "frequency": 6,
+      "abs_difference": 2.2765799233284228e-14,
+      "parent_multiplicity_counts": {
+        "0": 0,
+        "1": 30,
+        "2": 98
+      }
+    },
+    {
+      "length": 12,
+      "c": 5,
+      "frequency": 10,
+      "abs_difference": 2.4083396366869622e-14,
+      "parent_multiplicity_counts": {
+        "0": 0,
+        "1": 30,
+        "2": 98
+      }
+    }
+  ],
+  "max_abs_difference": 2.4083396366869622e-14,
+  "seconds": 0.021075725555419922
+}

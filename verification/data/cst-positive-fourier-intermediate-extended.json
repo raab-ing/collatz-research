@@ -1,0 +1,398 @@
+{
+  "schema": "cst-positive-fourier-intermediate-extended/v1",
+  "lengths": [
+    101,
+    123,
+    151,
+    173,
+    211,
+    241,
+    293,
+    299
+  ],
+  "frequency_labels": [
+    "mid_odd",
+    "mid_val1",
+    "density_scale_odd",
+    "density_scale_val1"
+  ],
+  "rows": [
+    {
+      "length": 101,
+      "positive_count": 605121339001086515092344374,
+      "first_crossing_count": 0,
+      "coefficients": [
+        {
+          "length": 101,
+          "label": "mid_odd",
+          "frequency": 1125899906842625,
+          "valuation2": 0,
+          "magnitude": 3.982384587422263e-149,
+          "scaled_by_sqrt_positive": 1.6189072365839833e-162,
+          "scaled_by_sqrt_first_crossing": null,
+          "normalized_by_positive_count": 6.581133949095642e-176
+        },
+        {
+          "length": 101,
+          "label": "mid_val1",
+          "frequency": 2251799813685250,
+          "valuation2": 1,
+          "magnitude": 6579787977347.877,
+          "scaled_by_sqrt_positive": 0.2674796001712052,
+          "scaled_by_sqrt_first_crossing": null,
+          "normalized_by_positive_count": 1.0873501814048675e-14
+        },
+        {
+          "length": 101,
+          "label": "density_scale_odd",
+          "frequency": 79228162514264337593543950337,
+          "valuation2": 0,
+          "magnitude": 9.557524021969306e-150,
+          "scaled_by_sqrt_positive": 3.8852964758500735e-163,
+          "scaled_by_sqrt_first_crossing": null,
+          "normalized_by_positive_count": 1.5794392638254236e-176
+        },
+        {
+          "length": 101,
+          "label": "density_scale_val1",
+          "frequency": 158456325028528675187087900674,
+          "valuation2": 1,
+          "magnitude": 689172814689.1575,
+          "scaled_by_sqrt_positive": 0.02801604999379052,
+          "scaled_by_sqrt_first_crossing": null,
+          "normalized_by_positive_count": 1.1389002011180439e-15
+        }
+      ]
+    },
+    {
+      "length": 123,
+      "positive_count": 940930338182278368159652647805036,
+      "first_crossing_count": 47487662545946745540039278195088,
+      "coefficients": [
+        {
+          "length": 123,
+          "label": "mid_odd",
+          "frequency": 2305843009213693953,
+          "valuation2": 0,
+          "magnitude": 136531407723659.81,
+          "scaled_by_sqrt_positive": 0.004450961444251648,
+          "scaled_by_sqrt_first_crossing": 0.01981263193226239,
+          "normalized_by_positive_count": 1.4510256730313945e-19
+        },
+        {
+          "length": 123,
+          "label": "mid_val1",
+          "frequency": 4611686018427387906,
+          "valuation2": 1,
+          "magnitude": 25783335329381.105,
+          "scaled_by_sqrt_positive": 0.0008405438233491499,
+          "scaled_by_sqrt_first_crossing": 0.003741525421762727,
+          "normalized_by_positive_count": 2.7401959829662034e-20
+        },
+        {
+          "length": 123,
+          "label": "density_scale_odd",
+          "frequency": 166153499473114484112975882535043073,
+          "valuation2": 0,
+          "magnitude": 420441453670103.44,
+          "scaled_by_sqrt_positive": 0.013706507030517146,
+          "scaled_by_sqrt_first_crossing": 0.061011981854689236,
+          "normalized_by_positive_count": 4.468358991190854e-19
+        },
+        {
+          "length": 123,
+          "label": "density_scale_val1",
+          "frequency": 332306998946228968225951765070086146,
+          "valuation2": 1,
+          "magnitude": 92544305043514.4,
+          "scaled_by_sqrt_positive": 0.003016969798388485,
+          "scaled_by_sqrt_first_crossing": 0.013429483250954761,
+          "normalized_by_positive_count": 9.835404523388488e-20
+        }
+      ]
+    },
+    {
+      "length": 151,
+      "positive_count": 69070640615992756390782879956588215696879,
+      "first_crossing_count": 4269153171659878439802176653650716140929,
+      "coefficients": [
+        {
+          "length": 151,
+          "label": "mid_odd",
+          "frequency": 37778931862957161709569,
+          "valuation2": 0,
+          "magnitude": 3.61822056888011e+18,
+          "scaled_by_sqrt_positive": 0.013767284785286984,
+          "scaled_by_sqrt_first_crossing": 0.0553763299569799,
+          "normalized_by_positive_count": 5.2384349364820285e-23
+        },
+        {
+          "length": 151,
+          "label": "mid_val1",
+          "frequency": 75557863725914323419138,
+          "valuation2": 1,
+          "magnitude": 9.036882519079188e+17,
+          "scaled_by_sqrt_positive": 0.003438522689340979,
+          "scaled_by_sqrt_first_crossing": 0.013830814861402514,
+          "normalized_by_positive_count": 1.3083536562692268e-23
+        },
+        {
+          "length": 151,
+          "label": "density_scale_odd",
+          "frequency": 22300745198530623141535718272648361505980417,
+          "valuation2": 0,
+          "magnitude": 2.09213209183544e+17,
+          "scaled_by_sqrt_positive": 0.0007960536890555461,
+          "scaled_by_sqrt_first_crossing": 0.0032019771825829986,
+          "normalized_by_positive_count": 3.028974500854743e-24
+        },
+        {
+          "length": 151,
+          "label": "density_scale_val1",
+          "frequency": 44601490397061246283071436545296723011960834,
+          "valuation2": 1,
+          "magnitude": 6.810346943197375e+17,
+          "scaled_by_sqrt_positive": 0.0025913286398299086,
+          "scaled_by_sqrt_first_crossing": 0.010423135136969687,
+          "normalized_by_positive_count": 9.859973618980006e-24
+        }
+      ]
+    },
+    {
+      "length": 173,
+      "positive_count": 113556863454847668033678912559844765797703296469,
+      "first_crossing_count": 10533163485311194035790425530707469136121956763,
+      "coefficients": [
+        {
+          "length": 173,
+          "label": "mid_odd",
+          "frequency": 77371252455336267181195265,
+          "valuation2": 0,
+          "magnitude": 1.2373716880800243e+21,
+          "scaled_by_sqrt_positive": 0.003671922282520635,
+          "scaled_by_sqrt_first_crossing": 0.012056486449648263,
+          "normalized_by_positive_count": 1.0896494059753828e-26
+        },
+        {
+          "length": 173,
+          "label": "mid_val1",
+          "frequency": 154742504910672534362390530,
+          "valuation2": 1,
+          "magnitude": 2.3661531481973944e+21,
+          "scaled_by_sqrt_positive": 0.0070216011505836754,
+          "scaled_by_sqrt_first_crossing": 0.023054910374827903,
+          "normalized_by_positive_count": 2.0836725110307586e-26
+        },
+        {
+          "length": 173,
+          "label": "density_scale_odd",
+          "frequency": 46768052394588893382517914646921056628989841375233,
+          "valuation2": 0,
+          "magnitude": 2.241758646835443e+21,
+          "scaled_by_sqrt_positive": 0.006652458276397877,
+          "scaled_by_sqrt_first_crossing": 0.021842856927566445,
+          "normalized_by_positive_count": 1.9741287128160316e-26
+        },
+        {
+          "length": 173,
+          "label": "density_scale_val1",
+          "frequency": 93536104789177786765035829293842113257979682750466,
+          "valuation2": 1,
+          "magnitude": 5.63760256142089e+21,
+          "scaled_by_sqrt_positive": 0.01672968491577285,
+          "scaled_by_sqrt_first_crossing": 0.0549306886079953,
+          "normalized_by_positive_count": 4.964563470584502e-26
+        }
+      ]
+    },
+    {
+      "length": 211,
+      "positive_count": 6368542222061083650189017935206513045843059890757857895595,
+      "first_crossing_count": 575685473560212877627712588936066117730141243603605243561,
+      "coefficients": [
+        {
+          "length": 211,
+          "label": "mid_odd",
+          "frequency": 40564819207303340847894502572033,
+          "valuation2": 0,
+          "magnitude": 3.335879658327826e+26,
+          "scaled_by_sqrt_positive": 0.004180135491614392,
+          "scaled_by_sqrt_first_crossing": 0.013903295061631626,
+          "normalized_by_positive_count": 5.238058478708205e-32
+        },
+        {
+          "length": 211,
+          "label": "mid_val1",
+          "frequency": 81129638414606681695789005144066,
+          "valuation2": 1,
+          "magnitude": 2.376247096534129e+26,
+          "scaled_by_sqrt_positive": 0.0029776358389520235,
+          "scaled_by_sqrt_first_crossing": 0.009903733919172677,
+          "normalized_by_positive_count": 3.731226101167454e-32
+        },
+        {
+          "length": 211,
+          "label": "density_scale_odd",
+          "frequency": 3213876088517980551083924184682325205044405987565585670602753,
+          "valuation2": 0,
+          "magnitude": 4.9559898902738864e+26,
+          "scaled_by_sqrt_positive": 0.006210268762153321,
+          "scaled_by_sqrt_first_crossing": 0.020655598170313177,
+          "normalized_by_positive_count": 7.781984820805591e-32
+        },
+        {
+          "length": 211,
+          "label": "density_scale_val1",
+          "frequency": 6427752177035961102167848369364650410088811975131171341205506,
+          "valuation2": 1,
+          "magnitude": 8.766880827064415e+26,
+          "scaled_by_sqrt_positive": 0.010985633011214677,
+          "scaled_by_sqrt_first_crossing": 0.03653864749123973,
+          "normalized_by_positive_count": 1.3765914586693507e-31
+        }
+      ]
+    },
+    {
+      "length": 241,
+      "positive_count": 1975048260120652384067724439133367182232010736018405684209681241226,
+      "first_crossing_count": 177810873718038212171851250710040791153068480673847425794906219640,
+      "coefficients": [
+        {
+          "length": 241,
+          "label": "mid_odd",
+          "frequency": 1329227995784915872903807060280344577,
+          "valuation2": 0,
+          "magnitude": 1.2589990475065706e+29,
+          "scaled_by_sqrt_positive": 8.958525733070364e-05,
+          "scaled_by_sqrt_first_crossing": 0.0002985700518543934,
+          "normalized_by_positive_count": 6.37452295687023e-38
+        },
+        {
+          "length": 241,
+          "label": "mid_val1",
+          "frequency": 2658455991569831745807614120560689154,
+          "valuation2": 1,
+          "magnitude": 1.338692900158416e+29,
+          "scaled_by_sqrt_positive": 9.52559481160781e-05,
+          "scaled_by_sqrt_first_crossing": 0.00031746934948759015,
+          "normalized_by_positive_count": 6.778026275047261e-38
+        },
+        {
+          "length": 241,
+          "label": "density_scale_odd",
+          "frequency": 862718293348820473429344482784628181556388621521298319395315527974913,
+          "valuation2": 0,
+          "magnitude": 6.398865165265425e+29,
+          "scaled_by_sqrt_positive": 0.00045531724872237197,
+          "scaled_by_sqrt_first_crossing": 0.001517482882919019,
+          "normalized_by_positive_count": 3.239852561817669e-37
+        },
+        {
+          "length": 241,
+          "label": "density_scale_val1",
+          "frequency": 1725436586697640946858688965569256363112777243042596638790631055949826,
+          "valuation2": 1,
+          "magnitude": 7.607073607405728e+28,
+          "scaled_by_sqrt_positive": 5.412884529203661e-05,
+          "scaled_by_sqrt_first_crossing": 0.00018040080061390692,
+          "normalized_by_positive_count": 3.8515887236806175e-38
+        }
+      ]
+    },
+    {
+      "length": 293,
+      "positive_count": 1204915913698479832449838360238111276830037264068285307930420465468150376958315858,
+      "first_crossing_count": 0,
+      "coefficients": [
+        {
+          "length": 293,
+          "label": "mid_odd",
+          "frequency": 89202980794122492566142873090593446023921665,
+          "valuation2": 0,
+          "magnitude": 6.297194211598349e-125,
+          "scaled_by_sqrt_positive": 1.81413130405487e-165,
+          "scaled_by_sqrt_first_crossing": null,
+          "normalized_by_positive_count": 5.226252006473348e-206
+        },
+        {
+          "length": 293,
+          "label": "mid_val1",
+          "frequency": 178405961588244985132285746181186892047843330,
+          "valuation2": 1,
+          "magnitude": 4.898080066593628e+37,
+          "scaled_by_sqrt_positive": 0.0014110665925164924,
+          "scaled_by_sqrt_first_crossing": null,
+          "normalized_by_positive_count": 4.0650804018008274e-44
+        },
+        {
+          "length": 293,
+          "label": "density_scale_odd",
+          "frequency": 971334446112864535459730953411759453321203419526069760625906204869452142602604249089,
+          "valuation2": 0,
+          "magnitude": 2.4353135232841896e-124,
+          "scaled_by_sqrt_positive": 7.015788856632133e-165,
+          "scaled_by_sqrt_first_crossing": null,
+          "normalized_by_positive_count": 2.021148111330868e-205
+        },
+        {
+          "length": 293,
+          "label": "density_scale_val1",
+          "frequency": 1942668892225729070919461906823518906642406839052139521251812409738904285205208498178,
+          "valuation2": 1,
+          "magnitude": 8.401767312726887e+37,
+          "scaled_by_sqrt_positive": 0.002420428619357147,
+          "scaled_by_sqrt_first_crossing": null,
+          "normalized_by_positive_count": 6.972907584013667e-44
+        }
+      ]
+    },
+    {
+      "length": 299,
+      "positive_count": 58782671832464786445669519455866064370410993925313450053244019732250858614222589736,
+      "first_crossing_count": 0,
+      "coefficients": [
+        {
+          "length": 299,
+          "label": "mid_odd",
+          "frequency": 713623846352979940529142984724747568191373313,
+          "valuation2": 0,
+          "magnitude": 7.132180358896985e-124,
+          "scaled_by_sqrt_positive": 2.94169509312389e-165,
+          "scaled_by_sqrt_first_crossing": null,
+          "normalized_by_positive_count": 1.2133134028382134e-206
+        },
+        {
+          "length": 299,
+          "label": "mid_val1",
+          "frequency": 1427247692705959881058285969449495136382746626,
+          "valuation2": 1,
+          "magnitude": 1.482378985175505e+38,
+          "scaled_by_sqrt_positive": 0.0006114128874210287,
+          "scaled_by_sqrt_first_crossing": null,
+          "normalized_by_positive_count": 2.521795860862536e-45
+        },
+        {
+          "length": 299,
+          "label": "density_scale_odd",
+          "frequency": 62165404551223330269422781018352605012557018849668464680057997111644937126566671941633,
+          "valuation2": 0,
+          "magnitude": 3.0955086545118134e-123,
+          "scaled_by_sqrt_positive": 1.2767543950764889e-164,
+          "scaled_by_sqrt_first_crossing": null,
+          "normalized_by_positive_count": 5.266022380429143e-206
+        },
+        {
+          "length": 299,
+          "label": "density_scale_val1",
+          "frequency": 124330809102446660538845562036705210025114037699336929360115994223289874253133343883266,
+          "valuation2": 1,
+          "magnitude": 1.753641770415195e+38,
+          "scaled_by_sqrt_positive": 0.0007232962616673475,
+          "scaled_by_sqrt_first_crossing": null,
+          "normalized_by_positive_count": 2.9832631211681076e-45
+        }
+      ]
+    }
+  ],
+  "seconds": 11.53552532196045
+}

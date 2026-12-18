@@ -1,0 +1,30 @@
+{
+  "reference": "Kenny Lau, hexagon:2610.00249v2 (Section 7 seed selection & tower assembly)",
+  "lau_fixed_j0_9853_exact_d0": "6302987670941398481621139151345870446757354355014",
+  "single_period_two_good_residues": {
+    "C_eff_at_kappa_25_11": "50/11",
+    "C_eff_at_kappa_202_100": "404/100",
+    "lau_C_eff": "16",
+    "bits_saved_at_25_11": 1.8156
+  },
+  "local_mixing_fiber_section": {
+    "r_levels_saved": 74,
+    "bits_saved_log2_log2_D_A": 119.1
+  },
+  "fejer_fourier_seed_theta_13_15": {
+    "R_levels_saved": 108,
+    "c": 2,
+    "a_upper": "8 * 3^(d_0 - 108) + 53055",
+    "bits_saved_log2_log2_D_A": 170.99
+  },
+  "fejer_fourier_seed_theta_6_7_plus": {
+    "R_levels_saved": 109,
+    "c": 2,
+    "a_upper": "8 * 3^(d_0 - 109) + 53055",
+    "log2_D_A_upper": "2^-168 * 3^d_0",
+    "bits_saved_log2_log2_D_A": 172.58
+  },
+  "sharp_tower_at_fixed_j0_9853": "2^(2^(13999 * 2^149))",
+  "max_j0_for_2_2_2_162_at_lau_schedule": 9799,
+  "all_exact_checks_passed": true
+}

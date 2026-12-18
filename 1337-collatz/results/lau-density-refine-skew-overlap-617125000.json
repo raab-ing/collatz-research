@@ -1,0 +1,11 @@
+{
+  "width": 617124936,
+  "k": 158659905395,
+  "h": 134122592130,
+  "denominator_bits": 64,
+  "legal_mass_lower": "q/2^45",
+  "next_index_reserve": "negative lower bound",
+  "R": 155188407819754474991,
+  "same_annular_coefficient": "319/250",
+  "log2_denominator_saving": ">M/2600"
+}

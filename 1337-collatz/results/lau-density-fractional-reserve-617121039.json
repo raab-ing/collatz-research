@@ -1,0 +1,7 @@
+{
+  "first_factor_gt": "1/32",
+  "four_factor_penalty_gt": "1/8",
+  "new_reserve": "2^-176",
+  "beta": "51*2^-148",
+  "log_gain_over_M_gt": "2^-123"
+}

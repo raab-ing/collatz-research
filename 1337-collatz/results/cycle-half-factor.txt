@@ -1,0 +1,7 @@
+Compositions inspected: 504
+collision: U=(1, 1, 3, 2, 1, 3), V=(5, 1, 1, 1, 1, 2)
+A=2048; B=729; offsets=(1441, 6995); survivor=1; start=5537/1319
+same padded suffix: U=(1, 1, 3, 2, 1, 3, 2, 2), V=(5, 1, 1, 1, 1, 2, 2, 2)
+A=32768; B=6561; offsets=(27305, 77291); survivor=39329; start=2711819593/1030695103
+two unequal paired clocks: U=(1, 3, 2, 1, 3), V=(3, 1, 1, 2, 3)
+A=1024; B=243; offsets=(599, 665); survivor=1267; start=826517/989527

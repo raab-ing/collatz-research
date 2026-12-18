@@ -1,0 +1,35 @@
+{
+  "start": 180500631575004063,
+  "original_clock": 42,
+  "original_odds": 37,
+  "original_word": "OOOOOEOOEEEOOOOOOOOOOOOOOOOOOOOOOOOOOOOOEO",
+  "site": 18480143217262756822994,
+  "smaller_source": 178071159596635807,
+  "incoming_clock": 61,
+  "incoming_odds": 49,
+  "incoming_evens": 12,
+  "reverse_word": "OEOOOOOOOOOOOOOOOOOOOOOOOOOOOOOEOEEEEEOOEOOEOOOEOOOEOOOEOOOOO",
+  "ladder_hits_by_16": [],
+  "minimum_even_at_site": 12,
+  "lower_budget_nodes": 640,
+  "required_ternary_precision_for_minimum": 107,
+  "transport_gap_suffices": true,
+  "trimmed_selector": {
+    "shared_suffix": 32,
+    "original_clock": 10,
+    "incoming_clock": 29,
+    "original_odds": 7,
+    "incoming_odds": 19,
+    "original_residue": 348614559,
+    "smaller_source": 343922335,
+    "modulus": 544195584,
+    "site": 744550823,
+    "equal": true,
+    "all_original_prefixes_expand": true,
+    "retained_binary_parents": [
+      927,
+      1951,
+      3999
+    ]
+  }
+}

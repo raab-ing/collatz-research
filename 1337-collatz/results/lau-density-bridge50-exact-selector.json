@@ -1,0 +1,12 @@
+{
+  "d": "223955002269880025088",
+  "k": "158358582105032165739",
+  "L": "611412228118192",
+  "coefficient_gt": "6395/10000000",
+  "selector_measure_gt": "2^-240",
+  "fourier_parseval_norm_lt": "3^-76",
+  "d_lo_crit": 694488,
+  "d_hi_crit": 1185561,
+  "sub_count": 73,
+  "tower_ceiling": 50
+}

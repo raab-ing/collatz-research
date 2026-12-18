@@ -1,0 +1,44 @@
+[
+  {
+    "halvings": 1,
+    "incoming_even_cap": 25,
+    "max_odd_before_zero": 0,
+    "sufficient_rise": 2,
+    "odd_guard": 86
+  },
+  {
+    "halvings": 2,
+    "incoming_even_cap": 25,
+    "max_odd_before_zero": 1,
+    "sufficient_rise": 5,
+    "odd_guard": 114
+  },
+  {
+    "halvings": 3,
+    "incoming_even_cap": 25,
+    "max_odd_before_zero": 1,
+    "sufficient_rise": 7,
+    "odd_guard": 147
+  },
+  {
+    "halvings": 4,
+    "incoming_even_cap": 25,
+    "max_odd_before_zero": 1,
+    "sufficient_rise": 8,
+    "odd_guard": 185
+  },
+  {
+    "halvings": 5,
+    "incoming_even_cap": 25,
+    "max_odd_before_zero": 1,
+    "sufficient_rise": 10,
+    "odd_guard": 226
+  },
+  {
+    "halvings": 6,
+    "incoming_even_cap": 25,
+    "max_odd_before_zero": 44,
+    "sufficient_rise": 55,
+    "odd_guard": 269
+  }
+]

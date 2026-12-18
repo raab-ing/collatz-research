@@ -1,0 +1,24 @@
+{
+  "first": 58,
+  "population_clock": 845,
+  "rows": {
+    "2": {
+      "below_floor_clock": 246,
+      "below_floor_count": 14586,
+      "below_floor_witness": 313867679980471713819,
+      "roots": 187
+    },
+    "3": {
+      "below_floor_clock": 387,
+      "below_floor_count": 224796,
+      "below_floor_witness": 341501345081552011291,
+      "roots": 786
+    },
+    "4": {
+      "below_floor_clock": 360,
+      "below_floor_count": 912340,
+      "below_floor_witness": 58114590878833049671,
+      "roots": 1276
+    }
+  }
+}

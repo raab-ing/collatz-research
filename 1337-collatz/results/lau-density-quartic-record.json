@@ -1,0 +1,11 @@
+{
+  "witness_count": 121,
+  "moment_at_135_over_100_upper": 1063,
+  "finite_upper": "141657163/1048576",
+  "sum_upper": "3408/25",
+  "shell_charge": "(9/2)*(3408/25)^3",
+  "weak_K_upper": "(135999/25000)*2^33",
+  "annular_coefficient_at_first_hit_55_over_2": 3640,
+  "annular_coefficient_at_first_hit_158_over_5": 4183,
+  "log2_addend": 158
+}

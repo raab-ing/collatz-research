@@ -1,0 +1,26 @@
+{
+  "i": 1136,
+  "eligible": 4,
+  "H": 6,
+  "crest": 61890440066,
+  "canonical_seeds": [
+    2716727135,
+    679181783,
+    169795445
+  ],
+  "scan": {
+    "n": 3392078751,
+    "first_descent": 32,
+    "tail_split": 20,
+    "initial_roots": 35,
+    "short_nodes": 336,
+    "long_sources": 6463,
+    "long_bridge_odd_steps": 3186,
+    "first": [
+      31,
+      5507584328,
+      3263753675,
+      "OEOO"
+    ]
+  }
+}

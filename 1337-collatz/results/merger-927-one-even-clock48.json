@@ -1,0 +1,47 @@
+{
+  "n": 1289946015,
+  "m": 994038207,
+  "descent": [
+    54,
+    1194192752,
+    34
+  ],
+  "word": "OOOOOEOOEEEOOOOOOOOOOEOEOOEOEEEEOEOEOOEOOOOOOOEEOOEEEE",
+  "merge": [
+    48,
+    8,
+    8492037347,
+    32,
+    "OOOOOOEO"
+  ],
+  "inverse_nodes": [
+    6,
+    7
+  ],
+  "extra_ternary_precision": [
+    0,
+    0
+  ],
+  "ladder": [
+    [
+      1,
+      6619447028,
+      []
+    ],
+    [
+      2,
+      735494114,
+      []
+    ],
+    [
+      3,
+      81721568,
+      []
+    ],
+    [
+      4,
+      9080174,
+      []
+    ]
+  ]
+}

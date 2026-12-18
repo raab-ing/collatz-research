@@ -1,0 +1,1416 @@
+{
+  "rows": [
+    {
+      "length": 81,
+      "first_crossing_count": 160509643506854706934,
+      "coefficients": [
+        {
+          "frequency": 1,
+          "magnitude": 2211506204.2163935,
+          "scaled": 0.1745571316873893,
+          "normalized": 1.3778027013822065e-11,
+          "apparent_exact_zero": false
+        },
+        {
+          "frequency": 3,
+          "magnitude": 1361844659.0761728,
+          "scaled": 0.10749221369530766,
+          "normalized": 8.484503667955714e-12,
+          "apparent_exact_zero": false
+        }
+      ]
+    },
+    {
+      "length": 82,
+      "first_crossing_count": 0,
+      "coefficients": [
+        {
+          "frequency": 1,
+          "magnitude": 1.0240624309630785e-91,
+          "scaled": 0,
+          "normalized": 0,
+          "apparent_exact_zero": true
+        },
+        {
+          "frequency": 3,
+          "magnitude": 1.5664702732772148e-92,
+          "scaled": 0,
+          "normalized": 0,
+          "apparent_exact_zero": true
+        }
+      ]
+    },
+    {
+      "length": 83,
+      "first_crossing_count": 369707873749224505928,
+      "coefficients": [
+        {
+          "frequency": 1,
+          "magnitude": 1510273350.6964211,
+          "scaled": 0.07854638631037067,
+          "normalized": 4.085045134096469e-12,
+          "apparent_exact_zero": false
+        },
+        {
+          "frequency": 3,
+          "magnitude": 13027137758.344362,
+          "scaled": 0.6775161558756869,
+          "normalized": 3.5236300558696684e-11,
+          "apparent_exact_zero": false
+        }
+      ]
+    },
+    {
+      "length": 84,
+      "first_crossing_count": 0,
+      "coefficients": [
+        {
+          "frequency": 1,
+          "magnitude": 1.5383907423608944e-92,
+          "scaled": 0,
+          "normalized": 0,
+          "apparent_exact_zero": true
+        },
+        {
+          "frequency": 3,
+          "magnitude": 5.248761782966738e-92,
+          "scaled": 0,
+          "normalized": 0,
+          "apparent_exact_zero": true
+        }
+      ]
+    },
+    {
+      "length": 85,
+      "first_crossing_count": 1122428422670255691408,
+      "coefficients": [
+        {
+          "frequency": 1,
+          "magnitude": 2192845410.0278807,
+          "scaled": 0.06545286908457357,
+          "normalized": 1.953661690792812e-12,
+          "apparent_exact_zero": false
+        },
+        {
+          "frequency": 3,
+          "magnitude": 1450717522.4941754,
+          "scaled": 0.04330155862528444,
+          "normalized": 1.2924811000802353e-12,
+          "apparent_exact_zero": false
+        }
+      ]
+    },
+    {
+      "length": 86,
+      "first_crossing_count": 3672921591387837707209,
+      "coefficients": [
+        {
+          "frequency": 1,
+          "magnitude": 7710848140.485013,
+          "scaled": 0.12723199045956396,
+          "normalized": 2.099377280082752e-12,
+          "apparent_exact_zero": false
+        },
+        {
+          "frequency": 3,
+          "magnitude": 7877942120.891402,
+          "scaled": 0.12998910606261863,
+          "normalized": 2.1448707588431447e-12,
+          "apparent_exact_zero": false
+        }
+      ]
+    },
+    {
+      "length": 87,
+      "first_crossing_count": 0,
+      "coefficients": [
+        {
+          "frequency": 1,
+          "magnitude": 1.8986150733502147e-91,
+          "scaled": 0,
+          "normalized": 0,
+          "apparent_exact_zero": true
+        },
+        {
+          "frequency": 3,
+          "magnitude": 3.783212256682814e-92,
+          "scaled": 0,
+          "normalized": 0,
+          "apparent_exact_zero": true
+        }
+      ]
+    },
+    {
+      "length": 88,
+      "first_crossing_count": 8808298119720364971552,
+      "coefficients": [
+        {
+          "frequency": 1,
+          "magnitude": 17091316262.838537,
+          "scaled": 0.182108202648931,
+          "normalized": 1.9403653271650542e-12,
+          "apparent_exact_zero": false
+        },
+        {
+          "frequency": 3,
+          "magnitude": 11961827574.568066,
+          "scaled": 0.12745343228697767,
+          "normalized": 1.3580180202787931e-12,
+          "apparent_exact_zero": false
+        }
+      ]
+    },
+    {
+      "length": 89,
+      "first_crossing_count": 27272844922266198818078,
+      "coefficients": [
+        {
+          "frequency": 1,
+          "magnitude": 7419534675.655913,
+          "scaled": 0.04492741667176696,
+          "normalized": 2.720484312070586e-13,
+          "apparent_exact_zero": false
+        },
+        {
+          "frequency": 3,
+          "magnitude": 6312942819.075457,
+          "scaled": 0.03822668467178082,
+          "normalized": 2.3147357149827155e-13,
+          "apparent_exact_zero": false
+        }
+      ]
+    },
+    {
+      "length": 90,
+      "first_crossing_count": 0,
+      "coefficients": [
+        {
+          "frequency": 1,
+          "magnitude": 5.810962965089549e-92,
+          "scaled": 0,
+          "normalized": 0,
+          "apparent_exact_zero": true
+        },
+        {
+          "frequency": 3,
+          "magnitude": 3.199920370402658e-91,
+          "scaled": 0,
+          "normalized": 0,
+          "apparent_exact_zero": true
+        }
+      ]
+    },
+    {
+      "length": 91,
+      "first_crossing_count": 63092460692093312467525,
+      "coefficients": [
+        {
+          "frequency": 1,
+          "magnitude": 11067258243.490904,
+          "scaled": 0.044060691722114756,
+          "normalized": 1.7541332390730232e-13,
+          "apparent_exact_zero": false
+        },
+        {
+          "frequency": 3,
+          "magnitude": 15187864977.309477,
+          "scaled": 0.060465548192653075,
+          "normalized": 2.407239281953193e-13,
+          "apparent_exact_zero": false
+        }
+      ]
+    },
+    {
+      "length": 92,
+      "first_crossing_count": 192189781828748623023765,
+      "coefficients": [
+        {
+          "frequency": 1,
+          "magnitude": 15778900021.095446,
+          "scaled": 0.03599246388066752,
+          "normalized": 8.210061883079346e-14,
+          "apparent_exact_zero": false
+        },
+        {
+          "frequency": 3,
+          "magnitude": 12304026029.133625,
+          "scaled": 0.028066101683153964,
+          "normalized": 6.402018833705306e-14,
+          "apparent_exact_zero": false
+        }
+      ]
+    },
+    {
+      "length": 93,
+      "first_crossing_count": 0,
+      "coefficients": [
+        {
+          "frequency": 1,
+          "magnitude": 6.735039106786246e-91,
+          "scaled": 0,
+          "normalized": 0,
+          "apparent_exact_zero": true
+        },
+        {
+          "frequency": 3,
+          "magnitude": 1.1377873242871916e-90,
+          "scaled": 0,
+          "normalized": 0,
+          "apparent_exact_zero": true
+        }
+      ]
+    },
+    {
+      "length": 94,
+      "first_crossing_count": 438474769118020519475109,
+      "coefficients": [
+        {
+          "frequency": 1,
+          "magnitude": 56237297745.59777,
+          "scaled": 0.0849282431462802,
+          "normalized": 1.2825663346312375e-13,
+          "apparent_exact_zero": false
+        },
+        {
+          "frequency": 3,
+          "magnitude": 60102065298.99914,
+          "scaled": 0.09076472412308566,
+          "normalized": 1.370707496349054e-13,
+          "apparent_exact_zero": false
+        }
+      ]
+    },
+    {
+      "length": 95,
+      "first_crossing_count": 0,
+      "coefficients": [
+        {
+          "frequency": 1,
+          "magnitude": 3.26295859587428e-90,
+          "scaled": 0,
+          "normalized": 0,
+          "apparent_exact_zero": true
+        },
+        {
+          "frequency": 3,
+          "magnitude": 8.766838523342298e-91,
+          "scaled": 0,
+          "normalized": 0,
+          "apparent_exact_zero": true
+        }
+      ]
+    },
+    {
+      "length": 96,
+      "first_crossing_count": 1325438036712274130536314,
+      "coefficients": [
+        {
+          "frequency": 1,
+          "magnitude": 14845851199.886139,
+          "scaled": 0.012895120015970745,
+          "normalized": 1.1200713114217706e-14,
+          "apparent_exact_zero": false
+        },
+        {
+          "frequency": 3,
+          "magnitude": 72562447621.9662,
+          "scaled": 0.06302780878909937,
+          "normalized": 5.4746012723428464e-14,
+          "apparent_exact_zero": false
+        }
+      ]
+    },
+    {
+      "length": 97,
+      "first_crossing_count": 4327322846731848749589802,
+      "coefficients": [
+        {
+          "frequency": 1,
+          "magnitude": 20802604734.288715,
+          "scaled": 0.010000185783555746,
+          "normalized": 4.8072689445853565e-15,
+          "apparent_exact_zero": false
+        },
+        {
+          "frequency": 3,
+          "magnitude": 43123345413.547874,
+          "scaled": 0.02073016678690792,
+          "normalized": 9.965363561010057e-15,
+          "apparent_exact_zero": false
+        }
+      ]
+    },
+    {
+      "length": 98,
+      "first_crossing_count": 0,
+      "coefficients": [
+        {
+          "frequency": 1,
+          "magnitude": 3.4822929147653076e-91,
+          "scaled": 0,
+          "normalized": 0,
+          "apparent_exact_zero": true
+        },
+        {
+          "frequency": 3,
+          "magnitude": 3.3495983569240217e-91,
+          "scaled": 0,
+          "normalized": 0,
+          "apparent_exact_zero": true
+        }
+      ]
+    },
+    {
+      "length": 99,
+      "first_crossing_count": 10359365401268828714082041,
+      "coefficients": [
+        {
+          "frequency": 1,
+          "magnitude": 81385538825.75859,
+          "scaled": 0.02528603106405286,
+          "normalized": 7.856228221835903e-15,
+          "apparent_exact_zero": false
+        },
+        {
+          "frequency": 3,
+          "magnitude": 36349593063.79296,
+          "scaled": 0.01129361496696071,
+          "normalized": 3.5088629134889683e-15,
+          "apparent_exact_zero": false
+        }
+      ]
+    },
+    {
+      "length": 100,
+      "first_crossing_count": 32053249939776775765443011,
+      "coefficients": [
+        {
+          "frequency": 1,
+          "magnitude": 153273725486.58084,
+          "scaled": 0.02707270671786803,
+          "normalized": 4.781846638782621e-15,
+          "apparent_exact_zero": false
+        },
+        {
+          "frequency": 3,
+          "magnitude": 169009906426.912,
+          "scaled": 0.029852185132087095,
+          "normalized": 5.2727853414070686e-15,
+          "apparent_exact_zero": false
+        }
+      ]
+    },
+    {
+      "length": 101,
+      "first_crossing_count": 0,
+      "coefficients": [
+        {
+          "frequency": 1,
+          "magnitude": 9.023949829283846e-90,
+          "scaled": 0,
+          "normalized": 0,
+          "apparent_exact_zero": true
+        },
+        {
+          "frequency": 3,
+          "magnitude": 5.859840706437661e-90,
+          "scaled": 0,
+          "normalized": 0,
+          "apparent_exact_zero": true
+        }
+      ]
+    },
+    {
+      "length": 102,
+      "first_crossing_count": 74131102876631444255429073,
+      "coefficients": [
+        {
+          "frequency": 1,
+          "magnitude": 2212006456020.6274,
+          "scaled": 0.2569130467607099,
+          "normalized": 2.9839114355304224e-14,
+          "apparent_exact_zero": false
+        },
+        {
+          "frequency": 3,
+          "magnitude": 348049949513.0978,
+          "scaled": 0.04042419167039148,
+          "normalized": 4.695059644429147e-15,
+          "apparent_exact_zero": false
+        }
+      ]
+    },
+    {
+      "length": 103,
+      "first_crossing_count": 0,
+      "coefficients": [
+        {
+          "frequency": 1,
+          "magnitude": 1.8622670613043618e-90,
+          "scaled": 0,
+          "normalized": 0,
+          "apparent_exact_zero": true
+        },
+        {
+          "frequency": 3,
+          "magnitude": 9.401764006274816e-90,
+          "scaled": 0,
+          "normalized": 0,
+          "apparent_exact_zero": true
+        }
+      ]
+    },
+    {
+      "length": 104,
+      "first_crossing_count": 225858413465652228863388831,
+      "coefficients": [
+        {
+          "frequency": 1,
+          "magnitude": 1667536158701.1465,
+          "scaled": 0.11095761760326305,
+          "normalized": 7.383104012438038e-15,
+          "apparent_exact_zero": false
+        },
+        {
+          "frequency": 3,
+          "magnitude": 1275628780113.6226,
+          "scaled": 0.08488015666047755,
+          "normalized": 5.647913489428702e-15,
+          "apparent_exact_zero": false
+        }
+      ]
+    },
+    {
+      "length": 105,
+      "first_crossing_count": 741443489674457603855203276,
+      "coefficients": [
+        {
+          "frequency": 1,
+          "magnitude": 11496234454342.332,
+          "scaled": 0.42219840097934214,
+          "normalized": 1.5505206552410265e-14,
+          "apparent_exact_zero": false
+        },
+        {
+          "frequency": 3,
+          "magnitude": 3693468556161.062,
+          "scaled": 0.13564237269792942,
+          "normalized": 4.981456587855046e-15,
+          "apparent_exact_zero": false
+        }
+      ]
+    },
+    {
+      "length": 106,
+      "first_crossing_count": 0,
+      "coefficients": [
+        {
+          "frequency": 1,
+          "magnitude": 2.1647821139995887e-90,
+          "scaled": 0,
+          "normalized": 0,
+          "apparent_exact_zero": true
+        },
+        {
+          "frequency": 3,
+          "magnitude": 7.670725318239384e-89,
+          "scaled": 0,
+          "normalized": 0,
+          "apparent_exact_zero": true
+        }
+      ]
+    },
+    {
+      "length": 107,
+      "first_crossing_count": 1785481605637440068038872437,
+      "coefficients": [
+        {
+          "frequency": 1,
+          "magnitude": 562630872743.6132,
+          "scaled": 0.013315144041852035,
+          "normalized": 3.151143484016721e-16,
+          "apparent_exact_zero": false
+        },
+        {
+          "frequency": 3,
+          "magnitude": 6062885993330.835,
+          "scaled": 0.14348341731918163,
+          "normalized": 3.395658613445254e-15,
+          "apparent_exact_zero": false
+        }
+      ]
+    },
+    {
+      "length": 108,
+      "first_crossing_count": 5547417647649572762833925633,
+      "coefficients": [
+        {
+          "frequency": 1,
+          "magnitude": 213402763282.3144,
+          "scaled": 0.0028651977851750104,
+          "normalized": 3.846884745963424e-17,
+          "apparent_exact_zero": false
+        },
+        {
+          "frequency": 3,
+          "magnitude": 502288663917.7396,
+          "scaled": 0.006743850666412116,
+          "normalized": 9.054459134342592e-17,
+          "apparent_exact_zero": false
+        }
+      ]
+    },
+    {
+      "length": 109,
+      "first_crossing_count": 0,
+      "coefficients": [
+        {
+          "frequency": 1,
+          "magnitude": 3.599165970066487e-89,
+          "scaled": 0,
+          "normalized": 0,
+          "apparent_exact_zero": true
+        },
+        {
+          "frequency": 3,
+          "magnitude": 2.5523527135732544e-89,
+          "scaled": 0,
+          "normalized": 0,
+          "apparent_exact_zero": true
+        }
+      ]
+    },
+    {
+      "length": 110,
+      "first_crossing_count": 12889454614422529463270057028,
+      "coefficients": [
+        {
+          "frequency": 1,
+          "magnitude": 5966876122051.727,
+          "scaled": 0.05255690117893246,
+          "normalized": 4.629269663105178e-16,
+          "apparent_exact_zero": false
+        },
+        {
+          "frequency": 3,
+          "magnitude": 700805165921.377,
+          "scaled": 0.006172768982901281,
+          "normalized": 5.437042814342337e-17,
+          "apparent_exact_zero": false
+        }
+      ]
+    },
+    {
+      "length": 111,
+      "first_crossing_count": 39402905856990930693224661645,
+      "coefficients": [
+        {
+          "frequency": 1,
+          "magnitude": 1837811578468.4397,
+          "scaled": 0.009258419563324974,
+          "normalized": 4.664152398146981e-17,
+          "apparent_exact_zero": false
+        },
+        {
+          "frequency": 3,
+          "magnitude": 6014827750397.23,
+          "scaled": 0.030301147063572044,
+          "normalized": 1.5264934449828323e-16,
+          "apparent_exact_zero": false
+        }
+      ]
+    },
+    {
+      "length": 112,
+      "first_crossing_count": 0,
+      "coefficients": [
+        {
+          "frequency": 1,
+          "magnitude": 5.726984228357556e-89,
+          "scaled": 0,
+          "normalized": 0,
+          "apparent_exact_zero": true
+        },
+        {
+          "frequency": 3,
+          "magnitude": 1.861427194195702e-89,
+          "scaled": 0,
+          "normalized": 0,
+          "apparent_exact_zero": true
+        }
+      ]
+    },
+    {
+      "length": 113,
+      "first_crossing_count": 90297035113874205499700937260,
+      "coefficients": [
+        {
+          "frequency": 1,
+          "magnitude": 22022748326054.44,
+          "scaled": 0.0732883206838364,
+          "normalized": 2.4389226399605927e-16,
+          "apparent_exact_zero": false
+        },
+        {
+          "frequency": 3,
+          "magnitude": 2700740201032.9443,
+          "scaled": 0.008987648181170153,
+          "normalized": 2.990951139898472e-17,
+          "apparent_exact_zero": false
+        }
+      ]
+    },
+    {
+      "length": 114,
+      "first_crossing_count": 0,
+      "coefficients": [
+        {
+          "frequency": 1,
+          "magnitude": 5.1031436166840755e-87,
+          "scaled": 0,
+          "normalized": 0,
+          "apparent_exact_zero": true
+        },
+        {
+          "frequency": 3,
+          "magnitude": 4.471092193110734e-88,
+          "scaled": 0,
+          "normalized": 0,
+          "apparent_exact_zero": true
+        }
+      ]
+    },
+    {
+      "length": 115,
+      "first_crossing_count": 273928531193931970704903203177,
+      "coefficients": [
+        {
+          "frequency": 1,
+          "magnitude": 211881427598561.9,
+          "scaled": 0.40483146118059554,
+          "normalized": 7.734916354826768e-16,
+          "apparent_exact_zero": false
+        },
+        {
+          "frequency": 3,
+          "magnitude": 106127756589866.94,
+          "scaled": 0.20277310408487176,
+          "normalized": 3.874286337655428e-16,
+          "apparent_exact_zero": false
+        }
+      ]
+    },
+    {
+      "length": 116,
+      "first_crossing_count": 897090218290757055648138279392,
+      "coefficients": [
+        {
+          "frequency": 1,
+          "magnitude": 832758098528854.0,
+          "scaled": 0.8792265707639555,
+          "normalized": 9.282880155749817e-16,
+          "apparent_exact_zero": false
+        },
+        {
+          "frequency": 3,
+          "magnitude": 151702318218759.25,
+          "scaled": 0.1601674114728535,
+          "normalized": 1.6910486272807715e-16,
+          "apparent_exact_zero": false
+        }
+      ]
+    },
+    {
+      "length": 117,
+      "first_crossing_count": 0,
+      "coefficients": [
+        {
+          "frequency": 1,
+          "magnitude": 1.770242836612209e-87,
+          "scaled": 0,
+          "normalized": 0,
+          "apparent_exact_zero": true
+        },
+        {
+          "frequency": 3,
+          "magnitude": 4.67620342249713e-87,
+          "scaled": 0,
+          "normalized": 0,
+          "apparent_exact_zero": true
+        }
+      ]
+    },
+    {
+      "length": 118,
+      "first_crossing_count": 2155926982649595310690032957266,
+      "coefficients": [
+        {
+          "frequency": 1,
+          "magnitude": 230907108795481.47,
+          "scaled": 0.15726072716305478,
+          "normalized": 1.071033994443081e-16,
+          "apparent_exact_zero": false
+        },
+        {
+          "frequency": 3,
+          "magnitude": 1474688274649196.8,
+          "scaled": 1.0043456505948054,
+          "normalized": 6.840158718347834e-16,
+          "apparent_exact_zero": false
+        }
+      ]
+    },
+    {
+      "length": 119,
+      "first_crossing_count": 6691781608299642589376303568996,
+      "coefficients": [
+        {
+          "frequency": 1,
+          "magnitude": 277939803246193.16,
+          "scaled": 0.1074434305085031,
+          "normalized": 4.153450000542033e-17,
+          "apparent_exact_zero": false
+        },
+        {
+          "frequency": 3,
+          "magnitude": 608858473747253.9,
+          "scaled": 0.23536694762509633,
+          "normalized": 9.098600483197219e-17,
+          "apparent_exact_zero": false
+        }
+      ]
+    },
+    {
+      "length": 120,
+      "first_crossing_count": 0,
+      "coefficients": [
+        {
+          "frequency": 1,
+          "magnitude": 2.139312226750097e-87,
+          "scaled": 0,
+          "normalized": 0,
+          "apparent_exact_zero": true
+        },
+        {
+          "frequency": 3,
+          "magnitude": 7.862798288443866e-88,
+          "scaled": 0,
+          "normalized": 0,
+          "apparent_exact_zero": true
+        }
+      ]
+    },
+    {
+      "length": 121,
+      "first_crossing_count": 15537359898820273235593329305889,
+      "coefficients": [
+        {
+          "frequency": 1,
+          "magnitude": 103744233961483.22,
+          "scaled": 0.026319361877272025,
+          "normalized": 6.677082505462228e-18,
+          "apparent_exact_zero": false
+        },
+        {
+          "frequency": 3,
+          "magnitude": 142575017072592.06,
+          "scaled": 0.03617052558684813,
+          "normalized": 9.17627048617298e-18,
+          "apparent_exact_zero": false
+        }
+      ]
+    },
+    {
+      "length": 122,
+      "first_crossing_count": 0,
+      "coefficients": [
+        {
+          "frequency": 1,
+          "magnitude": 5.498281140279516e-88,
+          "scaled": 0,
+          "normalized": 0,
+          "apparent_exact_zero": true
+        },
+        {
+          "frequency": 3,
+          "magnitude": 1.666237944784514e-87,
+          "scaled": 0,
+          "normalized": 0,
+          "apparent_exact_zero": true
+        }
+      ]
+    },
+    {
+      "length": 123,
+      "first_crossing_count": 47487662545946745540039278195088,
+      "coefficients": [
+        {
+          "frequency": 1,
+          "magnitude": 113989410294363.98,
+          "scaled": 0.01654147033266476,
+          "normalized": 2.400400528959988e-18,
+          "apparent_exact_zero": false
+        },
+        {
+          "frequency": 3,
+          "magnitude": 489198548984183.06,
+          "scaled": 0.07098960564764507,
+          "normalized": 1.030159251386312e-17,
+          "apparent_exact_zero": false
+        }
+      ]
+    },
+    {
+      "length": 124,
+      "first_crossing_count": 156316342831104291731209027147600,
+      "coefficients": [
+        {
+          "frequency": 1,
+          "magnitude": 1177991079604490.2,
+          "scaled": 0.09421928601377005,
+          "normalized": 7.535943192307657e-18,
+          "apparent_exact_zero": false
+        },
+        {
+          "frequency": 3,
+          "magnitude": 329919543841209.6,
+          "scaled": 0.02638796201508094,
+          "normalized": 2.1105889369333506e-18,
+          "apparent_exact_zero": false
+        }
+      ]
+    },
+    {
+      "length": 125,
+      "first_crossing_count": 0,
+      "coefficients": [
+        {
+          "frequency": 1,
+          "magnitude": 8.113837808071356e-87,
+          "scaled": 0,
+          "normalized": 0,
+          "apparent_exact_zero": true
+        },
+        {
+          "frequency": 3,
+          "magnitude": 8.172328915284222e-88,
+          "scaled": 0,
+          "normalized": 0,
+          "apparent_exact_zero": true
+        }
+      ]
+    },
+    {
+      "length": 126,
+      "first_crossing_count": 377716106525158353653530075243889,
+      "coefficients": [
+        {
+          "frequency": 1,
+          "magnitude": 107380357997371.95,
+          "scaled": 0.0055251248402251995,
+          "normalized": 2.8428853348412805e-19,
+          "apparent_exact_zero": false
+        },
+        {
+          "frequency": 3,
+          "magnitude": 780009697700830.4,
+          "scaled": 0.04013444392212663,
+          "normalized": 2.0650686698976567e-18,
+          "apparent_exact_zero": false
+        }
+      ]
+    },
+    {
+      "length": 127,
+      "first_crossing_count": 1176811162775483601693782177033888,
+      "coefficients": [
+        {
+          "frequency": 1,
+          "magnitude": 439246521005793.9,
+          "scaled": 0.012804273459868598,
+          "normalized": 3.732514908932717e-19,
+          "apparent_exact_zero": false
+        },
+        {
+          "frequency": 3,
+          "magnitude": 16828532204478.273,
+          "scaled": 0.0004905608080422403,
+          "normalized": 1.430011265765745e-20,
+          "apparent_exact_zero": false
+        }
+      ]
+    },
+    {
+      "length": 128,
+      "first_crossing_count": 0,
+      "coefficients": [
+        {
+          "frequency": 1,
+          "magnitude": 2.2635031786917724e-87,
+          "scaled": 0,
+          "normalized": 0,
+          "apparent_exact_zero": true
+        },
+        {
+          "frequency": 3,
+          "magnitude": 2.381702359573661e-87,
+          "scaled": 0,
+          "normalized": 0,
+          "apparent_exact_zero": true
+        }
+      ]
+    },
+    {
+      "length": 129,
+      "first_crossing_count": 2743802136233200494910736532266785,
+      "coefficients": [
+        {
+          "frequency": 1,
+          "magnitude": 536245850777259.94,
+          "scaled": 0.010237349963628949,
+          "normalized": 1.9543896540347452e-19,
+          "apparent_exact_zero": false
+        },
+        {
+          "frequency": 3,
+          "magnitude": 702111017479011.5,
+          "scaled": 0.013403844876065654,
+          "normalized": 2.558898137031474e-19,
+          "apparent_exact_zero": false
+        }
+      ]
+    },
+    {
+      "length": 130,
+      "first_crossing_count": 8411057914587300906166815299630500,
+      "coefficients": [
+        {
+          "frequency": 1,
+          "magnitude": 1504766173149947.0,
+          "scaled": 0.016407548932340553,
+          "normalized": 1.7890331851600148e-19,
+          "apparent_exact_zero": false
+        },
+        {
+          "frequency": 3,
+          "magnitude": 777342960159346.1,
+          "scaled": 0.008475929937557138,
+          "normalized": 9.241916629906922e-20,
+          "apparent_exact_zero": false
+        }
+      ]
+    },
+    {
+      "length": 131,
+      "first_crossing_count": 0,
+      "coefficients": [
+        {
+          "frequency": 1,
+          "magnitude": 5.446598173182969e-86,
+          "scaled": 0,
+          "normalized": 0,
+          "apparent_exact_zero": true
+        },
+        {
+          "frequency": 3,
+          "magnitude": 2.0832108116990366e-87,
+          "scaled": 0,
+          "normalized": 0,
+          "apparent_exact_zero": true
+        }
+      ]
+    },
+    {
+      "length": 132,
+      "first_crossing_count": 19341521721191987061989767740559096,
+      "coefficients": [
+        {
+          "frequency": 1,
+          "magnitude": 1.0574793283979358e+16,
+          "scaled": 0.07603727889953707,
+          "normalized": 5.467405014152966e-19,
+          "apparent_exact_zero": false
+        },
+        {
+          "frequency": 3,
+          "magnitude": 3371213759167687.0,
+          "scaled": 0.02424046635730819,
+          "normalized": 1.7429930321738534e-19,
+          "apparent_exact_zero": false
+        }
+      ]
+    },
+    {
+      "length": 133,
+      "first_crossing_count": 0,
+      "coefficients": [
+        {
+          "frequency": 1,
+          "magnitude": 4.0641458787063156e-86,
+          "scaled": 0,
+          "normalized": 0,
+          "apparent_exact_zero": true
+        },
+        {
+          "frequency": 3,
+          "magnitude": 2.9856405071381634e-86,
+          "scaled": 0,
+          "normalized": 0,
+          "apparent_exact_zero": true
+        }
+      ]
+    },
+    {
+      "length": 134,
+      "first_crossing_count": 58836246007671980676701305572008616,
+      "coefficients": [
+        {
+          "frequency": 1,
+          "magnitude": 4617357598692897.0,
+          "scaled": 0.019035795602427352,
+          "normalized": 7.847811361198697e-20,
+          "apparent_exact_zero": false
+        },
+        {
+          "frequency": 3,
+          "magnitude": 1.5969952118099588e+16,
+          "scaled": 0.06583868323015603,
+          "normalized": 2.714305075823019e-19,
+          "apparent_exact_zero": false
+        }
+      ]
+    },
+    {
+      "length": 135,
+      "first_crossing_count": 193138495639418728601352254672212960,
+      "coefficients": [
+        {
+          "frequency": 1,
+          "magnitude": 4216533190994183.5,
+          "scaled": 0.00959447247136686,
+          "normalized": 2.1831655968089705e-20,
+          "apparent_exact_zero": false
+        },
+        {
+          "frequency": 3,
+          "magnitude": 1390327352691559.2,
+          "scaled": 0.003163607852080567,
+          "normalized": 7.198602992576066e-21,
+          "apparent_exact_zero": false
+        }
+      ]
+    },
+    {
+      "length": 136,
+      "first_crossing_count": 0,
+      "coefficients": [
+        {
+          "frequency": 1,
+          "magnitude": 1.4215173354078634e-85,
+          "scaled": 0,
+          "normalized": 0,
+          "apparent_exact_zero": true
+        },
+        {
+          "frequency": 3,
+          "magnitude": 5.632840584636028e-86,
+          "scaled": 0,
+          "normalized": 0,
+          "apparent_exact_zero": true
+        }
+      ]
+    },
+    {
+      "length": 137,
+      "first_crossing_count": 465534445234582735866137203349361804,
+      "coefficients": [
+        {
+          "frequency": 1,
+          "magnitude": 1977689983878350.5,
+          "scaled": 0.002898560061607679,
+          "normalized": 4.2482140776538944e-21,
+          "apparent_exact_zero": false
+        },
+        {
+          "frequency": 3,
+          "magnitude": 5.132979381619881e+16,
+          "scaled": 0.07523044134269248,
+          "normalized": 1.1025992671784733e-19,
+          "apparent_exact_zero": false
+        }
+      ]
+    },
+    {
+      "length": 138,
+      "first_crossing_count": 1448445223155386319511317691248362495,
+      "coefficients": [
+        {
+          "frequency": 1,
+          "magnitude": 5044804480751184.0,
+          "scaled": 0.00419173000345377,
+          "normalized": 3.482910088764874e-21,
+          "apparent_exact_zero": false
+        },
+        {
+          "frequency": 3,
+          "magnitude": 6.293642160681423e+16,
+          "scaled": 0.05229389717002808,
+          "normalized": 4.345101947984577e-20,
+          "apparent_exact_zero": false
+        }
+      ]
+    },
+    {
+      "length": 139,
+      "first_crossing_count": 0,
+      "coefficients": [
+        {
+          "frequency": 1,
+          "magnitude": 5.609244552300811e-85,
+          "scaled": 0,
+          "normalized": 0,
+          "apparent_exact_zero": true
+        },
+        {
+          "frequency": 3,
+          "magnitude": 5.680194124045292e-85,
+          "scaled": 0,
+          "normalized": 0,
+          "apparent_exact_zero": true
+        }
+      ]
+    },
+    {
+      "length": 140,
+      "first_crossing_count": 3373149990242577453089766471684306119,
+      "coefficients": [
+        {
+          "frequency": 1,
+          "magnitude": 1.8786825363036724e+16,
+          "scaled": 0.01022905636850526,
+          "normalized": 5.5695197122514205e-21,
+          "apparent_exact_zero": false
+        },
+        {
+          "frequency": 3,
+          "magnitude": 7752335809169990.0,
+          "scaled": 0.004220994151337747,
+          "normalized": 2.2982481750277837e-21,
+          "apparent_exact_zero": false
+        }
+      ]
+    },
+    {
+      "length": 141,
+      "first_crossing_count": 0,
+      "coefficients": [
+        {
+          "frequency": 1,
+          "magnitude": 2.125727694972837e-85,
+          "scaled": 0,
+          "normalized": 0,
+          "apparent_exact_zero": true
+        },
+        {
+          "frequency": 3,
+          "magnitude": 2.628362608355654e-85,
+          "scaled": 0,
+          "normalized": 0,
+          "apparent_exact_zero": true
+        }
+      ]
+    },
+    {
+      "length": 142,
+      "first_crossing_count": 10334251171116717047126250176555095698,
+      "coefficients": [
+        {
+          "frequency": 1,
+          "magnitude": 1.2209781712484886e+17,
+          "scaled": 0.03798117475344723,
+          "normalized": 1.181486835409043e-20,
+          "apparent_exact_zero": false
+        },
+        {
+          "frequency": 3,
+          "magnitude": 5.066971800195609e+16,
+          "scaled": 0.015761914991259247,
+          "normalized": 4.903085590136738e-21,
+          "apparent_exact_zero": false
+        }
+      ]
+    },
+    {
+      "length": 143,
+      "first_crossing_count": 34088001847162371052513765703648936115,
+      "coefficients": [
+        {
+          "frequency": 1,
+          "magnitude": 2.9113078721708132e+16,
+          "scaled": 0.0049864028527823855,
+          "normalized": 8.540564757136572e-22,
+          "apparent_exact_zero": false
+        },
+        {
+          "frequency": 3,
+          "magnitude": 1.1615769094653504e+17,
+          "scaled": 0.01989514908557337,
+          "normalized": 3.407582863534857e-21,
+          "apparent_exact_zero": false
+        }
+      ]
+    },
+    {
+      "length": 144,
+      "first_crossing_count": 0,
+      "coefficients": [
+        {
+          "frequency": 1,
+          "magnitude": 1.5955527860748131e-84,
+          "scaled": 0,
+          "normalized": 0,
+          "apparent_exact_zero": true
+        },
+        {
+          "frequency": 3,
+          "magnitude": 3.750495632487248e-84,
+          "scaled": 0,
+          "normalized": 0,
+          "apparent_exact_zero": true
+        }
+      ]
+    },
+    {
+      "length": 145,
+      "first_crossing_count": 82583155244433866410001965296565270848,
+      "coefficients": [
+        {
+          "frequency": 1,
+          "magnitude": 2.2783171193613696e+17,
+          "scaled": 0.02507081415331365,
+          "normalized": 2.758815781036568e-21,
+          "apparent_exact_zero": false
+        },
+        {
+          "frequency": 3,
+          "magnitude": 8.020616679055168e+16,
+          "scaled": 0.008825961427701737,
+          "normalized": 9.71217030315121e-22,
+          "apparent_exact_zero": false
+        }
+      ]
+    },
+    {
+      "length": 146,
+      "first_crossing_count": 257840525338468016226253547428075519168,
+      "coefficients": [
+        {
+          "frequency": 1,
+          "magnitude": 7.543472297397283e+17,
+          "scaled": 0.046978128456772385,
+          "normalized": 2.9256348618957177e-21,
+          "apparent_exact_zero": false
+        },
+        {
+          "frequency": 3,
+          "magnitude": 2.937625627968141e+17,
+          "scaled": 0.01829451327821664,
+          "normalized": 1.1393188189140986e-21,
+          "apparent_exact_zero": false
+        }
+      ]
+    },
+    {
+      "length": 147,
+      "first_crossing_count": 0,
+      "coefficients": [
+        {
+          "frequency": 1,
+          "magnitude": 9.34630129738899e-84,
+          "scaled": 0,
+          "normalized": 0,
+          "apparent_exact_zero": true
+        },
+        {
+          "frequency": 3,
+          "magnitude": 3.1827096841351405e-84,
+          "scaled": 0,
+          "normalized": 0,
+          "apparent_exact_zero": true
+        }
+      ]
+    },
+    {
+      "length": 148,
+      "first_crossing_count": 602756928967309414035917333281627812370,
+      "coefficients": [
+        {
+          "frequency": 1,
+          "magnitude": 7.792325740906344e+17,
+          "scaled": 0.031739201260077024,
+          "normalized": 1.2927807821731338e-21,
+          "apparent_exact_zero": false
+        },
+        {
+          "frequency": 3,
+          "magnitude": 6.633365992518104e+17,
+          "scaled": 0.02701860077063392,
+          "normalized": 1.1005043117269359e-21,
+          "apparent_exact_zero": false
+        }
+      ]
+    },
+    {
+      "length": 149,
+      "first_crossing_count": 1851651965537096155939804262166579952960,
+      "coefficients": [
+        {
+          "frequency": 1,
+          "magnitude": 1.2080723490633795e+18,
+          "scaled": 0.028074579740061563,
+          "normalized": 6.524294908265669e-22,
+          "apparent_exact_zero": false
+        },
+        {
+          "frequency": 3,
+          "magnitude": 2.968031420622846e+18,
+          "scaled": 0.06897454018700723,
+          "normalized": 1.602909983011807e-21,
+          "apparent_exact_zero": false
+        }
+      ]
+    },
+    {
+      "length": 150,
+      "first_crossing_count": 0,
+      "coefficients": [
+        {
+          "frequency": 1,
+          "magnitude": 3.4829202480040916e-84,
+          "scaled": 0,
+          "normalized": 0,
+          "apparent_exact_zero": true
+        },
+        {
+          "frequency": 3,
+          "magnitude": 3.7021935249079335e-83,
+          "scaled": 0,
+          "normalized": 0,
+          "apparent_exact_zero": true
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "1": {
+      "max_scaled": 0.8792265707639555,
+      "mean_scaled": 0.08822832471474483
+    },
+    "3": {
+      "max_scaled": 1.0043456505948054,
+      "mean_scaled": 0.09243817296701427
+    }
+  },
+  "precision_digits": 100,
+  "runtime_seconds": 38.61388874053955
+}

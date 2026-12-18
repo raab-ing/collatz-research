@@ -1,0 +1,9 @@
+{
+  "D0": 200929500000,
+  "period": 225708125940,
+  "nominal_width": 617121175,
+  "branch": "propagation",
+  "iteration": 112,
+  "required_guard": "c_cur > 1/100000000",
+  "result": "guard failed; no Fourier or census certificate"
+}

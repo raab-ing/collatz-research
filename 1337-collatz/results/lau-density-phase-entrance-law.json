@@ -1,0 +1,14 @@
+{
+  "entrance_cells": 256,
+  "last_checked_depth": 192,
+  "reference_cell": 56,
+  "worst_refit_cell": 56,
+  "guaranteed_mass_in_worst_cell_lower": "189/200",
+  "conservative_full_law_before_refit": "1553358/15625",
+  "conservative_full_law_after_refit": "49464301/500000",
+  "weighted_large_sum_upper": "24741/250",
+  "middle_inverse_cap": "877/1000",
+  "weak_K_upper": "(370203/100000)*2^33",
+  "annular_coefficient": "72569/10000000",
+  "log2_addend": 158
+}

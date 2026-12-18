@@ -1,0 +1,463 @@
+{
+  "cap": 2000,
+  "floor": 2361183241434822606848,
+  "input_sha256": "6f87c4abb80f47777bcd9d2a26fa9a249d0c55eea66fee870f682691d562987b",
+  "parents": {
+    "103": {
+      "1": {
+        "below_floor": 0,
+        "bound": 0,
+        "completed": 0,
+        "literal_max": 0,
+        "literal_witness": null,
+        "prefixes": 0,
+        "seeds": 0
+      },
+      "2": {
+        "below_floor": 0,
+        "bound": 0,
+        "completed": 0,
+        "literal_max": 0,
+        "literal_witness": null,
+        "prefixes": 0,
+        "seeds": 0
+      },
+      "3": {
+        "below_floor": 0,
+        "bound": 0,
+        "completed": 0,
+        "literal_max": 0,
+        "literal_witness": null,
+        "prefixes": 0,
+        "seeds": 0
+      },
+      "4": {
+        "below_floor": 0,
+        "bound": 0,
+        "completed": 0,
+        "literal_max": 0,
+        "literal_witness": null,
+        "prefixes": 0,
+        "seeds": 0
+      }
+    },
+    "1051": {
+      "1": {
+        "below_floor": 0,
+        "bound": 0,
+        "completed": 0,
+        "literal_max": 0,
+        "literal_witness": null,
+        "prefixes": 0,
+        "seeds": 0
+      },
+      "2": {
+        "below_floor": 0,
+        "bound": 0,
+        "completed": 0,
+        "literal_max": 0,
+        "literal_witness": null,
+        "prefixes": 0,
+        "seeds": 0
+      },
+      "3": {
+        "below_floor": 0,
+        "bound": 0,
+        "completed": 0,
+        "literal_max": 0,
+        "literal_witness": null,
+        "prefixes": 0,
+        "seeds": 0
+      },
+      "4": {
+        "below_floor": 0,
+        "bound": 0,
+        "completed": 0,
+        "literal_max": 0,
+        "literal_witness": null,
+        "prefixes": 0,
+        "seeds": 0
+      }
+    },
+    "1095": {
+      "1": {
+        "below_floor": 0,
+        "bound": 0,
+        "completed": 0,
+        "literal_max": 0,
+        "literal_witness": null,
+        "prefixes": 0,
+        "seeds": 0
+      },
+      "2": {
+        "below_floor": 0,
+        "bound": 0,
+        "completed": 0,
+        "literal_max": 0,
+        "literal_witness": null,
+        "prefixes": 0,
+        "seeds": 0
+      },
+      "3": {
+        "below_floor": 0,
+        "bound": 0,
+        "completed": 0,
+        "literal_max": 0,
+        "literal_witness": null,
+        "prefixes": 0,
+        "seeds": 0
+      },
+      "4": {
+        "below_floor": 0,
+        "bound": 0,
+        "completed": 0,
+        "literal_max": 0,
+        "literal_witness": null,
+        "prefixes": 0,
+        "seeds": 0
+      }
+    },
+    "167": {
+      "1": {
+        "below_floor": 0,
+        "bound": 0,
+        "completed": 0,
+        "literal_max": 0,
+        "literal_witness": null,
+        "prefixes": 0,
+        "seeds": 0
+      },
+      "2": {
+        "below_floor": 0,
+        "bound": 0,
+        "completed": 0,
+        "literal_max": 0,
+        "literal_witness": null,
+        "prefixes": 0,
+        "seeds": 0
+      },
+      "3": {
+        "below_floor": 0,
+        "bound": 0,
+        "completed": 0,
+        "literal_max": 0,
+        "literal_witness": null,
+        "prefixes": 0,
+        "seeds": 0
+      },
+      "4": {
+        "below_floor": 0,
+        "bound": 0,
+        "completed": 0,
+        "literal_max": 0,
+        "literal_witness": null,
+        "prefixes": 0,
+        "seeds": 0
+      }
+    },
+    "2075": {
+      "1": {
+        "below_floor": 0,
+        "bound": 0,
+        "completed": 0,
+        "literal_max": 0,
+        "literal_witness": null,
+        "prefixes": 0,
+        "seeds": 0
+      },
+      "2": {
+        "below_floor": 0,
+        "bound": 0,
+        "completed": 0,
+        "literal_max": 0,
+        "literal_witness": null,
+        "prefixes": 0,
+        "seeds": 0
+      },
+      "3": {
+        "below_floor": 0,
+        "bound": 0,
+        "completed": 0,
+        "literal_max": 0,
+        "literal_witness": null,
+        "prefixes": 0,
+        "seeds": 0
+      },
+      "4": {
+        "below_floor": 0,
+        "bound": 0,
+        "completed": 0,
+        "literal_max": 0,
+        "literal_witness": null,
+        "prefixes": 0,
+        "seeds": 0
+      }
+    },
+    "2119": {
+      "1": {
+        "below_floor": 0,
+        "bound": 0,
+        "completed": 0,
+        "literal_max": 0,
+        "literal_witness": null,
+        "prefixes": 0,
+        "seeds": 0
+      },
+      "2": {
+        "below_floor": 0,
+        "bound": 0,
+        "completed": 0,
+        "literal_max": 0,
+        "literal_witness": null,
+        "prefixes": 0,
+        "seeds": 0
+      },
+      "3": {
+        "below_floor": 0,
+        "bound": 0,
+        "completed": 0,
+        "literal_max": 0,
+        "literal_witness": null,
+        "prefixes": 0,
+        "seeds": 0
+      },
+      "4": {
+        "below_floor": 0,
+        "bound": 0,
+        "completed": 0,
+        "literal_max": 0,
+        "literal_witness": null,
+        "prefixes": 0,
+        "seeds": 0
+      }
+    },
+    "27": {
+      "1": {
+        "below_floor": 0,
+        "bound": 0,
+        "completed": 0,
+        "literal_max": 0,
+        "literal_witness": null,
+        "prefixes": 0,
+        "seeds": 0
+      },
+      "2": {
+        "below_floor": 0,
+        "bound": 0,
+        "completed": 0,
+        "literal_max": 0,
+        "literal_witness": null,
+        "prefixes": 0,
+        "seeds": 0
+      },
+      "3": {
+        "below_floor": 0,
+        "bound": 481,
+        "completed": 74367,
+        "literal_max": 481,
+        "literal_witness": 3533694129556768662231586083217614748371661848206882130380370544399745051,
+        "prefixes": 2761,
+        "seeds": 6
+      },
+      "4": {
+        "below_floor": 0,
+        "bound": 680,
+        "completed": 7888421,
+        "literal_max": 680,
+        "literal_witness": 29700670889371604126145957655476737202679895619792458818387098326234458121830427,
+        "prefixes": 367352,
+        "seeds": 26
+      }
+    },
+    "31": {
+      "1": {
+        "below_floor": 0,
+        "bound": 0,
+        "completed": 0,
+        "literal_max": 0,
+        "literal_witness": null,
+        "prefixes": 0,
+        "seeds": 0
+      },
+      "2": {
+        "below_floor": 0,
+        "bound": 0,
+        "completed": 0,
+        "literal_max": 0,
+        "literal_witness": null,
+        "prefixes": 0,
+        "seeds": 0
+      },
+      "3": {
+        "below_floor": 0,
+        "bound": 0,
+        "completed": 0,
+        "literal_max": 0,
+        "literal_witness": null,
+        "prefixes": 0,
+        "seeds": 0
+      },
+      "4": {
+        "below_floor": 0,
+        "bound": 0,
+        "completed": 0,
+        "literal_max": 0,
+        "literal_witness": null,
+        "prefixes": 0,
+        "seeds": 0
+      }
+    },
+    "327": {
+      "1": {
+        "below_floor": 0,
+        "bound": 0,
+        "completed": 0,
+        "literal_max": 0,
+        "literal_witness": null,
+        "prefixes": 0,
+        "seeds": 0
+      },
+      "2": {
+        "below_floor": 0,
+        "bound": 0,
+        "completed": 0,
+        "literal_max": 0,
+        "literal_witness": null,
+        "prefixes": 0,
+        "seeds": 0
+      },
+      "3": {
+        "below_floor": 0,
+        "bound": 0,
+        "completed": 0,
+        "literal_max": 0,
+        "literal_witness": null,
+        "prefixes": 0,
+        "seeds": 0
+      },
+      "4": {
+        "below_floor": 0,
+        "bound": 0,
+        "completed": 0,
+        "literal_max": 0,
+        "literal_witness": null,
+        "prefixes": 0,
+        "seeds": 0
+      }
+    },
+    "47": {
+      "1": {
+        "below_floor": 0,
+        "bound": 0,
+        "completed": 0,
+        "literal_max": 0,
+        "literal_witness": null,
+        "prefixes": 0,
+        "seeds": 0
+      },
+      "2": {
+        "below_floor": 0,
+        "bound": 0,
+        "completed": 0,
+        "literal_max": 0,
+        "literal_witness": null,
+        "prefixes": 0,
+        "seeds": 0
+      },
+      "3": {
+        "below_floor": 0,
+        "bound": 0,
+        "completed": 0,
+        "literal_max": 0,
+        "literal_witness": null,
+        "prefixes": 0,
+        "seeds": 0
+      },
+      "4": {
+        "below_floor": 0,
+        "bound": 0,
+        "completed": 0,
+        "literal_max": 0,
+        "literal_witness": null,
+        "prefixes": 0,
+        "seeds": 0
+      }
+    },
+    "71": {
+      "1": {
+        "below_floor": 0,
+        "bound": 0,
+        "completed": 0,
+        "literal_max": 0,
+        "literal_witness": null,
+        "prefixes": 0,
+        "seeds": 0
+      },
+      "2": {
+        "below_floor": 0,
+        "bound": 0,
+        "completed": 0,
+        "literal_max": 0,
+        "literal_witness": null,
+        "prefixes": 0,
+        "seeds": 0
+      },
+      "3": {
+        "below_floor": 0,
+        "bound": 459,
+        "completed": 42826,
+        "literal_max": 459,
+        "literal_witness": 7588550360256754183279148073529370729071901757582715870084854752908729273307627591,
+        "prefixes": 2074,
+        "seeds": 3
+      },
+      "4": {
+        "below_floor": 0,
+        "bound": 601,
+        "completed": 3034113,
+        "literal_max": 601,
+        "literal_witness": 30354201441027016733116592294118979493964245954943129746613162841593620973660143687,
+        "prefixes": 149051,
+        "seeds": 12
+      }
+    },
+    "91": {
+      "1": {
+        "below_floor": 0,
+        "bound": 0,
+        "completed": 0,
+        "literal_max": 0,
+        "literal_witness": null,
+        "prefixes": 0,
+        "seeds": 0
+      },
+      "2": {
+        "below_floor": 0,
+        "bound": 0,
+        "completed": 0,
+        "literal_max": 0,
+        "literal_witness": null,
+        "prefixes": 0,
+        "seeds": 0
+      },
+      "3": {
+        "below_floor": 0,
+        "bound": 0,
+        "completed": 0,
+        "literal_max": 0,
+        "literal_witness": null,
+        "prefixes": 0,
+        "seeds": 0
+      },
+      "4": {
+        "below_floor": 0,
+        "bound": 0,
+        "completed": 0,
+        "literal_max": 0,
+        "literal_witness": null,
+        "prefixes": 0,
+        "seeds": 0
+      }
+    }
+  }
+}

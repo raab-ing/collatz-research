@@ -1,0 +1,10 @@
+{
+  "holder_exponent": "1/192",
+  "delay_cubic_upper": "118471097462025/8",
+  "single_shell_cube_exponent": 44,
+  "summed_shell_cube_exponent": 50,
+  "weak_endpoint_K_upper": "(3083/1000)*2^39",
+  "fixed_suffix_annular_coefficient": 750,
+  "log2_addend": 170,
+  "denominator_improvement_vs_351": "2^10"
+}

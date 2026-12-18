@@ -1,0 +1,8 @@
+{
+  "shell_cube_exponent": 70,
+  "cutoff_scale": "1295029/1000000*2^-44",
+  "weak_endpoint_K_upper": "(3083/1000)*2^44",
+  "fixed_suffix_annular_coefficient": 750,
+  "log2_addend": 180,
+  "denominator_improvement_vs_350": "(75/79)*2^31"
+}

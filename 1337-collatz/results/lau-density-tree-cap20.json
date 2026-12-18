@@ -1,0 +1,20 @@
+{
+  "bottom": 143898584285,
+  "cap": 20,
+  "gain_cross_product": 9237083165473395205485673845425342155230627342470926480214851584,
+  "lower": {
+    "full_min": 143917300157,
+    "modulus": 6561,
+    "protected_argmin": 4894,
+    "protected_min": 137804146788,
+    "units": 4374
+  },
+  "scale": 137438953472,
+  "top": {
+    "full_min": 143938529338,
+    "modulus": 4782969,
+    "protected_argmin": 4597594,
+    "protected_min": 137805057776,
+    "units": 3188646
+  }
+}

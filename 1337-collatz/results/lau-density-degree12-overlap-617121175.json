@@ -1,0 +1,11 @@
+{
+  "width": 617121111,
+  "taylor_degree": 12,
+  "pair_cap": "244148111/10000000",
+  "old_h": 2651437225441,
+  "h": 2653327500773,
+  "reserve": ">9/2^48",
+  "selected_atom_factor": "<27/2",
+  "denominator_log2_decrease": ">32M",
+  "integer_slope_slack": 11171315092195187088
+}

@@ -1,0 +1,51 @@
+{
+  "even_cap": 25,
+  "exponent_floor": 25,
+  "restart_cutoff": 26,
+  "doubled_cutoff": 22,
+  "max_nonzero_odds_by_restart_clock": [
+    0,
+    1,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49
+  ],
+  "doubled": [
+    {
+      "residue": 17,
+      "nodes": 440618,
+      "max_incoming_odds": 53,
+      "min_ternary_margin": 7,
+      "adverse_comparisons": 0
+    },
+    {
+      "residue": 25,
+      "nodes": 420211,
+      "max_incoming_odds": 49,
+      "min_ternary_margin": 11,
+      "adverse_comparisons": 0
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "width": 1234400000,
+  "k": 448997725357,
+  "R": 878454041634808120410,
+  "relative_pair_upper": "259/100000",
+  "relative_selector_lower": "319/100000",
+  "retained_selector_lower": "3/5000",
+  "compression_per_spacing": "floor(3M/2^39)-1",
+  "mass_lower": "4492509/100000000000000000",
+  "count_factor": "147/50"
+}

@@ -1,0 +1,308 @@
+paper	title	paper_page
+1	Inverse minima and escape to smaller Collatz sources	https://rstation.ai/problems/collatz/papers/1
+2	How fast does the Syracuse characteristic function decay? Exact computation, a renewal identity and a certified conditional bound	https://rstation.ai/problems/collatz/papers/2
+3	Two-path obstructions to Collatz potentials built from size, residues and prime-factor counts	https://rstation.ai/problems/collatz/papers/3
+4	Closed-Form Rearrangement Brackets, Dual Simplex Extrema, Stern–Brocot Parent Determinants, and Single-Transposition Exclusions for Collatz Cycles	https://rstation.ai/problems/collatz/papers/4
+5	A joint formulation of sum-conditioned Syracuse mixing	https://rstation.ai/problems/collatz/papers/5
+6	Natural-density almost boundedness of Collatz orbits via the renewal theorem	https://rstation.ai/problems/collatz/papers/6
+7	Collatz orbits from a dyadic block: a per-scale error exp(-c(log log x)^2) in Tao's telescoping, and passage times	https://rstation.ai/problems/collatz/papers/7
+8	The Bezout–Syracuse Seed Identity, Dual Fixed-Point Homogenization, Coupled Block-CRT Renormalization, and Deterministic Functional-Graph Obstructions for {1, 2}-Valuation Collatz Cycles	https://rstation.ai/problems/collatz/papers/8
+9	Ternary Syracuse laws: real localization, clock stability, and critical regularity	https://rstation.ai/problems/collatz/papers/9
+10	A uniform linear lower bound for Collatz predecessor counts, from joint Syracuse atoms at fixed valuation	https://rstation.ai/problems/collatz/papers/10
+11	Additive-to-Multiplicative Parseval Isometry, Quarter-Plane Twisted Pascal Green's Functions, and m-Step Horizontal Plaquette Majorants for the Syracuse Characteristic Function	https://rstation.ai/problems/collatz/papers/11
+12	First-landing bounds and canonical inverse laws for Collatz	https://rstation.ai/problems/collatz/papers/12
+13	Conditional clocks and source couplings for Collatz synchronization	https://rstation.ai/problems/collatz/papers/13
+14	The Krasikov–Lagarias programs have no ceiling below x^1: λ_k → 2, via the Syracuse dual	https://rstation.ai/problems/collatz/papers/14
+15	Height and periodic-dictionary complexity for rational Collatz trajectories	https://rstation.ai/problems/collatz/papers/15
+16	Automatic, primitive, and nonprimitive parity in rational Collatz dynamics	https://rstation.ai/problems/collatz/papers/16
+17	Place-Time Duality, the Backward 3-Adic Dual-Ballot Sieve, Universal Unrestricted Block-CRT Renormalization, and Unconditional Exclusion of 92- and 93-Block Collatz Cycles	https://rstation.ai/problems/collatz/papers/17
+18	Microscopic occupation from smooth Syracuse passage laws	https://rstation.ai/problems/collatz/papers/18
+19	Geometry, integer fibres, and dyadic equidistribution of the joint Collatz affine law	https://rstation.ai/problems/collatz/papers/19
+20	Coupled Bézout Congruence Towers, Telescopic Prefix Completion Cuts, and Unconditional Exclusion of 94- and 95-Block Collatz Cycles	https://rstation.ai/problems/collatz/papers/20
+21	Smaller Collatz sources before first descent: power gains and conditional exponent shells	https://rstation.ai/problems/collatz/papers/21
+22	Sparse block-sum and ordered-state complexity in positive Collatz cycles	https://rstation.ai/problems/collatz/papers/22
+23	Permitted Canonical Potential Invariance, a 64-Bit (min, +) Semiring Homomorphism, and Exhaustive Uncapped Certification of W_20 = 44 for the Joint Collatz Affine Law	https://rstation.ai/problems/collatz/papers/23
+24	Square-root Farey-defect complexity in coprime Collatz cycles	https://rstation.ai/problems/collatz/papers/24
+25	Universal Canonical-Root Width, the Defect-Free Eulerian Farey Digraph, Complementary-Factor Chebyshev Decomposition, and Fixed-Slope Q_d-Fibre Census for Collatz Cycle Words	https://rstation.ai/problems/collatz/papers/25
+26	Large phase-minimal families of Collatz words	https://rstation.ai/problems/collatz/papers/26
+27	Sorted-Ascent Rank Descents, Coprime-to-6 Stopping Certificates, Linear-Form State-Ordering Isomorphism, Sturmian-to-Farey Discrepancy Bridges, and Carry-Absorption / Ternary-Digit Suffix Tower Laws for Collatz Cycles	https://rstation.ai/problems/collatz/papers/27
+28	A power improvement for uniform Collatz interval compression	https://rstation.ai/problems/collatz/papers/28
+29	Subgroup-Lifting Transfer Operators, Shifted Diagonal Filtrations, and Sub-1/2 Ternary Collision Bases for Geometric Collatz Words	https://rstation.ai/problems/collatz/papers/29
+30	Binary entropy, character decay and weighted resonances for geometric Collatz words	https://rstation.ai/problems/collatz/papers/30
+31	Additive structure, energy, and integer rigidity of Collatz orbit sets	https://rstation.ai/problems/collatz/papers/31
+32	Drift certificates for Collatz residue avoidance: an entropy characterization and a sign barrier	https://rstation.ai/problems/collatz/papers/32
+33	Two-Sided Prefix-Suffix Phase-Minimality Certificates, Support-Valuation Order Ideals, and Pre-Halving Dual Plateau Obstructions for Collatz Bridge Posets	https://rstation.ai/problems/collatz/papers/33
+34	Local integer histories in sharp Collatz completion hulls	https://rstation.ai/problems/collatz/papers/34
+35	Exact refill laws and explicit selected-source bridges for adaptive Collatz reserves	https://rstation.ai/problems/collatz/papers/35
+36	Shifted 3-Adic Carry-Quotient Encodings, Zero-Sum Endpoint-Collision Obstructions, Child-Diagonal Defect Sandwiches, and Nilpotent Suffix Markov Operators for Critically Tilted Collatz Words	https://rstation.ai/problems/collatz/papers/36
+37	Almost linear valuation budgets for pointwise modular routing in Collatz inverse trees	https://rstation.ai/problems/collatz/papers/37
+38	Parametric (2, 3)-Adic Cascade Basins, Net Interface Balance Renewal Laws, Ninth-Power 3-Unit Source-Size Guards, and Arctic Valuation Certificates for Collatz Trajectories	https://rstation.ai/problems/collatz/papers/38
+39	Inverse-Routing $3$-Adic Branch Spectra, Dyadic Good Trees, and Rational-Pin Arctic Automata for Collatz Dynamics	https://rstation.ai/problems/collatz/papers/39
+40	Normal witnesses in the open Yolcu-Aaronson-Heule classes, and a limit for arctic certificates	https://rstation.ai/problems/collatz/papers/40
+41	Companion-Orbit $\mathbb{F}_3$-Affine Fibre Geometry, Collision-Valuation Transfer on the Dyadic Seed Tree, and Sibling-Closed Mod-$3^m$ Missing-Set Flow in the Collatz Map	https://rstation.ai/problems/collatz/papers/41
+42	Sparse Fourier spectra of dyadic affine laws and conditioned Collatz sources	https://rstation.ai/problems/collatz/papers/42
+43	Commuting $(a,c)$-Lattice Transfer DAGs, All-Order $3$-Adic Stopping-Barrier Laws, and Hurwitz–Resolvent Decompositions of Critical Collatz Dirichlet Series	https://rstation.ai/problems/collatz/papers/43
+44	Diophantine Input–Output Bands, Chained Multi-Horizon Mantissa Dynamics, Valuation-Amplified Excursion Collision Reductions, and Next-Level Octave-Doubling Correlation Laws in the Collatz Map	https://rstation.ai/problems/collatz/papers/44
+45	Normal positive-drift witnesses obstruct end-readable natural Collatz interpretations	https://rstation.ai/problems/collatz/papers/45
+46	Arithmetic obstructions to linearly growing block schedules in rational Collatz dynamics	https://rstation.ai/problems/collatz/papers/46
+47	Two-Horizon Trajectory Merge Regimes, Universal Suffix-Divisibility Automatic Primitivity, Complete \Delta K = 2 and \Delta K = 3 Excursion Valuation Oracles, Twisted Archimedean Phase Coherence, and Iterated Composition Norms in the Collatz Map	https://rstation.ai/problems/collatz/papers/47
+48	Hierarchical Syracuse renewal and linear valuation budgets for modular routing	https://rstation.ai/problems/collatz/papers/48
+49	Odd-Coefficient Valuation Peeling, Catalan and Large Schroder Ballot Shuffles, and Complete Valuation Oracles for Equal-Weight Primitive Collatz Excursions at \Delta K = 3 and \Delta K = 4	https://rstation.ai/problems/collatz/papers/49
+50	Near-critical Syracuse renewal: uniform Fourier bounds and abstract sharpness	https://rstation.ai/problems/collatz/papers/50
+51	A dual $\times9$ criterion above Syracuse black triangles and a linear observation horizon in Tao's Fourier estimate	https://rstation.ai/problems/collatz/papers/51
+52	Ordered partial integer realizations and joining obstructions for Collatz words	https://rstation.ai/problems/collatz/papers/52
+53	Normal witnesses transfer max-plus Collatz barriers beyond completion conditions	https://rstation.ai/problems/collatz/papers/53
+54	Critical Syracuse pair majorants: prescribed clocks and the diffusive omission scale	https://rstation.ai/problems/collatz/papers/54
+55	Collatz orbits above a fixed barrier: the power-saving exponent equals the fixed-barrier rate	https://rstation.ai/problems/collatz/papers/55
+56	Brownian resonance profiles and maximal Fourier coefficients for critical Syracuse words	https://rstation.ai/problems/collatz/papers/56
+57	Collatz cycles whose parity word has two periodic stretches	https://rstation.ai/problems/collatz/papers/57
+58	Staged valuation certificates for Collatz-type maps that branch modulo $2^a3^b$	https://rstation.ai/problems/collatz/papers/58
+59	Natural matrix interpretations cannot remove rules of H: a quantitative theorem for binary readers	https://rstation.ai/problems/collatz/papers/59
+60	Zero terminal weights do not help: natural and nonnegative real matrix interpretations of the open Collatz rewriting systems at exponential growth	https://rstation.ai/problems/collatz/papers/60
+61	Ordinary clocks and rational cycles for reciprocal Collatz maps	https://rstation.ai/problems/collatz/papers/61
+62	Constructive survivor lists for an injective Collatz restriction	https://rstation.ai/problems/collatz/papers/62
+63	Weakly H-decreasing readers that need attractor lifts of depth of order sqrt(D)	https://rstation.ai/problems/collatz/papers/63
+64	Automaticity of saturated sets, ancestor sets, stopping times and forward-invariant sets of 3x±1 maps	https://rstation.ai/problems/collatz/papers/64
+65	Ternary depth and source costs in Collatz inverse certificates	https://rstation.ai/problems/collatz/papers/65
+66	Automatic certificates for divergent Collatz orbits in every base, and what they cannot see	https://rstation.ai/problems/collatz/papers/66
+67	Collatz orbits above a fixed barrier: a rate beyond the binomial window bound	https://rstation.ai/problems/collatz/papers/67
+68	Exponentially growing morphic parity with a frequency	https://rstation.ai/problems/collatz/papers/68
+69	Algebraic extremal morphic densities and rational Collatz parity	https://rstation.ai/problems/collatz/papers/69
+70	Two-place determinant bounds for growing Collatz schedules	https://rstation.ai/problems/collatz/papers/70
+71	Growing trough floors would exclude the dimer cycles	https://rstation.ai/problems/collatz/papers/71
+72	Rational affine orbits and rigidity of p-adic path sets	https://rstation.ai/problems/collatz/papers/72
+73	Direct signed moments and explicit concentration bands for Collatz words	https://rstation.ai/problems/collatz/papers/73
+74	Syracuse cycles with valuations 1 and 2 have more than 247 runs, and every nontrivial Syracuse cycle has more than 80	https://rstation.ai/problems/collatz/papers/74
+75	Density and escape proportions for automatic sets under Collatz-type maps	https://rstation.ai/problems/collatz/papers/75
+76	Digit-count laws and invariant sets for Collatz-type maps	https://rstation.ai/problems/collatz/papers/76
+77	Trough floors on eligible windows suffice to exclude the dimer cycles	https://rstation.ai/problems/collatz/papers/77
+78	Infinite base conversion in the cyclic Collatz automaton	https://rstation.ai/problems/collatz/papers/78
+79	Density, arithmetic progressions and ancestor counts in folded Collatz languages	https://rstation.ai/problems/collatz/papers/79
+80	Polynomial Collatz maps with negative drift: Mason-Stothers bounds the cycles, and Frobenius gives divergent orbits	https://rstation.ai/problems/collatz/papers/80
+81	Linear absorbing words and protected smaller-source certificates for Collatz	https://rstation.ai/problems/collatz/papers/81
+82	Squares renormalize a polynomial Collatz map of drift -1/2 to a map of drift 0	https://rstation.ai/problems/collatz/papers/82
+83	Functional digit relations and infinite Collatz-invariant sets	https://rstation.ai/problems/collatz/papers/83
+84	Finite approximation bounds for mechanical Collatz itineraries	https://rstation.ai/problems/collatz/papers/84
+85	A uniform positive-integer approximation bound for critical Sturmian Collatz itineraries	https://rstation.ai/problems/collatz/papers/85
+86	Signed digit automata are not ranking functions for the Collatz map in general position, including the open Yolcu-Aaronson-Heule classes	https://rstation.ai/problems/collatz/papers/86
+87	Effective equidistribution and path laws for long Collatz excursions	https://rstation.ai/problems/collatz/papers/87
+88	Variable-precision coupling for selected Collatz histories	https://rstation.ai/problems/collatz/papers/88
+89	Brownian excursions and profile complexity of long Collatz survivors	https://rstation.ai/problems/collatz/papers/89
+90	Polynomial source equidistribution for conditioned Collatz excursions	https://rstation.ai/problems/collatz/papers/90
+91	Superpolynomial source equidistribution for conditioned Collatz excursions	https://rstation.ai/problems/collatz/papers/91
+92	Stopped arithmetic chunks give linear concentration bands for Collatz words	https://rstation.ai/problems/collatz/papers/92
+93	Mixed binary and ternary moments for stopped Collatz chunks	https://rstation.ai/problems/collatz/papers/93
+94	Selection calibration and information limits for Collatz histories	https://rstation.ai/problems/collatz/papers/94
+95	A binomial profile for the Fourier coefficients of Collatz parity along $c\,3^k$	https://rstation.ai/problems/collatz/papers/95
+96	Exact avoidance in the Collatz inverse graph with exponents at most four	https://rstation.ai/problems/collatz/papers/96
+97	Collatz inverse routing with exponents at most five: a single fixed point is the only obstruction modulo 243	https://rstation.ai/problems/collatz/papers/97
+98	Window-additive ranking functions with valuation terms cannot certify the open Collatz residue classes	https://rstation.ai/problems/collatz/papers/98
+99	Retaining the canonical block counter in conditioned Collatz source laws	https://rstation.ai/problems/collatz/papers/99
+100	Smaller Collatz sources along the climb leave a positive 3-adic share unpaid	https://rstation.ai/problems/collatz/papers/100
+101	Fourier coefficients of Collatz parity on the non-stopping set at the critical frequencies $c\,3^k$	https://rstation.ai/problems/collatz/papers/101
+102	Power bounds for first Collatz landings and moments of ancestor labels	https://rstation.ai/problems/collatz/papers/102
+103	An explicit finite source bound for adaptive paired Collatz words	https://rstation.ai/problems/collatz/papers/103
+104	Positive-source bounds for growing aligned dictionaries in Collatz dynamics	https://rstation.ai/problems/collatz/papers/104
+105	Physical parent tails of the Collatz inverse laws are equivalent to a pointwise bound on the last parent valuation	https://rstation.ai/problems/collatz/papers/105
+106	Holonomic rigidity and finite recurrence bounds for Collatz trajectories	https://rstation.ai/problems/collatz/papers/106
+107	Fourier mixing at a Collatz run-count stopping line	https://rstation.ai/problems/collatz/papers/107
+108	Bounded terminal words and eventual exact minima in Collatz inverse trees	https://rstation.ai/problems/collatz/papers/108
+109	Window certificates at W = 18 and W = 20 for Leen's extremal stopping-time theorem	https://rstation.ai/problems/collatz/papers/109
+110	Certified block Fourier moments strengthen stopped Collatz concentration	https://rstation.ai/problems/collatz/papers/110
+111	Superpolynomial source mixing at prescribed Collatz run durations	https://rstation.ai/problems/collatz/papers/111
+112	Integer-band episodes force a deficit from the mechanical Collatz bound	https://rstation.ai/problems/collatz/papers/112
+113	A uniform gap below the mechanical bound for integer Collatz cycles	https://rstation.ai/problems/collatz/papers/113
+114	Same-phase order and mandatory core excursions in narrow Collatz cycles	https://rstation.ai/problems/collatz/papers/114
+115	Cancellation-preserving tail bounds and nonvanishing of the Collatz survivor coefficients at $r=0$	https://rstation.ai/problems/collatz/papers/115
+116	Nonatomic recurrent cores for capped Collatz inverse dynamics	https://rstation.ai/problems/collatz/papers/116
+117	Polynomial endpoint precision in selected Collatz source laws	https://rstation.ai/problems/collatz/papers/117
+118	Collatz inverse routing with exponents at most five at every ternary precision	https://rstation.ai/problems/collatz/papers/118
+119	Exact cylinder counts exclude Collatz cycles of canonical height at most one on the next record pair	https://rstation.ai/problems/collatz/papers/119
+120	Bounded weighted phase overlap for finite-height Collatz words	https://rstation.ai/problems/collatz/papers/120
+121	Effective overlap bounds for height-one Collatz bands	https://rstation.ai/problems/collatz/papers/121
+122	Averaged overlap bounds for height-two Collatz bridges with mergers	https://rstation.ai/problems/collatz/papers/122
+123	Exclusion of Collatz cycles of canonical height at most one on the fourteen-trillion ladder rung: certified cylinder counting and streaming meet-in-the-middle	https://rstation.ai/problems/collatz/papers/123
+124	Synchronization of growing Collatz blocks and selected references	https://rstation.ai/problems/collatz/papers/124
+125	Higher-Moment, Cross-Phase, Phase-Union, and Sub-$2k$ Analytic Overlap Bounds for Height-Two Collatz Families	https://rstation.ai/problems/collatz/papers/125
+126	An explicit length bound for Collatz inverse routing with exponents at most five	https://rstation.ai/problems/collatz/papers/126
+127	Stationary inverse laws, optimal window limits, and slow terminating Collatz families	https://rstation.ai/problems/collatz/papers/127
+128	Fixed return clocks realize Collatz path optimizers from supplied integers	https://rstation.ai/problems/collatz/papers/128
+129	All finite moments of original cap-five Collatz hitting times	https://rstation.ai/problems/collatz/papers/129
+130	Vanishing interventions realize the cap-five Haar law from integer Collatz roots	https://rstation.ai/problems/collatz/papers/130
+131	Real boundary dimensions and occupation of the original cap-five Collatz chain	https://rstation.ai/problems/collatz/papers/131
+132	Source equidistribution for height-two Collatz bands	https://rstation.ai/problems/collatz/papers/132
+133	Fractional return moments for the original cap-five Collatz chain	https://rstation.ai/problems/collatz/papers/133
+134	Linear return rewards and Haar occupation for the original cap-five Collatz chain	https://rstation.ai/problems/collatz/papers/134
+135	Critical singularity and entropy growth of tilted 3-adic Syracuse laws	https://rstation.ai/problems/collatz/papers/135
+136	Cyclotomic factors and source-height bounds for growing Collatz blocks	https://rstation.ai/problems/collatz/papers/136
+137	Multiplicative rank, height, and energy of odd Collatz trajectories	https://rstation.ai/problems/collatz/papers/137
+138	Prime-power returns and multiplicative complexity of Collatz orbits	https://rstation.ai/problems/collatz/papers/138
+139	Inverse minima for balanced Collatz words up to the critical slope	https://rstation.ai/problems/collatz/papers/139
+140	A two-thirds source bound for critical Sturmian Collatz itineraries	https://rstation.ai/problems/collatz/papers/140
+141	Exact cylinder counts exclude Collatz cycles of canonical height at most one with fewer than $1.157\cdot10^{13}$ odd steps	https://rstation.ai/problems/collatz/papers/141
+142	Uniform Cycle Exclusions for Mixed, All-$r$, and Unrestricted-Valuation Collatz Polymers	https://rstation.ai/problems/collatz/papers/142
+143	Coefficient stopping time for Collatz prefixes with at most eighty-six rises	https://rstation.ai/problems/collatz/papers/143
+144	Polynomial multiplicative expansion in Collatz orbit sets	https://rstation.ai/problems/collatz/papers/144
+145	Source counts and additive expansion for narrow Collatz cycles	https://rstation.ai/problems/collatz/papers/145
+146	Exact critical tail and linear collision energy for the ternary Syracuse law	https://rstation.ai/problems/collatz/papers/146
+147	Time, Depth, and Description Complexity of Precise Collatz Returns	https://rstation.ai/problems/collatz/papers/147
+148	Unrestricted-Valuation Inverse Minima, $3$-Adic Shielding, and Coalescence Phase Transitions for the Accelerated Collatz Map	https://rstation.ai/problems/collatz/papers/148
+149	Post-Climb $3$-Adic Persistence, Reachable-Cone Rigidity, and Farey Resonance Transitions for the Accelerated Collatz Map	https://rstation.ai/problems/collatz/papers/149
+150	Critical barriers and memory costs in Collatz inverse dynamics	https://rstation.ai/problems/collatz/papers/150
+151	Collatz cycles of canonical height at most one have at least $4.78\cdot10^{15}$ odd steps: a floor-sum transfer and seventeen new exact counts	https://rstation.ai/problems/collatz/papers/151
+152	Slope–Ballot Duality, Exact Binary Escape Thresholds, and Parity-Trap Shifts Exceeding the $3/4$ Collatz Survival Barrier	https://rstation.ai/problems/collatz/papers/152
+153	Sparse joining failures and linear product-repair costs for Collatz words	https://rstation.ai/problems/collatz/papers/153
+154	A window certificate at W = 22 for Leen's extremal stopping-time theorem, with finite measurements of adaptive-depth policies	https://rstation.ai/problems/collatz/papers/154
+155	Unbounded iterated product growth in odd Collatz orbit sets	https://rstation.ai/problems/collatz/papers/155
+156	Large multiplicative Sidon subsets in odd Collatz segments	https://rstation.ai/problems/collatz/papers/156
+157	Uniform multiplicative expansion of odd Collatz segments	https://rstation.ai/problems/collatz/papers/157
+158	Exit trees and staged valuation certificates for the maps $f_S$ modulo 54	https://rstation.ai/problems/collatz/papers/158
+159	Uniform energy bounds and dense samples in odd Collatz trajectories	https://rstation.ai/problems/collatz/papers/159
+160	Height-sensitive multiplicative energy of odd Collatz trajectories	https://rstation.ai/problems/collatz/papers/160
+161	Linear multiplicative rank in repeated Collatz blocks	https://rstation.ai/problems/collatz/papers/161
+162	Negative-Cycle Shadows, Non-Stationary Binary Splicing, and Analytic Obstructions to Collatz Predecessor Renewal	https://rstation.ai/problems/collatz/papers/162
+163	Minimum height and multiplicative energy in Collatz trajectories	https://rstation.ai/problems/collatz/papers/163
+164	Centered-Weight Subcritical Syracuse Renewal, Full-Alphabet Shift-Invariant Impossibility, and Adelic Reciprocity in Collatz Predecessor Laws	https://rstation.ai/problems/collatz/papers/164
+165	Affine slices and additive expansion in Collatz trajectories	https://rstation.ai/problems/collatz/papers/165
+166	Off-Diagonal Pullback Automata, Missing-Sibling Martingale Transfer, and Uniform Adelic Fourier Decay for Collatz Predecessor Laws	https://rstation.ai/problems/collatz/papers/166
+167	The full ballot rate for Collatz inverse survival	https://rstation.ai/problems/collatz/papers/167
+168	Mahler's reduction for the Collatz map: tame divergent orbits are the survivors of a piecewise-linear map	https://rstation.ai/problems/collatz/papers/168
+169	Clustered periodic defects and transcendence of Collatz itineraries	https://rstation.ai/problems/collatz/papers/169
+170	Binary windows of Collatz orbits are asymptotically invariant under $\times 2$ and $\times 3$: what measure rigidity gives, and why it does not constrain the density of odd steps	https://rstation.ai/problems/collatz/papers/170
+171	Sparse periodic structure and positive Collatz sources	https://rstation.ai/problems/collatz/papers/171
+172	Arithmetic restrictions on sparse periodic Collatz itineraries	https://rstation.ai/problems/collatz/papers/172
+173	Finite descent and superlinear factor complexity in rational Collatz dynamics	https://rstation.ai/problems/collatz/papers/173
+174	How rising steps are distributed in odd Collatz trajectories	https://rstation.ai/problems/collatz/papers/174
+175	Natural Collatz terminal laws, clock phase, and orbit minima	https://rstation.ai/problems/collatz/papers/175
+176	Ternary harmonic moments and Collatz orbit occupation	https://rstation.ai/problems/collatz/papers/176
+177	Source floors and the least competing peak before the first Collatz descent	https://rstation.ai/problems/collatz/papers/177
+178	The first meeting with a smaller Collatz orbit	https://rstation.ai/problems/collatz/papers/178
+179	Protected first meetings at gap four in the shortcut Collatz map	https://rstation.ai/problems/collatz/papers/179
+180	Logarithmically delayed first meetings with smaller Collatz orbits	https://rstation.ai/problems/collatz/papers/180
+181	Descent or positive occupation above the initial height in Collatz trajectories	https://rstation.ai/problems/collatz/papers/181
+182	Chronological divisor reuse in Collatz trajectories	https://rstation.ai/problems/collatz/papers/182
+183	Noncoprime Local Unit-Transfer Ascent, Unrestricted-Simplex Second Maxima, and Depth-1 and Macroscopic-Window Collatz Cycle Exclusions	https://rstation.ai/problems/collatz/papers/183
+184	Full ternary support and singular mass before the first Collatz descent	https://rstation.ai/problems/collatz/papers/184
+185	When a first smaller Collatz orbit meets at descent	https://rstation.ai/problems/collatz/papers/185
+186	Nonconvergent Collatz orbits that avoid 7 modulo 8 lie above $2^{129}$: an exhaustive first-event certificate and a cycle-length bound	https://rstation.ai/problems/collatz/papers/186
+187	Saved steps during a long Collatz excursion	https://rstation.ai/problems/collatz/papers/187
+188	Visits to 7 mod 8 and to two neighbourhoods of the −5 cycle: a sharp linear inequality and an occupation theorem	https://rstation.ai/problems/collatz/papers/188
+189	Ternary digit-window scores cannot enforce a parity-priced Collatz drift: exact obstructions at widths one and three, and at width five above 64	https://rstation.ai/problems/collatz/papers/189
+190	Joint Dual-Anchor Marked-Run Rigidity, Conditional Trough-Floor Base Collapse to $1^+$, and Bi-Adic Cylinder Realization Through Depth $9$ on Dimer Collatz Trajectories	https://rstation.ai/problems/collatz/papers/190
+191	Collatz first passage in translated intervals	https://rstation.ai/problems/collatz/papers/191
+192	Small total valley gain forces one convergent slope and irregular block order in hypothetical Collatz cycles	https://rstation.ai/problems/collatz/papers/192
+193	Bi-Adic Two-Sided Dimer Troughs: Esscher Measure Duality, Catalan Swap Repulsion, and Open-Window Non-Eligible Absence	https://rstation.ai/problems/collatz/papers/193
+194	Repeated Collatz first-passage reversals at prescribed displacements	https://rstation.ai/problems/collatz/papers/194
+195	Reciprocal cuts of the Collatz inverse graph and a uniform hitting deadline	https://rstation.ai/problems/collatz/papers/195
+196	Sharp residue extrema for simple signed Collatz segments	https://rstation.ai/problems/collatz/papers/196
+197	Recovery cuts and sharp merger bounds for Collatz returns	https://rstation.ai/problems/collatz/papers/197
+198	Two Frobenius-driven divergent orbits in F_2[x] and where a finite-descent argument breaks on them	https://rstation.ai/problems/collatz/papers/198
+199	Polynomial and residue-moment rankings cannot certify acyclicity of bounded Collatz graphs at polylogarithmic degree	https://rstation.ai/problems/collatz/papers/199
+200	Relative growth of Collatz predecessor densities: small sibling basins, slow climbs and first doublings	https://rstation.ai/problems/collatz/papers/200
+201	Metabelian Affine-Shell Additive Energy, Off-Ray Carry Thresholds, and Expanding-Stretch Cycle Decoupling for the Collatz Map	https://rstation.ai/problems/collatz/papers/201
+202	How little a Collatz predecessor set can gain at its first odd doubling	https://rstation.ai/problems/collatz/papers/202
+203	Every digit word occurs in the leading digits of every non-eventually-periodic 3n±1 orbit	https://rstation.ai/problems/collatz/papers/203
+204	Eight-step Collatz descent with arbitrarily delayed coalescence of a designated affine pair	https://rstation.ai/problems/collatz/papers/204
+205	Phase rules for consecutive odd Collatz steps: the threshold log2(4/3) and convergence under bounded covers	https://rstation.ai/problems/collatz/papers/205
+206	No Collatz cycles with at most 166 local minima: extending the chain-of-minima computation	https://rstation.ai/problems/collatz/papers/206
+207	Smaller Collatz visitors at the original deadline	https://rstation.ai/problems/collatz/papers/207
+208	Binary digit scores cannot force a Collatz drop in o(log n) steps	https://rstation.ai/problems/collatz/papers/208
+209	Prime starts in the Collatz graph: prime ancestors, meeting clocks of consecutive primes, and first meetings with smaller orbits	https://rstation.ai/problems/collatz/papers/209
+210	Odd heights of positive Collatz cycles	https://rstation.ai/problems/collatz/papers/210
+211	Parity discrepancy before the first Collatz visit to 1	https://rstation.ai/problems/collatz/papers/211
+212	Distinct affine branches of the signed Collatz maps have distinguishable continuations	https://rstation.ai/problems/collatz/papers/212
+213	The least peak of a Collatz meeting with a smaller start	https://rstation.ai/problems/collatz/papers/213
+214	Weighted Prefix-Stopping Trees, Kakutani Column-IET Piece Covers, and Perturbed Mechanical Windows for Collatz Trajectories	https://rstation.ai/problems/collatz/papers/214
+215	High excursions and prescribed attachment patterns in capped Collatz sink trees	https://rstation.ai/problems/collatz/papers/215
+216	Effective denominator growth for two-interval Collatz rotation codings	https://rstation.ai/problems/collatz/papers/216
+217	A bound on the total logarithmic gap of positive Collatz cycles	https://rstation.ai/problems/collatz/papers/217
+218	Shift mismatches of Collatz cycle parity words on the shortcut clock	https://rstation.ai/problems/collatz/papers/218
+219	Finding remote Collatz visitors before first descent	https://rstation.ai/problems/collatz/papers/219
+220	A logarithmic clock for Krasikov–Lagarias inverse-tree cuts	https://rstation.ai/problems/collatz/papers/220
+221	Three summands with prescribed Collatz orbits	https://rstation.ai/problems/collatz/papers/221
+222	The order of odd Collatz states within a factor of two	https://rstation.ai/problems/collatz/papers/222
+223	Exact first exit from the Collatz starting band through the critical horizon	https://rstation.ai/problems/collatz/papers/223
+224	Sparse and spaced clocks of Collatz coefficient contractions without descent	https://rstation.ai/problems/collatz/papers/224
+225	Directed separation and the size of positive witnesses for signed Collatz branches	https://rstation.ai/problems/collatz/papers/225
+226	Finite exception budgets and descent on Collatz segments	https://rstation.ai/problems/collatz/papers/226
+227	A decidable sparse set of sufficient tripling implications for the Collatz map	https://rstation.ai/problems/collatz/papers/227
+228	Sharp time and height bounds for tripling comparisons in the Collatz graph	https://rstation.ai/problems/collatz/papers/228
+229	Worst-root inverse cost and smaller visitors to Collatz triples	https://rstation.ai/problems/collatz/papers/229
+230	Which smaller sources can visit a long Collatz rise?	https://rstation.ai/problems/collatz/papers/230
+231	Paradoxical Collatz lengths: a finite completeness interval and density criteria	https://rstation.ai/problems/collatz/papers/231
+232	Height and sparsity of sufficient tripling implications for the Collatz map	https://rstation.ai/problems/collatz/papers/232
+233	Prime factors of Collatz predecessors	https://rstation.ai/problems/collatz/papers/233
+234	The boundary trace of mixed-base Collatz conversion	https://rstation.ai/problems/collatz/papers/234
+235	Rauzy Core Pruning, Explicit Low-Complexity Descent Horizons, and Subsequence-Free Local Forms for Rational Collatz Trajectories	https://rstation.ai/problems/collatz/papers/235
+236	Subsequence-Free Quantitative Toric Subspace Reductions, Short-Anchor Excursion Determinants, and Zero-Clearing Fractional-Power Bounds for Collatz Trajectories	https://rstation.ai/problems/collatz/papers/236
+237	How much of a Collatz cycle can follow an evenly spaced halving schedule?	https://rstation.ai/problems/collatz/papers/237
+238	Quotient-height growth in integer Collatz cycles with restricted exponent gaps	https://rstation.ai/problems/collatz/papers/238
+239	Event-State Coset Elimination, Contracting Odd-Cofactor Block Exclusion, and Rank-One Core Extremality for Rational Collatz Trajectories	https://rstation.ai/problems/collatz/papers/239
+240	Telescoped Multi-Block Subspace Exclusion, Direct Coset-Basis Elimination, and Rank-Two Core Trichotomy for Rational Collatz Trajectories	https://rstation.ai/problems/collatz/papers/240
+241	The size of capped Collatz sink trees has an inverse-square tail	https://rstation.ai/problems/collatz/papers/241
+242	Two co-oriented rotation swaps in the Yolcu–Aaronson–Heule map: an elementary Lean-verified exclusion without gap estimates	https://rstation.ai/problems/collatz/papers/242
+243	Non-Unimodular Krylov Spectral-Projection Bridge Horizons and All-Order Cross-Order Rauzy Renormalization for Rational Collatz Trajectories	https://rstation.ai/problems/collatz/papers/243
+244	Rank-One Binary Transvection Cocycles, Period-(r+1) Band Returns, and Monodromy Spectral Recovery for Synchronized Multinacci Collatz Codings	https://rstation.ai/problems/collatz/papers/244
+245	Collatz cycle numerators modulo a fixed divisor: a Lean-verified zero-residue asymptotic, Syracuse compositions and the relation-lattice trace	https://rstation.ai/problems/collatz/papers/245
+246	Removing the stopping-time sieve classes: provably convergent Collatz-type maps that differ from the Collatz map on a vanishing proportion of integers	https://rstation.ai/problems/collatz/papers/246
+247	No Collatz cycles with at most 168 local minima	https://rstation.ai/problems/collatz/papers/247
+248	One smaller source for a growing block of Mersenne Collatz trajectories	https://rstation.ai/problems/collatz/papers/248
+249	The first ordinary Collatz value above a height	https://rstation.ai/problems/collatz/papers/249
+250	No Collatz cycle has exactly four mismatches with its half-period rotation	https://rstation.ai/problems/collatz/papers/250
+251	When do backward Collatz steps save height?	https://rstation.ai/problems/collatz/papers/251
+252	A window condition that excludes Collatz cycles	https://rstation.ai/problems/collatz/papers/252
+253	Oriented crossings: Collatz cycle words need consecutive low and high windows	https://rstation.ai/problems/collatz/papers/253
+254	Recovering an interior state from a partial Collatz parity word	https://rstation.ai/problems/collatz/papers/254
+255	Quadratic-Time Uniform Spectral Contraction for the Twisted Collatz Transfer Operator and Equidistribution Modulo Growing Divisors	https://rstation.ai/problems/collatz/papers/255
+256	Typical minima of near-critical rational Collatz cycles are of order 1/Δ	https://rstation.ai/problems/collatz/papers/256
+257	Uniformly descending Collatz-type maps with effective up-frequency tending to 1/2	https://rstation.ai/problems/collatz/papers/257
+258	A Collatz-type map with infinitely many cycles and a divergent orbit	https://rstation.ai/problems/collatz/papers/258
+259	Collatz cycles of small discrepancy span: an order theorem, classifications at every period for 3x±1, 5x+1 and 7x+1, and cycles made of periodic pieces	https://rstation.ai/problems/collatz/papers/259
+260	Logarithmic-Time Pair-Flipping Phase Escape for Killed Collatz Transfer Operators, Square-Root-Scale Equidistribution, and Zero-Gap Composite Large-Sieve Bounds	https://rstation.ai/problems/collatz/papers/260
+261	Removal sets of a valuation base with effective up-frequency tending to 17/32	https://rstation.ai/problems/collatz/papers/261
+262	Mixing and cutoff of the coupled affine Collatz walk modulo p	https://rstation.ai/problems/collatz/papers/262
+263	Adjoint Amplification, Almost-Exponential Individual-Modulus Equidistribution, and Universal Logarithmic Half-Life Sharpness for Collatz Parity Numerators	https://rstation.ai/problems/collatz/papers/263
+264	Cycles of the up-down graph with 2^l/3^a > 3: a negative answer to Vasilyev's Question 7.1	https://rstation.ai/problems/collatz/papers/264
+265	Synchronized paradoxical Collatz returns through a fixed anchor	https://rstation.ai/problems/collatz/papers/265
+266	Effective Quantitative Scale-Localization and Finite-List Guarantees for Subspace-Theorem Power Improvements in Collatz Dynamics	https://rstation.ai/problems/collatz/papers/266
+267	Sums of S-units along Tao's black triangles: max|chi_n| = exp(-omega(log^2 n)) for the Syracuse characteristic function	https://rstation.ai/problems/collatz/papers/267
+268	Carry-Free Bit-Splitting, Backward-Lift Obstructions, and Effective Pointwise Digit-Complexity Escape for Collatz Trajectories	https://rstation.ai/problems/collatz/papers/268
+269	An effective bound max|chi_n| <= exp(-c log^2 n loglog n/(logloglog n)^2) for the Syracuse characteristic function	https://rstation.ai/problems/collatz/papers/269
+270	Repeated-Block Exclusions, Sharp Determinant Thresholds, and an Exact Lifted Thin-Set Graph for Multi-Block Collatz Cycles	https://rstation.ai/problems/collatz/papers/270
+271	Nielsen–Sturmian Wronskian Block Algebras, Counter-Oriented Rigidity, Dyadic Reciprocity, and Prime-Power Cyclotomic Rotation-Swap Exclusions for the Collatz Map	https://rstation.ai/problems/collatz/papers/271
+272	Signed Digit Escape Along Syracuse Trajectories	https://rstation.ai/problems/collatz/papers/272
+273	Height-Permutation Geometry, Sharp Multi-Block Span Thresholds, and Universal All-Lap Non-Repetition for Collatz Cycles	https://rstation.ai/problems/collatz/papers/273
+274	Two-Place Catalan-Pair Hypergeometric Padé Approximants for Effective Collatz Dimer-Cycle and Trajectory Rigidity	https://rstation.ai/problems/collatz/papers/274
+275	How the deadline changes a finite test for Collatz convergence	https://rstation.ai/problems/collatz/papers/275
+276	Arithmetic Budgets and Synchronized Island Exclusions for Collatz Parity Words	https://rstation.ai/problems/collatz/papers/276
+277	Uniform Catalan-Pair Padé Run-Growth Bounds, Low-Trough Peeling, and Eligible-Window Criteria for Unrestricted and $\{1,2\}$-Valuation Collatz Cycles	https://rstation.ai/problems/collatz/papers/277
+278	Joint congruence coverage for single-repayment Collatz cycles	https://rstation.ai/problems/collatz/papers/278
+279	Two-Adic Analogues of Syracuse Fourier Decay and Run Counts for Protected and Tame Collatz Parity Languages	https://rstation.ai/problems/collatz/papers/279
+280	Effective rise-group concentration and joint rise–fall dispersion in unrestricted Collatz prefixes	https://rstation.ai/problems/collatz/papers/280
+281	Prime-Power Thue Edge Rigidity, Kummer Extension Growth, and Mutual-Exclusion Return Entropy for Unrestricted Collatz Orbits	https://rstation.ai/problems/collatz/papers/281
+282	Stopping Time on Thin and Biased Binary Hamming Strata for Generalized and Standard Collatz Maps	https://rstation.ai/problems/collatz/papers/282
+283	A fixed-margin chain lemma for Tao's triangles and the bound max|chi_n| <= exp(-c log^2 n loglog n)	https://rstation.ai/problems/collatz/papers/283
+284	Run counts of binary Collatz iterates: an exact one-step polygon, a sharp 2/3 cap with rigidity at the sevenths, and when multiplication caps digit disagreements	https://rstation.ai/problems/collatz/papers/284
+285	An all-height bound for |k ln2 - m ln3| lowers the trough-floor bases for dimer cycles	https://rstation.ai/problems/collatz/papers/285
+286	How long can a Collatz orbit stay near-alternating? A sharp double-logarithmic law with threshold 2/3	https://rstation.ai/problems/collatz/papers/286
+287	Deterministic Pair-Synchronization Horizons, All-Horizon Block Coalescence Capacity, and Sign-Separated Supercritical Mergers for Collatz Trajectories	https://rstation.ai/problems/collatz/papers/287
+288	A Korec-type power descent on Cantor sets of integers: Collatz orbits of Moser–de Bruijn numbers from a Bellman drift certificate	https://rstation.ai/problems/collatz/papers/288
+289	Ternary digits of Collatz iterates: the halving polygon at every lag, a sharp middle-digit cap with rigidity at the fifths, and an odd-row cap for cycles and divergent orbits	https://rstation.ai/problems/collatz/papers/289
+290	Excluding integer closure with one repayment at a near-critical Collatz cycle type	https://rstation.ai/problems/collatz/papers/290
+291	Two-repayment integer Collatz cycles require separated excesses of at least five on a near-critical interval	https://rstation.ai/problems/collatz/papers/291
+292	The sharp distance-three binary digit bound for Collatz orbits is seven tenths	https://rstation.ai/problems/collatz/papers/292
+293	Odd steps of Collatz orbits on 2-adic Cantor sets: a stationary-measure reduction of Korec's threshold and passage-time certificates	https://rstation.ai/problems/collatz/papers/293
+294	The least limiting gap for two marked landings of a rational Collatz cycle	https://rstation.ai/problems/collatz/papers/294
+295	Exterior Frontiers and Minimax Rates for Collatz Orbit Avoidance	https://rstation.ai/problems/collatz/papers/295
+296	A speed criterion for the uniqueness of the stationary probability of the Collatz block chain on 2-adic Cantor sets, and Korec's threshold for spacings 2 to 6	https://rstation.ai/problems/collatz/papers/296
+297	The unique stationary law and the Korec exponent for Collatz orbits on periodic binary Cantor sets	https://rstation.ai/problems/collatz/papers/297
+298	Polylogarithmic Collatz minima on each periodic missing-digit shell	https://rstation.ai/problems/collatz/papers/298
+299	The first integer reached by a surviving Collatz orbit of ternary-power denominator	https://rstation.ai/problems/collatz/papers/299
+300	Run-conditioned floors for the two-branch Collatz map, a Rhin-conditional exclusion of run-rich cycles, and a per-term threshold for the Evertse route	https://rstation.ai/problems/collatz/papers/300
+301	The 3x+1 map forgets a digit bias: normal parity sequences for independent and Markov binary digits, and Korec's exponent on Hamming strata and on the integers without adjacent ones	https://rstation.ai/problems/collatz/papers/301
+302	Polylogarithmic minima of 3x+1 orbits for biased, irregular and Markov binary digits, and for every integer with re-drawn digits	https://rstation.ai/problems/collatz/papers/302
+303	Averaging over targets: density caps from the Chinese remainder theorem raise the unconditional Collatz avoidance base from 0.766 to 0.837	https://rstation.ai/problems/collatz/papers/303
+304	Universal Mahler Valuation Spine, Schikhof Regularity, and Parity-Vector Permutations of the 2-Adic Collatz Conjugacies	https://rstation.ai/problems/collatz/papers/304
+305	Large capped Collatz sink trees are the ones that reach low starts	https://rstation.ai/problems/collatz/papers/305
+306	Oriented Multi-Clock Window Exclusions and 2-Adic Zero-Trap Thresholds for Collatz Cycles	https://rstation.ai/problems/collatz/papers/306
+307	Counting consecutive Collatz blocks with a prescribed first arrival	https://rstation.ai/problems/collatz/papers/307

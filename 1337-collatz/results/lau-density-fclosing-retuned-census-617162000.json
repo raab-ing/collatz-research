@@ -1,0 +1,15 @@
+{
+  "width": 617161936,
+  "k": 158579463765,
+  "delta": "2210622870832048074711/1208925819614629174706176",
+  "pair_overlap_scale": "6*2^-30",
+  "H": 0,
+  "legal_mass_lower": "q/1024",
+  "Q": 97869208707235461197,
+  "R": 155119025934800133249,
+  "height_log2_discount": 251342503451,
+  "nonperiodic_seed_factor": "181/5",
+  "annular_coefficient": 3070,
+  "log2_addend": 158,
+  "log2_denominator_ratio_vs_380": "<2^-1474"
+}

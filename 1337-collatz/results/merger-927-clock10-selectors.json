@@ -1,0 +1,91 @@
+{
+  "original_clock": 10,
+  "incoming_even_cap": 10,
+  "resume_odd_cap": 19,
+  "ternary_classes": 729,
+  "nodes": 431010,
+  "selectors": [
+    {
+      "index": 5,
+      "ternary": 13320,
+      "original": 3733407,
+      "source": 2762367,
+      "source_stride": 402653184,
+      "even": 9,
+      "odd": 18,
+      "reverse_word": "OEEEEEOOEOOEOOOEOOOEOOOOOOO"
+    },
+    {
+      "index": 167,
+      "ternary": 308565,
+      "original": 124665759,
+      "source": 122987803,
+      "source_stride": 536870912,
+      "even": 10,
+      "odd": 19,
+      "reverse_word": "OEEEEEOOEOOEOOOEOOOEOOOOOOEOO"
+    },
+    {
+      "index": 194,
+      "ternary": 269199,
+      "original": 144821151,
+      "source": 142871911,
+      "source_stride": 536870912,
+      "even": 10,
+      "odd": 19,
+      "reverse_word": "OEEEEEOOEOOEOOOEOOOEOOOOOEOOO"
+    },
+    {
+      "index": 212,
+      "ternary": 420102,
+      "original": 158258079,
+      "source": 156127983,
+      "source_stride": 536870912,
+      "even": 10,
+      "odd": 19,
+      "reverse_word": "OEEEEEOOEOOEOOOEOOOEOOOOEOOOO"
+    },
+    {
+      "index": 248,
+      "ternary": 190467,
+      "original": 185131935,
+      "source": 136980095,
+      "source_stride": 402653184,
+      "even": 9,
+      "odd": 18,
+      "reverse_word": "OEEEEEOOEOOEOOOEOOOEOOOOOOO"
+    },
+    {
+      "index": 394,
+      "ternary": 233478,
+      "original": 294120351,
+      "source": 290161599,
+      "source_stride": 536870912,
+      "even": 10,
+      "odd": 19,
+      "reverse_word": "OEEEEEOOEOOEOOOEOOOEOOEOOOOOO"
+    },
+    {
+      "index": 467,
+      "ternary": 520704,
+      "original": 348614559,
+      "source": 343922335,
+      "source_stride": 536870912,
+      "even": 10,
+      "odd": 19,
+      "reverse_word": "OEEEEEOOEOOEOOOEOOOEOOOEOOOOO"
+    },
+    {
+      "index": 491,
+      "ternary": 367614,
+      "original": 366530463,
+      "source": 271197823,
+      "source_stride": 402653184,
+      "even": 9,
+      "odd": 18,
+      "reverse_word": "OEEEEEOOEOOEOOOEOOOEOOOOOOO"
+    }
+  ],
+  "expansive_base_hits": [],
+  "eventual_only": []
+}

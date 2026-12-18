@@ -1,0 +1,50 @@
+{
+  "schema": "cst-inverse-floor-layer-certificate/v2",
+  "created_utc": "2026-12-11T01:42:50.423944+00:00",
+  "radius": 710220447738,
+  "positive_prefix_max_length": 546,
+  "inverse_floor_length": 548,
+  "positive_scan": "data/cst-positive-prefix-extremum-q0max400k.json",
+  "positive_scan_source": "cst_positive_prefix_sieve.cpp",
+  "positive_sieve_metadata": "data/cst-positive-sieve32.json",
+  "champion": {
+    "seed": 12235060455,
+    "positive_prefix_length": 546,
+    "first_crossing_length": 547,
+    "weight": 345,
+    "endpoint": 10740669913,
+    "bits": "data/cst-positive-prefix-champion-q0max400k-bits.txt"
+  },
+  "low_layers_directly_verified": {
+    "layer_start": 1,
+    "layer_stop": 10000,
+    "bad_total": 0,
+    "artifacts": [
+      "data/cst-small-seed-verification-1-1000.json",
+      "data/cst-small-seed-verification-1001-10000.json"
+    ],
+    "reproduction_script": "verify_small_seed_range.py"
+  },
+  "high_layer_start": 10001,
+  "high_layer_stop_inclusive": 10781272,
+  "minimum_high_layer_length": 15853,
+  "roof_noncrossing_certificate": "data/cst-roof-interval-certificate-10781273.json",
+  "roof_first_crossing_certificate": "data/cst-roof-first-crossing-certificate-10781274.json",
+  "roof_exact_base_scan": "data/cst-inverse-layer-scan-2000000.json",
+  "roof_scan_source": "cst_roof_interval_scan.cpp",
+  "roof_point_source": "cst_roof_interval_point.cpp",
+  "sharpness": {
+    "first_roof_crossing_weight": 10781274,
+    "first_roof_crossing_layer_if_weight_minus_one": 10781273,
+    "crossing_length": 17087915,
+    "meaning": "The inverse-floor/roof certificate is sharp at the weight grid: the very next weight is the first whose exact roof quotient provably exceeds the radius."
+  },
+  "theorem": "For every layer 10001<=n<=10781272 (weight n+1<=10781273), rigorous exact/interval evaluation gives q0/D < 710220447738. Every least realizer there is odd and, because its crossing length is at least 15853 > 548, is at least 710220447738 by the exhaustive positive-prefix scan. Hence no non-descending least realizer exists in these layers. Together with direct verification through layer 10000, this certifies coefficient-stopping descent through layer n=10781272 (weight 10781273). The next weight 10781274 is certified to cross the roof radius, so this finite inverse-floor/roof certificate cannot be extended by the same radius alone.",
+  "component_hashes": {
+    "data/cst-roof-interval-certificate-10781273.json": "2878e94b40cdae66160b7daed53ba3ce998f5a64128827b9c0f1575f7dca863f",
+    "data/cst-roof-first-crossing-certificate-10781274.json": "8d7ebb00da04a0447fa58d431be43fd0b00275bab5812b4ad58c20a9f8232179",
+    "data/cst-inverse-layer-scan-2000000.json": "6753f59724cfdca863fb9b8d390977524fc5465d056489e01a30c5fb2e956078",
+    "cst_roof_interval_scan.cpp": "f9ebe80fc3a0ed24ca3bd7a3083949c946909cdf9678e6aec675d0bad002f426",
+    "cst_roof_interval_point.cpp": "cebef4fe9cfd60dd54834956a626b1c3167b031fc0391f1ce5e627e28e866fc2"
+  }
+}

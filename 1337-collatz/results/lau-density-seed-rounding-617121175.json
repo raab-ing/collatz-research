@@ -1,0 +1,11 @@
+{
+  "Q": 98180951158327962622,
+  "R": 155613126030180293691,
+  "log_remainder": ">43/400",
+  "logarithm_multiplier": ">10773/10000",
+  "pre_deletion_coefficient_gap": "457/3350000",
+  "nonperiodic_seed_factor": "29/2",
+  "net_terminal_mass": "2867419999/10000000000000000000000000",
+  "base_coefficient": "387209/1000000000",
+  "uniform_coefficient": "388239/1000000000"
+}

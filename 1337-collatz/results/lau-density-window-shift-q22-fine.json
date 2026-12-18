@@ -1,0 +1,78 @@
+{
+  "name": "Independent coupling-free Tier 1C window certificate",
+  "window": {
+    "q": 22,
+    "y_star": 15814571417,
+    "interval": "(23911/32768, 23915/32768]",
+    "width": "1/8192"
+  },
+  "quantity": "3^q (F_{D,q}(y, x_hi) - F_{D,q}(y, x_lo)), F_{D,q}(r,x) = P(off(W_{<=D}) <= x, [off(W_{<=q})]_q = r)",
+  "inputs": {
+    "offset_tail": "Lau Lemma 4.3: P(off(W_{<=n}) >= x) <= 7/(x+2)",
+    "coupling": "none (upper tables iterate F_1 <= 1 for n_levels levels)"
+  },
+  "tables": {
+    "S": 268435456,
+    "SC_bits": 48,
+    "xi_max": "2^25",
+    "AREL": 13,
+    "SHCAP": 40,
+    "levels": [
+      {
+        "res": 1024,
+        "sweeps": 200,
+        "grid_points": 9726,
+        "table_terms_per_sweep": 125937
+      },
+      {
+        "res": 4096,
+        "sweeps": 60,
+        "grid_points": 38901,
+        "table_terms_per_sweep": 503714
+      },
+      {
+        "res": 16384,
+        "sweeps": 64,
+        "grid_points": 155601,
+        "table_terms_per_sweep": 2014820
+      },
+      {
+        "res": 32768,
+        "sweeps": 36,
+        "grid_points": 311201,
+        "table_terms_per_sweep": 4029628
+      },
+      {
+        "res": 65536,
+        "sweeps": 32,
+        "grid_points": 622401,
+        "table_terms_per_sweep": 8059244
+      }
+    ],
+    "n_levels": 393,
+    "lower_certificate": "floor prolongation and monotone lower sweeps; last sweep of each level equals plain recomputation",
+    "upper_check": "last packed sweep of each level equals plain T_hi",
+    "gap1_ub": "0.000010301",
+    "sha256_lower": "d46a9637b52826b28102d38e1cbf10843f9b16aff2260e2e9561c7fb321e3c44",
+    "sha256_upper": "076a1b2837dec90207619e266d8fb7f56eb1e6a3b3bbde6169a52e18183359d3"
+  },
+  "evaluation": {
+    "depth": 7,
+    "deg_max": 60,
+    "u_cap": 4000,
+    "unfold_width": "1/4",
+    "unfold_vcap": 64,
+    "words_enumerated": 8388,
+    "words_positive": 7555,
+    "max_deg_positive": 60
+  },
+  "valid_for_D_ge": 422,
+  "composition_D": 16544,
+  "M0_lo_exact": "67688284524659972123628666141/81129638414606681695789005144064",
+  "M0_lo_dec_lo": "0.000834322521",
+  "density_lo": "6.834770",
+  "M0_pin": "417161/500000000",
+  "M0_pin_dec": "0.000834322",
+  "same_words_upper_dec_up": "0.000838808786",
+  "ratio_to_published_576722e-9": "1.446662"
+}

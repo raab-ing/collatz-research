@@ -1,0 +1,99 @@
+{
+  "screens": [
+    {
+      "n": 1289946015,
+      "descent": 54,
+      "unmatched_odd_cap": 5,
+      "derived_evens": 9,
+      "derived_odds": 14,
+      "nodes": 17406,
+      "first": null
+    },
+    {
+      "n": 1289946015,
+      "descent": 54,
+      "unmatched_odd_cap": 6,
+      "derived_evens": 10,
+      "derived_odds": 16,
+      "nodes": 24098,
+      "first": [
+        48,
+        8492037347,
+        994038207,
+        1,
+        7,
+        6,
+        "OEOOOOOO"
+      ]
+    },
+    {
+      "n": 180500631575004063,
+      "descent": 111,
+      "unmatched_odd_cap": 10,
+      "derived_evens": 16,
+      "derived_odds": 26,
+      "nodes": 700475,
+      "first": null
+    },
+    {
+      "n": 180500631575004063,
+      "descent": 111,
+      "unmatched_odd_cap": 11,
+      "derived_evens": 17,
+      "derived_odds": 28,
+      "nodes": 1080688,
+      "first": null
+    },
+    {
+      "n": 180500631575004063,
+      "descent": 111,
+      "unmatched_odd_cap": 12,
+      "derived_evens": 19,
+      "derived_odds": 31,
+      "nodes": 159813,
+      "first": [
+        10,
+        385502813725130750,
+        178071159596635807,
+        10,
+        19,
+        12,
+        "OEEEEEOOEOOEOOOEOOOEOOOEOOOOO"
+      ]
+    }
+  ],
+  "larger_source_pools": [
+    [
+      [
+        1289946015,
+        235
+      ],
+      [
+        1289946016,
+        105
+      ],
+      [
+        1289946017,
+        170
+      ],
+      [
+        1289946018,
+        105
+      ]
+    ],
+    [
+      [
+        180500631575004063,
+        430
+      ],
+      [
+        180500631575004064,
+        235
+      ],
+      [
+        180500631575004065,
+        289
+      ]
+    ]
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "width": 1234300000,
+  "k": 441847370157,
+  "R": 864394499913969212745,
+  "conditional_selector_lower": "3/5",
+  "pair_debit_upper": "11/20",
+  "retained_selector_lower": "1/20",
+  "pair_debit_numerator": 10356433841318141415685,
+  "pair_debit_denominator": 18889465931478580854784,
+  "compression_height_gain_in_M": 35,
+  "count_factor": "29/10"
+}

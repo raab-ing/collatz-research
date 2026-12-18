@@ -1,0 +1,57 @@
+{
+  "slope_numerator": 27000,
+  "slope_denominator": 100000,
+  "result": {
+    "propagation": {
+      "name": "H24 Tier 1C with segmented terminal clocks",
+      "D0": "569993000000",
+      "delta_1": "70291536760",
+      "log2_delta_1_enclosure": [
+        "36.032631",
+        "36.032632"
+      ],
+      "d0": "640284536760",
+      "q_sel": 36,
+      "y_sel": 11747609622379394,
+      "log2_d0_enclosure": [
+        "39.219922",
+        "39.219923"
+      ],
+      "log2_1step_enclosure": [
+        "39.884405",
+        "39.884406"
+      ],
+      "E_1step": 43,
+      "M0_eff_lo": "3.64275e-5",
+      "H0_ub": "8.15546e+0",
+      "eps_A3_lo": "2.04081e-10",
+      "fix_4_1_neg_lc_knots_clamped": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "c_final_lo": "0.000000",
+      "Z_final_lo": "4.42158e-15",
+      "Jc": 1431,
+      "log2_d_Jc_enclosure": [
+        "134.8049",
+        "134.8050"
+      ],
+      "fix_4_2_log2_B_true_ub": "140.202209",
+      "B_bits": 141,
+      "fix_4_3_lemma_6_8_ratio_ub": "3.683e-17",
+      "fix_4_4_T_Jc_ub": "9.992e-27",
+      "fix_4_5_C_acc_ub": "169.8073",
+      "C_acc": 170,
+      "fix_4_5_C_ord_ub": "438.9455",
+      "C_ord": 439,
+      "prop_7_1_linear_excess_ub": "4.140e-18"
+    },
+    "terminal_mass_gt": "1/400000000000000"
+  }
+}

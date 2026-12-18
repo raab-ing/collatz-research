@@ -1,0 +1,88 @@
+{
+  "propagation": {
+    "name": "H24 Tier 1C with segmented terminal clocks",
+    "D0": "1595000000000",
+    "delta_1": "196504000000",
+    "log2_delta_1_enclosure": [
+      "37.515767",
+      "37.515768"
+    ],
+    "d0": "1791504000000",
+    "q_sel": 13,
+    "y_sel": 481580,
+    "log2_d0_enclosure": [
+      "40.704308",
+      "40.704309"
+    ],
+    "log2_1step_enclosure": [
+      "41.368791",
+      "41.368792"
+    ],
+    "E_1step": 43,
+    "M0_eff_lo": "6.71940e-4",
+    "H0_ub": "4.75370e+2",
+    "eps_A3_lo": "5.12073e-6",
+    "fix_4_1_neg_lc_knots_clamped": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "c_final_lo": "0.000321",
+    "Z_final_lo": "1.03603e-7",
+    "Jc": 1326,
+    "log2_d_Jc_enclosure": [
+      "103.0063",
+      "103.0064"
+    ],
+    "fix_4_2_log2_B_true_ub": "108.403755",
+    "B_bits": 109,
+    "fix_4_3_lemma_6_8_ratio_ub": "2.137e-12",
+    "fix_4_4_T_Jc_ub": "2.979e-12",
+    "fix_4_5_C_acc_ub": "169.8077",
+    "C_acc": 170,
+    "fix_4_5_C_ord_ub": "438.9464",
+    "C_ord": 439,
+    "prop_7_1_linear_excess_ub": "2.224e-13"
+  },
+  "seed": {
+    "tier": "3B",
+    "name": "Rounded 24-phase W1 integer-degree envelope with weak-L2 selector",
+    "L": "2451000000",
+    "k": "1255473930661",
+    "d_crit_range": [
+      1385,
+      2357
+    ],
+    "integer_degree_buckets_including_crossing": 2089,
+    "last_beta_ge_one": "1.000700110197",
+    "first_beta_lt_one": "0.999847397599",
+    "max_margin_k": "1265782319120",
+    "max_margin_lo": "3.77904e+7",
+    "margin_lo": "2.3850e-3",
+    "log2_3_DA_ub": "31.855173",
+    "E_target": 32,
+    "bits_saved_vs_lau": 131,
+    "D_A": "2^(2^(2^32))"
+  },
+  "count": {
+    "uniform_log2_addend": 206,
+    "seed_log2_discount": "1989879100730",
+    "terminal_mass_gt": "1/55000000"
+  },
+  "fourier_input": {
+    "A_b": "173/100",
+    "DF_b": 435946,
+    "DF_eff": "217972678836649/500000000",
+    "ladder": "H <= 25 zero-Case-3 B3, published ladder structure"
+  },
+  "window_input": {
+    "M0_lo": "349141/500000000",
+    "valid_for_D_ge": 343,
+    "source": "scripts/lau_density_window_ind.py"
+  }
+}

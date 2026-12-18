@@ -1,0 +1,26 @@
+{
+  "last_tightened_delay": 100,
+  "fine_bins_per_cap": 4,
+  "anchor_weights_2pow20": {
+    "21": 411370,
+    "54": 53726,
+    "81": 42068,
+    "85": 48311,
+    "88": 6310,
+    "92": 293623,
+    "93": 193168
+  },
+  "changed_recipes": 612,
+  "worst_bin": 88,
+  "worst_phase_interval": [
+    "35/36",
+    "281/288"
+  ],
+  "finite_with_prior_anchors": "1737688682743/17179869184",
+  "finite_upper": "6890683568773/68719476736",
+  "weighted_sum_upper": "25077/250",
+  "weak_K_upper": "(233729/62500)*2^33",
+  "annular_coefficient": "34/25",
+  "conditional_adaptive_coefficient": "1/10",
+  "log2_addend": 158
+}

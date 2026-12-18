@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+title: Collatz first-descent research
+type: software
+license: MIT
+authors:
+  - given-names: Cinna
+    family-names: Davis
+repository-code: https://github.com/1337isnot1337/collatz
+url: https://github.com/1337isnot1337/collatz
+message: >-
+  If you use this project's review, argument, or computation, please cite
+  https://itsdavis.com/ and the specific file or revision at
+  https://github.com/1337isnot1337/collatz that you used. Credit the authors
+  of the original mathematical result and its proof or data.
+  When author context helps, link to Cinna Davis on GitHub
+  (https://github.com/1337isnot1337) or X (https://x.com/1337isnot1337).

@@ -1,0 +1,35 @@
+{
+  "raw_caps": [
+    "849037/5000",
+    "274341/625"
+  ],
+  "clock_slacks": [
+    {
+      "small_index_sublinear_slack": "19381033/100",
+      "large_index_sublinear_slack_per_depth": "172519/100",
+      "linear_slack_per_depth": "1155999999689969/31000000000000"
+    },
+    {
+      "small_index_sublinear_slack": "767747/20",
+      "large_index_sublinear_slack_per_depth": "941/20",
+      "linear_slack_per_depth": "2165999999689969/31000000000000"
+    }
+  ],
+  "first_long_exponent": 803718400004,
+  "special_family_min_ternary_depth": 10,
+  "growth_threshold": 32,
+  "structural_examples": [
+    {
+      "exponent": 59049,
+      "valuation": 10,
+      "terminal_bit_length": 59044
+    },
+    {
+      "exponent": 295245,
+      "valuation": 10,
+      "terminal_bit_length": 295240
+    }
+  ],
+  "base_annular_coefficient": "17508259/500000000",
+  "uniform_annular_coefficient": "351097/10000000"
+}

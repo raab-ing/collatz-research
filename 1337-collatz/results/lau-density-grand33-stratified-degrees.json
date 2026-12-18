@@ -1,0 +1,77 @@
+{
+  "propagation": {
+    "name": "H24 Tier 1C with segmented terminal clocks",
+    "D0": "3980000000000",
+    "delta_1": "490336000000",
+    "log2_delta_1_enclosure": [
+      "38.834979",
+      "38.834980"
+    ],
+    "d0": "4470336000000",
+    "q_sel": 13,
+    "y_sel": 481580,
+    "log2_d0_enclosure": [
+      "42.023520",
+      "42.023521"
+    ],
+    "log2_1step_enclosure": [
+      "42.688003",
+      "42.688004"
+    ],
+    "E_1step": 43,
+    "M0_eff_lo": "5.53877e-4",
+    "H0_ub": "7.10201e+2",
+    "eps_A3_lo": "4.24114e-6",
+    "fix_4_1_neg_lc_knots_clamped": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "c_final_lo": "0.000132",
+    "Z_final_lo": "1.76523e-8",
+    "Jc": 1326,
+    "log2_d_Jc_enclosure": [
+      "104.3255",
+      "104.3256"
+    ],
+    "fix_4_2_log2_B_true_ub": "109.722967",
+    "B_bits": 110,
+    "fix_4_3_lemma_6_8_ratio_ub": "1.388e-12",
+    "fix_4_4_T_Jc_ub": "8.845e-13",
+    "fix_4_5_C_acc_ub": "169.8077",
+    "C_acc": 170,
+    "fix_4_5_C_ord_ub": "438.9464",
+    "C_ord": 439,
+    "prop_7_1_linear_excess_ub": "1.417e-13"
+  },
+  "seed": {
+    "tier": "3B",
+    "name": "Rounded 24-phase W1 integer-degree envelope with weak-L2 selector",
+    "L": "4511500000",
+    "k": "2793124004271",
+    "d_crit_range": [
+      1878,
+      3052
+    ],
+    "integer_degree_buckets_including_crossing": 2839,
+    "last_beta_ge_one": "1.000017539390",
+    "first_beta_lt_one": "0.999392858203",
+    "max_margin_k": "3174943171383",
+    "max_margin_lo": "1.99784e+10",
+    "margin_lo": "6.8775e-2",
+    "log2_3_DA_ub": "32.735409",
+    "E_target": 33,
+    "bits_saved_vs_lau": 130,
+    "D_A": "2^(2^(2^33))"
+  },
+  "count": {
+    "uniform_log2_addend": 206,
+    "seed_log2_discount": "4426996806633",
+    "terminal_mass_gt": "1/57000000"
+  }
+}

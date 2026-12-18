@@ -1,0 +1,1 @@
+{"counts": {"candidate_slopes": 21942, "dyadic_nodes": 29512, "integer_leaves": 8657, "prefixes": 429, "unit_slopes": 429}, "max_offset": ["12377/6561", [1095, 12]], "min_nonunit_above_one": "2187/2048", "violations": []}

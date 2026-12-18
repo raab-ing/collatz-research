@@ -1,0 +1,32 @@
+{
+  "n": 10573308525478815,
+  "first_one": 437,
+  "first_descent": 165,
+  "segment_cap": 4,
+  "height_caps": [
+    10573308525478814,
+    14061211073262046362245,
+    18699696161365297618331255947,
+    24868315730805571927063986328858937
+  ],
+  "cycle_odd_cap": 72,
+  "last_window_clock": 583,
+  "candidate_comparisons": 9232877,
+  "first": null,
+  "larger_source_pool": [
+    [
+      10573308525478815,
+      437
+    ],
+    [
+      10573308525478816,
+      177
+    ],
+    [
+      10573308525478817,
+      261
+    ]
+  ],
+  "known_four": null,
+  "known_five_early": null
+}

@@ -1,0 +1,52 @@
+# Lean build artifacts (mathSUB/collatz-verify/.lake is ~7.7 GB)
+.lake/
+*.olean
+*.trace
+
+# Large / regenerable data artifacts
+archive/data/
+archive/bin/
+archive/artifacts/
+archive/tools/__pycache__/
+scratch/**/*.npz
+*.exe
+*.zip
+*.npy
+*.pkl
+*.log
+*.bin
+
+# Python
+__pycache__/
+.pytest_cache/
+*.pyc
+
+# OS / editor noise
+Thumbs.db
+Desktop.ini
+
+# Nested upstream clones (own .git + origin; re-cloneable, not workspace content)
+literature/cst-2026/terras-first-crossing-repo/
+literature/terras-first-crossing/
+
+# Windows reserved-name accidents
+nul
+
+# Tool artifacts
+.playwright-mcp/
+
+# mathSUB3 merge — heavy regenerable scan artifacts stay on disk, untracked
+wall/chim_verify/*.txt
+# nested upstream clones inside mathSUB3 (own .git + origin; re-cloneable)
+mathSUB3/external/Collatz-but-stop-at-the-drop/
+mathSUB3/external/terras-first-crossing/
+archive/external-clones/
+
+# post-reorganization artifact paths
+archive/scratch/**/*.npz
+archive/scratch/**/*.npy
+archive/scratch/**/*.log
+verification/**/*.npz
+verification/**/*.npy
+certificate/**/*.npz
+wall/chim_verify/**/*.out

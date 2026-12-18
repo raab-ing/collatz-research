@@ -1,0 +1,62 @@
+{
+  "schema": "cst-conditional-critical-bijection/v1",
+  "theorem": "critical parents P biject with first-crossing words P0 and unpaired positive terminal-one words P1; x(P1)-x(P0) is the constant final-one inverse contribution",
+  "rows": [
+    {
+      "length": 4,
+      "crossing_weight": 2,
+      "parent_count": 1,
+      "failures": 0
+    },
+    {
+      "length": 5,
+      "crossing_weight": 3,
+      "parent_count": 2,
+      "failures": 0
+    },
+    {
+      "length": 6,
+      "crossing_weight": 3,
+      "parent_count": 0,
+      "failures": 0
+    },
+    {
+      "length": 7,
+      "crossing_weight": 4,
+      "parent_count": 3,
+      "failures": 0
+    },
+    {
+      "length": 8,
+      "crossing_weight": 5,
+      "parent_count": 7,
+      "failures": 0
+    },
+    {
+      "length": 9,
+      "crossing_weight": 5,
+      "parent_count": 0,
+      "failures": 0
+    },
+    {
+      "length": 10,
+      "crossing_weight": 6,
+      "parent_count": 12,
+      "failures": 0
+    },
+    {
+      "length": 11,
+      "crossing_weight": 6,
+      "parent_count": 0,
+      "failures": 0
+    },
+    {
+      "length": 12,
+      "crossing_weight": 7,
+      "parent_count": 30,
+      "failures": 0
+    }
+  ],
+  "failures": [],
+  "seconds": 0.010980606079101562
+}

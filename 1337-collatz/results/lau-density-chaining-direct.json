@@ -1,0 +1,31 @@
+{
+  "reference": "Kenny Lau, hexagon:2610.00249v2 (Section 4 local mixing, Prop. 4.1, Prop. 6.1, Lemma 6.13)",
+  "lemma_4_2_rate_function": "P(|deg_d - 2d| >= x) <= 2 exp(-x^2 / (4d + 2x))",
+  "lemma_4_3_offset_tail": {
+    "sharp_bound": "(97/50) / (x + 301/200) <= 1.94 / (x + 3/2)",
+    "clean_bound": "2 / (x + 8/5)",
+    "goldie_limit": "1 / log(27/16) = 1.911139...",
+    "gain_vs_lau_7": "3.608x"
+  },
+  "lemma_4_7_local_mixing_prefactor": "2.4765 (vs Lau 9.0)",
+  "finite_ratio_direct_transfer_prop_6_1": {
+    "track1_fixed_kj_delta_over_4": {
+      "gain_at_j_9853": ">= 17.6734x (4.1435 bits)",
+      "j_0": 9535,
+      "d_0": "5 * 2^156",
+      "D_A": "2^(2^(2^159))"
+    },
+    "track2a_kj_2_5_delta": {
+      "j_0": 9452,
+      "d_0": "5 * 2^155",
+      "D_A": "2^(2^(2^158))"
+    },
+    "track2b_kj_9_10_delta": {
+      "j_0": 9300,
+      "d_0": "5 * 2^152",
+      "D_A": "2^(2^(2^155))"
+    }
+  },
+  "lemma_6_13_clipping_constant_n_ge_2_80": "< 96 (vs Lau 8192, > 85.3x gain)",
+  "all_exact_checks_passed": true
+}

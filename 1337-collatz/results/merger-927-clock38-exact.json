@@ -1,0 +1,307 @@
+{
+  "reference": 334431135,
+  "tail_length": 6,
+  "crest_halvings": 1,
+  "ladder": [
+    [
+      1,
+      508490804,
+      []
+    ],
+    [
+      2,
+      56498978,
+      []
+    ],
+    [
+      3,
+      6277664,
+      []
+    ]
+  ],
+  "first_descent_clock": 40,
+  "first_descent_value": 257714140,
+  "parity_to_descent": "OOOOOEOOEEEOOOOOOOEOEOOEOEOOOEEOOOEEEEOE",
+  "fresh_merge": [
+    [
+      38,
+      229079235,
+      343618853,
+      24
+    ]
+  ],
+  "nodes": 190645,
+  "maximum_ternary_precision": 25,
+  "rows": [
+    {
+      "clock": 1,
+      "target": 501646703,
+      "even_cap": 20,
+      "max_inverse_odds": 23,
+      "ternary_precision": 23,
+      "nodes": 11419,
+      "smaller": [],
+      "eventual_only": []
+    },
+    {
+      "clock": 2,
+      "target": 752470055,
+      "even_cap": 20,
+      "max_inverse_odds": 24,
+      "ternary_precision": 23,
+      "nodes": 6667,
+      "smaller": [],
+      "eventual_only": []
+    },
+    {
+      "clock": 3,
+      "target": 1128705083,
+      "even_cap": 20,
+      "max_inverse_odds": 27,
+      "ternary_precision": 25,
+      "nodes": 5744,
+      "smaller": [],
+      "eventual_only": []
+    },
+    {
+      "clock": 4,
+      "target": 1693057625,
+      "even_cap": 20,
+      "max_inverse_odds": 21,
+      "ternary_precision": 18,
+      "nodes": 3979,
+      "smaller": [],
+      "eventual_only": []
+    },
+    {
+      "clock": 5,
+      "target": 2539586438,
+      "even_cap": 20,
+      "max_inverse_odds": 19,
+      "ternary_precision": 15,
+      "nodes": 3981,
+      "smaller": [],
+      "eventual_only": []
+    },
+    {
+      "clock": 7,
+      "target": 1904689829,
+      "even_cap": 20,
+      "max_inverse_odds": 27,
+      "ternary_precision": 22,
+      "nodes": 19002,
+      "smaller": [],
+      "eventual_only": []
+    },
+    {
+      "clock": 8,
+      "target": 2857034744,
+      "even_cap": 20,
+      "max_inverse_odds": 17,
+      "ternary_precision": 11,
+      "nodes": 4745,
+      "smaller": [],
+      "eventual_only": []
+    },
+    {
+      "clock": 10,
+      "target": 714258686,
+      "even_cap": 20,
+      "max_inverse_odds": 27,
+      "ternary_precision": 21,
+      "nodes": 7984,
+      "smaller": [],
+      "eventual_only": []
+    },
+    {
+      "clock": 12,
+      "target": 535694015,
+      "even_cap": 20,
+      "max_inverse_odds": 20,
+      "ternary_precision": 13,
+      "nodes": 6419,
+      "smaller": [],
+      "eventual_only": []
+    },
+    {
+      "clock": 13,
+      "target": 803541023,
+      "even_cap": 20,
+      "max_inverse_odds": 18,
+      "ternary_precision": 10,
+      "nodes": 4937,
+      "smaller": [],
+      "eventual_only": []
+    },
+    {
+      "clock": 14,
+      "target": 1205311535,
+      "even_cap": 20,
+      "max_inverse_odds": 21,
+      "ternary_precision": 12,
+      "nodes": 4710,
+      "smaller": [],
+      "eventual_only": []
+    },
+    {
+      "clock": 15,
+      "target": 1807967303,
+      "even_cap": 20,
+      "max_inverse_odds": 19,
+      "ternary_precision": 9,
+      "nodes": 3691,
+      "smaller": [],
+      "eventual_only": []
+    },
+    {
+      "clock": 16,
+      "target": 2711950955,
+      "even_cap": 20,
+      "max_inverse_odds": 19,
+      "ternary_precision": 8,
+      "nodes": 4343,
+      "smaller": [],
+      "eventual_only": []
+    },
+    {
+      "clock": 17,
+      "target": 4067926433,
+      "even_cap": 20,
+      "max_inverse_odds": 20,
+      "ternary_precision": 8,
+      "nodes": 3691,
+      "smaller": [],
+      "eventual_only": []
+    },
+    {
+      "clock": 18,
+      "target": 6101889650,
+      "even_cap": 20,
+      "max_inverse_odds": 17,
+      "ternary_precision": 4,
+      "nodes": 3701,
+      "smaller": [],
+      "eventual_only": []
+    },
+    {
+      "clock": 20,
+      "target": 4576417238,
+      "even_cap": 20,
+      "max_inverse_odds": 29,
+      "ternary_precision": 15,
+      "nodes": 19447,
+      "smaller": [],
+      "eventual_only": []
+    },
+    {
+      "clock": 22,
+      "target": 3432312929,
+      "even_cap": 20,
+      "max_inverse_odds": 24,
+      "ternary_precision": 9,
+      "nodes": 7714,
+      "smaller": [],
+      "eventual_only": []
+    },
+    {
+      "clock": 23,
+      "target": 5148469394,
+      "even_cap": 20,
+      "max_inverse_odds": 21,
+      "ternary_precision": 5,
+      "nodes": 5542,
+      "smaller": [],
+      "eventual_only": []
+    },
+    {
+      "clock": 25,
+      "target": 3861352046,
+      "even_cap": 20,
+      "max_inverse_odds": 23,
+      "ternary_precision": 6,
+      "nodes": 9044,
+      "smaller": [],
+      "eventual_only": []
+    },
+    {
+      "clock": 27,
+      "target": 2896014035,
+      "even_cap": 20,
+      "max_inverse_odds": 24,
+      "ternary_precision": 6,
+      "nodes": 7263,
+      "smaller": [],
+      "eventual_only": []
+    },
+    {
+      "clock": 28,
+      "target": 4344021053,
+      "even_cap": 20,
+      "max_inverse_odds": 21,
+      "ternary_precision": 2,
+      "nodes": 5256,
+      "smaller": [],
+      "eventual_only": []
+    },
+    {
+      "clock": 29,
+      "target": 6516031580,
+      "even_cap": 20,
+      "max_inverse_odds": 23,
+      "ternary_precision": 3,
+      "nodes": 4277,
+      "smaller": [],
+      "eventual_only": []
+    },
+    {
+      "clock": 31,
+      "target": 1629007895,
+      "even_cap": 20,
+      "max_inverse_odds": 27,
+      "ternary_precision": 7,
+      "nodes": 11924,
+      "smaller": [],
+      "eventual_only": []
+    },
+    {
+      "clock": 32,
+      "target": 2443511843,
+      "even_cap": 20,
+      "max_inverse_odds": 22,
+      "ternary_precision": 1,
+      "nodes": 5152,
+      "smaller": [],
+      "eventual_only": []
+    },
+    {
+      "clock": 33,
+      "target": 3665267765,
+      "even_cap": 20,
+      "max_inverse_odds": 18,
+      "ternary_precision": 0,
+      "nodes": 4104,
+      "smaller": [],
+      "eventual_only": []
+    },
+    {
+      "clock": 34,
+      "target": 5497901648,
+      "even_cap": 20,
+      "max_inverse_odds": 21,
+      "ternary_precision": 0,
+      "nodes": 4239,
+      "smaller": [],
+      "eventual_only": []
+    },
+    {
+      "clock": 36,
+      "target": 1374475412,
+      "even_cap": 20,
+      "max_inverse_odds": 28,
+      "ternary_precision": 5,
+      "nodes": 11670,
+      "smaller": [],
+      "eventual_only": []
+    }
+  ]
+}

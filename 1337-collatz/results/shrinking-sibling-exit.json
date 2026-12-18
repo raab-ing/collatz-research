@@ -1,0 +1,66 @@
+{
+  "cases": [
+    {
+      "binary_modulus": 590295810358705651712,
+      "binary_residue": 1114646423685771263,
+      "ternary_modulus": 2187,
+      "ternary_residue": 1,
+      "representative": 2362297887858508378111,
+      "odd_excess_budget": 7,
+      "x14_mod_16": 15,
+      "compared_target_clock": 67,
+      "compared_target": 5254590848474708514760,
+      "compared_target_odds": 43,
+      "normalized_gap": "420491770248316829/36893488147419103232",
+      "gap_times_floor_exceeds_offset_bound": true,
+      "reverse_search": {
+        "incoming_clock_cap": 78,
+        "odd_jump_nodes": 254909,
+        "pruned_even_run_tails": 169970,
+        "first_visitor_found": null
+      },
+      "visitor_target_clock": 68,
+      "visitor_target": 2627295424237354257380,
+      "visitor": 1751530282824902838253,
+      "visitor_endpoint": 2627295424237354257380,
+      "visitor_target_numerator_offset": 1109118529845868194683,
+      "visitor_below_start_at_floor": true,
+      "descent_clock": 69,
+      "descent_endpoint": 1313647712118677128690,
+      "descent_offset": 1109118529845868194683,
+      "strictly_expanding_nonempty_prefixes_before_descent": true,
+      "descent_at_floor": true
+    },
+    {
+      "binary_modulus": 9007199254740992,
+      "binary_residue": 40700283662335,
+      "ternary_modulus": 2187,
+      "ternary_residue": 1,
+      "representative": 2379765134197636935679,
+      "odd_excess_budget": 7,
+      "x14_mod_16": 15,
+      "compared_target_clock": 46,
+      "compared_target": 6962928546262869681970,
+      "compared_target_odds": 30,
+      "normalized_gap": "7153/531441",
+      "gap_times_floor_exceeds_offset_bound": true,
+      "reverse_search": {
+        "incoming_clock_cap": 57,
+        "odd_jump_nodes": 10374,
+        "pruned_even_run_tails": 6898,
+        "first_visitor_found": null
+      },
+      "visitor_target_clock": 47,
+      "visitor_target": 3481464273131434840985,
+      "visitor": 2320976182087623227323,
+      "visitor_endpoint": 3481464273131434840985,
+      "visitor_target_numerator_offset": 522187904436409,
+      "visitor_below_start_at_floor": true,
+      "descent_clock": 53,
+      "descent_endpoint": 1468742740227324073541,
+      "descent_offset": 18180460582087555,
+      "strictly_expanding_nonempty_prefixes_before_descent": true,
+      "descent_at_floor": true
+    }
+  ]
+}

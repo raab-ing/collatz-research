@@ -1,0 +1,550 @@
+{
+  "reference": "Kenny Lau, hexagon:2610.00249v2 (AxiomMath/CollatzPositiveDensity)",
+  "lau_baselines": {
+    "iota_o": {
+      "A": "21193/10000",
+      "r": 10,
+      "D_sc": "1260064847115131240228229351654462380561780602",
+      "log2_BF_upper": "325.7939550287",
+      "margin_1_minus_B": "0.019300993707926"
+    },
+    "iota_b": {
+      "A": "17/10",
+      "r": 3,
+      "D_sc": "267725467120047",
+      "log2_BF_upper": "88.1188851176",
+      "margin_1_minus_B": "0.002435391461730"
+    }
+  },
+  "pareto_frontier": [
+    {
+      "A_o": "21193/10000",
+      "a_o": "18693/10000",
+      "kappa_inf": "2.267480",
+      "track0": {
+        "r": 4,
+        "s": "2139/1250",
+        "T": 161,
+        "Ku": 4096,
+        "log2_BF_upper": "131.891530",
+        "margin_1_minus_B": "1.335887e-03",
+        "p_0": 162,
+        "R_Omega_bits": 30,
+        "D_star_bits": 59
+      },
+      "track1": {
+        "r": 3,
+        "s": "2139/1250",
+        "T": 173,
+        "Ku": 4096,
+        "log2_BF_upper": "120.539987",
+        "margin_1_minus_B": "1.452395e-03",
+        "p_0": 4966,
+        "R_Omega_bits": 27,
+        "D_star_bits": 53
+      },
+      "track2": {
+        "r": 3,
+        "s": "2139/1250",
+        "T": 149,
+        "Ku": 4096,
+        "log2_BF_upper": "115.179705",
+        "margin_1_minus_B": "1.438778e-03",
+        "p_0": 1368,
+        "R_Omega_bits": 26,
+        "D_star_bits": 51
+      },
+      "track2_downstream": {
+        "j_min": 10161,
+        "J_c": 10161,
+        "reachability_exponent_E": 166,
+        "reachability_bound": "2^(2^166)"
+      }
+    },
+    {
+      "A_o": "53/25",
+      "a_o": "187/100",
+      "kappa_inf": "2.267380",
+      "track0": {
+        "r": 4,
+        "s": "4277/2500",
+        "T": 161,
+        "Ku": 4096,
+        "log2_BF_upper": "131.974062",
+        "margin_1_minus_B": "1.335691e-03",
+        "p_0": 162,
+        "R_Omega_bits": 30,
+        "D_star_bits": 59
+      },
+      "track1": {
+        "r": 3,
+        "s": "4277/2500",
+        "T": 173,
+        "Ku": 4096,
+        "log2_BF_upper": "120.608806",
+        "margin_1_minus_B": "1.451917e-03",
+        "p_0": 4966,
+        "R_Omega_bits": 27,
+        "D_star_bits": 53
+      },
+      "track2": {
+        "r": 3,
+        "s": "4277/2500",
+        "T": 149,
+        "Ku": 4096,
+        "log2_BF_upper": "115.234929",
+        "margin_1_minus_B": "1.440440e-03",
+        "p_0": 1368,
+        "R_Omega_bits": 26,
+        "D_star_bits": 51
+      },
+      "track2_downstream": {
+        "j_min": 10158,
+        "J_c": 10158,
+        "reachability_exponent_E": 166,
+        "reachability_bound": "2^(2^166)"
+      }
+    },
+    {
+      "A_o": "9/4",
+      "a_o": "2/1",
+      "kappa_inf": "2.250000",
+      "track0": {
+        "r": 4,
+        "s": "16357/10000",
+        "T": 166,
+        "Ku": 4096,
+        "log2_BF_upper": "147.977505",
+        "margin_1_minus_B": "1.300835e-03",
+        "p_0": 167,
+        "R_Omega_bits": 32,
+        "D_star_bits": 62
+      },
+      "track1": {
+        "r": 3,
+        "s": "16357/10000",
+        "T": 178,
+        "Ku": 4096,
+        "log2_BF_upper": "133.652138",
+        "margin_1_minus_B": "1.403092e-03",
+        "p_0": 4991,
+        "R_Omega_bits": 29,
+        "D_star_bits": 56
+      },
+      "track2": {
+        "r": 3,
+        "s": "16357/10000",
+        "T": 154,
+        "Ku": 4096,
+        "log2_BF_upper": "127.873593",
+        "margin_1_minus_B": "1.397892e-03",
+        "p_0": 1388,
+        "R_Omega_bits": 27,
+        "D_star_bits": 53
+      },
+      "track2_downstream": {
+        "j_min": 9769,
+        "J_c": 9853,
+        "reachability_exponent_E": 161,
+        "reachability_bound": "2^(2^161)"
+      }
+    },
+    {
+      "A_o": "5/2",
+      "a_o": "9/4",
+      "kappa_inf": "2.222222",
+      "track0": {
+        "r": 5,
+        "s": "15079/10000",
+        "T": 175,
+        "Ku": 4096,
+        "log2_BF_upper": "186.158706",
+        "margin_1_minus_B": "1.321645e-03",
+        "p_0": 176,
+        "R_Omega_bits": 36,
+        "D_star_bits": 71
+      },
+      "track1": {
+        "r": 3,
+        "s": "15079/10000",
+        "T": 210,
+        "Ku": 4096,
+        "log2_BF_upper": "164.242736",
+        "margin_1_minus_B": "1.280235e-03",
+        "p_0": 5151,
+        "R_Omega_bits": 32,
+        "D_star_bits": 62
+      },
+      "track2": {
+        "r": 3,
+        "s": "15079/10000",
+        "T": 175,
+        "Ku": 4096,
+        "log2_BF_upper": "157.272098",
+        "margin_1_minus_B": "1.286073e-03",
+        "p_0": 1664,
+        "R_Omega_bits": 30,
+        "D_star_bits": 60
+      },
+      "track2_downstream": {
+        "j_min": 9429,
+        "J_c": 9853,
+        "reachability_exponent_E": 161,
+        "reachability_bound": "2^(2^161)"
+      }
+    },
+    {
+      "A_o": "3",
+      "a_o": "11/4",
+      "kappa_inf": "2.181818",
+      "track0": {
+        "r": 5,
+        "s": "1629/1250",
+        "T": 194,
+        "Ku": 4096,
+        "log2_BF_upper": "270.516701",
+        "margin_1_minus_B": "1.227537e-03",
+        "p_0": 195,
+        "R_Omega_bits": 44,
+        "D_star_bits": 87
+      },
+      "track1": {
+        "r": 4,
+        "s": "1629/1250",
+        "T": 229,
+        "Ku": 4096,
+        "log2_BF_upper": "237.352274",
+        "margin_1_minus_B": "1.287764e-03",
+        "p_0": 5246,
+        "R_Omega_bits": 38,
+        "D_star_bits": 76
+      },
+      "track2": {
+        "r": 4,
+        "s": "1629/1250",
+        "T": 194,
+        "Ku": 4096,
+        "log2_BF_upper": "227.396122",
+        "margin_1_minus_B": "1.307450e-03",
+        "p_0": 1740,
+        "R_Omega_bits": 37,
+        "D_star_bits": 72
+      },
+      "track2_downstream": {
+        "j_min": 9306,
+        "J_c": 9853,
+        "reachability_exponent_E": 161,
+        "reachability_bound": "2^(2^161)"
+      }
+    },
+    {
+      "A_o": "353/100",
+      "a_o": "82/25",
+      "kappa_inf": "2.152439",
+      "track0": {
+        "r": 6,
+        "s": "5693/5000",
+        "T": 213,
+        "Ku": 4096,
+        "log2_BF_upper": "386.675695",
+        "margin_1_minus_B": "1.223029e-03",
+        "p_0": 214,
+        "R_Omega_bits": 53,
+        "D_star_bits": 106
+      },
+      "track1": {
+        "r": 5,
+        "s": "5693/5000",
+        "T": 248,
+        "Ku": 4096,
+        "log2_BF_upper": "337.816322",
+        "margin_1_minus_B": "1.270065e-03",
+        "p_0": 5341,
+        "R_Omega_bits": 46,
+        "D_star_bits": 92
+      },
+      "track2": {
+        "r": 5,
+        "s": "5693/5000",
+        "T": 213,
+        "Ku": 4096,
+        "log2_BF_upper": "324.066836",
+        "margin_1_minus_B": "1.291054e-03",
+        "p_0": 1816,
+        "R_Omega_bits": 45,
+        "D_star_bits": 88
+      },
+      "track2_downstream": {
+        "j_min": 9809,
+        "J_c": 9853,
+        "reachability_exponent_E": 161,
+        "reachability_bound": "2^(2^161)"
+      }
+    },
+    {
+      "A_o": "4",
+      "a_o": "15/4",
+      "kappa_inf": "2.133333",
+      "track0": {
+        "r": 7,
+        "s": "2559/2500",
+        "T": 231,
+        "Ku": 4096,
+        "log2_BF_upper": "514.773084",
+        "margin_1_minus_B": "1.220501e-03",
+        "p_0": 232,
+        "R_Omega_bits": 63,
+        "D_star_bits": 125
+      },
+      "track1": {
+        "r": 6,
+        "s": "2559/2500",
+        "T": 266,
+        "Ku": 4096,
+        "log2_BF_upper": "449.647936",
+        "margin_1_minus_B": "1.258795e-03",
+        "p_0": 5431,
+        "R_Omega_bits": 55,
+        "D_star_bits": 109
+      },
+      "track2": {
+        "r": 6,
+        "s": "2559/2500",
+        "T": 231,
+        "Ku": 4096,
+        "log2_BF_upper": "432.333009",
+        "margin_1_minus_B": "1.275760e-03",
+        "p_0": 1888,
+        "R_Omega_bits": 53,
+        "D_star_bits": 105
+      },
+      "track2_downstream": {
+        "j_min": 10598,
+        "J_c": 10598,
+        "reachability_exponent_E": 172,
+        "reachability_bound": "2^(2^172)"
+      }
+    },
+    {
+      "A_o": "5",
+      "a_o": "19/4",
+      "kappa_inf": "2.105263",
+      "track0": {
+        "r": 8,
+        "s": "421/500",
+        "T": 314,
+        "Ku": 4096,
+        "log2_BF_upper": "879.542965",
+        "margin_1_minus_B": "1.160310e-03",
+        "p_0": 315,
+        "R_Omega_bits": 86,
+        "D_star_bits": 173
+      },
+      "track1": {
+        "r": 7,
+        "s": "421/500",
+        "T": 303,
+        "Ku": 4096,
+        "log2_BF_upper": "763.382189",
+        "margin_1_minus_B": "3.708242e-04",
+        "p_0": 5616,
+        "R_Omega_bits": 75,
+        "D_star_bits": 149
+      },
+      "track2": {
+        "r": 7,
+        "s": "421/500",
+        "T": 291,
+        "Ku": 4096,
+        "log2_BF_upper": "722.336766",
+        "margin_1_minus_B": "1.220640e-03",
+        "p_0": 2320,
+        "R_Omega_bits": 71,
+        "D_star_bits": 141
+      },
+      "track2_downstream": {
+        "j_min": 12683,
+        "J_c": 12683,
+        "reachability_exponent_E": 202,
+        "reachability_bound": "2^(2^202)"
+      }
+    },
+    {
+      "A_o": "8",
+      "a_o": "31/4",
+      "kappa_inf": "2.064516",
+      "track0": {
+        "r": 13,
+        "s": "2743/5000",
+        "T": 425,
+        "Ku": 4096,
+        "log2_BF_upper": "2826.940802",
+        "margin_1_minus_B": "1.130189e-03",
+        "p_0": 426,
+        "R_Omega_bits": 175,
+        "D_star_bits": 350
+      },
+      "track1": {
+        "r": 12,
+        "s": "2743/5000",
+        "T": 414,
+        "Ku": 4096,
+        "log2_BF_upper": "2522.906906",
+        "margin_1_minus_B": "1.140922e-03",
+        "p_0": 6171,
+        "R_Omega_bits": 156,
+        "D_star_bits": 312
+      },
+      "track2": {
+        "r": 11,
+        "s": "2743/5000",
+        "T": 402,
+        "Ku": 4096,
+        "log2_BF_upper": "2377.371493",
+        "margin_1_minus_B": "1.143629e-03",
+        "p_0": 6111,
+        "R_Omega_bits": 147,
+        "D_star_bits": 294
+      },
+      "track2_downstream": {
+        "j_min": 23035,
+        "J_c": 23035,
+        "reachability_exponent_E": 351,
+        "reachability_bound": "2^(2^351)"
+      }
+    },
+    {
+      "A_o": "12",
+      "a_o": "47/4",
+      "kappa_inf": "2.042553",
+      "track0": {
+        "r": 19,
+        "s": "187/500",
+        "T": 573,
+        "Ku": 4096,
+        "log2_BF_upper": "8246.677683",
+        "margin_1_minus_B": "1.094348e-03",
+        "p_0": 574,
+        "R_Omega_bits": 341,
+        "D_star_bits": 684
+      },
+      "track1": {
+        "r": 18,
+        "s": "187/500",
+        "T": 561,
+        "Ku": 4096,
+        "log2_BF_upper": "7554.866701",
+        "margin_1_minus_B": "1.099598e-03",
+        "p_0": 6906,
+        "R_Omega_bits": 313,
+        "D_star_bits": 626
+      },
+      "track2": {
+        "r": 17,
+        "s": "187/500",
+        "T": 550,
+        "Ku": 4096,
+        "log2_BF_upper": "7066.468475",
+        "margin_1_minus_B": "1.107821e-03",
+        "p_0": 6851,
+        "R_Omega_bits": 292,
+        "D_star_bits": 585
+      },
+      "track2_downstream": {
+        "j_min": 43616,
+        "J_c": 43616,
+        "reachability_exponent_E": 646,
+        "reachability_bound": "2^(2^646)"
+      }
+    },
+    {
+      "A_o": "20",
+      "a_o": "79/4",
+      "kappa_inf": "2.025316",
+      "track0": {
+        "r": 31,
+        "s": "57/250",
+        "T": 869,
+        "Ku": 4096,
+        "log2_BF_upper": "33578.655853",
+        "margin_1_minus_B": "1.062356e-03",
+        "p_0": 870,
+        "R_Omega_bits": 837,
+        "D_star_bits": 1676
+      },
+      "track1": {
+        "r": 30,
+        "s": "57/250",
+        "T": 857,
+        "Ku": 4096,
+        "log2_BF_upper": "31660.004984",
+        "margin_1_minus_B": "1.064445e-03",
+        "p_0": 8386,
+        "R_Omega_bits": 789,
+        "D_star_bits": 1580
+      },
+      "track2": {
+        "r": 28,
+        "s": "57/250",
+        "T": 845,
+        "Ku": 4096,
+        "log2_BF_upper": "29442.419993",
+        "margin_1_minus_B": "1.068542e-03",
+        "p_0": 20614,
+        "R_Omega_bits": 734,
+        "D_star_bits": 1469
+      },
+      "track2_downstream": {
+        "j_min": 106143,
+        "J_c": 106143,
+        "reachability_exponent_E": 1544,
+        "reachability_bound": "2^(2^1544)"
+      }
+    },
+    {
+      "A_o": "50",
+      "a_o": "199/4",
+      "kappa_inf": "2.010050",
+      "track0": {
+        "r": 74,
+        "s": "187/2000",
+        "T": 1977,
+        "Ku": 1048576,
+        "log2_BF_upper": "461457.647343",
+        "margin_1_minus_B": "1.022356e-03",
+        "p_0": 1978,
+        "R_Omega_bits": 4611,
+        "D_star_bits": 9226
+      },
+      "track1": {
+        "r": 73,
+        "s": "187/2000",
+        "T": 1966,
+        "Ku": 1048576,
+        "log2_BF_upper": "449642.775271",
+        "margin_1_minus_B": "1.022618e-03",
+        "p_0": 13931,
+        "R_Omega_bits": 4493,
+        "D_star_bits": 8989
+      },
+      "track2": {
+        "r": 68,
+        "s": "187/2000",
+        "T": 1954,
+        "Ku": 1048576,
+        "log2_BF_upper": "416546.743138",
+        "margin_1_minus_B": "1.023817e-03",
+        "p_0": 75311,
+        "R_Omega_bits": 4162,
+        "D_star_bits": 8328
+      },
+      "track2_downstream": {
+        "j_min": 588532,
+        "J_c": 588532,
+        "reachability_exponent_E": 8469,
+        "reachability_bound": "2^(2^8469)"
+      }
+    }
+  ],
+  "all_exact_checks_passed": true
+}

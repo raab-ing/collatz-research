@@ -1,0 +1,5358 @@
+ 
+ 
+ 
+ Expansions for random walks conditioned to stay positive 
+ 
+ 
+ 
+ 
+ 
+ 
+ // Restore the saved color scheme preference, or
+ // enact the browser preference if "automatic", 
+ // without expecting DOM load to have completed.
+ //
+ // Also restore any saved readingmode and ToC display preferences.
+ function initializeReadingPreferences() {
+ let saved_theme = localStorage.getItem("ar5iv_theme") || "automatic";
+ if (saved_theme === "automatic") {
+ if (window.matchMedia("(prefers-color-scheme: dark)").matches) {
+ saved_theme = "dark";
+ }
+ }
+ if (saved_theme == "dark") {
+ document.documentElement.setAttribute("data-theme", "dark");
+ } else {
+ document.documentElement.setAttribute("data-theme", "light");
+ }
+
+ const tocDisplay = localStorage.getItem('arxiv_html_paper_toc_display');
+ if (tocDisplay) {
+ document.documentElement.setAttribute("data-toc-display", tocDisplay);
+ }
+ const readingMode = localStorage.getItem('arxiv_html_paper_reading_mode');
+ if (readingMode) {
+ document.documentElement.setAttribute("data-reading-mode", readingMode);
+ }
+ }
+ // Run as soon as JS starts, to minimize repainting
+ initializeReadingPreferences();
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ /* Reading mode hides the chrome and the empty .arxiv-html-header marker: the pinned JS reads
+ the marker's display to know which way to toggle. The marker draws no box. */
+ .arxiv-html-header { display: contents; }
+ html[data-reading-mode="enabled"] :is(.arxiv-html-site-chrome, .arxiv-html-header, .ds-site-footer) { display: none; }
+ /* The paper controls' icons are blocks, so they sit centred (the pinned JS shows the theme
+ icon by making its span a block). */
+ .arxiv-html-site-chrome .ds-site-header-tools svg { display: block; width: 18px; height: 18px; flex-shrink: 0; fill: currentColor; }
+ /* ar5iv dims every image in dark mode and puts it on a white wash, for paper figures;
+ arXiv's own render as they are (the logo on the bar, the funder logos on their white
+ chips). Important: ar5iv's dark rules are unlayered, as specific as
+ :root:not([data-theme]) img:not(.ltx_no_dark_filter). */
+ :is(.ds-site-header, .ds-site-footer) img { filter: none !important; }
+ .ds-site-header img { background-color: transparent !important; }
+
+ /* Wide (the theme's 1280px): the theme lays the body out as a grid whose full-width top rows
+ were the band's and its sticky reader bar's. The band takes the first and scrolls away; the
+ header, the paper's bar (no site navigation, the paper's controls), takes the second and
+ stays in view, the one sticky bar, with the anchor clearance that requires (DESIGN-POLICIES).
+ The controls show their names. */
+ @media (min-width: 1280px) {
+ html { scroll-padding-top: 80px; }
+ .arxiv-html-site-chrome { display: contents; }
+ .arxiv-html-site-chrome > #ds-announcement { grid-area: announce; }
+ .arxiv-html-site-chrome > .ds-site-header { grid-area: header; position: sticky; top: 0; z-index: 3; }
+ .arxiv-html-site-chrome .tool-icon { display: none; }
+ }
+ /* Narrow: the header scrolls away, and the controls show icons (names kept for screen
+ readers; Why HTML? goes). The theme's contents panel is fixed below where its old sticky
+ bar was, and hidden only once the reader has closed it, so until then it is an invisible box
+ over the header and the paper: it shows only while open, under the chrome, in its place in
+ the page. The paper's footer (build logs, reporting instructions) keeps the text's side
+ inset; the theme gives it none, so it met the screen edges. */
+ @media (max-width: 1279px) {
+ .arxiv-html-site-chrome .tool-wide { display: none; }
+ .arxiv-html-site-chrome .tool-label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+ html:not([data-toc-display="block"]) .ltx_page_navbar { display: none; }
+ .ltx_page_navbar { position: absolute; top: auto; }
+ .arxiv-html-footer { padding-inline: 1rem; }
+ }
+ 
+ 
+ Skip to main content 
+ 
+ 
+ 
+ Report GitHub Issue 
+ × 
+ 
+
+ 
+ Title: 
+ 
+
+ Content selection saved. Describe the issue below: 
+
+ Description: 
+ 
+ 
+
+ 
+ Submit without GitHub 
+ Submit in GitHub 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Why HTML? 
+ 
+ Report Issue 
+ 
+ Back to Abstract 
+ 
+ 
+ Download PDF 
+ 
+ Contents 
+ 
+ 
+ Reading mode 
+ 
+ 
+ Colour theme 
+ 
+ 
+ 
+ 
+ 
+ Abstract. 
+ 1 Introduction. 
+ 2 Some properties of binomial coefficients 
+ 3 Asymptotic expansions in the central limit theorem 
+ 
+ 3.1 Asymptotic expansions for 𝐏 ⁡ ( S n ≤ x ) \mathbf{P}(S_{n}\leq x) 
+ 
+ 4 Special algebra of generating functions 
+ 5 Asymptotic expansions for τ 0 \tau_{0} 
+ 
+ 5.1 Proof of Theorem  
+ 5.2 Calculation of the first two correction coefficients 
+ 
+ 6 Expansions for conditioned probabilities 
+ 
+ 6.1 Proof of Theorem  in the case of fixed x x 
+ 6.2 Proof of Theorem  for growing x x . 
+ 6.3 Asymptotic expansions for 𝐏 ⁡ ( S n = x , τ ¯ 0 > n ) \mathbf{P}(S_{n}=x,\overline{\tau}_{0}>n) . 
+ 
+ 7 Asymptotic expansions for τ x \tau_{x} . 
+ 
+ 7.1 Left-continuous case. 
+ 7.2 General case 
+ 
+ 8 Polyharmonicity of coefficients 
+ 
+ 8.1 Proof of the Theorem  
+ 8.2 Proof of Theorem  
+ 
+ 9 Proofs of Propositions  and  
+ References 
+ 
+ 
+ 
+ 
+ 
+ License: arXiv.org perpetual non-exclusive license
+ 
+ 
+arXiv:2401.09929v1 [math.PR] 18 Jan 2024 
+ 
+ 
+ Expansions for random walks conditioned to stay positive 
+ 
+ 
+ Denis Denisov
+ 
+ Address:  Department of Mathematics, University of Manchester, UK
+ 
+ Email address: denis.denisov@manchester.ac.uk 
+ 
+ , 
+ Alexander Tarasov
+ 
+ Address:  Faculty of Mathematics, Bielefeld University, Germany
+ 
+ Email address: atarasov@math.uni-bielefeld.de 
+ 
+ and 
+ Vitali Wachtel
+ 
+ Address:  Faculty of Mathematics, Bielefeld University, Germany
+ 
+ Email address: wachtel@math.uni-bielefeld.de 
+ 
+
+ Abstract. 
+ 
+ We consider a one-dimensional random walk S n S_{n} with i.i.d. increments with zero mean and finite variance. We study the asymptotic expansion for the tail distribution 𝐏 ⁡ ( τ x > n ) \mathbf{P}(\tau_{x}>n) of the first passage times
+ τ x := inf { n ≥ 1 : x + S n ≤ 0 } \tau_{x}:=\inf\{n\geq 1:x+S_{n}\leq 0\} for x ≥ 0 . \ x\geq 0. 
+We also derive asymptotic expansion for local probabilities 𝐏 ⁡ ( S n = x , τ 0 > n ) \mathbf{P}(S_{n}=x,\tau_{0}>n) .
+Studying the asymptotic expansions we obtain a sequence of discrete polyharmonic functions and obtain analogues of renewal theorem for them. 
+ 
+ 
+ 
+ Key words and phrases:  Random walk, exit time, asymptotic expansion
+ 
+ 1991 Mathematics Subject Classification Primary 60G50; Secondary 60G40, 60F17
+ 
+ 
+ 1. Introduction. 
+
+ 
+ Let { X k } \{X_{k}\} be a sequence of independent random variables with zero mean
+ 𝐄 ​ X 1 = 0 \mathbf{E}X_{1}=0 and finite variance 𝐄 ​ X 1 2 ∈ ( 0 , ∞ ) \mathbf{E}X_{1}^{2}\in(0,\infty) .
+Consider a random walk
+ { S n ; n ≥ 0 } \{S_{n};n\geq 0\} defined as follows,
+ S 0 = 0 S_{0}=0 and 
+ 
+
+ 
+ 
+ S n := X 1 + X 2 + … + X n , n ≥ 1 . S_{n}:=X_{1}+X_{2}+\ldots+X_{n},\ n\geq 1. 
+ 
+ 
+ One of the classical tasks in the theory of random walks is the study of first passage times 
+ 
+
+ 
+ 
+ τ x := inf { n ≥ 1 : x + S n ≤ 0 } , x ≥ 0 . \tau_{x}:=\inf\{n\geq 1:x+S_{n}\leq 0\},\ x\geq 0. 
+ 
+ 
+ The exact distribution of τ x \tau_{x} is known only
+in some special cases that we will shortly discuss below.
+Hence there is much interest for approximations for the tail distribution 𝐏 ⁡ ( τ x > n ) \mathbf{P}(\tau_{x}>n) .
+One of the important results in this direction
+says that 
+ 
+
+ 
+ 
+ 𝐏 ⁡ ( τ x > n ) ∼ V 1 ​ ( x ) π ​ n , uniformly in  ​ x = o ⁡ ( n ) , n → ∞ , \displaystyle\mathbf{P}(\tau_{x}>n)\sim\frac{V_{1}(x)}{\sqrt{\pi n}},\quad\text{uniformly in }x=o(\sqrt{n}),n\to\infty, 
+ 
+ (1) 
+ 
+ for some (discrete) harmonic function V 1 V_{1} .
+Besides its own interest and various applications these asymptotics play an important
+role in the studies of random walks conditioned to stay positive  [ 1 ] . 
+ 
+ 
+ One of the main purposes of the paper is to improve ( 1 ) by obtaining an asymptotic expansion for 𝐏 ⁡ ( τ x > n ) \mathbf{P}(\tau_{x}>n) .
+In doing this we derive a sequence of polyharmonic functions V j ​ ( x ) V_{j}(x) and study its properties. This requires development of a new more accurate approach that considerably improves over Tauberian theorems in this situation.
+In the multidimensional situation there are some
+results analogous to ( 1 ), see  [ 6 ] and follow-up papers.
+We believe that these studies will help
+to obtain analogous asymptotic expansions in the
+multidimensional situation. 
+ 
+ 
+ We now describe some known results that will bring us to a starting point of our reasoning.
+The distribution of τ 0 \tau_{0} can be studied by using the Spitzer formula that follows from the Wiener-Hopf factorisation. The Spitzer formula provides the following exact
+expression for the generating function of τ 0 \tau_{0} (see, for example, [ 2 , Theorem 8.9.1, p. 376] ) 
+ 
+
+ 
+ 
+ 1 − 𝐄 s τ 0 = exp { − ∑ n = 1 ∞ s n n 𝐏 ( S n ≤ 0 ) } . 1-\mathbf{E}s^{\tau_{0}}=\exp\left\{-\sum_{n=1}^{\infty}\frac{s^{n}}{n}\mathbf{P}(S_{n}\leq 0)\right\}. 
+ 
+ (2) 
+ 
+ Using this expression one can find
+an exact expression for 𝐏 ⁡ ( τ 0 > n ) \mathbf{P}(\tau_{0}>n) when the distribution of X 1 X_{1} is symmetric and has no atoms. In this case 𝐏 ⁡ ( S n ≤ 0 ) = 1 2 \mathbf{P}(S_{n}\leq 0)=\frac{1}{2} for all n n and, consequently, 
+ 
+
+ 
+ 
+ 1 − 𝐄 ​ s τ 0 = ( 1 − s ) 1 / 2 . 1-\mathbf{E}s^{\tau_{0}}=(1-s)^{1/2}. 
+ 
+ 
+ Equivalently, 
+ 
+
+ 
+ 
+ ∑ n = 0 ∞ 𝐏 ( τ 0 > n ) s n = 1 − 𝐄 ​ s τ 0 1 − s = ( 1 − s ) − 1 / 2 . \sum_{n=0}^{\infty}\mathbf{P}(\tau_{0}>n)s^{n}=\frac{1-\mathbf{E}s^{\tau_{0}}}{1-s}=(1-s)^{-1/2}. 
+ 
+ 
+ Therefore, 
+ 
+
+ 
+ 
+ 𝐏 ⁡ ( τ 0 > n ) = ( − 1 ) n ​ ( − 1 2 n ) = : a n ( 1 ) , n ≥ 0 . \mathbf{P}(\tau_{0}>n)=(-1)^{n}{-\frac{1}{2}\choose n}=:a^{(1)}_{n},\quad n\geq 0. 
+ 
+ (3) 
+ 
+ Here recall that fractional binomial coefficients are defined by the formula 
+ 
+
+ 
+ 
+ ( γ n ) = γ ⁡ ( γ − 1 ) ​ … ​ ( γ − n + 1 ) n ! . {\gamma\choose n}=\frac{\gamma(\gamma-1)\ldots(\gamma-n+1)}{n!}. 
+ 
+ 
+ When the distribution of X X is not symmetric one can use the convergence 𝐏 ⁡ ( S n ≤ 0 ) → 1 2 \mathbf{P}(S_{n}\leq 0)\to\frac{1}{2} instead of exact equality.
+Then the asymptotics for the tail of τ \tau , see e.g.  [ 10 , Chapter XII, Theorem 1a] , is given by 
+ 
+
+ 
+ 
+ 𝐏 ⁡ ( τ 0 > n ) ∼ K n as  ​ n → ∞ . \mathbf{P}(\tau_{0}>n)\sim\frac{K}{\sqrt{n}}\quad\text{as }n\to\infty. 
+ 
+ (4) 
+ 
+ 
+ 
+ In order to explain approach that we use, we rewrite ( 2 ) in the following way: 
+ 
+
+ 
+ 
+ ∑ n = 0 ∞ 𝐏 ( τ 0 > n ) s n = 1 − 𝐄 ​ s τ 0 1 − s = ( 1 − s ) − 1 / 2 exp { ∑ n = 1 ∞ s n n Δ n } , \sum_{n=0}^{\infty}\mathbf{P}(\tau_{0}>n)s^{n}=\frac{1-\mathbf{E}s^{\tau_{0}}}{1-s}=(1-s)^{-1/2}\exp\left\{\sum_{n=1}^{\infty}\frac{s^{n}}{n}\Delta_{n}\right\}, 
+ 
+ (5) 
+ 
+ where 
+ 
+
+ 
+ 
+ Δ n := 1 2 − 𝐏 ⁡ ( S n ≤ 0 ) . \Delta_{n}:=\frac{1}{2}-\mathbf{P}(S_{n}\leq 0). 
+ 
+ 
+ Since 𝐄 ​ X 1 = 0 \mathbf{E}X_{1}=0 and 𝐄 ​ X 1 2 ∈ ( 0 , ∞ ) \mathbf{E}X_{1}^{2}\in(0,\infty) the convergence
+ 𝐏 ⁡ ( S n ≤ 0 ) → 1 / 2 \mathbf{P}(S_{n}\leq 0)\to 1/2 holds and, by the Spitzer-Rósen theorem (see [ 2 , Theorem 8.9.23, p. 382] ), 
+ 
+
+ 
+ 
+ ∑ n = 1 ∞ Δ n n < ∞ . \sum_{n=1}^{\infty}\frac{\Delta_{n}}{n}<\infty. 
+ 
+ 
+ Then, applying a Tauberian theorem to the generating function in ( 5 ), we infer that 
+ 
+
+ 
+ 
+ 𝐏 ⁡ ( τ 0 > n ) ∼ exp ⁡ { ∑ n = 1 ∞ Δ n n } ​ a n ( 1 ) n → ∞ . \mathbf{P}(\tau_{0}>n)\sim\exp\left\{\sum_{n=1}^{\infty}\frac{\Delta_{n}}{n}\right\}a^{(1)}_{n}\quad n\to\infty. 
+ 
+ (6) 
+ 
+ These computations together with ( 5 ) suggests that if one wants to obtain
+terms of higher order then one needs to learn more about the behaviour of Δ n \Delta_{n} . Remarkably this information is available from the asymptotic expansions in the central limit theorem. 
+ 
+ 
+ To formulate our results, we introduce for every j ≥ 1 j\geq 1 the sequence 
+ 
+
+ 
+ 
+ a n ( j ) := [ s n ] ​ ( 1 − s ) j − 3 / 2 = ( − 1 ) n ​ ( j − 3 2 n ) , n ≥ 0 , a_{n}^{(j)}:=[s^{n}](1-s)^{j-3/2}=(-1)^{n}{j-\frac{3}{2}\choose n},\ n\geq 0, 
+ 
+ 
+ where [ s n ] ​ f ​ ( s ) = f n [s^{n}]f(s)=f_{n} for f ⁡ ( s ) = ∑ n = 0 ∞ f n ​ s n f(s)=\sum\limits_{n=0}^{\infty}f_{n}s^{n} . 
+ 
+ 
+ It will be shown later that a n ( j ) ∼ β j ​ n 1 / 2 − j a_{n}^{(j)}\sim\beta_{j}n^{1/2-j} 
+for some β j ≠ 0 \beta_{j}\neq 0 .
+This implies that asymptotic expansions in terms of n − j − 1 / 2 n^{-j-1/2} can be rewritten via a n ( j ) a_{n}^{(j)} , and vice versa. There are several arguments why we shall use
+sequences { a n ( j ) } \{a_{n}^{(j)}\} . First of all, a n ( 1 ) a_{n}^{(1)} naturally appears in 𝐏 ⁡ ( τ 0 > n ) \mathbf{P}(\tau_{0}>n) for symmetric case and also as the leading term in the general finite-variance case, see ( 6 ). Secondly, they satisfy relation 
+ 
+
+ 
+ 
+ a n ( j ) − a n − 1 ( j ) = a n ( j + 1 ) . \displaystyle a_{n}^{(j)}-a_{n-1}^{(j)}=a_{n}^{(j+1)}. 
+ 
+ 
+ This relation allows one to compute exactly the tail sums 
+ 
+
+ 
+ 
+ ∑ k = n ∞ a k ( j + 1 ) = ∑ k = n ∞ ( a k ( j ) − a k − 1 ( j ) ) = − a n − 1 ( j ) , \displaystyle\sum_{k=n}^{\infty}a_{k}^{(j+1)}=\sum_{k=n}^{\infty}(a_{k}^{(j)}-a_{k-1}^{(j)})=-a_{n-1}^{(j)}, 
+ 
+ 
+ while the sum 
+ 
+
+ 
+ 
+ ∑ k = n ∞ 1 n α \displaystyle\sum_{k=n}^{\infty}\frac{1}{n^{\alpha}} 
+ 
+ 
+ can be calculated only asymptotically. Thus, the sequences { a n ( j ) } \{a_{n}^{(j)}\} are more convenient also from the technical point of view. 
+ 
+ 
+ Theorem 1 . 
+ 
+ Assume that 𝐄 ​ | X 1 | r + 3 \mathbf{E}|X_{1}|^{r+3} is finite for some integer r ≥ 0 r\geq 0 . Assume also that either the distribution of X 1 X_{1} is lattice with maximal span 1 1 or
+it holds lim sup | t | → ∞ | 𝐄 ​ e i ​ t ​ X 1 | < 1 \lim\sup_{|t|\to\infty}\left|\mathbf{E}~e^{itX_{1}}\right|<1 . Then there exist numbers ν 0 , ν 1 , … , ν ⌊ r / 2 ⌋ \nu_{0},\nu_{1},\ldots,\nu_{\lfloor r/2\rfloor} such that 
+ 
+
+ 
+ 
+ 𝐏 ⁡ ( τ 0 > n ) = ∑ j = 1 ⌊ r / 2 ⌋ + 1 ν j ​ a n ( j ) + O ⁡ ( log δ r ⁡ n n ( r + 2 ) / 2 ) , n → ∞ , \mathbf{P}(\tau_{0}>n)=\sum_{j=1}^{\lfloor r/2\rfloor+1}\nu_{j}a^{(j)}_{n}+O\left(\frac{\log^{{\delta_{r}}}n}{n^{(r+2)/2}}\right),\quad n\to\infty, 
+ 
+ 
+ where δ r = 𝟙 { r ​  is odd } \delta_{r}=\mathds{1}_{\{r\text{ is odd}\}} . 
+ 
+ 
+ Furthermore, there exist numbers
+ ν ¯ 0 , ν ¯ 1 , … , ν ¯ ⌊ r / 2 ⌋ \overline{\nu}_{0},\overline{\nu}_{1},\ldots,\overline{\nu}_{\lfloor r/2\rfloor} such that 
+ 
+
+ 
+ 
+ 𝐏 ⁡ ( τ ¯ 0 > n ) = ∑ j = 1 ⌊ r / 2 ⌋ + 1 ν ¯ j ​ a n ( j ) + O ⁡ ( log δ r ⁡ n n ( r + 2 ) / 2 ) , \mathbf{P}(\overline{\tau}_{0}>n)=\sum_{j=1}^{\lfloor r/2\rfloor+1}\overline{\nu}_{j}a^{(j)}_{n}+O\left(\frac{\log^{{\delta_{r}}}n}{n^{(r+2)/2}}\right), 
+ 
+ 
+ where 
+ 
+
+ 
+ 
+ τ ¯ 0 := inf { n ≥ 1 : S n < 0 } . \overline{\tau}_{0}:=\inf\{n\geq 1:S_{n}<0\}. 
+ 
+ 
+ 
+ 
+ 
+ It turns out that in order to derive expansions for 𝐏 ⁡ ( τ x > n ) \mathbf{P}(\tau_{x}>n) one has to use asymptotic expansions in the local central limit theorem. Possibly, the best illustration for this is given by left-continuous random walks. Recall that the random walk S n S_{n} is called left-continuous if 𝐏 ⁡ ( X 1 ∈ { − 1 , 0 , 1 , 2 , … } ) = 1 \mathbf{P}(X_{1}\in\{-1,0,1,2,\ldots\})=1 . It is well-known (see e.g. [ 4 , Theorem 12.8.4] ) that in this case one has the relation 
+ 
+
+ 
+ 
+ 𝐏 ⁡ ( τ x = n ) = x n ​ 𝐏 ​ ( S n = − x ) , x , n ≥ 1 . \mathbf{P}(\tau_{x}=n)=\frac{x}{n}\mathbf{P}(S_{n}=-x),\quad x,n\geq 1. 
+ 
+ (7) 
+ 
+ This equality allows one to prove the following result. 
+ 
+ 
+ Theorem 2 . 
+ 
+ Assume that S n S_{n} is left-continuous and that 𝐄 ​ | X 1 | r + 3 \mathbf{E}|X_{1}|^{r+3} is finite for some integer r ≥ 0 r\geq 0 . Then there exist polynomials V 1 ​ ( x ) , V 2 ​ ( x ) , … , V ⌊ r / 2 ⌋ + 1 ​ ( x ) V_{1}(x),V_{2}(x),\ldots,V_{\lfloor r/2\rfloor+1}(x) (every V k V_{k} is of degree 2 ​ k − 1 2k-1 ) such that 
+ 
+
+ 
+ 
+ 𝐏 ⁡ ( τ x > n ) = ∑ j = 1 ⌊ r / 2 ⌋ + 1 V j ​ ( x ) ​ a n ( j ) + O ⁡ ( 1 + x r + 2 n ( r + 2 ) / 2 ) , n → ∞ , \mathbf{P}(\tau_{x}>n)=\sum_{j=1}^{\lfloor r/2\rfloor+1}V_{j}(x)a^{(j)}_{n}+O\left(\frac{1+x^{r+2}}{n^{(r+2)/2}}\right),\quad n\to\infty, 
+ 
+ 
+ uniformly in x ≥ 0 x\geq 0 . 
+ 
+ 
+ 
+ Our approach to expansions for 𝐏 ⁡ ( τ x > n ) \mathbf{P}(\tau_{x}>n) in general case is based on expansions for conditional probabilities 𝐏 ⁡ ( S n = x , τ ¯ 0 > n ) \mathbf{P}(S_{n}=x,\overline{\tau}_{0}>n) . We believe that these expansions are also of independent interest. 
+ 
+ 
+ Theorem 3 . 
+ 
+ Assume that 𝐄 ​ | X 1 | r + 3 \mathbf{E}|X_{1}|^{r+3} is finite for some integer r ≥ 1 r\geq 1 .
+If S n S_{n} is lattice with maximal span 1 1 then there exist functions
+ U 1 U_{1} , U 2 U_{2} ,…, U ⌊ r + 1 2 ⌋ U_{\lfloor\frac{r+1}{2}\rfloor} and U ¯ 1 , U ¯ 2 , … , U ¯ ⌊ r + 1 2 ⌋ \overline{U}_{1},\overline{U}_{2},\ldots,\overline{U}_{\lfloor\frac{r+1}{2}\rfloor} such that, uniformly in x x , 
+ 
+
+ 
+ 
+ 𝐏 ⁡ ( S n = x , τ 0 > n ) = ∑ j = 1 ⌊ r + 1 2 ⌋ U j ​ ( x ) ​ a n ( j + 1 ) + O ⁡ ( ( 1 + x ) r + 1 n ( r + 3 ) / 2 ​ log ⌊ r 2 ⌋ ​ n ) \mathbf{P}(S_{n}=x,\tau_{0}>n)=\sum_{j=1}^{\lfloor\frac{r+1}{2}\rfloor}U_{j}(x)a^{(j+1)}_{n}+O\left(\frac{(1+x)^{r+1}}{n^{(r+3)/2}}\log^{{\lfloor\frac{r}{2}\rfloor}}n\right) 
+ 
+ (8) 
+ 
+ and 
+ 
+
+ 
+ 
+ 𝐏 ⁡ ( S n = x , τ ¯ 0 > n ) = ∑ j = 1 ⌊ r + 1 2 ⌋ U ¯ j ​ ( x ) ​ a n ( j + 1 ) + O ⁡ ( ( 1 + x ) r + 1 n ( r + 3 ) / 2 ​ log ⌊ r 2 ⌋ ​ n ) . \mathbf{P}(S_{n}=x,\overline{\tau}_{0}>n)=\sum_{j=1}^{\lfloor\frac{r+1}{2}\rfloor}\overline{U}_{j}(x)a^{(j+1)}_{n}+O\left(\frac{(1+x)^{r+1}}{n^{(r+3)/2}}\log^{\lfloor\frac{r}{2}\rfloor}n\right). 
+ 
+ (9) 
+ 
+ For the functions U j U_{j} and U ¯ j \overline{U}_{j} one has 
+ 
+
+ 
+ 
+ | U j ​ ( x ) | + | U ¯ j ​ ( x ) | ≤ C ​ ( 1 + | x | ) 2 ​ j − 1 , j ≥ 1 . \displaystyle|U_{j}(x)|+|\overline{U}_{j}(x)|\leq C(1+|x|)^{2j-1},\quad j\geq 1. 
+ 
+ 
+ 
+ 
+ If the distribution of X 1 X_{1} is absolutely continuous then the expansions ( 8 ) and ( 9 ) hold for densities of measures 𝐏 ( S n ∈ ⋅ , τ 0 > n ) \mathbf{P}(S_{n}\in\cdot,\tau_{0}>n) and
+ 𝐏 ( S n ∈ ⋅ , τ ¯ 0 > n ) \mathbf{P}(S_{n}\in\cdot,\overline{\tau}_{0}>n) respectively. 
+ 
+ 
+ 
+ These expansions are refinements of the results in [ 20 ] ,
+where the local limit theorems for conditioned random walks were proven. 
+ 
+ 
+ Now we can state our main result on asymptotic expansions for the tails of stopping times τ x \tau_{x} . 
+ 
+ 
+ Theorem 4 . 
+ 
+ Assume that 𝐄 ​ | X 1 | r + 3 \mathbf{E}|X_{1}|^{r+3} is finite for some integer r ≥ 2 r\geq 2 .
+Assume also that S n S_{n} is either lattice or absolutely continuous. Then there exist functions
+ V 1 V_{1} , V 2 V_{2} ,…, V ⌊ r / 2 ⌋ + 1 V_{\lfloor r/2\rfloor+1} such that, uniformly in x ≥ 0 x\geq 0 , 
+ 
+
+ 
+ 
+ 𝐏 ⁡ ( τ x > n ) = ∑ j = 1 ⌊ r / 2 ⌋ + 1 V j ​ ( x ) ​ a n ( j ) + O ⁡ ( ( 1 + x ) r − 2 n ( r − 1 ) / 2 ​ log ⌊ r + 1 2 ⌋ ​ n ) . \mathbf{P}(\tau_{x}>n)=\sum_{j=1}^{\lfloor r/2\rfloor+1}V_{j}(x)a_{n}^{(j)}+O\left(\frac{(1+x)^{r-2}}{n^{(r-1)/2}}\log^{\lfloor\frac{r+1}{2}\rfloor}n\right). 
+ 
+ 
+ 
+ 
+ 
+ The main asymptotic term for 𝐏 ⁡ ( τ x > n ) \mathbf{P}(\tau_{x}>n) is known in the literature, see Corollary 3 in Doney  [ 8 ] , where the main term is found for all asymptotically stable random walks. 
+ 
+ 
+ Grama and Xiao  [ 12 ] have studied the rate of convergence for conditioned random walks, which can be seen as an analogue of the classical Berry-Esseen inequality. 
+ 
+ 
+ Since 
+ 
+
+ 
+ 
+ { τ x > n } = { min k ≤ n S k > − x } = { max k ≤ n ( − S k ) < x } , \{\tau_{x}>n\}=\left\{\min_{k\leq n}S_{k}>-x\right\}=\left\{\max_{k\leq n}(-S_{k})<x\right\}, 
+ 
+ 
+ The question on asymptotic expansions for the tail of τ x \tau_{x} is equivalent to the question of asymptotic expansions for the running maximum of a random walk. This problem was studied rather intensively in 60’s of the last century. Koroljuk  [ 14 ] derived some expansions for the probability
+ 𝐏 ⁡ ( max k ≤ n ⁡ S k < x ​ n ) \mathbf{P}\left(\max_{k\leq n}S_{k}<x\sqrt{n}\right) for every fixed x > 0 x>0 . Furthermore,
+Theorem 6 in Borovkov  [ 3 ] contains a full expansion for
+ 𝐏 ⁡ ( max k ≤ n ⁡ S k < x ) \mathbf{P}\left(\max_{k\leq n}S_{k}<x\right) for x = o ⁡ ( n ) x=o(n) under the assumption that X 1 X_{1} has finite exponential moment. The remainder term in that result is of order O ⁡ ( e − γ ​ x ) O(e^{-\gamma x}) with some γ > 0 \gamma>0 . Thus, Borovkov’s expansion is not applicable in the case of bounded x x . Nagaev  [ 15 ] derived an expansion for 𝐏 ⁡ ( max k ≤ n ⁡ S k < x ​ n ) \mathbf{P}\left(\max_{k\leq n}S_{k}<x\sqrt{n}\right) under the assumption that the moment of order m m is finite. The remainder term in that paper is given by 
+ 
+
+ 
+ 
+ O ⁡ ( min ⁡ { 1 n , ( 1 + ( x / n ) 1 − m ) ​ n 1 − m / 2 ​ log 2 ​ n } ) . O\left(\min\left\{\frac{1}{\sqrt{n}},(1+(x/\sqrt{n})^{1-m})n^{1-m/2}\log^{2}n\right\}\right). 
+ 
+ 
+ This implies that his expansion is also not applicable in the case of fixed x x .
+It is also worth mentioning that the coefficients in expansions from [ 3 , 14 , 15 ] are polynomials of x x . This fact indicates already that these results can not be valid for fixed values of x x . (It remains to notice that the renewal function V V is not a linear function in general.) 
+ 
+ 
+ We now turn to the properties of the functions U k U_{k} , U ¯ k \overline{U}_{k} and V k V_{k} , which show up as coefficients in our asymptotic expansions. 
+ 
+ 
+ Theorem 5 . 
+ 
+ Assume that the conditions of Theorems 3 and 4 
+are valid. Then the function V k V_{k} is polyharmonic of order k k for { S n } \{S_{n}\} killed at leaving ( 0 , ∞ ) (0,\infty) , that is, 
+ 
+
+ 
+ 
+ ( P − I ) k ​ V k = 0 , (P-I)^{k}V_{k}=0, 
+ 
+ 
+ where I I is the identity and the operator P P is defined by 
+ 
+
+ 
+ 
+ P f ( x ) = 𝐄 [ f ( x + X ) ; x + X > 0 ] . Pf(x)=\mathbf{E}[f(x+X);x+X>0]. 
+ 
+ 
+ Moreover, every U k U_{k} is polyharmonic of order k k for { − S n } \{-S_{n}\} killed at leaving ( 0 , ∞ ) (0,\infty) . 
+ 
+ 
+ 
+ The polyharmonicity of the coefficients is not really surprising.
+In the case of the Brownian motion, applying the reflection principle, one gets 
+ 
+
+ 
+ 
+ 𝐏 ⁡ ( inf s ≤ t B ⁡ ( s ) > − x ) \displaystyle\mathbf{P}\left(\inf_{s\leq t}B(s)>-x\right) 
+ = 𝐏 ⁡ ( inf s ≤ 1 B ⁡ ( s ) > − x t ) \displaystyle=\mathbf{P}\left(\inf_{s\leq 1}B(s)>-\frac{x}{\sqrt{t}}\right) 
+ 
+ 
+ 
+ 
+ = 2 Φ ( x t ) = 2 π ∫ 0 x t e − u 2 / 2 d u . \displaystyle=2\Phi\left(\frac{x}{\sqrt{t}}\right)=\sqrt{\frac{2}{\pi}}\int_{0}^{\frac{x}{\sqrt{t}}}e^{-u^{2}/2}du. 
+ 
+ 
+ Plugging here the series representation of e − u 2 / 2 e^{-u^{2}/2} , we obtain 
+ 
+
+ 
+ 
+ 𝐏 ⁡ ( inf s ≤ t B ⁡ ( s ) > − x ) = ∑ k = 0 ∞ ( − 1 ) k k ! ​ ( 2 ​ k + 1 ) ​ 2 k ​ x 2 ​ k + 1 t k + 1 / 2 . \mathbf{P}\left(\inf_{s\leq t}B(s)>-x\right)=\sum_{k=0}^{\infty}\frac{(-1)^{k}}{k!(2k+1)2^{k}}\frac{x^{2k+1}}{t^{k+1/2}}. 
+ 
+ 
+ Every function x 2 ​ k + 1 x^{2k+1} is k k -polyharmonic in the classical sense, i.e. d 2 ​ k d ​ x 2 ​ k ​ x 2 ​ k + 1 = 0 \frac{d^{2}k}{dx^{2k}}x^{2k+1}=0 .
+We are aware of only a few results on asymptotic expansions and polyharmonic functions for discrete time random walks.
+Chapon, Fusy and Raschel  [ 5 ] have constructed asymptotic expansions for some particular random walks in the positive quarter-plane. Nessmann  [ 16 ] has constructed all polyharmonic functions for two-dimensional random walks confined to the positive quarter. Nessmann  [ 17 ] has obtained asymptotic expansions for the so-called orbit-summable random walks in the positive quadrant. Finally, Elvey-Price, Nessmann and Raschel  [ 9 ] have derived asymptotic expansions for perturbed simple random walks in the positive quadrant. The intriguing feature of their expansions is the appearance of the logarithmic terms. All these results deal with random walks with small jumps, that is, all possible jumps belong to the set
+ { − 1 , 0 , 1 } 2 \{-1,0,1\}^{2} . 
+ 
+ 
+ Our last result deals with the asymptotic behaviour of polyharmonic functions introduced in our expansions. 
+ 
+ 
+ Theorem 6 . 
+ 
+ Assume that 𝐄 ​ e λ ​ | X | \mathbf{E}e^{\lambda|X|} is finite for some λ > 0 \lambda>0 and that the distribution of X X is lattice. Then, for every k k there exist polynomials P k P_{k} , Q k Q_{k} and Q ¯ k \overline{Q}_{k} of degree 2 ​ k − 1 2k-1 
+such that 
+ 
+
+ 
+ 
+ V k ​ ( x ) \displaystyle V_{k}(x) 
+ = P k ​ ( x ) + O ⁡ ( e − ε ​ x ) , \displaystyle=P_{k}(x)+O(e^{-\varepsilon x}), 
+ 
+ 
+ 
+ U k ​ ( x ) \displaystyle U_{k}(x) 
+ = Q k ​ ( x ) + O ⁡ ( e − ε ​ x ) , \displaystyle=Q_{k}(x)+O(e^{-\varepsilon x}), 
+ 
+ 
+ 
+ U ¯ k ​ ( x ) \displaystyle\overline{U}_{k}(x) 
+ = Q ¯ k ​ ( x ) + O ⁡ ( e − ε ​ x ) . \displaystyle=\overline{Q}_{k}(x)+O(e^{-\varepsilon x}). 
+ 
+ 
+ with some ε > 0 \varepsilon>0 . 
+ 
+ 
+ 
+ These estimates can be seen as a generalisation of Gelfond’s
+ [ 13 ] estimate for the renewal function. 
+ 
+ 
+ Organisation of the paper. In the subsequent short section we collect some known properties of sequences { a n ( j ) } \{a_{n}^{(j)}\} . In Section  3 we derive asymptotic expansions in the central limit theorem, which will play a crucial role in the proof of our main results; their proofs are postponed to Section  9 . In Section  4 we introduce a special class of generating functions and develop technical tools of analysis of that class. This section is the most important part in our approach to the asymptotic expansions for conditioned walks.
+Section  6 is devoted to the proof of expansions for local probabilities of conditioned walks.
+In Sections  5 and 7 we prove our results on stopping times τ x \tau_{x} , Theorems 1 , 2 and 4 . Finally, in Section  8 we prove polyharmonicity and derive asymptotic approximation for the coefficients in our expansions, see Theorems 5 and 6 . 
+ 
+ 
+ 
+ 2. Some properties of binomial coefficients 
+
+ 
+ For integer j ≥ 1 j\geq 1 recall the sequence 
+ 
+
+ 
+ 
+ a n ( j ) := ( − 1 ) n ​ ( j − 3 2 n ) , n ≥ 0 , \displaystyle a_{n}^{(j)}:=(-1)^{n}\binom{j-\frac{3}{2}}{n},\quad n\geq 0, 
+ 
+ (10) 
+ 
+ arising from the binomial theorem 
+ 
+
+ 
+ 
+ ∑ n = 0 ∞ a n ( j ) ​ s n = ( 1 − s ) j − 3 / 2 . \displaystyle\sum_{n=0}^{\infty}a_{n}^{(j)}s^{n}=(1-s)^{j-3/2}. 
+ 
+ (11) 
+ 
+ 
+ 
+ For these sequences we will make use of the following asymptotic expansion (see [ 7 , Lemma 17] ). For any j ≥ 1 j\geq 1 there is a sequence { β k ( j ) } k = j ∞ \{\beta_{k}^{(j)}\}_{k=j}^{\infty} such that for any m ≥ j m\geq j it holds 
+ 
+
+ 
+ 
+ a n ( j ) = ∑ k = j m β k ( j ) n k − 1 / 2 + O ⁡ ( 1 n m + 1 / 2 ) , n → ∞ , \displaystyle a_{n}^{(j)}=\sum_{k=j}^{m}\frac{\beta_{k}^{(j)}}{n^{k-1/2}}+O\left(\frac{1}{n^{m+1/2}}\right),\quad n\to\infty, 
+ 
+ (12) 
+ 
+ and furthermore 
+ 
+
+ 
+ 
+ β 0 ( j ) = ( − 1 ) j − 1 ​ Γ ​ ( j − 1 / 2 ) π . \displaystyle\beta_{0}^{(j)}=\frac{(-1)^{j-1}\Gamma(j-1/2)}{\pi}. 
+ 
+ 
+ As an immediate corollary for any j ≥ 1 j\geq 1 there exists a sequence { γ k ( j ) } k = j ∞ \{\gamma_{k}^{(j)}\}_{k=j}^{\infty} such that for any m ≥ j m\geq j it holds 
+ 
+
+ 
+ 
+ 1 n j − 1 / 2 = ∑ k = j m γ k ( j ) ​ a n ( k ) + O ⁡ ( 1 n m + 1 / 2 ) , n → ∞ . \displaystyle\frac{1}{n^{j-1/2}}=\sum_{k=j}^{m}\gamma_{k}^{(j)}a_{n}^{(k)}+O\left(\frac{1}{n^{m+1/2}}\right),\quad n\to\infty. 
+ 
+ (13) 
+ 
+ 
+ 
+ Lemma 7 . 
+ 
+ The sequences a n ( j ) a_{n}^{(j)} for j ≥ 1 j\geq 1 posses the following properties: 
+ 
+ 
+ 
+
+ 
+ 
+ a n ( j ) − a n − 1 ( j ) = a n ( j + 1 ) , n ≥ 1 ; a_{n}^{(j)}-a_{n-1}^{(j)}=a_{n}^{(j+1)},\quad n\geq 1; 
+ 
+ ( i ) 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ | a n − k ( j ) − a n ( j ) | ≤ c j ​ k n j + 1 / 2 , k ≤ n / 2 , n ≥ 2 . |a_{n-k}^{(j)}-a_{n}^{(j)}|\leq\frac{c_{j}k}{n^{j+1/2}},\quad k\leq n/2,\,n\geq 2. 
+ 
+ ( i ​ i ) 
+ 
+ 
+ 
+ 
+ Proof. 
+ 
+ The statement ( i ) easily follows: 
+ 
+
+ 
+ 
+ a n ( j ) − a n − 1 ( j ) = [ s n ] ​ ( ( 1 − s ) ​ ∑ n = 0 ∞ a n ( j ) ​ s n ) = \displaystyle a_{n}^{(j)}-a_{n-1}^{(j)}=[s^{n}]\left((1-s)\sum_{n=0}^{\infty}a_{n}^{(j)}s^{n}\right)= 
+ [ s n ] ​ ( 1 − s ) ​ ( 1 − s ) j − 3 / 2 \displaystyle[s^{n}](1-s)(1-s)^{j-3/2} 
+ 
+ 
+ 
+ = \displaystyle= 
+ [ s n ] ​ ( 1 − s ) j − 1 / 2 = a n ( j + 1 ) , n ≥ 1 . \displaystyle[s^{n}](1-s)^{j-1/2}=a_{n}^{(j+1)},\quad n\geq 1. 
+ 
+ 
+ Next applying ( i ) one obtains 
+ 
+
+ 
+ 
+ a n − k ( j ) − a n ( j ) = − ∑ ℓ = 0 k − 1 a n − ℓ ( j + 1 ) a_{n-k}^{(j)}-a_{n}^{(j)}=-\sum_{\ell=0}^{k-1}a_{n-\ell}^{(j+1)} 
+ 
+ 
+ and so it holds 
+ 
+
+ 
+ 
+ | a n − k ( j ) − a n ( j ) | ≤ ∑ ℓ = 0 k − 1 | a n − ℓ ( j + 1 ) | . \displaystyle|a_{n-k}^{(j)}-a_{n}^{(j)}|\leq\sum_{\ell=0}^{k-1}|a_{n-\ell}^{(j+1)}|. 
+ 
+ 
+ Due to ( 12 ) we have | a n ( j + 1 ) | ≤ C j ​ n − j − 1 / 2 , n ≥ 1 |a_{n}^{(j+1)}|\leq C_{j}n^{-j-1/2},\;n\geq 1 for some C j C_{j} . Hence 
+ 
+
+ 
+ 
+ | a n − k ( j ) − a n ( j ) | ≤ C j ​ ∑ ℓ = 0 k − 1 ( n − ℓ ) − j − 1 / 2 \displaystyle|a_{n-k}^{(j)}-a_{n}^{(j)}|\leq C_{j}\sum_{\ell=0}^{k-1}(n-\ell)^{-j-1/2} 
+ 
+ 
+ Since k ≤ n / 2 k\leq n/2 we have ( n − ℓ ) ≥ n / 2 (n-\ell)\geq n/2 , for ℓ < k \ell<k and so we got 
+ 
+
+ 
+ 
+ | a n − k ( j ) − a n ( j ) | ≤ C j 2 j + 1 / 2 ​ k ​ n − j − 1 / 2 \displaystyle|a_{n-k}^{(j)}-a_{n}^{(j)}|\leq\frac{C_{j}}{2^{j+1/2}}kn^{-j-1/2} 
+ 
+ 
+ which is equivalent to ( ii ) with c j = C j / 2 j + 1 / 2 c_{j}=C_{j}/2^{j+1/2} .
+∎ 
+ 
+ 
+ 
+ 
+ 3. Asymptotic expansions in the central limit theorem 
+
+ 
+ 3.1. Asymptotic expansions for 𝐏 ⁡ ( S n ≤ x ) \mathbf{P}(S_{n}\leq x) 
+
+ 
+ As we have mentioned in the introduction, our approach to asymptotic expansions for conditioned random walks requires detailed information on the asymptotic behaviour of probabilities 𝐏 ⁡ ( S n ≤ x ) \mathbf{P}(S_{n}\leq x) and 𝐏 ⁡ ( S n = x ) \mathbf{P}(S_{n}=x) . In this section we collect some asymptotic expansions for these probabilities.
+The proofs of these results can be found at the end of the paper in Section  9 . 
+ 
+ 
+ We start by deriving asymptotic expansions for 𝐏 ⁡ ( S n ≤ 0 ) \mathbf{P}(S_{n}\leq 0) which will be in used the proof of Theorem  1 . 
+ 
+ 
+ Proposition 8 . 
+ 
+ Assume that 𝐄 ​ X 1 = 0 \mathbf{E}X_{1}=0 , 𝐄 ​ X 1 2 = : σ 2 > 0 \mathbf{E}X_{1}^{2}=:\sigma^{2}>0 and that 𝐄 ​ | X 1 | r + 3 \mathbf{E}|X_{1}|^{r+3} is finite for some integer r ≥ 0 r\geq 0 . Assume also that either the distribution of X 1 X_{1} is lattice or lim sup | t | → ∞ | 𝐄 ​ e i ​ t ​ X 1 | < 1 \limsup_{|t|\to\infty}\left|\mathbf{E}e^{itX_{1}}\right|<1 . Then there exist numbers
+ θ 1 , θ 2 , … , θ ⌊ r / 2 ⌋ + 1 \theta_{1},\theta_{2},\ldots,\theta_{\lfloor r/2\rfloor+1} such that 
+ 
+
+ 
+ 
+ Δ n n = 1 n ​ ( 1 2 − 𝐏 ⁡ ( S n ≤ 0 ) ) = ∑ j = 1 ⌊ r / 2 ⌋ + 1 θ j ​ a n − 1 ( j + 1 ) + o ⁡ ( 1 n ( r + 3 ) / 2 ) . \frac{\Delta_{n}}{n}=\frac{1}{n}\left(\frac{1}{2}-\mathbf{P}(S_{n}\leq 0)\right)=\sum_{j=1}^{\lfloor r/2\rfloor+1}\theta_{j}a_{{n-1}}^{(j+1)}+o\left(\frac{1}{n^{(r+3)/2}}\right). 
+ 
+ 
+ 
+ 
+ 
+ For our approach to asymptotic expansions for
+local probabilities 𝐏 ⁡ ( S n ∈ d ​ x , τ 0 > n ) \mathbf{P}(S_{n}\in dx,\tau_{0}>n) we need asymptotic expansions for local probabilities (densities in the absolute continuous case) of unconditioned walks. 
+ 
+ 
+ Proposition 9 . 
+ 
+ Assume that 𝐄 ​ X 1 = 0 \mathbf{E}X_{1}=0 , 𝐄 ​ X 1 2 = : σ 2 > 0 \mathbf{E}X_{1}^{2}=:\sigma^{2}>0 and 𝐄 ​ | X 1 | r + 3 \mathbf{E}|X_{1}|^{r+3} is finite for some integer r ≥ 0 r\geq 0 .
+Assume also that the distribution of X 1 X_{1} is either lattice with maximal span 1 1 or
+absolutely continuous with bounded density. Set 
+ 
+
+ 
+ 
+ p n ​ ( x ) = { 𝐏 ⁡ ( S n = x ) ,  if the distribution of  ​ X 1 ​  is lattice , d d ​ x ​ 𝐏 ​ ( S n ∈ ( 0 , x ) ) ,  if the distribution of  ​ X 1 ​  is absolutely continuous. p_{n}(x)=\begin{cases}\mathbf{P}(S_{n}=x),\text{ if the distribution of }X_{1}\text{ is lattice},\\
+\frac{d}{dx}\mathbf{P}(S_{n}\in(0,x)),\text{ if the distribution of }X_{1}\text{ is absolutely continuous.}\end{cases} 
+ 
+ 
+ Then there exist polynomials θ 0 , θ 1 , … ​ θ ⌊ r / 2 ⌋ \theta_{0},\theta_{1},\ldots\theta_{\lfloor r/2\rfloor} ( θ k \theta_{k} is of degree 2 ​ k 2k ) such that, for some C r C_{r} , 
+ 
+
+ 
+ 
+ p n ​ ( x ) = ∑ j = 0 ⌊ r / 2 ⌋ θ j ​ ( x ) ​ a n − 1 ( j + 1 ) + h n ​ ( x ) \displaystyle p_{n}(x)=\sum_{j=0}^{\lfloor r/2\rfloor}\theta_{j}(x)a_{n-1}^{(j+1)}+h_{n}(x) 
+ 
+ (14) 
+ 
+ and 
+ 
+
+ 
+ 
+ | h n ​ ( x ) | ≤ C r ​ ( | x | + 1 ) r + 1 n ( r + 2 ) / 2 , n ≥ 1 . \displaystyle|h_{n}(x)|\leq C_{r}\frac{(|x|+1)^{r+1}}{n^{(r+2)/2}},\quad n\geq 1. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 4. Special algebra of generating functions 
+
+ 
+ Let { h n } \{h_{n}\} be a sequence of real numbers.
+Let H ⁡ ( s ) H(s) denote its generating function, i.e. 
+ 
+
+ 
+ 
+ H ⁡ ( s ) = ∑ n = 0 ∞ h n ​ s n . H(s)=\sum_{n=0}^{\infty}h_{n}s^{n}. 
+ 
+ 
+ By [ s n ] ​ H ​ ( s ) [s^{n}]H(s) we shall denote the
+ n n -th coefficient of a generating function. 
+ 
+ 
+ In this section we shall define and study special classes of generating functions, which will play a very important role in our approach to asymptotic expansions for conditioned random walks. 
+ 
+ 
+ Definition 10 . 
+ 
+ Fix some r ∈ ℕ 0 r\in\mathbb{N}_{0} and m ∈ ℕ 0 ∪ { − 1 } m\in\mathbb{N}_{0}\cup\{-1\} .
+Let ℋ m r \mathcal{H}_{m}^{r} denote the class of generating functions 
+ 
+
+ 
+ 
+ H ⁡ ( s ) = ∑ n = 0 ∞ h n ​ s n , s ∈ [ 0 , 1 ) H(s)=\sum\limits_{n=0}^{\infty}h_{n}s^{n},\ s\in[0,1) 
+ 
+ 
+ of sequences { h n } n = 0 ∞ \{h_{n}\}_{n=0}^{\infty} satisfying the following two conditions: 
+ 
+ (i) 
+ 
+ h n = O ⁡ ( ( log ⁡ n ) r n ( m + 3 ) / 2 ) h_{n}=O\left(\frac{(\log n)^{r}}{n^{(m+3)/2}}\right) ; 
+ 
+ (ii) 
+ 
+ ∑ n = 0 ∞ h n ​ P ​ ( n ) = 0 \sum\limits_{n=0}^{\infty}h_{n}P(n)=0 for every polynomial P P such that
+its degree does not exceed ⌊ m / 2 ⌋ \lfloor m/2\rfloor . 
+ 
+ 
+ 
+ 
+ 
+ Note that all sums ∑ n = 0 ∞ h n ​ P ​ ( n ) \sum\limits_{n=0}^{\infty}h_{n}P(n) exist since, by the first restriction on { h n } \{h_{n}\} , 
+ 
+
+ 
+ 
+ n m 2 ​ h n = O ⁡ ( ( log ⁡ n ) r n 3 / 2 ) . n^{\frac{m}{2}}h_{n}=O\left(\frac{(\log n)^{r}}{n^{3/2}}\right). 
+ 
+ 
+ For every H ∈ ℋ m r H\in\mathcal{H}_{m}^{r} we define 
+ 
+
+ 
+ 
+ | H ( s ) | ℋ m r = inf { C | | h 0 | , | h 1 | ≤ C , | h n | ≤ C ​ log r ​ n n ( m + 3 ) / 2 for all  n ≥ 2 } . |H(s)|_{\mathcal{H}_{m}^{r}}=\inf\left\{C\ \Big|\ |h_{0}|,|h_{1}|\leq C,\;\;|h_{n}|\leq\frac{C\log^{r}n}{n^{(m+3)/2}}\quad\text{for all }n\geq 2\right\}. 
+ 
+ 
+ Obviously 
+ 
+
+ 
+ 
+ | λ ​ H ​ ( s ) | ℋ m r = λ ​ | H ⁡ ( s ) | ℋ m r \displaystyle|\lambda H(s)|_{\mathcal{H}_{m}^{r}}=\lambda|H(s)|_{\mathcal{H}_{m}^{r}} 
+ 
+ 
+ and
+ | ⋅ | ℋ m r |\cdot|_{\mathcal{H}_{m}^{r}} is zero only for H ⁡ ( s ) ≡ 0 H(s)\equiv 0 . Also for H , G ∈ ℋ m r H,G\in\mathcal{H}_{m}^{r} it holds 
+ 
+
+ 
+ 
+ | H + G | ℋ m r ≤ | H | ℋ m r + | ​ G | ℋ m r . |H+G|_{\mathcal{H}_{m}^{r}}\leq|H|_{\mathcal{H}_{m}^{r}}+|G|_{\mathcal{H}_{m}^{r}}. 
+ 
+ 
+ Therefore, | ⋅ | ℋ m r |\cdot|_{\mathcal{H}_{m}^{r}} defines a norm on ℋ m r \mathcal{H}_{m}^{r} . It is also easy to see that ℋ m r \mathcal{H}_{m}^{r} is closed under summation and that
+ ℋ m 0 r ⊂ ℋ m 1 0 \mathcal{H}_{m_{0}}^{r}\subset\mathcal{H}_{m_{1}}^{0} for all m 0 > m 1 m_{0}>m_{1} and all r ≥ 0 r\geq 0 . 
+ 
+ 
+ Later for the functions used in the definition of the norm we will need the following observation. 
+ 
+ 
+ Remark 11 . 
+ 
+ For every pair ( m , r ) (m,r) there exists a constant L ⁡ ( m , r ) ∈ ( 1 , ∞ ) L(m,r)\in(1,\infty) such that 
+ 
+
+ 
+ 
+ max k > ⌊ n / 2 ⌋ ⁡ log r ⁡ k k ( m + 3 ) / 2 ≤ L ⁡ ( m , r ) ​ log r ⁡ n n ( m + 3 ) / 2 , n ≥ 2 . \displaystyle\max_{k>\lfloor n/2\rfloor}\frac{\log^{r}k}{k^{(m+3)/2}}\leq L(m,r)\frac{\log^{r}n}{n^{(m+3)/2}},\quad n\geq 2. 
+ 
+ 
+ 
+ 
+ 
+ Proof. 
+ 
+ Indeed, the function log r ⁡ k / k ( m + 3 ) / 2 \log^{r}k/k^{(m+3)/2} is monotone decreasing for
+ k ≥ e 2 ​ r / ( m + 3 ) k\geq e^{2r/(m+3)} . Therefore, for k ≥ 2 ​ e 2 ​ r / ( m + 3 ) k\geq 2e^{2r/(m+3)} , 
+ 
+
+ 
+ 
+ max k > ⌊ n / 2 ⌋ ⁡ log r ⁡ k k ( m + 3 ) / 2 ≤ OPEN log r ⁡ ( n / 2 ) ) ( n / 2 ) ( m + 3 ) / 2 ≤ 2 ( m + 3 ) / 2 ​ log r ⁡ n n ( m + 3 ) / 2 . \displaystyle\max_{k>\lfloor n/2\rfloor}\frac{\log^{r}k}{k^{(m+3)/2}}\leq\frac{\log^{r}(n/2))}{(n/2)^{(m+3)/2}}\leq 2^{(m+3)/2}\frac{\log^{r}n}{n^{(m+3)/2}}. 
+ 
+ 
+ this implies immediately the existence of an appropriate constant L ⁡ ( m , r ) L(m,r) .
+∎ 
+ 
+ 
+ 
+ For our purposes
+one of the most important properties of the classes ℋ m r \mathcal{H}_{m}^{r} is the behaviour of its members under differentiation and integration. This property is stated in the following lemma. 
+ 
+ 
+ Lemma 12 . 
+ 
+ For every m ≥ 1 m\geq 1 one the two following conditions are equivalent: 
+ 
+ (i) 
+ 
+ H ∈ ℋ m r , H\in\mathcal{H}_{m}^{r}, 
+ 
+ (ii) 
+ 
+ d ​ H d ​ s ∈ ℋ m − 2 r ​  and  ​ lim s → 1 H ⁡ ( s ) = 0 . \frac{dH}{ds}\in\mathcal{H}_{m-2}^{r}\text{ and }\lim_{s\to 1}H(s)=0. 
+ 
+ 
+ Moreover, there exists a constant C C depending only on m m and r r such that 
+ 
+
+ 
+ 
+ | d ​ H d ​ s | ℋ m − 2 r ≤ C ⁡ ( m , r ) ​ | H | ℋ m r \left|\frac{dH}{ds}\right|_{\mathcal{H}_{m-2}^{r}}\leq C(m,r)|H|_{\mathcal{H}_{m}^{r}} 
+ 
+ 
+ 
+ 
+ 
+ Proof. 
+ 
+ Noting that [ s n ] ​ d ​ H d ​ s ​ ( s ) = ( n + 1 ) ​ [ s n + 1 ] ​ H ​ ( s ) [s^{n}]\frac{dH}{ds}(s)=(n+1)[s^{n+1}]H(s) , we infer that 
+ 
+
+ 
+ 
+ [ s n ] ​ H ​ ( s ) = O ⁡ ( ( log ⁡ n ) r n ( m + 3 ) / 2 ) ⟺ [ s n ] ​ d ​ H d ​ s ​ ( s ) = O ⁡ ( ( log ⁡ n ) r n ( m + 1 ) / 2 ) . [s^{n}]H(s)=O\left(\frac{(\log n)^{r}}{n^{(m+3)/2}}\right)\Longleftrightarrow[s^{n}]\frac{dH}{ds}(s)=O\left(\frac{(\log n)^{r}}{n^{(m+1)/2}}\right). 
+ 
+ 
+ Thus, it remains to show equivalence of “orthogonality to polynomials” properties. We first notice that 
+ 
+
+ 
+ 
+ ∑ n = 0 ∞ h n = 0 . \sum_{n=0}^{\infty}h_{n}=0. 
+ 
+ (15) 
+ 
+ in both cases.
+Indeed, if H ∈ ℋ m r H\in\mathcal{H}_{m}^{r} for m ≥ 1 m\geq 1 then ( 15 ) follows from the definition of ℋ m r \mathcal{H}_{m}^{r} . If d ​ H d ​ s ∈ ℋ m − 2 r \frac{dH}{ds}\in\mathcal{H}_{m-2}^{r} then ( n + 1 ) ​ h n + 1 = O ⁡ ( ( log ⁡ n ) r / n ) (n+1)h_{n+1}=O\left((\log n)^{r}/n\right) . In particular, h n = O ( n − 3 / 2 ) h_{n}=O\left(n^{-3/2}\right) and, consequently, ∑ n = 0 ∞ | h n | \sum_{n=0}^{\infty}|h_{n}| is finite. The assumption lim s → 1 H ⁡ ( s ) = 0 \lim\limits_{s\to 1}H(s)=0 yields then ( 15 ).
+Moreover, combining ( 15 ) and h n = O ( n − 3 / 2 ) h_{n}=O(n^{-3/2}) , we infer that
+ lim s → 1 H ⁡ ( s ) = 0 \lim_{s\to 1}H(s)=0 for every h ∈ ℋ m r h\in\mathcal{H}_{m}^{r} with m ≥ 1 m\geq 1 . 
+ 
+ 
+ Now suppose that d ​ H d ​ s ∈ ℋ m − 2 r \frac{dH}{ds}\in\mathcal{H}_{m-2}^{r} . Hence [ s n ] ​ d ​ H d ​ s = O ⁡ ( ( log ⁡ n ) r n ( m + 1 ) / 2 ) [s^{n}]\frac{dH}{ds}=O\left(\frac{(\log n)^{r}}{n^{(m+1)/2}}\right) and for every k = 0 , 1 , … , ⌊ m − 2 2 ⌋ k=0,1,\dots,\lfloor\frac{m-2}{2}\rfloor it holds 
+ 
+
+ 
+ 
+ 0 = ∑ n = 0 ∞ n k ​ [ s n ] ​ d ​ H d ​ s ​ ( s ) \displaystyle 0=\sum_{n=0}^{\infty}n^{k}[s^{n}]\frac{dH}{ds}(s) 
+ = ∑ n = 0 ∞ n k ​ ( n + 1 ) ​ [ s n + 1 ] ​ H ​ ( s ) = ∑ n = 1 ∞ ( n − 1 ) k ​ n ​ h n \displaystyle=\sum_{n=0}^{\infty}n^{k}(n+1)[s^{n+1}]H(s)=\sum_{n=1}^{\infty}(n-1)^{k}nh_{n} 
+ 
+ 
+ 
+ 
+ = ∑ n = 0 ∞ ( n − 1 ) k ​ n ​ h n . \displaystyle=\sum_{n=0}^{\infty}(n-1)^{k}nh_{n}. 
+ 
+ (16) 
+ 
+ Combining ( 15 ) and ( 16 ) we conclude that the sequence { h n } \{h_{n}\} is orthogonal to all polynomials of degree ≤ ⌊ m / 2 ⌋ \leq\lfloor m/2\rfloor . In the case H ∈ ℋ m r H\in\mathcal{H}^{r}_{m} we can read ( 16 ) in opposite direction starting with orthogonality of h n h_{n} to ( n − 1 ) k ​ n (n-1)^{k}n for k = 0 , 1 , … , ⌊ m − 2 2 ⌋ k=0,1,\dots,\lfloor\frac{m-2}{2}\rfloor . Thus we have obtained orthogonality of [ s n ] ​ d ​ H d ​ s [s^{n}]\frac{dH}{ds} to n k , k = 0 , 1 , … , ⌊ m − 2 2 ⌋ n^{k},k=0,1,\dots,\lfloor\frac{m-2}{2}\rfloor Then d ​ H d ​ s ∈ ℋ m − 2 r \frac{dH}{ds}\in\mathcal{H}_{m-2}^{r} and the proof is complete. 
+ 
+ 
+ The relation between the norms of H H and d ​ H d ​ s \frac{dH}{ds} is obvious.
+∎ 
+ 
+ 
+ 
+ Lemma 13 . 
+ 
+ If H , G ∈ ℋ m r H,G\in\mathcal{H}_{m}^{r} for some m ≥ 0 m\geq 0 then 
+ 
+ 
+ 
+
+ 
+ 
+ H ⋅ G ∈ ℋ m r . H\cdot G\in\mathcal{H}^{r}_{m}. 
+ 
+ 
+ Moreover, there exists a constant C ⁡ ( m , r ) C(m,r) such that 
+ 
+
+ 
+ 
+ | H ⋅ G | ℋ m r ≤ C ⁡ ( m , r ) ​ | H | ℋ m r | ​ G | ℋ m r . |H\cdot G|_{\mathcal{H}_{m}^{r}}\leq C(m,r)|H|_{\mathcal{H}_{m}^{r}}|G|_{\mathcal{H}_{m}^{r}}. 
+ 
+ (17) 
+ 
+ 
+ 
+ 
+ Proof. 
+ 
+ Set M ε H = | H | ℋ m r + ε M^{H}_{\varepsilon}=|H|_{\mathcal{H}_{m}^{r}}+\varepsilon ,
+ M ε G = | G | ℋ m r + ε M^{G}_{\varepsilon}=|G|_{\mathcal{H}_{m}^{r}}+\varepsilon for some ε > 0 \varepsilon>0 and define 
+ 
+
+ 
+ 
+ u n := [ s n ] ​ ( H ​ G ) ​ ( s ) = ∑ k = 0 n h k ​ g n − k , n ≥ 0 . u_{n}:=[s^{n}](HG)(s)=\sum_{k=0}^{n}h_{k}g_{n-k},\quad n\geq 0. 
+ 
+ 
+ Obviously,
+ | u 0 | = | h 0 | ⋅ | g 0 | ≤ M ε H ​ M ε G |u_{0}|=|h_{0}|\cdot|g_{0}|\leq M^{H}_{\varepsilon}M^{G}_{\varepsilon} and
+ | u 1 | = | h 0 ​ g 1 + h 1 ​ g 0 | ≤ 2 ​ M ε H ​ M ε G |u_{1}|=|h_{0}g_{1}+h_{1}g_{0}|\leq 2M^{H}_{\varepsilon}M^{G}_{\varepsilon} .
+Furthermore, by the definition of the norm | ⋅ | ℋ m r |\cdot|_{\mathcal{H}_{m}^{r}} and due to Remark 11 , for n ≥ 2 n\geq 2 one has 
+ 
+
+ 
+ 
+ | u n | \displaystyle|u_{n}| 
+ ≤ ∑ k = 0 n | h k | ​ | g n − k | = ∑ k = 0 ⌊ n / 2 ⌋ | h k | ​ | g n − k | + ∑ k = ⌊ n / 2 ⌋ + 1 n | h k | ​ | g n − k | \displaystyle\leq\sum_{k=0}^{n}|h_{k}||g_{n-k}|=\sum_{k=0}^{\lfloor n/2\rfloor}|h_{k}||g_{n-k}|+\sum_{k=\lfloor n/2\rfloor+1}^{n}|h_{k}||g_{n-k}| 
+ 
+ 
+ 
+ 
+ ≤ ( max k > ⌊ n / 2 ⌋ ⁡ log r ⁡ k k ( m + 3 ) / 2 ) ​ ( M ε G ​ ∑ k = 0 ⌊ n / 2 ⌋ | h k | + M ε H ​ ∑ k = 0 n − ⌊ n / 2 ⌋ | g k | ) \displaystyle\leq\left(\max_{k>\lfloor n/2\rfloor}\frac{\log^{r}k}{k^{(m+3)/2}}\right)\left(M^{G}_{\varepsilon}\sum_{k=0}^{\lfloor n/2\rfloor}|h_{k}|+M^{H}_{\varepsilon}\sum_{k=0}^{n-\lfloor n/2\rfloor}|g_{k}|\right) 
+ 
+ 
+ 
+ 
+ ≤ L ⁡ ( m , r ) ​ log r ⁡ n n ( m + 3 ) / 2 ​ ( M ε G ​ ∑ k = 0 ∞ | h k | + M ε H ​ ∑ k = 0 ∞ | g k | ) . \displaystyle\leq L(m,r)\frac{\log^{r}n}{n^{(m+3)/2}}\left(M^{G}_{\varepsilon}\sum_{k=0}^{\infty}|h_{k}|+M^{H}_{\varepsilon}\sum_{k=0}^{\infty}|g_{k}|\right). 
+ 
+ 
+ Furthermore, 
+ 
+
+ 
+ 
+ M ε G ​ ∑ k = 0 ∞ | h k | + M ε H ​ ∑ k = 0 ∞ | g k | ≤ 2 ​ M ε H ​ M ε G ​ ( 2 + ∑ n = 2 ∞ log r ⁡ n n ( m + 3 ) / 2 ) . \displaystyle M^{G}_{\varepsilon}\sum_{k=0}^{\infty}|h_{k}|+M^{H}_{\varepsilon}\sum_{k=0}^{\infty}|g_{k}|\leq 2M^{H}_{\varepsilon}M^{G}_{\varepsilon}\left(2+\sum_{n=2}^{\infty}\frac{\log^{r}n}{n^{(m+3)/2}}\right). 
+ 
+ 
+ This leads to the bound 
+ 
+
+ 
+ 
+ | u n | ≤ 2 ​ M ε H ​ M ε G ​ L ​ ( m , r ) ​ log r ⁡ n n ( m + 3 ) / 2 ​ ( 2 + ∑ n = 2 ∞ log r ⁡ n n ( m + 3 ) / 2 ) , n ≥ 2 . \displaystyle|u_{n}|\leq 2M^{H}_{\varepsilon}M^{G}_{\varepsilon}L(m,r)\frac{\log^{r}n}{n^{(m+3)/2}}\left(2+\sum_{n=2}^{\infty}\frac{\log^{r}n}{n^{(m+3)/2}}\right),\quad n\geq 2. 
+ 
+ (18) 
+ 
+ Combining ( 18 ) with the bounds 
+ 
+
+ 
+ 
+ | u 0 | ≤ M ε H ​ M ε G , | u 1 | ≤ 2 ​ M ε H ​ M ε G |u_{0}|\leq M^{H}_{\varepsilon}M^{G}_{\varepsilon},\quad|u_{1}|\leq 2M^{H}_{\varepsilon}M^{G}_{\varepsilon} 
+ 
+ 
+ and letting ε → 0 \varepsilon\to 0 we obtain ( 17 ) with 
+ 
+
+ 
+ 
+ C ⁡ ( m , r ) := 2 ​ L ​ ( m , r ) ​ ( 2 + ∑ n = 2 ∞ log r ⁡ n n ( m + 3 ) / 2 ) . C(m,r):=2L(m,r)\left(2+\sum_{n=2}^{\infty}\frac{\log^{r}n}{n^{(m+3)/2}}\right). 
+ 
+ 
+ 
+ 
+ To finish the proof that ( H ​ G ) ​ ( s ) (HG)(s) belongs to ℋ m r \mathcal{H}_{m}^{r} we are left to show the ”orthogonality to polynomials” property.
+We have already shown that the asymptotically u n u_{n} is O ⁡ ( log r ⁡ n n ( m + 3 ) / 2 ) O\left(\frac{\log^{r}n}{n^{(m+3)/2}}\right) , and, in particular, ∑ n = 0 ∞ u n \sum_{n=0}^{\infty}u_{n} 
+is finite. Therefore, 
+ 
+
+ 
+ 
+ ∑ n = 0 ∞ u n = lim s → 1 ( H ​ G ) ​ ( s ) = lim s → 1 H ⁡ ( s ) ​ lim s → 1 G ⁡ ( s ) = 0 , \displaystyle\sum_{n=0}^{\infty}u_{n}=\lim_{s\to 1}(HG)(s)=\lim_{s\to 1}H(s)\lim_{s\to 1}G(s)=0, 
+ 
+ (19) 
+ 
+ where the latter equality follows from the assumption that
+ G ⁡ ( s ) , H ⁡ ( s ) ∈ ℋ m r G(s),H(s)\in\mathcal{H}_{m}^{r} with m ≥ 0 m\geq 0 . Thus, the proof is finished for
+ m = 0 , 1 m=0,1 . 
+ 
+ 
+ In the case m ≥ 2 m\geq 2 we shall use the induction. Assume that the lemma is valid for ℋ k r \mathcal{H}_{k}^{r} with k ≤ m − 1 k\leq m-1 . Then, by Lemma  12 and by the induction assumption, 
+ 
+
+ 
+ 
+ H ⁡ ( s ) ​ d ​ G d ​ s ​ ( s ) , G ⁡ ( s ) ​ d ​ H d ​ s ​ ( s ) ∈ ℋ m − 2 r . H(s)\frac{dG}{ds}(s),\ G(s)\frac{dH}{ds}(s)\in\mathcal{H}_{m-2}^{r}. 
+ 
+ 
+ Therefore, 
+ 
+
+ 
+ 
+ d ⁡ ( H ​ G ) d ​ s ​ ( s ) = H ⁡ ( s ) ​ d ​ G d ​ s ​ ( s ) + G ⁡ ( s ) ​ d ​ H d ​ s ​ ( s ) ∈ ℋ m − 2 r . \frac{d(HG)}{ds}(s)=H(s)\frac{dG}{ds}(s)+G(s)\frac{dH}{ds}(s)\in\mathcal{H}_{m-2}^{r}. 
+ 
+ 
+ Finally, due to ( 19 ) we can apply Lemma 12 once again, we conclude that 
+ 
+
+ 
+ 
+ H ⁡ ( s ) ​ G ​ ( s ) ∈ ℋ m r . H(s)G(s)\in\mathcal{H}_{m}^{r}. 
+ 
+ 
+ Thus, the proof is finished.
+∎ 
+ 
+ 
+ 
+ Corollary 14 . 
+ 
+ Assume that H ∈ ℋ m r H\in\mathcal{H}_{m}^{r} with some m ≥ 0 m\geq 0 . Then, for every k ≥ 2 k\geq 2 , H k ∈ ℋ m r H^{k}\in\mathcal{H}_{m}^{r} and 
+ 
+
+ 
+ 
+ | H k ​ ( s ) | ℋ m r ≤ C k − 1 ​ ( m , r ) ​ ( | H ⁡ ( s ) | ℋ m r ) k . |H^{k}(s)|_{\mathcal{H}_{m}^{r}}\leq C^{k-1}(m,r)\left(|H(s)|_{\mathcal{H}_{m}^{r}}\right)^{k}. 
+ 
+ 
+ 
+ 
+ 
+ Lemma 15 . 
+ 
+ Assume that H ∈ ℋ m r H\in\mathcal{H}_{m}^{r} with some m ≥ 0 m\geq 0 . For every sequence
+ { p k } \{p_{k}\} ,
+satisfying 
+ 
+
+ 
+ 
+ ∑ k = 1 ∞ | p k ​ | R k ​ < ∞ for some R > ​ C ​ ( m , r ) | ​ H ​ ( s ) | ℋ m r , \sum_{k=1}^{\infty}|p_{k}|R^{k}<\infty\quad\text{for some}\quad R>C(m,r)|H(s)|_{\mathcal{H}_{m}^{r}}, 
+ 
+ (20) 
+ 
+ one has 
+ 
+
+ 
+ 
+ ∑ k = 1 ∞ p k ​ H k ​ ( s ) ∈ ℋ m r . \sum_{k=1}^{\infty}p_{k}H^{k}(s)\in\mathcal{H}_{m}^{r}. 
+ 
+ 
+ 
+ 
+ 
+ Proof. 
+ 
+ Let us first show that 
+ 
+
+ 
+ 
+ ∑ k = 1 ∞ | p k | ​ ∑ n = 0 ∞ | h n ( k ) | ​ n m / 2 < ∞ , \sum_{k=1}^{\infty}|p_{k}|\sum_{n=0}^{\infty}|h_{n}^{(k)}|n^{m/2}<\infty, 
+ 
+ (21) 
+ 
+ where 
+ 
+
+ 
+ 
+ h n ( k ) := [ s n ] ​ H k ​ ( s ) , n ≥ 0 , k ≥ 1 . h_{n}^{(k)}:=[s^{n}]H^{k}(s),\quad n\geq 0,\ k\geq 1. 
+ 
+ 
+ Fix some ε > 0 \varepsilon>0 such that M := | H ⁡ ( s ) | ℋ m r + ε < R M:=|H(s)|_{\mathcal{H}_{m}^{r}}+\varepsilon<R .
+By Corollary 14 , for every k ≥ 1 k\geq 1 one has the estimates 
+ 
+
+ 
+ 
+ | h 0 ( k ) | , | h 1 ( k ) | ≤ C k − 1 ​ ( m , r ) ​ M k \displaystyle|h_{0}^{(k)}|,|h_{1}^{(k)}|\leq C^{k-1}(m,r)M^{k} 
+ 
+ (22) 
+ 
+ and 
+ 
+
+ 
+ 
+ | h n ( k ) | ≤ C k − 1 ​ ( m , r ) ​ M k ​ log r ⁡ n n ( m + 3 ) / 2 , n ≥ 2 . \displaystyle|h_{n}^{(k)}|\leq C^{k-1}(m,r)M^{k}\frac{\log^{r}n}{n^{(m+3)/2}},\ n\geq 2. 
+ 
+ (23) 
+ 
+ Hence 
+ 
+
+ 
+ 
+ ∑ n = 0 ∞ | h n ( k ) | ​ n m / 2 \displaystyle\sum_{n=0}^{\infty}|h_{n}^{(k)}|n^{m/2} 
+ ≤ C k − 1 ​ ( m , k ) ​ M k ​ ( 2 + ∑ n = 2 ∞ log r ⁡ n n ( m + 3 ) / 2 ​ n m / 2 ) \displaystyle\leq{C^{k-1}(m,k)}M^{k}\left(2+\sum_{n=2}^{\infty}\frac{\log^{r}n}{n^{(m+3)/2}}n^{m/2}\right) 
+ 
+ 
+ 
+ 
+ = C k − 1 ​ ( m , r ) ​ M k ​ ( 2 + ∑ n = 2 ∞ log r ⁡ n n 3 / 2 ) . \displaystyle={C^{k-1}(m,r)}M^{k}\left(2+\sum_{n=2}^{\infty}\frac{\log^{r}n}{n^{3/2}}\right). 
+ 
+ 
+ Letting A r := 2 + ∑ n = 2 ∞ log r ⁡ n / n 3 / 2 A_{r}:=2+\sum_{n=2}^{\infty}\log^{r}n/n^{3/2} , we have 
+ 
+
+ 
+ 
+ ∑ k = 1 ∞ | p k | ​ ∑ n = 0 ∞ | h n ( k ) | ​ n m / 2 \displaystyle\sum_{k=1}^{\infty}|p_{k}|\sum_{n=0}^{\infty}|h_{n}^{(k)}|n^{m/2} 
+ ≤ A r C ⁡ ( m , r ) ​ ∑ k = 1 ∞ | p k | ​ ( C ⁡ ( m , r ) ​ M ) k \displaystyle\leq\frac{A_{r}}{C(m,r)}\sum_{k=1}^{\infty}|p_{k}|(C(m,r)M)^{k} 
+ 
+ 
+ 
+ 
+ ≤ A r C ⁡ ( m , r ) ​ ∑ k = 1 ∞ | p k | ​ R k < ∞ . \displaystyle\leq\frac{A_{r}}{C(m,r)}\sum_{k=1}^{\infty}|p_{k}|R^{k}<\infty. 
+ 
+ 
+ Thus, ( 21 ) is valid. In particular we have 
+ 
+
+ 
+ 
+ ∑ k = 1 ∞ | p k | ​ ∑ n = 0 ∞ | h n ( k ) | < ∞ . \sum_{k=1}^{\infty}|p_{k}|\sum_{n=0}^{\infty}|h_{n}^{(k)}|<\infty. 
+ 
+ 
+ This leads, by applying the Fubini theorem, to the equality 
+ 
+
+ 
+ 
+ ∑ k = 1 ∞ p k ​ H k ​ ( s ) = ∑ n = 0 ∞ s n ​ ( ∑ k = 1 ∞ p k ​ h n ( k ) ) . \sum_{k=1}^{\infty}p_{k}H^{k}(s)=\sum_{n=0}^{\infty}s^{n}\left(\sum_{k=1}^{\infty}p_{k}h_{n}^{(k)}\right). 
+ 
+ 
+ Combining ( 20 ) and ( 23 ), we get, for n ≥ 2 n\geq 2 , 
+ 
+
+ 
+ 
+ | ∑ k = 1 ∞ p k ​ h n ( k ) | \displaystyle\left|\sum_{k=1}^{\infty}p_{k}h_{n}^{(k)}\right| 
+ ≤ log r ⁡ n n ( m + 3 ) / 2 ​ ∑ k = 1 ∞ C k − 1 ​ ( m , k ) ​ M k ​ | p k | \displaystyle\leq\frac{\log^{r}n}{n^{(m+3)/2}}\sum_{k=1}^{\infty}{C^{k-1}(m,k)}M^{k}|p_{k}| 
+ 
+ 
+ 
+ 
+ ≤ ∑ k = 1 ∞ | p k | ​ R k C ⁡ ( m , r ) ⋅ log r ⁡ n n ( m + 3 ) / 2 = O ⁡ ( log r ⁡ n n ( m + 3 ) / 2 ) . \displaystyle\leq\frac{\sum_{k=1}^{\infty}|p_{k}|R^{k}}{C(m,r)}\cdot\frac{\log^{r}n}{n^{(m+3)/2}}=O\left(\frac{\log^{r}n}{n^{(m+3)/2}}\right). 
+ 
+ 
+ Thus, the condition (i) in Definition  10 is satisfied. 
+ 
+ 
+ Next, by Corollary  14 , H k ​ ( s ) ∈ ℋ m r H^{k}(s)\in\mathcal{H}_{m}^{r} for every k ≥ 1 k\geq 1 .
+Therefore, for every polynomial P ⁡ ( n ) P(n) of degree
+ ≤ ⌊ m / 2 ⌋ \leq\lfloor m/2\rfloor we have 
+ 
+
+ 
+ 
+ ∑ n = 0 ∞ h n ( k ) ​ P ​ ( n ) = 0 , for all  ​ k ≥ 1 . \sum_{n=0}^{\infty}h_{n}^{(k)}P(n)=0,\quad\text{for all }k\geq 1. 
+ 
+ 
+ Then, in view of ( 21 ), 
+ 
+
+ 
+ 
+ ∑ n = 0 ∞ P ⁡ ( n ) ​ ( ∑ k = 1 ∞ p k ​ h n ( k ) ) = ∑ k = 1 ∞ p k ​ ( ∑ n = 0 ∞ P ⁡ ( n ) ​ h n ( k ) ) = 0 . \sum_{n=0}^{\infty}P(n)\left(\sum_{k=1}^{\infty}p_{k}h_{n}^{(k)}\right)=\sum_{k=1}^{\infty}p_{k}\left(\sum_{n=0}^{\infty}P(n)h_{n}^{(k)}\right)=0. 
+ 
+ 
+ This completes the proof of the lemma.
+∎ 
+ 
+ 
+ 
+ Next we prove some results concerning the functions ( 1 − s ) m (1-s)^{m} , which shall play an important role in the asymptotic expansions for conditioned random walks. 
+ 
+ 
+ Lemma 16 . 
+ 
+ For every k ≥ 1 k\geq 1 one has 
+ 
+
+ 
+ 
+ ( 1 − s ) k − 1 / 2 ∈ ℋ 2 ​ k − 2 0 . (1-s)^{k-1/2}\in\mathcal{H}^{0}_{2k-2}. 
+ 
+ 
+ 
+ 
+ 
+ Proof. 
+ 
+ In the case k = 1 k=1 , by definition of a n ( 2 ) a_{n}^{(2)} and by ( 12 ) one has 
+ 
+
+ 
+ 
+ a n ( 2 ) = [ s n ] ( 1 − s ) 1 / 2 = O ( n − 3 / 2 ) \displaystyle a^{(2)}_{n}=[s^{n}](1-s)^{1/2}=O(n^{-3/2}) 
+ 
+ 
+ and 
+ 
+
+ 
+ 
+ ∑ n = 0 ∞ a n ( 2 ) = lim s → 1 ( 1 − s ) 1 / 2 = 0 . \sum_{n=0}^{\infty}a^{(2)}_{n}=\lim_{s\to 1}(1-s)^{1/2}=0. 
+ 
+ 
+ Thus, ( 1 − s ) 1 / 2 ∈ ℋ 0 0 (1-s)^{1/2}\in\mathcal{H}_{0}^{0} .
+Noting that 
+ 
+
+ 
+ 
+ d d ​ s ​ ( 1 − s ) k − 1 / 2 = ( k − 1 / 2 ) ​ ( 1 − s ) ( k − 1 ) − 1 / 2 \frac{d}{ds}(1-s)^{k-1/2}=(k-1/2)(1-s)^{(k-1)-1/2} 
+ 
+ 
+ and applying Lemma  12 , one gets the desired result
+by induction.
+∎ 
+ 
+ 
+ 
+ Lemma 17 . 
+ 
+ If H ∈ ℋ m r H\in\mathcal{H}_{m}^{r} with some m ≥ 1 m\geq 1 then 
+ 
+
+ 
+ 
+ H ⁡ ( s ) ( 1 − s ) ∈ ℋ m − 2 r \frac{H(s)}{(1-s)}\in\mathcal{H}_{m-2}^{r} 
+ 
+ 
+ and 
+ 
+
+ 
+ 
+ | H ⁡ ( s ) 1 − s | ℋ m − 2 r ≤ C ​ | H ⁡ ( s ) | ℋ m r \left|\frac{H(s)}{1-s}\right|_{\mathcal{H}_{m-2}^{r}}\leq C\left|H(s)\right|_{\mathcal{H}_{m}^{r}} 
+ 
+ 
+ for some constant C C which depends on m m and r r only. 
+ 
+ 
+ 
+ Proof. 
+ 
+ By the definition of ℋ m r \mathcal{H}_{m}^{r} , ∑ n = 0 ∞ h n = 0 \sum_{n=0}^{\infty}h_{n}=0 
+and 
+ 
+
+ 
+ 
+ | h 0 | ≤ M , | h 1 | ≤ M and | h n | ≤ M log r ⁡ n n ( m + 3 ) / 2 , n ≥ 2 |h_{0}|\leq M,|h_{1}|\leq M\quad\text{and}\quad|h_{n}|\leq M\frac{\log^{r}n}{n^{(m+3)/2}},\quad n\geq 2 
+ 
+ 
+ for every constant M > | H ⁡ ( s ) | ℋ m r M>\left|H(s)\right|_{\mathcal{H}_{m}^{r}} .
+Then 
+ 
+
+ 
+ 
+ | [ s 0 ] ​ H ⁡ ( s ) ( 1 − s ) | = | h 0 | ≤ M \displaystyle\left|[s^{0}]\frac{H(s)}{(1-s)}\right|=|h_{0}|\leq M 
+ 
+ 
+ and, for every n ≥ 1 n\geq 1 , 
+ 
+
+ 
+ 
+ | [ s n ] ​ H ⁡ ( s ) ( 1 − s ) | \displaystyle\left|[s^{n}]\frac{H(s)}{(1-s)}\right| 
+ = | ∑ k = 0 n h k | = | − ∑ k = n + 1 ∞ h k | \displaystyle=\left|\sum_{k=0}^{n}h_{k}\right|=\left|-\sum_{k=n+1}^{\infty}h_{k}\right| 
+ 
+ 
+ 
+ 
+ ≤ M ​ ∑ k = n + 1 ∞ log r ⁡ k k ( m + 3 ) / 2 ≤ C ​ M ​ log r ⁡ n n ( ( m − 2 ) + 3 ) / 2 . \displaystyle\leq M\sum_{k=n+1}^{\infty}\frac{\log^{r}k}{k^{(m+3)/2}}\leq CM\frac{\log^{r}n}{n^{((m-2)+3)/2}}. 
+ 
+ 
+ This gives already the desired relation for the norms.
+To complete the proof, it remains to show that 
+ 
+
+ 
+ 
+ ∑ n = 0 ∞ ( ∑ k = 0 n h n ) ​ P ​ ( n ) = 0 \sum_{n=0}^{\infty}\left(\sum_{k=0}^{n}h_{n}\right)P(n)=0 
+ 
+ (24) 
+ 
+ for every polynomial P P of degree ≤ ⌊ m − 2 2 ⌋ \leq\lfloor\frac{m-2}{2}\rfloor . 
+ 
+ 
+ Changing the order of summation, we get 
+ 
+
+ 
+ 
+ ∑ n = 0 ∞ ( ∑ k = 0 n h k ) P ( n ) = − ∑ n = 0 ∞ ( ∑ k = n + 1 ∞ h k ) P ( n ) = − ∑ k = 1 ∞ h k ∑ n = 0 k − 1 P ( n ) = 0 . \displaystyle\sum_{n=0}^{\infty}\left(\sum_{k=0}^{n}h_{k}\right)P(n)=-\sum_{n=0}^{\infty}\left(\sum_{k=n+1}^{\infty}h_{k}\right)P(n)=-\sum_{k=1}^{\infty}h_{k}\sum_{n=0}^{k-1}P(n)=0. 
+ 
+ 
+ The last equality holds since Q ⁡ ( k ) := ∑ n = 0 k − 1 P ⁡ ( n ) Q(k):=\sum_{n=0}^{k-1}P(n) is a polynomial of order
+ ≤ ⌊ m 2 ⌋ \leq\lfloor\frac{m}{2}\rfloor and h n h_{n} is orthogonal to it. Hence we obtain ( 24 ).
+∎ 
+ 
+ 
+ 
+ Lemma 18 . 
+ 
+ If H ⁡ ( s ) ∈ ℋ m r H(s)\in\mathcal{H}_{m}^{r} for some m ≥ 0 m\geq 0 then 
+ 
+
+ 
+ 
+ H ⁡ ( s ) ​ ( 1 − s ) k / 2 ∈ ℋ m r for every  ​ k ≥ 1 . H(s)(1-s)^{k/2}\in\mathcal{H}_{m}^{r}\quad\text{for every }k\geq 1. 
+ 
+ 
+ Moreover, there exists C C independent of H H such that 
+ 
+
+ 
+ 
+ | H ⁡ ( s ) ​ ( 1 − s ) k / 2 | ℋ m r ≤ C ​ | H ⁡ ( s ) | ℋ m r \left|H(s)(1-s)^{k/2}\right|_{\mathcal{H}_{m}^{r}}\leq C\left|H(s)\right|_{\mathcal{H}_{m}^{r}} 
+ 
+ 
+ 
+ 
+ 
+ Proof. 
+ 
+ Obviously, it suffices to consider only the case k = 1 k=1 . 
+ 
+ 
+ Lemma 16 says that ( 1 − s ) 1 / 2 ∈ ℋ 0 r , k ≥ 1 (1-s)^{1/2}\in\mathcal{H}^{r}_{0},\;k\geq 1 . If m = 0 m=0 then, by Lemma 13 , H ⁡ ( s ) ​ ( 1 − s ) 1 / 2 H(s)(1-s)^{1/2} also belongs to ℋ 0 r \mathcal{H}_{0}^{r} and
+ | H ⁡ ( s ) ​ ( 1 − s ) 1 / 2 | ℋ 0 r ≤ C ​ | H ⁡ ( s ) | ℋ 0 r . \left|H(s)(1-s)^{1/2}\right|_{\mathcal{H}_{0}^{r}}\leq C\left|H(s)\right|_{\mathcal{H}_{0}^{r}}. 
+ 
+ 
+ Consider now the case m = 1 m=1 . We first notice that 
+ 
+
+ 
+ 
+ [ s n ] ​ H ​ ( s ) ​ ( 1 − s ) 1 / 2 \displaystyle[s^{n}]H(s)(1-s)^{1/2} 
+ = ∑ k = 0 n h k ​ a n − k ( 2 ) \displaystyle=\sum_{k=0}^{n}h_{k}a^{(2)}_{n-k} 
+ 
+ 
+ 
+ 
+ = ∑ k = 0 ⌊ n / 2 ⌋ h k ​ a n − k ( 2 ) + ∑ k = ⌊ n / 2 ⌋ + 1 n h k ​ a n − k ( 2 ) . \displaystyle=\sum_{k=0}^{\lfloor n/2\rfloor}h_{k}a^{(2)}_{n-k}+\sum_{k=\lfloor n/2\rfloor+1}^{n}h_{k}a^{(2)}_{n-k}. 
+ 
+ 
+ For the second sum we have 
+ 
+
+ 
+ 
+ | ∑ k = ⌊ n / 2 ⌋ + 1 n h k ​ a n − k ( 2 ) | ≤ max k ≥ ⌊ n / 2 ⌋ + 1 ⁡ | h k | ​ ∑ k = 0 ∞ | a k ( 2 ) | . \displaystyle\left|\sum_{k=\lfloor n/2\rfloor+1}^{n}h_{k}a^{(2)}_{n-k}\right|\leq\max_{k\geq\lfloor n/2\rfloor+1}|h_{k}|\sum_{k=0}^{\infty}|a^{(2)}_{k}|. 
+ 
+ 
+ Since | a k ( 2 ) | = O ( n − 3 / 2 ) |a_{k}^{(2)}|=O(n^{-3/2}) , ∑ k = 1 ∞ | a k ( 2 ) | < ∞ \sum_{k=1}^{\infty}|a_{k}^{(2)}|<\infty . Furthermore,
+the assumption H ∈ ℋ 1 r H\in\mathcal{H}_{1}^{r} implies that | h 0 | ≤ M |h_{0}|\leq M , | h 1 | ≤ M |h_{1}|\leq M and | h k | ≤ M ​ log r ⁡ k k 2 |h_{k}|\leq M\frac{\log^{r}k}{k^{2}} , k ≥ 2 k\geq 2 for every M > | H | ℋ 1 r M>|H|_{\mathcal{H}_{1}^{r}} . As a result, 
+ 
+
+ 
+ 
+ | ∑ k = ⌊ n / 2 ⌋ + 1 n h k ​ a n − k ( 2 ) | ≤ C ​ M ​ log r ⁡ n n 2 . \displaystyle\left|\sum_{k=\lfloor n/2\rfloor+1}^{n}h_{k}a^{(2)}_{n-k}\right|\leq CM\frac{\log^{r}n}{n^{2}}. 
+ 
+ (25) 
+ 
+ The assumption H ∈ ℋ 1 r H\in\mathcal{H}_{1}^{r} implies also that ∑ k = 0 ∞ h k = 0 \sum_{k=0}^{\infty}h_{k}=0 .
+Using this equality, we get 
+ 
+
+ 
+ 
+ ∑ k = 0 ⌊ n / 2 ⌋ h k ​ a n − k ( 2 ) \displaystyle\sum_{k=0}^{\lfloor n/2\rfloor}h_{k}a^{(2)}_{n-k} 
+ = a n ( 2 ) ​ ∑ k = 0 ⌊ n / 2 ⌋ h k + ∑ k = 0 ⌊ n / 2 ⌋ h k ​ ( a n − k ( 2 ) − a n ( 2 ) ) \displaystyle=a^{(2)}_{n}\sum_{k=0}^{\lfloor n/2\rfloor}h_{k}+\sum_{k=0}^{\lfloor n/2\rfloor}h_{k}\left(a^{(2)}_{n-k}-a^{(2)}_{n}\right) 
+ 
+ 
+ 
+ 
+ = − a n ( 2 ) ∑ k = ⌊ n / 2 ⌋ + 1 ∞ h k + ∑ k = 0 ⌊ n / 2 ⌋ h k ( a n − k ( 2 ) − a n ( 2 ) ) . \displaystyle=-a^{(2)}_{n}\sum_{k=\lfloor n/2\rfloor+1}^{\infty}h_{k}+\sum_{k=0}^{\lfloor n/2\rfloor}h_{k}\left(a^{(2)}_{n-k}-a^{(2)}_{n}\right). 
+ 
+ 
+ The first term on the right hand side is also bounded by
+ C ​ M ​ log r ⁡ n n 5 / 2 CM\frac{\log^{r}n}{n^{5/2}} since a n ( 2 ) = O ( n − 3 / 2 ) a_{n}^{(2)}=O(n^{-3/2}) and | h n | ≤ M ​ log r ⁡ n n 2 |h_{n}|\leq M\frac{\log^{r}n}{n^{2}} .
+By the property ( ii ) from Lemma 7 , for 1 ≤ k ≤ n / 2 1\leq k\leq n/2 one has the bound 
+ 
+
+ 
+ 
+ | a ( 2 ) n − k − a ( 2 ) n | ≤ c 2 k n − 5 / 2 . |a^{(2)}_{n-k}-a^{(2)}_{n}|\leq c_{2}kn^{-5/2}. 
+ 
+ 
+ Hence 
+ 
+
+ 
+ 
+ | ∑ k = 0 ⌊ n / 2 ⌋ h k ( a n − k ( 2 ) − a n ( 2 ) ) | ≤ c 2 n − 5 / 2 ∑ k = 0 ⌊ n / 2 ⌋ k | h k | ≤ C M log r + 1 ⁡ n n 5 / 2 . \displaystyle\left|\sum_{k=0}^{\lfloor n/2\rfloor}h_{k}\left(a^{(2)}_{n-k}-a^{(2)}_{n}\right)\right|\leq c_{2}n^{-5/2}\sum_{k=0}^{\lfloor n/2\rfloor}k|h_{k}|\leq CM\frac{\log^{r+1}n}{n^{5/2}}. 
+ 
+ 
+ So finally 
+ 
+
+ 
+ 
+ | ∑ k = 0 ⌊ n / 2 ⌋ h k ​ a n − k ( 2 ) | ≤ C ​ M ​ log r + 1 ⁡ n n 5 / 2 . \left|\sum_{k=0}^{\lfloor n/2\rfloor}h_{k}a^{(2)}_{n-k}\right|\leq CM\frac{\log^{r+1}n}{n^{5/2}}. 
+ 
+ (26) 
+ 
+ Combining ( 25 ) and ( 26 ), we have 
+ 
+
+ 
+ 
+ | [ s n ] ​ H ​ ( s ) ​ ( 1 − s ) 1 / 2 | ≤ C ​ M ​ log r ⁡ n n 2 , n ≥ 2 . \left|[s^{n}]H(s)(1-s)^{1/2}\right|\leq CM\frac{\log^{r}n}{n^{2}},\quad n\geq 2. 
+ 
+ 
+ Combining this estimate with lim s → 1 H ⁡ ( s ) ​ ( 1 − s ) 1 / 2 = 0 \lim_{s\to 1}H(s)(1-s)^{1/2}=0 , we conclude that H ⁡ ( s ) ​ ( 1 − s ) 1 / 2 ∈ ℋ 1 r H(s)(1-s)^{1/2}\in\mathcal{H}_{1}^{r} 
+and obtain also the inequality for the norms. 
+ 
+ 
+ The cases m = 0 m=0 and m = 1 m=1 can now be used as the basis for the following
+induction argument. By Lemmas  12 and 17 ,
+ d ​ H d ​ s \frac{dH}{ds} and H ⁡ ( s ) / ( 1 − s ) H(s)/(1-s) belong to ℋ m − 2 r \mathcal{H}_{m-2}^{r} . Then, by the induction assumption, 
+ 
+
+ 
+ 
+ d ​ H d ​ s ​ ( s ) ​ ( 1 − s ) 1 / 2 − 1 2 ​ H ⁡ ( s ) ( 1 − s ) ​ ( 1 − s ) 1 / 2 ∈ ℋ m − 2 r . \displaystyle\frac{dH}{ds}(s)(1-s)^{1/2}-\frac{1}{2}\frac{H(s)}{(1-s)}(1-s)^{1/2}\in\mathcal{H}_{m-2}^{r}. 
+ 
+ 
+ Furthermore, 
+ 
+
+ 
+ 
+ | d ​ H d ​ s ​ ( s ) ​ ( 1 − s ) 1 / 2 − 1 2 ​ H ⁡ ( s ) ( 1 − s ) ​ ( 1 − s ) 1 / 2 | ℋ m − 2 r ≤ C ​ | H ⁡ ( s ) | ℋ m r . \left|\frac{dH}{ds}(s)(1-s)^{1/2}-\frac{1}{2}\frac{H(s)}{(1-s)}(1-s)^{1/2}\right|_{\mathcal{H}_{m-2}^{r}}\leq C\left|H(s)\right|_{\mathcal{H}_{m}^{r}}. 
+ 
+ (27) 
+ 
+ Noting that the expression on the left hand side equals d d ​ s ​ ( H ⁡ ( s ) ​ ( 1 − s ) 1 / 2 ) \frac{d}{ds}\left(H(s)(1-s)^{1/2}\right) , we have 
+ 
+
+ 
+ 
+ d d ​ s ​ ( H ⁡ ( s ) ​ ( 1 − s ) 1 / 2 ) ∈ ℋ m − 2 r . \frac{d}{ds}\left(H(s)(1-s)^{1/2}\right)\in\mathcal{H}_{m-2}^{r}. 
+ 
+ 
+ Since lim s → 1 H ⁡ ( s ) = 0 \lim\limits_{s\to 1}H(s)=0 , we may apply Lemma  12 to conclude that H ⁡ ( s ) ​ ( 1 − s ) 1 / 2 H(s)(1-s)^{1/2} also belongs to the class ℋ m r \mathcal{H}_{m}^{r} . Thus, it remains to show the inequality for the norms. First, we notice that, for all n ≥ 1 n\geq 1 , 
+ 
+
+ 
+ 
+ n ⁡ [ s n ] ​ H ​ ( s ) ​ ( 1 − s ) 1 / 2 \displaystyle n[s^{n}]H(s)(1-s)^{1/2} 
+ = [ s n − 1 ] ​ d d ​ s ​ ( H ⁡ ( s ) ​ ( 1 − s ) 1 / 2 ) \displaystyle=[s^{n-1}]\frac{d}{ds}\left(H(s)(1-s)^{1/2}\right) 
+ 
+ 
+ 
+ 
+ = [ s n − 1 ] ​ ( d ​ H d ​ s ​ ( s ) ​ ( 1 − s ) 1 / 2 − 1 2 ​ H ⁡ ( s ) ( 1 − s ) ​ ( 1 − s ) 1 / 2 ) . \displaystyle=[s^{n-1}]\left(\frac{dH}{ds}(s)(1-s)^{1/2}-\frac{1}{2}\frac{H(s)}{(1-s)}(1-s)^{1/2}\right). 
+ 
+ 
+ From this equality and from ( 27 ) we infer that 
+ 
+
+ 
+ 
+ | [ s n ] ​ H ​ ( s ) ​ ( 1 − s ) 1 / 2 | \displaystyle\left|[s^{n}]H(s)(1-s)^{1/2}\right| 
+ ≤ ( C ​ | H ⁡ ( s ) | ℋ m r + ε ) ​ log r ⁡ n n ​ ( n − 1 ) ( m + 1 ) / 2 \displaystyle\leq\left(C\left|H(s)\right|_{\mathcal{H}_{m}^{r}}+\varepsilon\right)\frac{\log^{r}n}{n(n-1)^{(m+1)/2}} 
+ 
+ 
+ 
+ 
+ ≤ ( 3 / 2 ) ( m + 1 ) / 2 ​ ( C ​ | H ⁡ ( s ) | ℋ m r + ε ) ​ log r ⁡ n n ( m + 3 ) / 2 , n ≥ 3 . \displaystyle\leq(3/2)^{(m+1)/2}\left(C\left|H(s)\right|_{\mathcal{H}_{m}^{r}}+\varepsilon\right)\frac{\log^{r}n}{n^{(m+3)/2}},\quad n\geq 3. 
+ 
+ 
+ Finally, 
+ 
+
+ 
+ 
+ 
+ | [ s 0 ] ​ H ​ ( s ) ​ ( 1 − s ) 1 / 2 | = | h 0 | ≤ | H ⁡ ( s ) | ℋ m r + ε , \displaystyle\left|[s^{0}]H(s)(1-s)^{1/2}\right|=|h_{0}|\leq\left|H(s)\right|_{\mathcal{H}_{m}^{r}}+\varepsilon, 
+ 
+ 
+ 
+ 
+ | [ s 1 ] ​ H ​ ( s ) ​ ( 1 − s ) 1 / 2 | = | h 0 ​ a 1 ( 2 ) + h 1 | ≤ 2 ​ ( | H ⁡ ( s ) | ℋ m r + ε ) , \displaystyle\left|[s^{1}]H(s)(1-s)^{1/2}\right|=|h_{0}a_{1}^{(2)}+h_{1}|\leq 2(\left|H(s)\right|_{\mathcal{H}_{m}^{r}}+\varepsilon), 
+ 
+ 
+ 
+ 
+ | [ s 1 ] ​ H ​ ( s ) ​ ( 1 − s ) 1 / 2 | = | h 0 ​ a 2 ( 2 ) + h 1 ​ a 1 ( 2 ) + h 2 | ≤ 3 ​ ( | H ⁡ ( s ) | ℋ m r + ε ) . \displaystyle\left|[s^{1}]H(s)(1-s)^{1/2}\right|=|h_{0}a_{2}^{(2)}+h_{1}a_{1}^{(2)}+h_{2}|\leq 3(\left|H(s)\right|_{\mathcal{H}_{m}^{r}}+\varepsilon). 
+ 
+ 
+ Combining these estimates and letting ε → 0 \varepsilon\to 0 , we obtain the desired bound for the norm.
+∎ 
+ 
+ 
+ 
+ Next lemma is the crucial part of the theory. For all earlier examples any multiplications keep parameter m m the same, but it happens that under multiplication by ( 1 − s ) − 1 / 2 (1-s)^{-1/2} parameter m m decreases by 1 1 . At the same time the function ( 1 − s ) − 1 / 2 (1-s)^{-1/2} arises naturally since [ s n ] ( 1 − s ) − 1 / 2 ∼ 1 π ​ n [s^{n}](1-s)^{-1/2}\sim\frac{1}{\sqrt{\pi n}} so we have to deal with this function. 
+ 
+ 
+ Lemma 19 . 
+ 
+ If H ⁡ ( s ) ∈ ℋ m r H(s)\in\mathcal{H}_{m}^{r} with some m ≥ 0 m\geq 0 then 
+ 
+
+ 
+ 
+ H ⁡ ( s ) 1 − s ∈ ℋ m − 1 r + δ m , \frac{H(s)}{\sqrt{1-s}}\in\mathcal{H}_{m-1}^{r+\delta_{m}}, 
+ 
+ 
+ where δ m = 𝟙 { m ​  is odd } \delta_{m}=\mathds{1}_{\{m\text{ is odd}\}} .
+Moreover, there exists a constant C C depending only on m m and r r such that 
+ 
+
+ 
+ 
+ | [ s n ] ​ H ⁡ ( s ) 1 − s | ≤ C ​ | H | ℋ m r ​ log r + δ m ⁡ n n ( m + 2 ) / 2 , n ≥ 2 \left|[s^{n}]\frac{H(s)}{\sqrt{1-s}}\right|\leq C|H|_{\mathcal{H}_{m}^{r}}\frac{\log^{r+\delta_{m}}n}{n^{(m+2)/2}},\quad n\geq 2 
+ 
+ 
+ and 
+ 
+
+ 
+ 
+ | H ⁡ ( s ) 1 − s | ℋ m r ≤ C ​ | H | ℋ m r . \left|\frac{H(s)}{\sqrt{1-s}}\right|_{\mathcal{H}_{m}^{r}}\leq C|H|_{\mathcal{H}_{m}^{r}}. 
+ 
+ 
+ 
+ 
+ 
+ Proof. 
+ 
+ We shall use the induction over m m again. The cases m = 0 m=0 and m = 1 m=1 will serve as a basis for our argument. First of all, we show that for m = 0 , 1 m=0,1 one has 
+ 
+
+ 
+ 
+ | [ s n ] ​ H ⁡ ( s ) 1 − s | = | ∑ k = 0 n h k ​ a n − k ( 1 ) | ≤ C ​ | H | ℋ m r ​ log r + δ m ⁡ n n ( m + 2 ) / 2 . \left|[s^{n}]\frac{H(s)}{\sqrt{1-s}}\right|=\left|\sum_{k=0}^{n}h_{k}a^{(1)}_{n-k}\right|\leq C|H|_{\mathcal{H}_{m}^{r}}\frac{\log^{r+\delta_{m}}n}{n^{(m+2)/2}}. 
+ 
+ (28) 
+ 
+ Split the sum in ( 28 ) into two parts: 
+ 
+
+ 
+ 
+ ∑ k = 0 n h k ​ a n − k ( 1 ) = ∑ k = 0 ⌊ n 2 ⌋ h k ​ a n − k ( 1 ) + ∑ k = ⌊ n 2 ⌋ + 1 n h k ​ a n − k ( 1 ) . \sum_{k=0}^{n}h_{k}a^{(1)}_{n-k}=\sum_{k=0}^{\lfloor\frac{n}{2}\rfloor}h_{k}a^{(1)}_{n-k}+\sum_{k=\lfloor\frac{n}{2}\rfloor+1}^{n}h_{k}a^{(1)}_{n-k}. 
+ 
+ (29) 
+ 
+ Due to the assumption H ⁡ ( s ) ∈ ℋ m r H(s)\in\mathcal{H}_{m}^{r} and Remark 11 , 
+ 
+
+ 
+ 
+ max k > ⌊ n / 2 ⌋ ⁡ | h k | ≤ | H ⁡ ( s ) | ℋ m r ​ L ​ ( m , r ) ​ log r ⁡ n n ( m + 3 ) / 2 . \max_{k>\lfloor n/2\rfloor}|h_{k}|\leq|H(s)|_{\mathcal{H}_{m}^{r}}L(m,r)\frac{\log^{r}n}{n^{(m+3)/2}}. 
+ 
+ 
+ Therefore, 
+ 
+
+ 
+ 
+ ∑ k = ⌊ n 2 ⌋ + 1 n | h k | ​ | a n − k ( 1 ) | \displaystyle\sum_{k=\lfloor\frac{n}{2}\rfloor+1}^{n}|h_{k}||a^{(1)}_{n-k}| 
+ ≤ | H ⁡ ( s ) | ℋ m r ​ L ​ ( m , r ) ​ log r ⁡ n n ( m + 3 ) / 2 ​ ∑ k = ⌊ n 2 ⌋ + 1 n | a n − k ( 1 ) | . \displaystyle\leq|H(s)|_{\mathcal{H}_{m}^{r}}L(m,r)\frac{\log^{r}n}{n^{(m+3)/2}}\sum_{k=\lfloor\frac{n}{2}\rfloor+1}^{n}|a^{(1)}_{n-k}|. 
+ 
+ (30) 
+ 
+ We know from ( 12 ) that 
+ 
+
+ 
+ 
+ a k ( 1 ) ∼ 1 π ​ k . \displaystyle a_{k}^{(1)}\sim\frac{1}{\sqrt{\pi k}}. 
+ 
+ (31) 
+ 
+ Consequently, 
+ 
+
+ 
+ 
+ ∑ k = ⌊ n 2 ⌋ + 1 n | a n − k ( 1 ) | = O ⁡ ( n 1 / 2 ) . \displaystyle\sum_{k=\lfloor\frac{n}{2}\rfloor+1}^{n}|a^{(1)}_{n-k}|=O(n^{1/2}). 
+ 
+ 
+ Combining this with ( 30 ), we conclude that 
+ 
+
+ 
+ 
+ ∑ k = ⌊ n 2 ⌋ + 1 n | h k | ​ | a n − k ( 1 ) | ≤ C ​ | H | ℋ m r ​ log r ⁡ n n ( m + 2 ) / 2 . \sum_{k=\lfloor\frac{n}{2}\rfloor+1}^{n}|h_{k}||a^{(1)}_{n-k}|\leq C|H|_{\mathcal{H}_{m}^{r}}\frac{\log^{r}n}{n^{(m+2)/2}}. 
+ 
+ (32) 
+ 
+ Using the equality
+ ∑ n = 0 ∞ h n = 0 \sum\limits_{n=0}^{\infty}h_{n}=0 , we obtain 
+ 
+
+ 
+ 
+ ∑ k = 0 ⌊ n 2 ⌋ h k ​ a n − k ( 1 ) \displaystyle\sum_{k=0}^{\lfloor\frac{n}{2}\rfloor}h_{k}a^{(1)}_{n-k} 
+ = ∑ k = 0 ⌊ n 2 ⌋ h k ​ a n − k ( 1 ) − a n ( 1 ) ​ ∑ k = 0 ∞ h k \displaystyle=\sum_{k=0}^{\lfloor\frac{n}{2}\rfloor}h_{k}a^{(1)}_{n-k}-a^{(1)}_{n}\sum_{k=0}^{\infty}h_{k} 
+ 
+ 
+ 
+ 
+ = ∑ k = 1 ⌊ n 2 ⌋ h k ​ ( a n − k ( 1 ) − a n ( 1 ) ) − a n ( 1 ) ​ ∑ k = ⌊ n 2 ⌋ + 1 ∞ h k . \displaystyle=\sum_{k=1}^{\lfloor\frac{n}{2}\rfloor}h_{k}(a^{(1)}_{n-k}-a^{(1)}_{n})-a^{(1)}_{n}\sum_{k=\lfloor\frac{n}{2}\rfloor+1}^{\infty}h_{k}. 
+ 
+ 
+ The assumption H ∈ ℋ m r H\in\mathcal{H}_{m}^{r} implies that 
+ 
+
+ 
+ 
+ | ∑ k = ⌊ n 2 ⌋ + 1 ∞ h k | ≤ C ​ | H | ℋ m r ​ log r ⁡ n n ( m + 1 ) / 2 . \left|\sum_{k=\lfloor\frac{n}{2}\rfloor+1}^{\infty}h_{k}\right|\leq C|H|_{\mathcal{H}_{m}^{r}}\frac{\log^{r}n}{n^{(m+1)/2}}. 
+ 
+ 
+ Combining this with ( 31 ), we get 
+ 
+
+ 
+ 
+ | a n ( 1 ) ​ ∑ k = ⌊ n 2 ⌋ + 1 ∞ h k | ≤ C ​ | H | ℋ m r ​ log r ⁡ n n ( m + 2 ) / 2 . \left|a^{(1)}_{n}\sum_{k=\lfloor\frac{n}{2}\rfloor+1}^{\infty}h_{k}\right|\leq C|H|_{\mathcal{H}_{m}^{r}}\frac{\log^{r}n}{n^{(m+2)/2}}. 
+ 
+ 
+ From this bound and from ( 32 ) we infer that ( 28 ) will be proven if we show that 
+ 
+
+ 
+ 
+ | ∑ k = 1 ⌊ n 2 ⌋ h k ​ ( a n − k ( 1 ) − a n ( 1 ) ) | ≤ C ​ | H | ℋ m r ​ log r ⁡ n n ( m + 2 ) / 2 . \left|\sum_{k=1}^{\lfloor\frac{n}{2}\rfloor}h_{k}(a^{(1)}_{n-k}-a^{(1)}_{n})\right|\leq C|H|_{\mathcal{H}_{m}^{r}}\frac{\log^{r}n}{n^{(m+2)/2}}. 
+ 
+ (33) 
+ 
+ In Lemma 7 we have shown that 
+ 
+
+ 
+ 
+ | a n − k ( 1 ) − a n ( 1 ) | ≤ c 1 ​ k n 3 / 2 , k ≤ n 2 . |a^{(1)}_{n-k}-a^{(1)}_{n}|\leq c_{1}\frac{k}{n^{3/2}},\quad k\leq\frac{n}{2}. 
+ 
+ 
+ Therefore, 
+ 
+
+ 
+ 
+ | ∑ k = 1 ⌊ n 2 ⌋ h k ( a n − k ( 1 ) − a n ( 1 ) ) | ≤ C n − 3 / 2 ∑ k = 1 ⌊ n 2 ⌋ k | h k | . \left|\sum_{k=1}^{\lfloor\frac{n}{2}\rfloor}h_{k}(a^{(1)}_{n-k}-a^{(1)}_{n})\right|\leq Cn^{-3/2}\sum_{k=1}^{\lfloor\frac{n}{2}\rfloor}k|h_{k}|. 
+ 
+ 
+ It remains to notice that 
+ 
+
+ 
+ 
+ ∑ k = 1 ⌊ n 2 ⌋ k ​ | h k | ≤ C ​ | H | ℋ m r ​ log r + δ m ⁡ n n ( m − 1 ) / 2 \displaystyle\sum_{k=1}^{\lfloor\frac{n}{2}\rfloor}k|h_{k}|\leq C|H|_{\mathcal{H}_{m}^{r}}\frac{\log^{r+\delta_{m}}n}{n^{(m-1)/2}} 
+ 
+ 
+ for m = 0 m=0 and for m = 1 m=1 .
+The value δ m \delta_{m} arises when we sum up the sequence of order 1 / n 1/n .
+Thus, ( 28 ) is proven. 
+ 
+ 
+ Now we turn to the ”orthogonality” property. Here we have to consider the case m = 1 m=1 only;
+for m = 0 m=0 there are no orthogonality restrictions in the definition of ℋ − 1 r \mathcal{H}_{-1}^{r} .
+We show a bit more than needed, we prove that 
+ 
+
+ 
+ 
+ ∑ n = 0 ∞ [ s n ] ​ H ⁡ ( s ) 1 − s = 0 \sum_{n=0}^{\infty}[s^{n}]\frac{H(s)}{\sqrt{1-s}}=0 
+ 
+ (34) 
+ 
+ for every H ∈ ℋ m r H\in\mathcal{H}_{m}^{r} , m ≥ 1 m\geq 1 .
+Fix some N ≥ 1 N\geq 1 and consider the partial sum 
+ 
+
+ 
+ 
+ ∑ n = 0 N [ s n ] ​ H ⁡ ( s ) 1 − s \displaystyle\sum_{n=0}^{N}[s^{n}]\frac{H(s)}{\sqrt{1-s}} 
+ = ∑ n = 0 N ∑ k = 0 n a k ( 1 ) ​ h n − k \displaystyle=\sum_{n=0}^{N}\sum_{k=0}^{n}a^{(1)}_{k}h_{n-k} 
+ 
+ 
+ 
+ 
+ = ∑ k = 0 N ∑ n = k N a k ( 1 ) ​ h n − k = ∑ k = 0 N a k ( 1 ) ​ ( ∑ n = 0 N − k h n ) . \displaystyle=\sum_{k=0}^{N}\sum_{n=k}^{N}a^{(1)}_{k}h_{n-k}=\sum_{k=0}^{N}a^{(1)}_{k}\left(\sum_{n=0}^{N-k}h_{n}\right). 
+ 
+ 
+ Set, for brevity, 
+ 
+
+ 
+ 
+ v n := ∑ k = 0 n h k . v_{n}:=\sum\limits_{k=0}^{n}h_{k}. 
+ 
+ 
+ Since H ⁡ ( s ) ∈ ℋ 1 r H(s)\in\mathcal{H}_{1}^{r} one has ∑ k = 0 ∞ h n = 0 \sum_{k=0}^{\infty}h_{n}=0 and, consequently, 
+ 
+
+ 
+ 
+ v n = − ∑ k = n + 1 ∞ h k . v_{n}=-\sum\limits_{k=n+1}^{\infty}h_{k}. 
+ 
+ 
+ We know that h n = O ⁡ ( log r ⁡ n n 2 ) h_{n}=O\left(\frac{\log^{r}n}{n^{2}}\right) . Consequently,
+ v n = O ⁡ ( log r ⁡ n n ) v_{n}=O\left(\frac{\log^{r}n}{n}\right) . This bound implies that, for some constants C 0 C_{0} and C 1 C_{1} , 
+ 
+
+ 
+ 
+ | ∑ k = 0 ⌊ N 2 ⌋ a k ( 1 ) ​ v N − k | \displaystyle\left|\sum_{k=0}^{\lfloor\frac{N}{2}\rfloor}a^{(1)}_{k}v_{N-k}\right| 
+ ≤ C 0 ​ log r ⁡ N N ​ ∑ k = 0 ⌊ N 2 ⌋ a k ( 1 ) \displaystyle\leq C_{0}\frac{\log^{r}N}{N}\sum_{k=0}^{\lfloor\frac{N}{2}\rfloor}a^{(1)}_{k} 
+ 
+ 
+ 
+ 
+ ≤ C 1 ​ log r ⁡ N N ​ N → 0 as  ​ N → ∞ , \displaystyle\leq C_{1}\frac{\log^{r}N}{N}\sqrt{N}\rightarrow 0\quad\text{as }N\to\infty, 
+ 
+ 
+ in the last step we have used again the relation
+ a k ( 1 ) ∼ 1 π ​ n a_{k}^{(1)}\sim\frac{1}{\sqrt{\pi n}} .
+By the same fact, for some constants C 2 , C 3 C_{2},C_{3} , 
+ 
+
+ 
+ 
+ | ∑ k = ⌊ N 2 ⌋ + 1 N a k ( 1 ) ​ v N − k | \displaystyle\left|\sum_{k=\lfloor\frac{N}{2}\rfloor+1}^{N}a^{(1)}_{k}v_{N-k}\right| 
+ ≤ C 2 N ​ ∑ k = ⌊ N 2 ⌋ + 1 N | v N − k | ≤ C 2 N ​ ∑ k = 0 N | v k | \displaystyle\leq\frac{C_{2}}{\sqrt{N}}\sum_{k=\lfloor\frac{N}{2}\rfloor+1}^{N}|v_{N-k}|\leq\frac{C_{2}}{\sqrt{N}}\sum_{k=0}^{N}|v_{k}| 
+ 
+ 
+ 
+ 
+ ≤ C 3 N ​ ( 2 + ∑ k = 2 N log r ⁡ k k ) ≤ C 3 ​ log r + 1 ⁡ N N → 0 as  ​ N → ∞ . \displaystyle\leq\frac{C_{3}}{\sqrt{N}}\left(2+\sum_{k=2}^{N}\frac{\log^{r}k}{k}\right)\leq C_{3}\frac{\log^{r+1}N}{\sqrt{N}}\rightarrow 0\quad\text{as }N\to\infty. 
+ 
+ 
+ Therefore, the sequence of partial sums
+ ∑ n = 0 N [ s n ] ​ H ⁡ ( s ) ( 1 − s ) 1 / 2 \sum_{n=0}^{N}[s^{n}]\frac{H(s)}{(1-s)^{1/2}} converges to zero, and
+( 34 ) holds. 
+ 
+ 
+ So we have proved the lemma for m = 0 , 1 m=0,1 . Now we apply the induction argument.
+Fix some m ≥ 2 m\geq 2 and assume that the lemma is valid for all smaller indices. Clearly, 
+ 
+
+ 
+ 
+ d d ​ s ​ H ⁡ ( s ) 1 − s = d ​ H d ​ s ​ ( s ) 1 − s − 1 2 ​ H ⁡ ( s ) 1 − s ​ 1 1 − s . \frac{d}{ds}\frac{H(s)}{\sqrt{1-s}}=\frac{\frac{dH}{ds}(s)}{\sqrt{1-s}}-\frac{1}{2}\frac{H(s)}{1-s}\frac{1}{\sqrt{1-s}}. 
+ 
+ 
+ We already have shown in Lemmata 12 and 17 that if H ∈ ℋ m r H\in\mathcal{H}_{m}^{r} then 
+ 
+
+ 
+ 
+ H ⁡ ( s ) 1 − s , d ​ H d ​ s ​ ( s ) ∈ ℋ m − 2 r . \frac{H(s)}{1-s},\frac{dH}{ds}(s)\in\mathcal{H}_{m-2}^{r}. 
+ 
+ 
+ By the induction assumption, 
+ 
+
+ 
+ 
+ d ​ H d ​ s ​ ( s ) 1 − s , H ⁡ ( s ) 1 − s ​ 1 1 − s ∈ ℋ m − 3 r + δ m . \frac{\frac{dH}{ds}(s)}{\sqrt{1-s}},\frac{H(s)}{1-s}\frac{1}{\sqrt{1-s}}\in\mathcal{H}_{m-3}^{r+\delta_{m}}. 
+ 
+ 
+ Consequently, 
+ 
+
+ 
+ 
+ d d ​ s ​ H ⁡ ( s ) 1 − s ∈ ℋ m − 3 r + δ m . \frac{d}{ds}\frac{H(s)}{\sqrt{1-s}}\in\mathcal{H}_{m-3}^{r+\delta_{m}}. 
+ 
+ 
+ Since we have proved ( 34 ) we have lim s → 1 H ⁡ ( s ) / 1 − s = 0 \lim\limits_{s\to 1}H(s)/\sqrt{1-s}=0 and we may apply Lemma  12 to get 
+ 
+
+ 
+ 
+ H ⁡ ( s ) 1 − s ∈ ℋ m − 1 r + δ m . \frac{H(s)}{\sqrt{1-s}}\in\mathcal{H}_{m-1}^{r+\delta_{m}}. 
+ 
+ 
+ ∎ 
+ 
+ 
+ 
+ Lemma 20 . 
+ 
+ Assume that H ⁡ ( s ) = ∑ k = 0 ∞ h k ​ s k H(s)=\sum_{k=0}^{\infty}h_{k}s^{k} belongs to ℋ m r \mathcal{H}_{m}^{r} with some m ≥ 0 m\geq 0 .
+Then, for every j ≥ 1 j\geq 1 there exists a constant A j A_{j} depending on j , m j,m and r r only such that 
+ 
+
+ 
+ 
+ ∑ k = 0 N n a n − k ( j ) ​ h k ≤ A j ​ | H ⁡ ( s ) | ℋ m r ​ ( log ⁡ n ) r + δ m n ( m + 2 ​ j ) / 2 \sum_{k=0}^{N_{n}}a_{n-k}^{(j)}h_{k}\leq A_{j}|H(s)|_{\mathcal{H}_{m}^{r}}\frac{(\log n)^{r+\delta_{m}}}{n^{(m+2j)/2}} 
+ 
+ 
+ for all N n ∈ [ n 3 , 2 ​ n 3 ] N_{n}\in\left[\frac{n}{3},\frac{2n}{3}\right] . 
+ 
+ 
+ 
+ Proof. 
+ 
+ Set 
+ 
+
+ 
+ 
+ v k := ∑ l = 0 k h l , k ≥ 0 . v_{k}:=\sum_{l=0}^{k}h_{l},\quad k\geq 0. 
+ 
+ 
+ Then one has 
+ 
+
+ 
+ 
+ ∑ k = 0 N n a n − k ( j ) ​ h k \displaystyle\sum_{k=0}^{N_{n}}a_{n-k}^{(j)}h_{k} 
+ = a n ( j ) ​ v 0 + ∑ k = 1 N n a n − k ( j ) ​ ( v k − v k − 1 ) \displaystyle=a_{n}^{(j)}v_{0}+\sum_{k=1}^{N_{n}}a_{n-k}^{(j)}(v_{k}-v_{k-1}) 
+ 
+ 
+ 
+ 
+ = ( a n ( j ) − a n − 1 ( j ) ) ​ v 0 + ∑ k = 1 N n a n − k ( j ) ​ v k − ∑ k = 2 N n a n − k ( j ) ​ v k − 1 \displaystyle=(a_{n}^{(j)}-a_{n-1}^{(j)})v_{0}+\sum_{k=1}^{N_{n}}a_{n-k}^{(j)}v_{k}-\sum_{k=2}^{N_{n}}a_{n-k}^{(j)}v_{k-1} 
+ 
+ 
+ 
+ 
+ = ( a n ( j ) − a n − 1 ( j ) ) ​ v 0 + ∑ k = 1 N n − 1 ( a n − k ( j ) − a n − k − 1 ( j ) ) ​ v k + a n − N n ( j ) ​ v N n \displaystyle=(a_{n}^{(j)}-a_{n-1}^{(j)})v_{0}+\sum_{k=1}^{N_{n}-1}(a_{n-k}^{(j)}-a_{n-k-1}^{(j)})v_{k}+a_{n-N_{n}}^{(j)}v_{N_{n}} 
+ 
+ 
+ 
+ 
+ = ∑ k = 0 N n − 1 ( a n − k ( j ) − a n − k − 1 ( j ) ) ​ v k + a n − N n ( j ) ​ v N n . \displaystyle=\sum_{k=0}^{N_{n}-1}(a_{n-k}^{(j)}-a_{n-k-1}^{(j)})v_{k}+a_{n-N_{n}}^{(j)}v_{N_{n}}. 
+ 
+ 
+ We know from Lemma 7 that a n ( j ) − a n − 1 ( j ) = a n ( j + 1 ) a_{n}^{(j)}-a_{n-1}^{(j)}=a_{n}^{(j+1)} . Therefore, 
+ 
+
+ 
+ 
+ ∑ k = 0 N n a n − k ( j ) ​ h k = ∑ k = 0 N n − 1 a n − k ( j + 1 ) ​ v k + a n − N n ( j ) ​ v N n . \sum_{k=0}^{N_{n}}a_{n-k}^{(j)}h_{k}=\sum_{k=0}^{N_{n}-1}a_{n-k}^{(j+1)}v_{k}+a_{n-N_{n}}^{(j)}v_{N_{n}}. 
+ 
+ (35) 
+ 
+ Since H ∈ ℋ m r H\in\mathcal{H}_{m}^{r} with m ≥ 0 m\geq 0 , ∑ ℓ = 0 ∞ h ℓ = 0 \sum_{\ell=0}^{\infty}h_{\ell}=0 so we get 
+ 
+
+ 
+ 
+ | v k | \displaystyle|v_{k}| 
+ = | ∑ ℓ = k + 1 ∞ h ℓ | ≤ | H ⁡ ( s ) | ℋ m r ​ ∑ ℓ = k + 1 ∞ log r ⁡ ℓ ℓ ( m + 3 ) / 2 \displaystyle=\left|\sum_{\ell=k+1}^{\infty}h_{\ell}\right|\leq|H(s)|_{\mathcal{H}_{m}^{r}}\sum_{\ell=k+1}^{\infty}\frac{\log^{r}\ell}{\ell^{(m+3)/2}} 
+ 
+ 
+ 
+ 
+ ≤ | H ⁡ ( s ) | ℋ m r ​ θ ​ ( r , m ) ​ log r ⁡ k k ( m + 1 ) / 2 , k ≥ 2 , \displaystyle\leq|H(s)|_{\mathcal{H}_{m}^{r}}\theta(r,m)\frac{\log^{r}k}{k^{(m+1)/2}},\quad k\geq 2, 
+ 
+ (36) 
+ 
+ where 
+ 
+
+ 
+ 
+ θ ⁡ ( r , m ) := max k ≥ 2 ⁡ k ( m + 1 ) / 2 log r ⁡ k ​ ∑ ℓ = k + 1 ∞ log r ⁡ ℓ ℓ ( m + 3 ) / 2 < ∞ . \theta(r,m):=\max_{k\geq 2}\frac{k^{(m+1)/2}}{\log^{r}k}\sum_{\ell=k+1}^{\infty}\frac{\log^{r}\ell}{\ell^{(m+3)/2}}<\infty. 
+ 
+ 
+ Combining this with the estimate | a n ( j ) | ≤ C j ​ n − j + 1 / 2 |a_{n}^{(j)}|\leq C_{j}n^{-j+1/2} , we infer from
+( 35 ) that 
+ 
+
+ 
+ 
+ | ∑ k = 0 N n a n − k ( j ) ​ h k − ∑ k = 0 N n a n − k ( j + 1 ) ​ v k | = | a n − N n ( j ) ​ v N n | ≤ θ ~ ​ ( j , r , m ) ​ | H ⁡ ( s ) | ℋ m r ​ ( log ⁡ n ) r n ( m + 2 ​ j ) / 2 \left|\sum_{k=0}^{N_{n}}a_{n-k}^{(j)}h_{k}-\sum_{k=0}^{N_{n}}a_{n-k}^{(j+1)}v_{k}\right|=|a_{n-N_{n}}^{(j)}v_{N_{n}}|\leq\tilde{\theta}(j,r,m)|H(s)|_{\mathcal{H}_{m}^{r}}\frac{(\log n)^{r}}{n^{(m+2j)/2}} 
+ 
+ 
+ for some finite constant θ ~ ​ ( j , r , m ) \tilde{\theta}(j,r,m) , which does not depend on the the sequence
+ { h n } \{h_{n}\} . 
+ 
+ 
+ Now we can conclude that if the lemma is valid for the sequence { v n } \{v_{n}\} then it is also valid for the sequence { h n } \{h_{n}\} . Noting that the generating function of { v n } \{v_{n}\} belongs to ℋ m − 2 r \mathcal{H}_{m-2}^{r} for any H ∈ ℋ m r H\in\mathcal{H}_{m}^{r} and any m ≥ 2 m\geq 2 , we see that it remains to prove the lemma for m = 0 m=0 and m = 1 m=1 . Using ( 36 ), one gets easily, for m = 0 m=0 and m = 1 m=1 , 
+ 
+
+ 
+ 
+ | ∑ k = 0 N n a n − k ( j + 1 ) ​ v k | \displaystyle\left|\sum_{k=0}^{N_{n}}a_{n-k}^{(j+1)}v_{k}\right| 
+ ≤ ∑ k = 0 N n | a n − k ( j + 1 ) | ​ | v k | \displaystyle\leq\sum_{k=0}^{N_{n}}|a_{n-k}^{(j+1)}||v_{k}| 
+ 
+ 
+ 
+ 
+ ≤ C j ​ n − j − 1 / 2 ​ ( 2 ​ | H ⁡ ( s ) | ℋ m r + ∑ k = 2 N n | v k | ) \displaystyle\leq C_{j}n^{-j-1/2}(2|H(s)|_{\mathcal{H}_{m}^{r}}+\sum_{k=2}^{N_{n}}|v_{k}|) 
+ 
+ 
+ 
+ 
+ ≤ Θ ​ | H ⁡ ( s ) | ℋ m r ​ n − j − 1 / 2 ​ ( log ⁡ n ) r + δ m n ( m − 1 ) / 2 , \displaystyle\leq\Theta|H(s)|_{\mathcal{H}_{m}^{r}}n^{-j-1/2}\frac{(\log n)^{r+\delta_{m}}}{n^{(m-1)/2}}, 
+ 
+ 
+ where Θ \Theta is a constant depending only on j j and r r . Thus, the proof is finished.∎ 
+ 
+ 
+ 
+ Definition 21 . 
+ 
+ We shall say that a generating function H H belongs to the class
+ ℛ k , m r , \mathcal{R}_{k,m}^{r}, with m ≥ k ≥ − 1 m\geq k\geq-1 if there exist numbers
+ q i , i = k , … , m q_{i},i=k,\dots,m such that 
+ 
+
+ 
+ 
+ H ⁡ ( s ) − ∑ i = k m q i ​ ( 1 − s ) i / 2 ∈ ℋ m r . H(s)-\sum_{i=k}^{m}q_{i}(1-s)^{i/2}\in\mathcal{H}_{m}^{r}. 
+ 
+ (37) 
+ 
+ 
+ 
+ 
+ The following simple lemma underlines the importance of the class ℛ k , m r \mathcal{R}_{k,m}^{r} 
+for our approach. 
+ 
+ 
+ Lemma 22 . 
+ 
+ A generating function H ⁡ ( s ) H(s) belongs to the class ℛ k , m r \mathcal{R}_{k,m}^{r} with k = − 1 k=-1 or k = 0 k=0 if and only if 
+ 
+
+ 
+ 
+ [ s n ] ​ H ​ ( s ) = ∑ j = ⌊ k + 1 2 ⌋ ⌊ m + 1 2 ⌋ μ j ​ a n ( j + 1 ) + O ⁡ ( log r ⁡ n n ( m + 3 ) / 2 ) . [s^{n}]H(s)=\sum_{j=\lfloor\frac{k+1}{2}\rfloor}^{\lfloor\frac{m+1}{2}\rfloor}\mu_{j}a_{n}^{(j+1)}+O\left(\frac{\log^{r}n}{n^{(m+3)/2}}\right). 
+ 
+ (38) 
+ 
+ 
+ 
+ 
+ Proof. 
+ 
+ Assume that H ⁡ ( s ) ∈ ℛ k , m r H(s)\in\mathcal{R}_{k,m}^{r} . Set 
+ 
+
+ 
+ 
+ H ~ ​ ( s ) = H ⁡ ( s ) − ∑ i = k m q i ​ ( 1 − s ) i / 2 . \widetilde{H}(s)=H(s)-\sum_{i=k}^{m}q_{i}(1-s)^{i/2}. 
+ 
+ 
+ Then H ~ ​ ( s ) ∈ ℋ m r \widetilde{H}(s)\in\mathcal{H}_{m}^{r} and 
+ 
+
+ 
+ 
+ H ⁡ ( s ) = ∑ i = k m q i ​ ( 1 − s ) i / 2 + H ~ ​ ( s ) . H(s)=\sum_{i=k}^{m}q_{i}(1-s)^{i/2}+\widetilde{H}(s). 
+ 
+ 
+ Rewriting this equality in terms of coefficients we obtain ( 38 )
+with μ j = q 2 ​ j − 1 \mu_{j}=q_{2j-1} . 
+ 
+ 
+ Assume now that ( 38 ) holds and denote 
+ 
+
+ 
+ 
+ δ n := [ s n ] ​ H ​ ( s ) − ∑ j = ⌊ k + 1 2 ⌋ j = ⌊ m + 1 2 ⌋ μ j ​ a n ( j + 1 ) . \delta_{n}:=[s^{n}]H(s)-\sum_{j=\lfloor\frac{k+1}{2}\rfloor}^{j=\lfloor\frac{m+1}{2}\rfloor}\mu_{j}a_{n}^{(j+1)}. 
+ 
+ 
+ Therefore, one has the following equality for the generating functions: 
+ 
+
+ 
+ 
+ H ⁡ ( s ) = ∑ j = ⌊ k + 1 2 ⌋ j = ⌊ m + 1 2 ⌋ μ j ​ ( 1 − s ) j − 1 / 2 + ∑ n = 0 ∞ δ n ​ s n . H(s)=\sum_{j=\lfloor\frac{k+1}{2}\rfloor}^{j=\lfloor\frac{m+1}{2}\rfloor}\mu_{j}(1-s)^{j-1/2}+\sum_{n=0}^{\infty}\delta_{n}s^{n}. 
+ 
+ 
+ We know that δ n = O ⁡ ( log r ⁡ n n ( m + 3 ) / 2 ) \delta_{n}=O\left(\frac{\log^{r}n}{n^{(m+3)/2}}\right) , but the generating function of { δ n } \{\delta_{n}\} is not necessarily orthogonal to polynomials. But the function 
+ 
+
+ 
+ 
+ ∑ n = 0 ∞ δ n ​ s n − ∑ 0 ≤ ℓ ≤ m 2 ( 1 − s ) ℓ ​ ( − 1 ) ℓ ​ d ℓ d ​ s ℓ ​ ( ∑ n = 0 ∞ δ n ​ s n ) | s = 1 \sum_{n=0}^{\infty}\delta_{n}s^{n}-\sum_{0\leq\ell\leq\frac{m}{2}}(1-s)^{\ell}(-1)^{\ell}\frac{d^{\ell}}{ds^{\ell}}\left(\sum_{n=0}^{\infty}\delta_{n}s^{n}\right)\Big|_{s=1} 
+ 
+ 
+ is orthogonal to any polynomial of degree which does not exceed m / 2 m/2 . This gives ( 37 ) with 
+ 
+
+ 
+ 
+ q 2 ​ i − 1 = μ i and q 2 ​ i = ( − 1 ) i ​ d i d ​ s i ​ ( ∑ n = 0 ∞ δ n ​ s n ) | s = 1 = ( − 1 ) i ​ ∑ n = i ∞ n ! ( n − i ) ! ​ δ n . q_{2i-1}=\mu_{i}\quad\text{and}\quad q_{2i}=(-1)^{i}\frac{d^{i}}{ds^{i}}\left(\sum_{n=0}^{\infty}\delta_{n}s^{n}\right)\Bigg|_{s=1}=(-1)^{i}\sum_{n=i}^{\infty}\frac{n!}{(n-i)!}\delta_{n}. 
+ 
+ 
+ Thus, the proof is complete.
+∎ 
+ 
+ 
+ 
+ Lemma 23 . 
+ 
+ For all m ≥ k ≥ 1 m\geq k\geq 1 one has 
+ 
+
+ 
+ 
+ H ⁡ ( s ) − H ⁡ ( 1 ) ∈ ℛ k , m r ⟺ d ​ H d ​ s ∈ ℛ k − 2 , m − 2 r . H(s)-H(1)\in\mathcal{R}_{k,m}^{r}\Longleftrightarrow\frac{dH}{ds}\in\mathcal{R}_{k-2,m-2}^{r}. 
+ 
+ 
+ 
+ 
+ 
+ Proof. 
+ 
+ The desired equivalence follows from the equality 
+ 
+
+ 
+ 
+ d d ​ s ( ∑ i = k m q i ( 1 − s ) i / 2 ) = ∑ i = k m − i 2 q i ( 1 − s ) i / 2 − 1 = ∑ i = k − 2 m − 2 ( − i + 2 2 q i + 2 ) ( 1 − s ) i / 2 \frac{d}{ds}\left(\sum_{i=k}^{m}q_{i}(1-s)^{i/2}\right)=\sum_{i=k}^{m}-\frac{i}{2}q_{i}(1-s)^{i/2-1}=\sum_{i=k-2}^{m-2}\left(-\frac{i+2}{2}q_{i+2}\right)(1-s)^{i/2} 
+ 
+ 
+ and from Lemma 12 .
+∎ 
+ 
+ 
+ 
+ Lemma 24 . 
+ 
+ If H ∈ ℛ k 0 , m 0 r H\in\mathcal{R}_{k_{0},m_{0}}^{r} and G ∈ ℛ k 1 , m 1 r G\in\mathcal{R}_{k_{1},m_{1}}^{r} with k 0 ≤ k 1 k_{0}\leq k_{1} and m 0 ≤ m 1 m_{0}\leq m_{1} , then 
+ 
+ (i) 
+ 
+ H + G ∈ ℛ k 0 , m 0 r H+G\in\mathcal{R}_{k_{0},m_{0}}^{r} , 
+ 
+ (ii) 
+ 
+ H ⋅ G ∈ ℛ k 0 , m 0 r H\cdot G\in\mathcal{R}_{k_{0},m_{0}}^{r}\; if k 0 ≥ 0 \;k_{0}\geq 0 , 
+ 
+ (iii) 
+ 
+ H ⋅ G ∈ ℛ k 1 − 1 , m 0 ∧ ( m 1 − 1 ) r + δ H\cdot G\in\mathcal{R}_{k_{1}-1,m_{0}\wedge(m_{1}-1)}^{r+{\color[rgb]{1,0,0}\delta}}\; if k 0 = − 1 \;k_{0}=-1 and k 1 ≥ 0 k_{1}\geq 0 . 
+ 
+ 
+ where δ = 𝟙 { m 1 ≡ 1 mod 2 } ⋅ 𝟙 m 1 ≤ m 0 + 1 \delta=\mathds{1}_{\{m_{1}\equiv 1\mod 2\}}\cdot\mathds{1}_{m_{1}\leq m_{0}+1} . 
+ 
+ 
+ 
+ Proof. 
+ 
+ The first statement is immediate from the relation
+ ℛ k 0 , m 0 r ⊂ ℛ k 1 , m 1 r \mathcal{R}_{k_{0},m_{0}}^{r}\subset\mathcal{R}_{k_{1},m_{1}}^{r} . 
+ 
+ 
+ It follows from the assumptions H ∈ ℛ k 0 , m 0 r H\in\mathcal{R}_{k_{0},m_{0}}^{r} and G ∈ ℛ k 1 , m 1 r G\in\mathcal{R}_{k_{1},m_{1}}^{r} that 
+ 
+
+ 
+ 
+ H ⁡ ( s ) = ∑ i = k 0 m 0 q i H ​ ( 1 − s ) i / 2 + H 0 ​ ( s ) H(s)=\sum_{i=k_{0}}^{m_{0}}q^{H}_{i}(1-s)^{i/2}+H_{0}(s) 
+ 
+ 
+ and 
+ 
+
+ 
+ 
+ G ⁡ ( s ) = ∑ i = k 1 m 1 q i G ​ ( 1 − s ) i / 2 + G 0 ​ ( s ) , G(s)=\sum_{i=k_{1}}^{m_{1}}q^{G}_{i}(1-s)^{i/2}+G_{0}(s), 
+ 
+ 
+ where 
+ 
+
+ 
+ 
+ H 0 ∈ ℋ m 0 r and G 0 ∈ ℋ m 1 r . H_{0}\in\mathcal{H}_{m_{0}}^{r}\quad\text{and}\quad G_{0}\in\mathcal{H}_{m_{1}}^{r}. 
+ 
+ 
+ Therefore, 
+ 
+
+ 
+ 
+ H ⁡ ( s ) ​ G ​ ( s ) = ( ∑ i = k 0 m 0 q i H ​ ( 1 − s ) i / 2 + H 0 ​ ( s ) ) ​ ( ∑ i = k 1 m 1 q i G ​ ( 1 − s ) i / 2 + G 0 ​ ( s ) ) . H(s)G(s)=\left(\sum_{i=k_{0}}^{m_{0}}q^{H}_{i}(1-s)^{i/2}+H_{0}(s)\right)\left(\sum_{i=k_{1}}^{m_{1}}q^{G}_{i}(1-s)^{i/2}+G_{0}(s)\right). 
+ 
+ 
+ 
+ 
+ If k 0 ≥ 0 k_{0}\geq 0 then the statement in (ii) follows from Lemmata  13 and 18 . 
+ 
+ 
+ To prove the last statement we notice that 
+ 
+
+ 
+ 
+ H ⁡ ( s ) ​ G ​ ( s ) \displaystyle H(s)G(s) 
+ = ∑ i = − 1 m 0 ∑ j = k 1 m 1 q i H ​ q j G ​ ( 1 − s ) ( i + j ) / 2 + ∑ j = k 1 m 1 q j G ​ ( 1 − s ) j / 2 ​ H 0 ​ ( s ) \displaystyle=\sum_{i=-1}^{m_{0}}\sum_{j=k_{1}}^{m_{1}}q_{i}^{H}q_{j}^{G}(1-s)^{(i+j)/2}+\sum_{j=k_{1}}^{m_{1}}q_{j}^{G}(1-s)^{j/2}H_{0}(s) 
+ 
+ 
+ 
+ 
+ + q − 1 H ​ G 0 ​ ( s ) 1 − s + ∑ i = 0 m 0 q i H ​ ( 1 − s ) i / 2 ​ G 0 ​ ( s ) + H 0 ​ ( s ) ​ G 0 ​ ( s ) . \displaystyle\hskip 28.45274pt+q^{H}_{-1}\frac{G_{0}(s)}{\sqrt{1-s}}+\sum_{i=0}^{m_{0}}q_{i}^{H}(1-s)^{i/2}G_{0}(s)+H_{0}(s)G_{0}(s). 
+ 
+ 
+ By Lemma 19 , 
+ 
+
+ 
+ 
+ G 0 ​ ( s ) 1 − s ∈ ℋ m 1 − 1 r + δ m 1 . \frac{G_{0}(s)}{\sqrt{1-s}}\in\mathcal{H}_{m_{1}-1}^{r+\delta_{m_{1}}}. 
+ 
+ 
+ Moreover, by Lemma  18 , 
+ 
+
+ 
+ 
+ ∑ i = 0 m 0 − 1 q i H ​ ( 1 − s ) i / 2 ​ G 0 ​ ( s ) ∈ ℋ m 1 r \sum_{i=0}^{m_{0}-1}q_{i}^{H}(1-s)^{i/2}G_{0}(s)\in\mathcal{H}_{m_{1}}^{r} 
+ 
+ 
+ and 
+ 
+
+ 
+ 
+ ∑ j = k 1 m 1 − 1 q j G ​ ( 1 − s ) j / 2 ​ H 0 ​ ( s ) ∈ ℋ m 0 r . \sum_{j=k_{1}}^{m_{1}-1}q_{j}^{G}(1-s)^{j/2}H_{0}(s)\in\mathcal{H}_{m_{0}}^{r}. 
+ 
+ 
+ Finally, by Lemma 13 , H 0 ​ ( s ) ​ G 0 ​ ( s ) H_{0}(s)G_{0}(s) belongs to ℋ m 0 r \mathcal{H}_{m_{0}}^{r} . So we can write 
+ 
+
+ 
+ 
+ H ⁡ ( s ) ​ G ​ ( s ) − ∑ i = − 1 m 0 ∑ j = k 1 m 1 q i H ​ q j G ​ ( 1 − s ) ( i + j ) / 2 ∈ ℋ m 0 r ∪ ℋ m 1 − 1 r + δ m 1 \displaystyle H(s)G(s)-\sum_{i=-1}^{m_{0}}\sum_{j=k_{1}}^{m_{1}}q_{i}^{H}q_{j}^{G}(1-s)^{(i+j)/2}\in\mathcal{H}_{m_{0}}^{r}\cup\mathcal{H}_{m_{1}-1}^{r+\delta_{m_{1}}} 
+ 
+ 
+ If m 1 > m 0 + 1 m_{1}>m_{0}+1 then ℋ m 1 − 1 r + δ m 1 ⊂ ℋ m 0 r \mathcal{H}_{m_{1}-1}^{r+\delta_{m_{1}}}\subset\mathcal{H}_{m_{0}}^{r} . Otherwise
+ ℋ m 0 r ⊂ ℋ m 1 − 1 r + δ m 1 \mathcal{H}_{m_{0}}^{r}\subset\mathcal{H}_{m_{1}-1}^{r+\delta_{m_{1}}} .
+So it is the only rest to mention that the minimal value of ( i + j ) (i+j) equals k 1 − 1 k_{1}-1 .
+∎ 
+ 
+ 
+ 
+ Lemma 25 . 
+ 
+ If k ≥ 1 k\geq 1 and λ ∈ ℝ \lambda\in\mathbb{R} then 
+ 
+
+ 
+ 
+ e λ ​ ( 1 − s ) k / 2 ∈ ℛ 0 , m 0 for every  ​ m ≥ 1 . e^{\lambda(1-s)^{k/2}}\in\mathcal{R}_{0,m}^{0}\quad\text{for every }m\geq 1. 
+ 
+ 
+ 
+ 
+ 
+ Proof. 
+ 
+ By definition of the exponent: 
+ 
+
+ 
+ 
+ e λ ​ ( 1 − s ) k / 2 \displaystyle e^{\lambda(1-s)^{k/2}} 
+ = ∑ n = 0 m λ n ​ ( 1 − s ) k ​ n / 2 n ! + ∑ n = m + 1 ∞ λ n ​ ( 1 − s ) k ​ n / 2 n ! \displaystyle=\sum_{n=0}^{m}\frac{\lambda^{n}(1-s)^{kn/2}}{n!}+\sum_{n=m+1}^{\infty}\frac{\lambda^{n}(1-s)^{kn/2}}{n!} 
+ 
+ 
+ 
+ 
+ = ∑ n = 0 m λ n ​ ( 1 − s ) k ​ n / 2 n ! + ∑ r = 0 m ∑ l = 1 ∞ λ l ⁡ ( m + 1 ) + r ​ ( 1 − s ) k ⁡ ( l ⁡ ( m + 1 ) + r ) / 2 ( l ⁡ ( m + 1 ) + r ) ! . \displaystyle=\sum_{n=0}^{m}\frac{\lambda^{n}(1-s)^{kn/2}}{n!}+\sum_{r=0}^{m}\sum_{l=1}^{\infty}\frac{\lambda^{l(m+1)+r}(1-s)^{k(l(m+1)+r)/2}}{(l(m+1)+r)!}. 
+ 
+ 
+ For every fixed r r , 
+ 
+
+ 
+ 
+ ∑ l = 1 ∞ λ l ⁡ ( m + 1 ) + r ​ ( 1 − s ) k ⁡ ( l ⁡ ( m + 1 ) + r ) / 2 ( l ⁡ ( m + 1 ) + r ) ! = λ r ​ ( 1 − s ) k ​ r / 2 ​ ∑ l = 1 ∞ ( λ ( m + 1 ) ​ ( 1 − s ) k ⁡ ( m + 1 ) / 2 ) l ( ( m + 1 ) ​ l + r ) ! . \sum_{l=1}^{\infty}\frac{\lambda^{l(m+1)+r}(1-s)^{k(l(m+1)+r)/2}}{(l(m+1)+r)!}=\lambda^{r}(1-s)^{kr/2}\sum_{l=1}^{\infty}\frac{\left(\lambda^{(m+1)}(1-s)^{k(m+1)/2}\right)^{l}}{((m+1)l+r)!}. 
+ 
+ 
+ By Lemma  16 , ( 1 − s ) k ⁡ ( m + 1 ) / 2 ∈ ℋ k ⁡ ( m + 1 ) − 1 0 ⊂ ℋ m 0 (1-s)^{k(m+1)/2}\in\mathcal{H}^{0}_{k(m+1)-1}\subset\mathcal{H}_{m}^{0} .
+Applying now Lemma  15 , we have 
+ 
+
+ 
+ 
+ ∑ l = 1 ∞ ( λ ( m + 1 ) ​ ( 1 − s ) k ⁡ ( m + 1 ) / 2 ) l ( ( m + 1 ) ​ l + r ) ! ∈ ℋ m 0 . \sum_{l=1}^{\infty}\frac{\left(\lambda^{(m+1)}(1-s)^{k(m+1)/2}\right)^{l}}{((m+1)l+r)!}\in\mathcal{H}^{0}_{m}. 
+ 
+ 
+ Consequently, since by lemma 18 multiplication by ( 1 − s ) k ​ r / 2 (1-s)^{kr/2} does not affect parameter m m : 
+ 
+
+ 
+ 
+ λ r ​ ( 1 − s ) k ​ r / 2 ​ ∑ l = 1 ∞ ( λ ( m + 1 ) ​ ( 1 − s ) k ⁡ ( m + 1 ) / 2 ) l ( ( m + 1 ) ​ l + r ) ! ∈ ℋ m 0 \displaystyle\lambda^{r}(1-s)^{kr/2}\sum_{l=1}^{\infty}\frac{\left(\lambda^{(m+1)}(1-s)^{k(m+1)/2}\right)^{l}}{((m+1)l+r)!}\in\mathcal{H}^{0}_{m} 
+ 
+ 
+ Then by summation over r r we obtain the desired 
+ 
+
+ 
+ 
+ e λ ​ ( 1 − s ) k / 2 − ∑ n = 0 m λ n ​ ( 1 − s ) k ​ n / 2 n ! ∈ ℋ m 0 . e^{\lambda(1-s)^{k/2}}-\sum_{n=0}^{m}\frac{\lambda^{n}(1-s)^{kn/2}}{n!}\in\mathcal{H}_{m}^{0}. 
+ 
+ 
+ ∎ 
+ 
+ 
+ 
+ 
+ 5. Asymptotic expansions for τ 0 \tau_{0} 
+
+ 
+ 5.1. Proof of Theorem  1 
+
+ 
+ As we have already mentioned in the introduction, we are going to use the representation ( 5 ). To this end we first derive an appropriate for our purposes expression for the generating function of the sequence Δ n n \frac{\Delta_{n}}{n} . According to Proposition  8 with r + 3 r+3 finite moments, 
+ 
+
+ 
+ 
+ Δ n n = ∑ j = 1 ⌊ r 2 ⌋ + 1 θ j a n − 1 ( j + 1 ) + h n and h n = o ( n − ( r + 3 ) / 2 ) . \frac{\Delta_{n}}{n}=\sum_{j=1}^{\lfloor\frac{r}{2}\rfloor+1}\theta_{j}a^{(j+1)}_{{n-1}}+h_{n}\quad\text{and}\quad h_{n}=o(n^{-(r+3)/2}). 
+ 
+ 
+ Hence 
+ 
+
+ 
+ 
+ ∑ n = 1 ∞ Δ n n ​ s n \displaystyle\sum_{n=1}^{\infty}\frac{\Delta_{n}}{n}s^{n} 
+ = ∑ j = 1 ⌊ r 2 ⌋ + 1 θ j ​ ∑ n = 1 ∞ a n − 1 ( j + 1 ) ​ s n + ∑ n = 1 ∞ h n ​ s n \displaystyle=\sum_{j=1}^{\lfloor\frac{r}{2}\rfloor+1}\theta_{j}\sum_{n=1}^{\infty}a^{(j+1)}_{{n-1}}s^{n}+\sum_{n=1}^{\infty}h_{n}s^{n} 
+ 
+ 
+ 
+ 
+ = ∑ j = 1 ⌊ r 2 ⌋ + 1 θ j ​ ( 1 − s ) j − 1 / 2 + ∑ n = 1 ∞ h n ​ s n . \displaystyle=\sum_{j=1}^{\lfloor\frac{r}{2}\rfloor+1}\theta_{j}(1-s)^{j-1/2}+\sum_{n=1}^{\infty}h_{n}s^{n}. 
+ 
+ (39) 
+ 
+ Set H ⁡ ( s ) = ∑ n = 1 ∞ h n ​ s n H(s)=\sum_{n=1}^{\infty}h_{n}s^{n} . The property h n = o ( n − ( r + 3 ) / 2 ) h_{n}=o(n^{-(r+3)/2}) implies that H ( k ) ​ ( 1 ) H^{(k)}(1) is finite for every k ≤ ⌊ r / 2 ⌋ k\leq\lfloor r/2\rfloor . We now set
+ ψ k := ( − 1 ) k ​ H ( k ) ​ ( 1 ) k ! \psi_{k}:=(-1)^{k}\frac{H^{(k)}(1)}{k!} 
+and 
+ 
+
+ 
+ 
+ H 0 ​ ( s ) := H ⁡ ( s ) − ∑ k = 0 ⌊ r / 2 ⌋ ψ k ​ ( 1 − s ) k . H_{0}(s):=H(s)-\sum_{k=0}^{\lfloor r/2\rfloor}\psi_{k}(1-s)^{k}. 
+ 
+ 
+ Then 
+ 
+
+ 
+ 
+ H 0 ( k ) ​ ( 1 ) = 0 for all  ​ k = 0 , 1 , … , ⌊ r / 2 ⌋ . H_{0}^{(k)}(1)=0\quad\text{for all }k=0,1,\ldots,\lfloor r/2\rfloor. 
+ 
+ 
+ In other words, H 0 ​ ( s ) H_{0}(s) is ’orthogonal’ to all polynomials of degree
+ ⌊ r / 2 ⌋ \lfloor r/2\rfloor . Since the coefficients of this generating function are of order o ( n − ( r + 3 ) / 2 ) o(n^{-(r+3)/2}) , we conclude that H 0 ​ ( s ) ∈ ℋ r 0 H_{0}(s)\in\mathcal{H}_{r}^{0} .
+Combining this with ( 39 ), we conclude that 
+ 
+
+ 
+ 
+ ∑ n = 1 ∞ Δ n n ​ s n = ∑ j = 1 ⌊ r 2 ⌋ + 1 θ j ​ ( 1 − s ) j − 1 / 2 + ∑ k = 0 ⌊ r 2 ⌋ ψ k ​ ( 1 − s ) k + H 0 ​ ( s ) . \sum_{n=1}^{\infty}\frac{\Delta_{n}}{n}s^{n}=\sum_{j=1}^{\lfloor\frac{r}{2}\rfloor+1}\theta_{j}(1-s)^{j-1/2}+\sum_{k=0}^{\lfloor\frac{r}{2}\rfloor}\psi_{k}(1-s)^{k}+H_{0}(s). 
+ 
+ 
+ Equivalently, ∑ n = 1 ∞ Δ n n ​ s n \sum_{n=1}^{\infty}\frac{\Delta_{n}}{n}s^{n} belongs to
+ ℛ 0 , r 0 \mathcal{R}_{0,r}^{0} . Consider the corresponding decomposition: 
+ 
+
+ 
+ 
+ ∑ n = 1 ∞ Δ n n ​ s n = ∑ i = 0 r q i ​ ( 1 − s ) i / 2 + F ⁡ ( s ) = : Q ⁡ ( s ) + F ⁡ ( s ) . \sum_{n=1}^{\infty}\frac{\Delta_{n}}{n}s^{n}=\sum_{i=0}^{r}q_{i}(1-s)^{i/2}+F(s)=:Q(s)+F(s). 
+ 
+ 
+ Plugging this representation into ( 5 ), we get 
+ 
+
+ 
+ 
+ ∑ n = 0 ∞ 𝐏 ⁡ ( τ 0 > n ) ​ s n = e Q ⁡ ( s ) + F ⁡ ( s ) 1 − s = e Q ⁡ ( s ) 1 − s + e F ⁡ ( s ) − 1 1 − s ​ e Q ⁡ ( s ) . \displaystyle\sum_{n=0}^{\infty}\mathbf{P}(\tau_{0}>n)s^{n}=\frac{e^{Q(s)+F(s)}}{\sqrt{1-s}}=\frac{e^{Q(s)}}{\sqrt{1-s}}+\frac{e^{F(s)}-1}{\sqrt{1-s}}e^{Q(s)}. 
+ 
+ (40) 
+ 
+ Combining Lemma  25 and Lemma  24 (ii), we conclude that e Q ⁡ ( s ) e^{Q(s)} belongs to ℛ 0 , m 0 \mathcal{R}_{0,m}^{0} for every m ≥ 1 m\geq 1 . Choosing m = r m=r we get the representation 
+ 
+
+ 
+ 
+ e Q ⁡ ( s ) = ∑ i = 0 r μ i ​ ( 1 − s ) i / 2 + G ⁡ ( s ) , G ⁡ ( s ) ∈ ℋ r 0 , \displaystyle e^{Q(s)}=\sum_{i=0}^{r}\mu_{i}(1-s)^{i/2}+G(s),\quad G(s)\in\mathcal{H}_{{r}}^{0}, 
+ 
+ (41) 
+ 
+ where μ i , i = 1 , ⋯ , r \mu_{i},i=1,\cdots,r are some real numbers.
+By Lemma 19 , 
+ 
+
+ 
+ 
+ e Q ⁡ ( s ) 1 − s = ∑ i = 0 r μ i ​ ( 1 − s ) ( i − 1 ) / 2 + G ^ ​ ( s ) , G ^ ​ ( s ) ∈ ℋ r − 1 δ r . \displaystyle\frac{e^{Q(s)}}{\sqrt{1-s}}=\sum_{i=0}^{r}\mu_{i}(1-s)^{(i-1)/2}+\hat{G}(s),\quad\hat{G}(s)\in\mathcal{H}_{{r-1}}^{\delta_{r}}. 
+ 
+ 
+ Recalling that F ⁡ ( s ) ∈ ℋ r 0 F(s)\in\mathcal{H}_{r}^{0} and using Lemma  15 , we infer that e F ⁡ ( s ) − 1 ∈ ℋ r 0 e^{F(s)}-1\in\mathcal{H}_{r}^{0} and, by Lemma  19 , 
+ 
+
+ 
+ 
+ e F ⁡ ( s ) − 1 1 − s ∈ ℋ r − 1 δ r . \frac{e^{F(s)}-1}{\sqrt{1-s}}\in\mathcal{H}_{r-1}^{{\delta_{r}}}. 
+ 
+ 
+ Applying Lemma  13 and Lemma  18 , we obtain 
+ 
+
+ 
+ 
+ e F ⁡ ( s ) − 1 1 − s ​ e Q ⁡ ( s ) ∈ ℋ r − 1 δ r . \frac{e^{F(s)}-1}{\sqrt{1-s}}e^{Q(s)}\in\mathcal{H}_{r-1}^{{\delta_{r}}}. 
+ 
+ 
+ Applying these properties to the corresponding terms in ( 40 ), we have 
+ 
+
+ 
+ 
+ ∑ n = 0 ∞ 𝐏 ⁡ ( τ 0 > n ) ​ s n − ∑ i = 0 r μ i ​ ( 1 − s ) ( i − 1 ) / 2 ∈ ℋ r − 1 δ r . \displaystyle\sum_{n=0}^{\infty}\mathbf{P}(\tau_{0}>n)s^{n}-\sum_{i=0}^{r}\mu_{i}(1-s)^{(i-1)/2}\in\mathcal{H}_{r-1}^{\delta_{r}}. 
+ 
+ (42) 
+ 
+ In other words, ∑ n = 0 ∞ 𝐏 ⁡ ( τ 0 > n ) ​ s n \sum_{n=0}^{\infty}\mathbf{P}(\tau_{0}>n)s^{n} belongs to ℛ − 1 , r − 1 δ r \mathcal{R}_{-1,r-1}^{\delta_{r}} .
+Applying now Lemma  22 with k = − 1 k=-1 and m = r − 1 m=r-1 , we obtain 
+ 
+
+ 
+ 
+ 𝐏 ⁡ ( τ 0 > n ) = ∑ j = 0 ⌊ r / 2 ⌋ μ 2 ​ j − 1 ​ a n ( j + 1 ) + O ⁡ ( log δ r ⁡ n n ( r + 2 ) / 2 ) . \mathbf{P}(\tau_{0}>n)=\sum_{j=0}^{\lfloor r/2\rfloor}\mu_{2j-1}a_{n}^{(j+1)}+O\left(\frac{\log^{{\delta_{r}}}n}{n^{(r+2)/2}}\right). 
+ 
+ 
+ Changing the index of summation we get the desired expansion with coeficients ν j = μ 2 ​ j − 3 \nu_{j}=\mu_{2j-3} . 
+ 
+ 
+ 
+ 5.2. Calculation of the first two correction coefficients 
+
+ 
+ In this paragraph we show how one can compute the coefficients in the expansion for τ 0 \tau_{0} and derive exact expressions for first two correction terms ν 2 \nu_{2} and ν 3 \nu_{3} . Since the polynomials Q 1 Q_{1} , Q 3 Q_{3} ,
+ Q ~ 1 \widetilde{Q}_{1} and Q ~ 3 \widetilde{Q}_{3} are coming from asymptotic expansions in the central limit theorem, we will consider these functions as a given input. We first compute the numbers θ 1 \theta_{1} and θ 2 \theta_{2} in Proposition  8 .
+According to Theorem VI.1 in Flajolet and Sedgewick [ 11 ] , 
+ 
+
+ 
+ 
+ a n ( 2 ) = n − 3 / 2 Γ ( − 1 / 2 ) ( 1 + ∑ k = 1 ∞ e k ​ ( 2 ) n k ) = n − 3 / 2 Γ ( − 1 / 2 ) + 3 8 n − 5 / 2 Γ ( − 1 / 2 ) + O ( n − 7 / 2 ) a_{n}^{(2)}=\frac{n^{-3/2}}{\Gamma(-1/2)}\left(1+\sum_{k=1}^{\infty}\frac{e_{k}(2)}{n^{k}}\right)=\frac{n^{-3/2}}{\Gamma(-1/2)}+\frac{3}{8}\frac{n^{-5/2}}{\Gamma(-1/2)}+O(n^{-7/2}) 
+ 
+ 
+ and 
+ 
+
+ 
+ 
+ a n ( 3 ) = n − 5 / 2 Γ ( − 3 / 2 ) ( 1 + ∑ k = 1 ∞ e k ​ ( 3 ) n k ) = n − 5 / 2 Γ ( − 3 / 2 ) + O ( n − 7 / 2 ) . a_{n}^{(3)}=\frac{n^{-5/2}}{\Gamma(-3/2)}\left(1+\sum_{k=1}^{\infty}\frac{e_{k}(3)}{n^{k}}\right)=\frac{n^{-5/2}}{\Gamma(-3/2)}+O(n^{-7/2}). 
+ 
+ 
+ Therefore, 
+ 
+
+ 
+ 
+ n − 5 / 2 = Γ ( − 3 / 2 ) a n ( 3 ) + O ( n − 7 / 2 ) n^{-5/2}=\Gamma(-3/2)a_{n}^{(3)}+O(n^{-7/2}) 
+ 
+ 
+ and 
+ 
+
+ 
+ 
+ n − 3 / 2 \displaystyle n^{-3/2} 
+ = Γ ( − 1 / 2 ) a n ( 2 ) − 3 8 n − 5 / 2 + O ( n − 7 / 2 ) \displaystyle=\Gamma(-1/2)a_{n}^{(2)}-\frac{3}{8}n^{-5/2}+O(n^{-7/2}) 
+ 
+ 
+ 
+ 
+ = Γ ( − 1 / 2 ) a n ( 2 ) − 3 8 Γ ( − 3 / 2 ) a n ( 3 ) + O ( n − 7 / 2 ) . \displaystyle=\Gamma(-1/2)a_{n}^{(2)}-\frac{3}{8}\Gamma(-3/2)a_{n}^{(3)}+O(n^{-7/2}). 
+ 
+ 
+ Plugging these expressions into ( 91 ), we get 
+ 
+
+ 
+ 
+ Δ n n \displaystyle\frac{\Delta_{n}}{n} 
+ = − Q 1 ​ ( 0 ) n 3 / 2 − Q 3 ​ ( 0 ) n 5 / 2 + o ( n − 5 / 2 ) \displaystyle=-\frac{Q_{1}(0)}{n^{3/2}}-\frac{Q_{3}(0)}{n^{5/2}}+o(n^{-5/2}) 
+ 
+ 
+ 
+ 
+ = − Q 1 ( 0 ) Γ ( − 1 / 2 ) a n ( 2 ) − ( Q 3 ( 0 ) − 3 8 Q 1 ( 0 ) ) Γ ( − 3 / 2 ) a n ( 3 ) + o ( n − 5 / 2 ) . \displaystyle=-Q_{1}(0)\Gamma(-1/2)a_{n}^{(2)}-\Bigl(Q_{3}(0)-\frac{3}{8}Q_{1}(0)\Bigr)\Gamma(-3/2)a_{n}^{(3)}+o(n^{-5/2}). 
+ 
+ 
+ This implies that 
+ 
+
+ 
+ 
+ θ 1 = 2 ​ π ​ Q 1 ​ ( 0 ) , θ 2 = − 4 ​ π 3 ​ ( Q 3 ​ ( 0 ) − 3 8 ​ Q 1 ​ ( 0 ) ) . \theta_{1}=2\sqrt{\pi}Q_{1}(0),\quad\theta_{2}=-\frac{4\sqrt{\pi}}{3}\big(Q_{3}(0)-\frac{3}{8}Q_{1}(0)\big). 
+ 
+ 
+ 
+ 
+ Next determine the numbers ψ k \psi_{k} for k = 0 , 1 , 2 k=0,1,2 . By the definition, 
+ 
+
+ 
+ 
+ ψ k = ( − 1 ) k ​ H ( k ) ​ ( 1 ) , \psi_{k}=(-1)^{k}H^{(k)}(1), 
+ 
+ 
+ where H H is the function defined directly after
+( 39 ).
+It is easy to see that 
+ 
+
+ 
+ 
+ ψ 0 = ∑ n = 1 ∞ Δ n n , \displaystyle\psi_{0}=\sum_{n=1}^{\infty}\frac{\Delta_{n}}{n}, 
+ 
+ 
+ 
+
+ 
+ 
+ ψ 1 = − ∑ n = 1 ∞ n ⋅ ( Δ n n − 2 π Q 1 ( 0 ) a n ( 2 ) ) \displaystyle\psi_{1}=-\sum_{n=1}^{\infty}n\cdot\left(\frac{\Delta_{n}}{n}-2\sqrt{\pi}Q_{1}(0)a_{n}^{(2)}\right) 
+ 
+ 
+ and 
+ 
+
+ 
+ 
+ ψ 2 = ∑ n = 1 ∞ n ⁡ ( n − 1 ) 2 ⋅ ( Δ n n − 2 ​ π ​ Q 1 ​ ( 0 ) ​ a n ( 2 ) + 4 ​ π 3 ​ ( Q 3 ​ ( 0 ) − 3 8 ​ Q 1 ​ ( 0 ) ) ​ a n ( 3 ) ) . \displaystyle\psi_{2}=\sum_{n=1}^{\infty}\frac{n(n-1)}{2}\cdot\left(\frac{\Delta_{n}}{n}{-}2\sqrt{\pi}Q_{1}(0)a_{n}^{(2)}+\frac{4\sqrt{\pi}}{3}\left(Q_{3}(0)-\frac{3}{8}Q_{1}(0)\right)a_{n}^{(3)}\right). 
+ 
+ 
+ In the case r = 4 r=4 , the function Q ⁡ ( s ) Q(s) from the proof of Theorem  1 is given by 
+ 
+
+ 
+ 
+ Q ⁡ ( s ) = ∑ i = 0 2 ψ i ​ ( 1 − s ) i + ∑ i = 1 2 θ i ​ ( 1 − s ) i − 1 / 2 . \displaystyle Q(s)=\sum_{i=0}^{2}\psi_{i}(1-s)^{i}+\sum_{i=1}^{2}\theta_{i}(1-s)^{i-1/2}. 
+ 
+ 
+ Then 
+ 
+
+ 
+ 
+ e Q ⁡ ( s ) = e ψ 0 ​ ∏ i = 1 2 e ϕ i ​ ( 1 − s ) i ​ ∏ i = 1 2 e θ i ​ ( 1 − s ) i − 1 / 2 . \displaystyle e^{Q(s)}=e^{\psi_{0}}\prod_{i=1}^{2}e^{\phi_{i}(1-s)^{i}}\prod_{i=1}^{2}e^{\theta_{i}(1-s)^{i-1/2}}. 
+ 
+ (43) 
+ 
+ Next we notice that 
+ 
+
+ 
+ 
+ e ψ 1 ​ ( 1 − s ) = 1 + ψ 1 ​ ( 1 − s ) + ( ψ 1 ) 2 2 ​ ( 1 − s ) 2 + ℋ 4 0 , e^{\psi_{1}(1-s)}=1+\psi_{1}(1-s)+\frac{(\psi_{1})^{2}}{2}(1-s)^{2}+\mathcal{H}_{4}^{0}, 
+ 
+ 
+ 
+
+ 
+ 
+ e ψ 2 ​ ( 1 − s ) 2 = 1 + ψ 2 ​ ( 1 − s ) 2 + ℋ 4 0 , e^{\psi_{2}(1-s)^{2}}=1+\psi_{2}(1-s)^{2}+\mathcal{H}_{4}^{0}, 
+ 
+ 
+ 
+
+ 
+ 
+ e θ 1 ​ ( 1 − s ) 1 / 2 = 1 + ∑ i = 1 4 ( θ 1 ) i ​ ( 1 − s ) i / 2 + ℋ 4 0 e^{\theta_{1}(1-s)^{1/2}}=1+\sum_{i=1}^{4}(\theta_{1})^{i}(1-s)^{i/2}+\mathcal{H}_{4}^{0} 
+ 
+ 
+ and 
+ 
+
+ 
+ 
+ e θ 2 ​ ( 1 − s ) 3 / 2 = 1 + θ 2 ​ ( 1 − s ) 3 / 2 + ℋ 4 0 , e^{\theta_{2}(1-s)^{3/2}}=1+\theta_{2}(1-s)^{3/2}+\mathcal{H}_{4}^{0}, 
+ 
+ 
+ Applying these representations to the corresponding parts in ( 43 )
+and using Lemma  18 , we conclude that 
+ 
+
+ 
+ 
+ e Q ⁡ ( s ) = e ψ 0 ​ ∑ i = 0 4 μ i ​ ( 1 − s ) i + ℋ 4 0 , \displaystyle e^{Q(s)}=e^{\psi_{0}}\sum_{i=0}^{4}\mu_{i}(1-s)^{i}+\mathcal{H}_{4}^{0}, 
+ 
+ 
+ where 
+ 
+
+ 
+ 
+ μ 0 = 1 , μ 1 = θ 1 , \mu_{0}=1,\quad\mu_{1}=\theta_{1}, 
+ 
+ 
+ 
+
+ 
+ 
+ μ 2 = ψ 1 + ( θ 1 ) 2 , \mu_{2}=\psi_{1}+(\theta_{1})^{2}, 
+ 
+ 
+ 
+
+ 
+ 
+ μ 3 = θ 2 + ψ 1 ​ θ 1 + ( θ 1 ) 3 \mu_{3}=\theta_{2}+\psi_{1}\theta_{1}+(\theta_{1})^{3} 
+ 
+ 
+ and 
+ 
+
+ 
+ 
+ μ 4 = ψ 2 + ( ψ 1 ) 2 2 + ψ 1 ​ ( θ 1 ) 2 + θ 2 ​ θ 1 + ( θ 1 ) 4 . \mu_{4}=\psi_{2}+\frac{(\psi_{1})^{2}}{2}+\psi_{1}(\theta_{1})^{2}+\theta_{2}\theta_{1}+(\theta_{1})^{4}. 
+ 
+ 
+ 
+ 
+ Finally it means that 
+ 
+
+ 
+ 
+ ∑ n = 0 ∞ 𝐏 ⁡ ( τ 0 > n ) ​ s n = ∑ i = 0 4 e ψ 0 ​ μ i ​ ( 1 − s ) ( i − 1 ) / 2 + ℋ 3 0 . \sum_{n=0}^{\infty}\mathbf{P}(\tau_{0}>n)s^{n}=\sum_{i=0}^{4}e^{\psi_{0}}\mu_{i}(1-s)^{(i-1)/2}+\mathcal{H}_{3}^{0}. 
+ 
+ 
+ For the coefficients we have then the following representation: 
+ 
+
+ 
+ 
+ 𝐏 ⁡ ( τ 0 > n ) ​ s n = \displaystyle\mathbf{P}(\tau_{0}>n)s^{n}= 
+ e ψ 0 ​ a n ( 1 ) + e ψ 0 ​ ( ψ 1 + ( θ 1 ) 2 ) ​ a n ( 2 ) \displaystyle e^{\psi_{0}}a_{n}^{(1)}+e^{\psi_{0}}(\psi_{1}+(\theta_{1})^{2})a_{n}^{(2)} 
+ 
+ 
+ 
+ 
+ + e ψ 0 ​ ( ψ 2 + ( ψ 1 ) 2 2 + ψ 1 ​ ( θ 1 ) 2 + θ 2 ​ θ 1 + ( θ 1 ) 4 ) ​ a n ( 3 ) + O ⁡ ( n − 3 ) . \displaystyle+e^{\psi_{0}}\left(\psi_{2}+\frac{(\psi_{1})^{2}}{2}+\psi_{1}(\theta_{1})^{2}+\theta_{2}\theta_{1}+(\theta_{1})^{4}\right)a_{n}^{(3)}+O\left({n^{-3}}\right). 
+ 
+ 
+ 
+ 
+ 
+ 
+ 6. Expansions for conditioned probabilities 
+
+ 
+ 6.1. Proof of Theorem  3 in the case of fixed x x 
+
+ 
+ We shall prove ( 8 ) only, since ( 9 ) can be proven by absolutely the
+same arguments. Moreover, we restrict our attention to the lattice case: we shall always assume that X 1 X_{1} takes values on ℤ \mathbb{Z} and that ℤ \mathbb{Z} is the minimal lattice for X 1 X_{1} . 
+ 
+ 
+ According to Lemma 17 from [ 20 ] , the function b n ​ ( x ) := 𝐏 ⁡ ( S n = x , τ 0 > n ) b_{n}(x):=\mathbf{P}(S_{n}=x,\tau_{0}>n) satisfies the recurrence equation 
+ 
+
+ 
+ 
+ n ​ b n ​ ( x ) = 𝐏 ⁡ ( S n = x ) + ∑ k = 1 n − 1 ∑ y = 1 x − 1 𝐏 ⁡ ( S k = y ) ​ b n − k ​ ( x − y ) . \displaystyle nb_{n}(x)=\mathbf{P}(S_{n}=x)+\sum_{k=1}^{n-1}\sum_{y=1}^{x-1}\mathbf{P}(S_{k}=y)b_{n-k}(x-y). 
+ 
+ (44) 
+ 
+ For density case one can obtain analog of this relation from Lemma 15 [ 20 ] . Multiplying both sides of equation ( 44 ) with s n − 1 s^{n-1} and taking the sum over all n ≥ 1 n\geq 1 ,
+we get 
+ 
+
+ 
+ 
+ ∑ n = 1 ∞ n ​ s n − 1 ​ b n ​ ( x ) \displaystyle\sum_{n=1}^{\infty}ns^{n-1}b_{n}(x) 
+ = ∑ n = 1 ∞ s n − 1 ​ 𝐏 ​ ( S n = x ) + ∑ n = 1 ∞ ∑ k = 1 n − 1 ∑ y = 1 x − 1 s n − 1 ​ 𝐏 ​ ( S k = y ) ​ b n − k ​ ( x − y ) \displaystyle=\sum_{n=1}^{\infty}s^{n-1}\mathbf{P}(S_{n}=x)+\sum_{n=1}^{\infty}\sum_{k=1}^{n-1}\sum_{y=1}^{x-1}s^{n-1}\mathbf{P}(S_{k}=y)b_{n-k}(x-y) 
+ 
+ 
+ 
+ 
+ = ∑ n = 1 ∞ s n − 1 ​ 𝐏 ​ ( S n = x ) + ∑ y = 1 x − 1 ∑ k = 1 ∞ s k − 1 ​ 𝐏 ​ ( S k = y ) ​ ∑ n = k + 1 ∞ s n − k ​ b n − k ​ ( y ) \displaystyle=\sum_{n=1}^{\infty}s^{n-1}\mathbf{P}(S_{n}=x)+\sum_{y=1}^{x-1}\sum_{k=1}^{\infty}s^{k-1}\mathbf{P}(S_{k}=y)\sum_{n=k+1}^{\infty}s^{n-k}b_{n-k}(y) 
+ 
+ 
+ 
+ 
+ = ∑ n = 1 ∞ s n − 1 ​ 𝐏 ​ ( S n = x ) + ∑ y = 1 x − 1 ∑ k = 1 ∞ s k − 1 ​ 𝐏 ​ ( S k = y ) ​ ∑ n = 1 ∞ s n ​ b n ​ ( y ) . \displaystyle=\sum_{n=1}^{\infty}s^{n-1}\mathbf{P}(S_{n}=x)+\sum_{y=1}^{x-1}\sum_{k=1}^{\infty}s^{k-1}\mathbf{P}(S_{k}=y)\sum_{n=1}^{\infty}s^{n}b_{n}(y). 
+ 
+ 
+ Setting now 
+ 
+
+ 
+ 
+ B ⁡ ( y , s ) = ∑ n = 1 ∞ s n ​ b n ​ ( y ) B(y,s)=\sum_{n=1}^{\infty}s^{n}b_{n}(y) 
+ 
+ 
+ and 
+ 
+
+ 
+ 
+ Ψ ⁡ ( y , s ) = ∑ n = 1 ∞ s n − 1 ​ 𝐏 ​ ( S n = y ) , \Psi(y,s)=\sum_{n=1}^{\infty}s^{n-1}\mathbf{P}(S_{n}=y), 
+ 
+ 
+ we obtain the equation 
+ 
+
+ 
+ 
+ d d ​ s ​ B ​ ( x , s ) = Ψ ⁡ ( x , s ) + ∑ y = 1 x − 1 Ψ ⁡ ( y , s ) ​ B ​ ( x − y , s ) . \displaystyle\frac{d}{ds}B(x,s)=\Psi(x,s)+\sum_{y=1}^{x-1}\Psi(y,s)B(x-y,s). 
+ 
+ (45) 
+ 
+ 
+ 
+ By Lemma 20 from [ 20 ] , b n ( x ) ≤ C ( x ) n − 3 / 2 b_{n}(x)\leq C(x)n^{-3/2} . Moreover,
+ ∑ n = 1 ∞ b n ​ ( x ) \sum\limits_{n=1}^{\infty}b_{n}(x) is finite and equal to the mass function of the renewal function associated with strict increasing ladder epochs. Combining these facts, we infer that B ⁡ ( x , s ) − B ⁡ ( x , 1 ) B(x,s)-B(x,1) belongs to ℋ 0 0 \mathcal{H}_{0}^{0} . Consequently, B ⁡ ( x , s ) ∈ ℛ 0 , 0 0 B(x,s)\in\mathcal{R}_{0,0}^{0} . 
+ 
+ 
+ By Proposition 9 , 
+ 
+
+ 
+ 
+ 𝐏 ⁡ ( S n = x ) = ∑ j = 0 ⌊ r / 2 ⌋ θ j ​ ( x ) ​ a n − 1 ( j + 1 ) + h n ​ ( x ) , \mathbf{P}(S_{n}=x)=\sum_{j=0}^{\lfloor r/2\rfloor}\theta_{j}(x)a_{n-1}^{(j+1)}+h_{n}(x), 
+ 
+ 
+ where 
+ 
+
+ 
+ 
+ | h n ​ ( x ) | ≤ C r ​ ( | x | + 1 ) r + 1 n ( r + 2 ) / 2 . \displaystyle|h_{n}(x)|\leq C_{r}\frac{(|x|+1)^{r+1}}{n^{(r+2)/2}}. 
+ 
+ 
+ This representation implies that 
+ 
+
+ 
+ 
+ Ψ ⁡ ( x , s ) \displaystyle\Psi(x,s) 
+ = ∑ j = 0 ⌊ r / 2 ⌋ θ j ​ ( x ) ​ ∑ n = 1 ∞ s n − 1 ​ a n − 1 ( j + 1 ) + ∑ n = 1 ∞ s n ​ h n ​ ( x ) \displaystyle=\sum_{j=0}^{\lfloor r/2\rfloor}\theta_{j}(x)\sum_{n=1}^{\infty}s^{n-1}a_{n-1}^{(j+1)}+\sum_{n=1}^{\infty}s^{n}h_{n}(x) 
+ 
+ 
+ 
+ 
+ = ∑ j = 0 ⌊ r / 2 ⌋ θ j ​ ( x ) ​ ( 1 − s ) j − 1 / 2 + ∑ n = 1 ∞ s n ​ h n ​ ( x ) . \displaystyle=\sum_{j=0}^{\lfloor r/2\rfloor}\theta_{j}(x)(1-s)^{j-1/2}+\sum_{n=1}^{\infty}s^{n}h_{n}(x). 
+ 
+ 
+ Next we define ψ j ​ ( x ) \psi_{j}(x) as in Lemma 22 , namely
+ ψ 2 ​ j − 1 ​ ( x ) = θ j ​ ( x ) \psi_{2j-1}(x)=\theta_{j}(x) and 
+ 
+
+ 
+ 
+ ψ 2 ​ j ​ ( x ) = ( − 1 ) i ​ ∑ n = i ∞ n ! ( n − i ) ! ​ h n . \displaystyle\psi_{2j}(x)=(-1)^{i}\sum_{n=i}^{\infty}\frac{n!}{(n-i)!}h_{n}. 
+ 
+ 
+ Then one has 
+ 
+
+ 
+ 
+ Ψ ⁡ ( x , s ) = ∑ j = − 1 r − 1 ψ j ​ ( x ) ​ ( 1 − s ) j / 2 + H Ψ ​ ( x , s ) , H Ψ ∈ ℋ r − 1 0 . \displaystyle\Psi(x,s)=\sum_{j=-1}^{r-1}\psi_{j}(x)(1-s)^{j/2}+H_{\Psi}(x,s),\quad H_{\Psi}\in\mathcal{H}_{r-1}^{0}. 
+ 
+ (46) 
+ 
+ Therefore, Ψ ⁡ ( x , s ) ∈ ℛ − 1 , r − 1 0 \Psi(x,s)\in\mathcal{R}_{-1,r-1}^{0} . By Lemma  24 , since B ⁡ ( x , s ) ∈ ℛ 0 , 0 0 B(x,s)\in\mathcal{R}_{0,0}^{0} , the generating function
+ Ψ ⁡ ( x , s ) + ∑ y = 1 x − 1 Ψ ⁡ ( y , s ) ​ B ​ ( x − y , s ) \Psi(x,s)+\sum_{y=1}^{x-1}\Psi(y,s)B(x-y,s) 
+belongs to ℛ − 1 , − 1 1 \mathcal{R}_{-1,-1}^{1} . Taking into account ( 45 )
+and applying Lemma  23 , we conclude that
+ B ⁡ ( x , s ) − B ⁡ ( x , 1 ) ∈ ℛ 1 , 1 1 B(x,s)-B(x,1)\in\mathcal{R}_{1,1}^{1} and, consequently, B ⁡ ( x , s ) ∈ ℛ 0 , 1 1 B(x,s)\in\mathcal{R}_{0,1}^{1} .
+Applying Lemma  24 once again, we infer that
+ Ψ ⁡ ( x , s ) + ∑ y = 1 x − 1 Ψ ⁡ ( y , s ) ​ B ​ ( x − y , s ) \Psi(x,s)+\sum_{y=1}^{x-1}\Psi(y,s)B(x-y,s) belongs to ℛ − 1 , 0 2 \mathcal{R}_{-1,0}^{2} . Lemma  23 gives now B ⁡ ( x , s ) − B ⁡ ( s , 1 ) ∈ ℛ 1 , 2 2 B(x,s)-B(s,1)\in\mathcal{R}_{1,2}^{2} and
+ B ⁡ ( x , s ) ∈ ℛ 0 , 2 2 B(x,s)\in\mathcal{R}_{0,2}^{2} . Iterating this, we get
+ B ⁡ ( x , s ) ∈ ℛ 0 , r r B(x,s)\in\mathcal{R}_{0,r}^{r} . This implies that B ⁡ ( x , s ) ∈ ℛ 0 , r − 1 0 B(x,s)\in\mathcal{R}_{0,r-1}^{0} . Applying the described
+above procedure one more time, we finally arrive at 
+ 
+
+ 
+ 
+ B ⁡ ( x , s ) ∈ ℛ 0 , r δ r . B(x,s)\in\mathcal{R}_{0,r}^{\delta_{r}}. 
+ 
+ 
+ This implies that there exist functions q i ​ ( x ) q_{i}(x) such that 
+ 
+
+ 
+ 
+ B ⁡ ( x , s ) = ∑ i = 0 r q i ​ ( x ) ​ ( 1 − s ) i / 2 + H B ​ ( x , s ) , H B ∈ ℋ r δ r . \displaystyle B(x,s)=\sum_{i=0}^{r}q_{i}(x)(1-s)^{i/2}+H_{B}(x,s),\quad H_{B}\in\mathcal{H}_{r}^{\delta_{r}}. 
+ 
+ (47) 
+ 
+ Applying now Lemma  22 , we conclude that, for every fixed x x , 
+ 
+
+ 
+ 
+ 𝐏 ⁡ ( S n = x , τ 0 > n ) = ∑ j = 1 ⌊ r + 1 2 ⌋ U j ​ ( x ) ​ a n ( j + 1 ) + O ⁡ ( log δ r ⁡ n n ( r + 3 ) / 2 ) . \displaystyle\mathbf{P}(S_{n}=x,\tau_{0}>n)=\sum_{j=1}^{\lfloor\frac{r+1}{2}\rfloor}U_{j}(x)a_{n}^{(j+1)}+O\left(\frac{\log^{\delta_{r}}n}{n^{(r+3)/2}}\right). 
+ 
+ 
+ where U j ​ ( x ) := q 2 ​ j − 1 ​ ( x ) U_{j}(x):=q_{2j-1}(x) . 
+ 
+ 
+ To complete the proof of the theorem for fixed values of x x it remains to derive recurrence relation for the coefficients q j q_{j} . The case when x x is not necessarily bounded is more complicated and will be considered in the subsequent subsection. 
+ 
+ 
+ Plugging ( 47 ) and ( 46 ) into ( 45 ), we have 
+ 
+
+ 
+ 
+ 
+ − ∑ i = 1 r q i ( x ) i 2 ( 1 − s ) i / 2 − 1 + d d ​ s H B ( x , s ) \displaystyle-\sum_{i=1}^{r}q_{i}(x)\frac{i}{2}(1-s)^{i/2-1}+\frac{d}{ds}H_{B}(x,s) 
+ 
+ 
+ 
+ 
+ = ∑ j = − 1 r ψ j ​ ( x ) ​ ( 1 − s ) j / 2 + ∑ y = 1 x − 1 ( ∑ j = − 1 r ψ j ​ ( y ) ​ ( 1 − s ) j / 2 ) ​ ( ∑ i = 0 r q i ​ ( x − y ) ​ ( 1 − s ) i / 2 ) \displaystyle=\sum_{j=-1}^{r}\psi_{j}(x)(1-s)^{j/2}+\sum_{y=1}^{x-1}\left(\sum_{j=-1}^{r}\psi_{j}(y)(1-s)^{j/2}\right)\left(\sum_{i=0}^{r}q_{i}(x-y)(1-s)^{i/2}\right) 
+ 
+ 
+ 
+ 
+ + H Ψ ​ ( x ) + ∑ y = 1 x − 1 [ H Ψ ​ ( y , s ) ​ B ​ ( x − y , s ) + Ψ ⁡ ( y , s ) ​ H B ​ ( x − y , s ) ] . \displaystyle\hskip 28.45274pt+H_{\Psi}(x)+\sum_{y=1}^{x-1}\left[H_{\Psi}(y,s)B(x-y,s)+\Psi(y,s)H_{B}(x-y,s)\right]. 
+ 
+ (48) 
+ 
+ Recalling that B ⁡ ( y , s ) ∈ ℛ 0 , r 1 B(y,s)\in\mathcal{R}_{0,{r}}^{1} , Ψ ⁡ ( y , s ) ∈ ℛ − 1 , r − 1 0 \Psi(y,s)\in\mathcal{R}_{-1,{r-1}}^{0} and applying Lemma  24 (iii), we conclude that 
+ 
+
+ 
+ 
+ H ⁡ ( x , s ) := H Ψ ​ ( x ) + ∑ y = 1 x − 1 [ H Ψ ​ ( y , s ) ​ B ​ ( x − y , s ) + Ψ ⁡ ( y , s ) ​ H B ​ ( x − y , s ) ] ∈ ℋ r − 1 1 . H(x,s):=H_{\Psi}(x)+\sum_{y=1}^{x-1}\left[H_{\Psi}(y,s)B(x-y,s)+\Psi(y,s)H_{B}(x-y,s)\right]\in\mathcal{H}_{r-1}^{1}. 
+ 
+ 
+ Multiplying ( 48 ) by ( 1 − s ) 1 / 2 (1-s)^{1/2} and letting s → 1 s\to 1 we get the equality 
+ 
+
+ 
+ 
+ − 1 2 ​ q 1 ​ ( x ) = ψ − 1 ​ ( x ) + ∑ y = 1 x − 1 ψ − 1 ​ ( y ) ​ q 0 ​ ( x − y ) . -\frac{1}{2}q_{1}(x)=\psi_{-1}(x)+\sum_{y=1}^{x-1}\psi_{-1}(y)q_{0}(x-y). 
+ 
+ (49) 
+ 
+ We know that q 0 ​ ( y ) = ∑ n = 1 ∞ 𝐏 ⁡ ( S n = y , τ 0 > n ) q_{0}(y)=\sum_{n=1}^{\infty}\mathbf{P}(S_{n}=y,\tau_{0}>n) for every y ≥ 1 y\geq 1 .
+Moreover, ψ − 1 ​ ( x ) ≡ 1 2 ​ π \psi_{-1}(x)\equiv\frac{1}{\sqrt{2\pi}} . Therefore, 
+ 
+
+ 
+ 
+ q 1 ​ ( x ) \displaystyle q_{1}(x) 
+ = − 2 ​ 1 2 ​ π ​ ( 1 + ∑ y = 1 x − 1 q 0 ​ ( x ) ) = − 2 π ​ ( 1 + ∑ n = 1 ∞ 𝐏 ⁡ ( S n ​ < x , τ 0 > ​ n ) ) \displaystyle=-2\frac{1}{\sqrt{2\pi}}\left(1+\sum_{y=1}^{x-1}q_{0}(x)\right)=-\sqrt{\frac{2}{\pi}}\left(1+\sum_{n=1}^{\infty}\mathbf{P}(S_{n}<x,\tau_{0}>n)\right) 
+ 
+ 
+ 
+ 
+ = − 2 π ​ V ​ ( x ) . \displaystyle=-\sqrt{\frac{2}{\pi}}V(x). 
+ 
+ 
+ Combining ( 48 ) and ( 49 ),
+we get 
+ 
+
+ 
+ 
+ 
+ − ∑ i = 2 r q i ( x ) i 2 ( 1 − s ) i / 2 − 1 + d d ​ s H B ( x , s ) \displaystyle-\sum_{i=2}^{r}q_{i}(x)\frac{i}{2}(1-s)^{i/2-1}+\frac{d}{ds}H_{B}(x,s) 
+ 
+ 
+ 
+ 
+ = ∑ j = 0 r ψ j ( x ) ( 1 − s ) j / 2 + ∑ y = 1 x − 1 ∑ j = − 1 r ∑ i = 0 r ψ j ( y ) q i ( x ) ( 1 − s ) ( i + j ) / 2 1 { i + j ≥ 0 } \displaystyle=\sum_{j=0}^{r}\psi_{j}(x)(1-s)^{j/2}+\sum_{y=1}^{x-1}\sum_{j=-1}^{r}\sum_{i=0}^{r}\psi_{j}(y)q_{i}(x)(1-s)^{(i+j)/2}{\rm 1}\{i+j\geq 0\} 
+ 
+ 
+ 
+ 
+ + H Ψ ​ ( x ) + ∑ y = 1 x − 1 [ H Ψ ​ ( y , s ) ​ B ​ ( x − y , s ) + Ψ ⁡ ( y , s ) ​ H B ​ ( x − y , s ) ] . \displaystyle\hskip 28.45274pt+H_{\Psi}(x)+\sum_{y=1}^{x-1}\left[H_{\Psi}(y,s)B(x-y,s)+\Psi(y,s)H_{B}(x-y,s)\right]. 
+ 
+ 
+ Letting s → 1 s\to 1 , we conclude
+that 
+ 
+
+ 
+ 
+ − q 2 ​ ( x ) = ψ 0 ​ ( x ) + ∑ y = 1 x − 1 ( ψ − 1 ​ ( y ) ​ q 1 ​ ( x − y ) + ψ 0 ​ ( y ) ​ q 0 ​ ( x − y ) ) . -q_{2}(x)=\psi_{0}(x)+\sum_{y=1}^{x-1}\left(\psi_{-1}(y)q_{1}(x-y)+\psi_{0}(y)q_{0}(x-y)\right). 
+ 
+ 
+ Substituting that once again in ( 48 ) and dividing by ( 1 − s ) 1 / 2 (1-s)^{1/2} we obtain relation for q 3 ​ ( x ) q_{3}(x) .
+Repeating this argument, we get for every ℓ ≤ r \ell\leq r the equality 
+ 
+
+ 
+ 
+ − ℓ 2 ​ q ℓ ​ ( x ) = ψ ℓ − 2 ​ ( x ) + ∑ y = 1 x − 1 ∑ j = − 1 ℓ − 2 ψ j ​ ( y ) ​ q ℓ − 2 − j ​ ( x − y ) . \displaystyle-\frac{\ell}{2}q_{\ell}(x)=\psi_{\ell-2}(x)+\sum_{y=1}^{x-1}\sum_{j=-1}^{\ell-2}\psi_{j}(y)q_{\ell-2-j}(x-y). 
+ 
+ (50) 
+ 
+ Thus, we can compute all q ℓ q_{\ell} recursively. 
+ 
+ 
+ 
+ 6.2. Proof of Theorem  3 for growing x x . 
+
+ 
+ Hier we always assume that x ≥ 0 x\geq 0 and write C C for any constant which are independent of n n and x x , but may depend on other parameters of the random walk. 
+ 
+ 
+ We first estimate the coefficients ψ j ​ ( x ) \psi_{j}(x) in the representation
+( 46 ).
+According to Proposition 9 , ψ 2 ​ j − 1 ​ ( x ) = θ j ​ ( x ) \psi_{2j-1}(x)=\theta_{j}(x) is a polynomial of degree 2 ​ j 2j . This means, in particular, that 
+ 
+
+ 
+ 
+ | ψ 2 ​ j − 1 ( x ) | ≤ C ( 1 + x 2 ​ j ) , j = 0 , … , ⌊ r / 2 ⌋ . \displaystyle|\psi_{2j-1}(x)|\leq C(1+x^{2j}),\quad\quad j=0,\dots,\lfloor r/2\rfloor. 
+ 
+ (51) 
+ 
+ 
+ 
+ Lemma 26 . 
+ 
+ For every j ≤ ( r − 1 ) / 2 j\leq(r-1)/2 one has 
+ 
+
+ 
+ 
+ | ψ 2 ​ j ​ ( x ) | ≤ C ⁡ ( 1 + x 2 ​ j + 1 ) . \displaystyle|\psi_{2j}(x)|\leq C(1+x^{2j+1}). 
+ 
+ (52) 
+ 
+ 
+ 
+ 
+ Proof. 
+ 
+ It follows from ( 46 ) that 
+ 
+
+ 
+ 
+ ψ 2 ​ j ​ ( x ) = ( − 1 ) j ​ d j d ​ s j ​ ( ∑ n = 1 ∞ h n + 1 ​ ( x ) ​ s n ) | s = 1 . \psi_{2j}(x)=(-1)^{j}\frac{d^{j}}{ds^{j}}\left(\sum_{n=1}^{\infty}h_{n+1}(x)s^{n}\right)\Big|_{s=1}. 
+ 
+ 
+ Consequently, 
+ 
+
+ 
+ 
+ | ψ 2 ​ j ​ ( x ) | ≤ ∑ n = 1 ∞ n j ​ | h n + 1 ​ ( x ) | . \displaystyle|\psi_{2j}(x)|\leq\sum_{n=1}^{\infty}n^{j}|h_{n+1}(x)|. 
+ 
+ (53) 
+ 
+ From now on fix some j j and consider Proposition 9 with r = 2 ​ j + 1 r=2j+1 , then for corresponding sequence h n h_{n} it holds 
+ 
+
+ 
+ 
+ | h n + 1 ​ ( x ) | ≤ C ​ ( 1 + x ) 2 ​ j + 2 n ( 2 ​ j + 3 ) / 2 |h_{n+1}(x)|\leq C\frac{(1+x)^{2j+2}}{n^{(2j+3)/2}} 
+ 
+ 
+ and, consequently, 
+ 
+
+ 
+ 
+ ∑ n > x 2 ∞ h n + 1 ​ ( x ) ​ n j ≤ C ​ ( 1 + x ) 2 ​ j + 2 ​ ∑ n > x 2 ∞ 1 n 3 / 2 . \displaystyle\sum_{n>x^{2}}^{\infty}h_{n+1}(x)n^{j}\leq C(1+x)^{2j+2}\sum_{n>x^{2}}^{\infty}\frac{1}{n^{3/2}}. 
+ 
+ 
+ It is clear that 
+ 
+
+ 
+ 
+ ∑ n > x 2 ∞ 1 n 3 / 2 ≤ ∫ x 2 ∞ t − 3 / 2 d t = 2 x , x ≥ 1 . \sum_{n>x^{2}}^{\infty}\frac{1}{n^{3/2}}\leq\int_{x^{2}}^{\infty}t^{-3/2}dt=\frac{2}{x},\quad x\geq 1. 
+ 
+ 
+ Therefore, 
+ 
+
+ 
+ 
+ ∑ n > x 2 ∞ h n + 1 ​ ( x ) ​ n j ≤ C ​ ( 1 + x ) 2 ​ j + 1 . \displaystyle\sum_{n>x^{2}}^{\infty}h_{n+1}(x)n^{j}\leq C(1+x)^{2j+1}. 
+ 
+ (54) 
+ 
+ For n ≤ x 2 n\leq x^{2} we have the following obvious estimate 
+ 
+
+ 
+ 
+ | h n + 1 ​ ( x ) | ≤ | p n + 1 ​ ( x ) | + ∑ ℓ = 0 j | ψ 2 ​ ℓ − 1 ​ ( x ) ​ a n ( ℓ + 1 ) | . \displaystyle|h_{n+1}(x)|\leq|p_{n+1}(x)|+\sum_{\ell=0}^{j}|\psi_{2\ell-1}(x)a_{n}^{(\ell+1)}|. 
+ 
+ 
+ First of all, using the concentration bound for p n + 1 ​ ( x ) p_{n+1}(x) , we have 
+ 
+
+ 
+ 
+ | p n + 1 ​ ( x ) | ≤ C n ≤ C ​ ( 1 + x ) 2 ​ j n ( 2 ​ j + 1 ) / 2 , n ≤ x 2 . \displaystyle|p_{n+1}(x)|\leq\frac{C}{\sqrt{n}}\leq C\frac{(1+x)^{2j}}{n^{(2j+1)/2}},\quad n\leq x^{2}. 
+ 
+ 
+ Next, since ψ 2 ​ ℓ − 1 ​ ( x ) \psi_{2\ell-1}(x) is of degree 2 ​ ℓ 2\ell , 
+ 
+
+ 
+ 
+ | ψ 2 ​ ℓ − 1 ​ ( x ) ​ a n ( ℓ + 1 ) | ≤ C ​ ( 1 + x ) 2 ​ ℓ n ℓ + 1 / 2 ≤ C ​ ( 1 + x ) 2 ​ j n ( 2 ​ j + 1 ) / 2 . \displaystyle|\psi_{2\ell-1}(x)a_{n}^{(\ell+1)}|\leq C\frac{(1+x)^{2\ell}}{n^{\ell+1/2}}\leq C\frac{(1+x)^{2j}}{n^{(2j+1)/2}}. 
+ 
+ 
+ This yields 
+ 
+
+ 
+ 
+ ∑ n = 1 x 2 | h n + 1 ​ ( x ) | ​ n j ≤ C ​ ( 1 + x ) 2 ​ j ​ ∑ n = 1 x 2 1 n ≤ C ​ ( 1 + x ) 2 ​ j + 1 . \sum_{n=1}^{x^{2}}|h_{n+1}(x)|n^{j}\leq C(1+x)^{2j}\sum_{n=1}^{x^{2}}\frac{1}{\sqrt{n}}\leq C(1+x)^{2j+1}. 
+ 
+ (55) 
+ 
+ The proof is completed by plugging ( 54 ) and ( 55 ) into ( 53 ).
+∎ 
+ 
+ 
+ 
+ Also we need an estimation for the functions q j ​ ( x ) q_{j}(x) : 
+ 
+ 
+ Lemma 27 . 
+ 
+ For every j ≤ r j\leq r one has 
+ 
+
+ 
+ 
+ | q j ​ ( x ) | ≤ C ​ ( 1 + x ) j . \displaystyle|q_{j}(x)|\leq C(1+x)^{j}. 
+ 
+ (56) 
+ 
+ 
+ 
+ 
+ Proof. 
+ 
+ Recall that 
+ 
+
+ 
+ 
+ q 0 ​ ( x ) = ∑ n ≥ 0 𝐏 ⁡ ( S n = x , τ 0 > n ) = V ⁡ ( x + 1 ) − V ⁡ ( x ) \displaystyle q_{0}(x)=\sum_{n\geq 0}\mathbf{P}(S_{n}=x,\tau_{0}>n)=V(x+1)-V(x) 
+ 
+ 
+ and 
+ 
+
+ 
+ 
+ q 1 ​ ( x ) = − 2 π ​ V ​ ( x ) , q_{1}(x)=-\sqrt{\frac{2}{\pi}}V(x), 
+ 
+ 
+ where V ⁡ ( x ) V(x) is the renewal function corresponding to ascending ladder heights
+ { χ k + } \{\chi^{+}_{k}\} .
+By the local renewal theorem, V ⁡ ( x + 1 ) − V ⁡ ( x ) V(x+1)-V(x) converges, as x → ∞ x\to\infty , to
+ 1 / 𝐄 ​ χ 1 + 1/\mathbf{E}\chi^{+}_{1} . This implies that 
+ 
+
+ 
+ 
+ | q 0 ​ ( x ) | ≤ C and | q 1 ​ ( x ) | ≤ C ⁡ ( 1 + x ) . \displaystyle|q_{0}(x)|\leq C\quad\text{and}\quad|q_{1}(x)|\leq C(1+x). 
+ 
+ 
+ Furthermore, we know that | ψ j ​ ( x ) | ≤ C ⁡ ( 1 + x j + 1 ) |\psi_{j}(x)|\leq C(1+x^{j+1}) for all j j .
+Plugging these estimates into ( 50 ), one obtains recursively 
+ 
+
+ 
+ 
+ | q j ​ ( x ) | ≤ C ⁡ ( 1 + x j ) j = 2 , 3 , … , r . \displaystyle|q_{j}(x)|\leq C(1+x^{j})\quad j=2,3,\ldots,r. 
+ 
+ 
+ ∎ 
+ 
+ 
+ 
+ Now we can finally start proving Theorem.
+Let us rewrite ( 44 ) in the following way: 
+ 
+
+ 
+ 
+ n ​ b n ​ ( x ) = p n ​ ( x ) + ∑ k = 1 n − 1 ∑ y = 1 x − 1 p k ​ ( y ) ​ b n − k ​ ( x − y ) , \displaystyle nb_{n}(x)=p_{n}(x)+\sum_{k=1}^{n-1}\sum_{y=1}^{x-1}p_{k}(y)b_{n-k}(x-y), 
+ 
+ (57) 
+ 
+ where p n ​ ( x ) = 𝐏 ⁡ ( S n = x ) p_{n}(x)=\mathbf{P}(S_{n}=x) .
+We split elements of both sequences into two parts, regular part and a remainder.
+More precisely, we define 
+ 
+
+ 
+ 
+ b n reg ​ ( x ) := ∑ j = 0 r q j ​ ( x ) ​ [ s n ] ​ ( 1 − s ) j / 2 , b n rest ​ ( x ) := b n ​ ( x ) − b n reg ​ ( x ) , n ≥ 0 \displaystyle b_{n}^{\text{reg}}(x):=\sum_{j=0}^{r}q_{j}(x)[s^{n}](1-s)^{j/2},\quad b_{n}^{\text{rest}}(x):=b_{n}(x)-b_{n}^{\text{reg}}(x),\quad n\geq 0 
+ 
+ 
+ and 
+ 
+
+ 
+ 
+ p n reg ​ ( x ) = ∑ j = − 1 r − 1 ψ j ​ ( x ) ​ [ s n − 1 ] ​ ( 1 − s ) j / 2 , p n rest ​ ( x ) = p n ​ ( x ) − p n reg ​ ( x ) , n ≥ 1 . \displaystyle p_{n}^{\text{reg}}(x)=\sum_{j=-1}^{r-1}\psi_{j}(x)[s^{n-1}](1-s)^{j/2},\quad p_{n}^{\text{rest}}(x)=p_{n}(x)-p_{n}^{\text{reg}}(x),\quad n\geq 1. 
+ 
+ 
+ Note that b 0 ​ ( x ) = 0 b_{0}(x)=0 for x ≥ 1 x\geq 1 but it is not true anymore for b 0 reg b_{0}^{\text{reg}} and b 0 rest b_{0}^{\text{rest}} .
+Combining Proposition 9 and Lemma 26 gives us the bound 
+ 
+
+ 
+ 
+ | p n rest ​ ( x ) | ≤ C ​ ( 1 + x ) r + 1 n ( r + 2 ) / 2 , n ≥ 1 . \displaystyle|p^{\text{rest}}_{n}(x)|\leq C\frac{(1+x)^{r+1}}{n^{(r+2)/2}},\quad n\geq 1. 
+ 
+ (58) 
+ 
+ The sequence b n reg b_{n}^{\text{reg}} almost satisfy the same relation as b n b_{n} itself. Namely the following lemma holds. 
+ 
+ 
+ Lemma 28 . 
+ 
+ For n ≥ r + 1 n\geq r+1 it holds 
+ 
+
+ 
+ 
+ | n ​ b n reg ​ ( x ) − p n reg ​ ( x ) − ∑ y = 1 x − 1 ∑ k = 1 n p k reg ​ ( y ) ​ b n − k reg ​ ( x − y ) | ≤ C ​ ( 1 + x ) r + 1 n ( r + 1 ) / 2 , x ≤ n . \displaystyle\left|nb_{n}^{\text{reg}}(x)-p^{\text{reg}}_{n}(x)-\sum_{y=1}^{x-1}\sum_{k=1}^{n}p^{\text{reg}}_{k}(y)b^{\text{reg}}_{n-k}(x-y)\right|\leq C\frac{(1+x)^{r+1}}{n^{(r+1)/2}},\quad x\leq\sqrt{n}. 
+ 
+ (59) 
+ 
+ 
+ 
+ 
+ Proof. 
+ 
+ Define 
+ 
+
+ 
+ 
+ B reg ​ ( x , s ) = ∑ n = 0 ∞ b n reg ​ ( x ) ​ s n = ∑ ℓ = 0 r q ℓ ​ ( x ) ​ ( 1 − s ) ℓ / 2 \displaystyle B^{\text{reg}}(x,s)=\sum_{n=0}^{\infty}b_{n}^{\text{reg}}(x)s^{n}=\sum_{\ell=0}^{r}q_{\ell}(x)(1-s)^{\ell/2} 
+ 
+ 
+ and 
+ 
+
+ 
+ 
+ Ψ reg ​ ( x , s ) = ∑ n = 1 ∞ p n reg ​ ( x ) ​ s n − 1 = ∑ ℓ = 0 r − 1 ψ ℓ ​ ( x ) ​ ( 1 − s ) ℓ / 2 . \displaystyle\Psi^{\text{reg}}(x,s)=\sum_{n=1}^{\infty}p_{n}^{\text{reg}}(x)s^{n-1}=\sum_{\ell=0}^{r-1}\psi_{\ell}(x)(1-s)^{\ell/2}. 
+ 
+ 
+ Then, using the recurrent relation ( 50 ), one has, with ω = 1 − s \omega=1-s , 
+ 
+
+ 
+ 
+ d d ​ s ​ B reg ​ ( x , s ) = \displaystyle\frac{d}{ds}B^{\text{reg}}(x,s)= 
+ ∑ ℓ = 1 r − ℓ 2 q ℓ ( x ) ω ℓ / 2 − 1 = ∑ ℓ = − 1 r − 2 − ℓ + 2 2 q ℓ + 2 ( x ) ω ℓ / 2 \displaystyle\sum_{\ell=1}^{r}-\frac{\ell}{2}q_{\ell}(x)\omega^{\ell/2-1}=\sum_{\ell=-1}^{r-2}-\frac{\ell+2}{2}q_{\ell+2}(x)\omega^{\ell/2} 
+ 
+ 
+ 
+ = \displaystyle= 
+ ∑ ℓ = − 1 r − 2 ( ψ ℓ ​ ( x ) + ∑ y = 1 x − 1 ∑ j = − 1 ℓ ψ j ​ ( y ) ​ q ℓ − j ​ ( x − y ) ) ​ ω ℓ / 2 \displaystyle\sum_{\ell=-1}^{r-2}\left(\psi_{\ell}(x)+\sum_{y=1}^{x-1}\sum_{j=-1}^{\ell}\psi_{j}(y)q_{\ell-j}(x-y)\right)\omega^{\ell/2} 
+ 
+ 
+ 
+ = \displaystyle= 
+ Ψ reg ​ ( x , s ) − ψ r − 1 ​ ( x ) ​ ω ( r − 1 ) / 2 \displaystyle\Psi^{\text{reg}}(x,s)-\psi_{r-1}(x)\omega^{(r-1)/2} 
+ 
+ 
+ 
+ + \displaystyle+ 
+ ∑ ℓ = − 1 r − 2 ∑ y = 1 x − 1 ∑ j = − 1 ℓ ψ j ​ ( y ) ​ ω j / 2 ⋅ q ℓ − j ​ ( x − y ) ​ ω ( ℓ − j ) / 2 . \displaystyle\sum_{\ell=-1}^{r-2}\sum_{y=1}^{x-1}\sum_{j=-1}^{\ell}\psi_{j}(y)\omega^{j/2}\cdot q_{\ell-j}(x-y)\omega^{(\ell-j)/2}. 
+ 
+ 
+ For fixed y y one has 
+ 
+
+ 
+ 
+ ∑ ℓ = − 1 r − 2 ∑ j = − 1 ℓ ψ j ​ ( y ) ​ ω j / 2 ⋅ q ℓ − j ​ ( x − y ) ​ ω ( ℓ − j ) / 2 = B reg ( x − y , s ) Ψ reg ( y , s ) − ∑ i = − 1 r − 1 ∑ j = 0 r 𝟙 { i + j ≥ r − 1 } ψ i ( y ) q j ( x − y ) ω ( i + j ) / 2 . \sum_{\ell=-1}^{r-2}\sum_{j=-1}^{\ell}\psi_{j}(y)\omega^{j/2}\cdot q_{\ell-j}(x-y)\omega^{(\ell-j)/2}\\
+=B^{\text{reg}}(x-y,s)\Psi^{\text{reg}}(y,s)-\sum_{i=-1}^{r-1}\sum_{j=0}^{r}\mathds{1}_{\{i+j\geq r-1\}}\psi_{i}(y)q_{j}(x-y)\omega^{(i+j)/2}. 
+ 
+ 
+ As a result we have 
+ 
+
+ 
+ 
+ d d ​ s ​ B reg ​ ( x , s ) − Ψ reg ​ ( x , s ) − ∑ y = 1 x − 1 B reg ​ ( x − y , s ) ​ Ψ reg ​ ( y , s ) = − ψ r − 1 ( x ) ( 1 − s ) ( r − 1 ) / 2 + ∑ y = 1 x − 1 ∑ i = − 1 r − 1 ∑ j = 0 r 𝟙 { i + j ≥ r − 1 } ψ i ( y ) q j ( x − y ) ( 1 − s ) ( i + j ) / 2 . \frac{d}{ds}B^{\text{reg}}(x,s)-\Psi^{\text{reg}}(x,s)-\sum_{y=1}^{x-1}B^{\text{reg}}(x-y,s)\Psi^{\text{reg}}(y,s)\\
+=-\psi_{r-1}(x)(1-s)^{(r-1)/2}+\sum_{y=1}^{x-1}\sum_{i=-1}^{r-1}\sum_{j=0}^{r}\mathds{1}_{\{i+j\geq r-1\}}\psi_{i}(y)q_{j}(x-y)(1-s)^{(i+j)/2}. 
+ 
+ 
+ It is obvious that the ( n − 1 ) (n-1) th coefficient of the generating function on the left hand side equals to 
+ 
+
+ 
+ 
+ n ​ b n ​ ( x ) − p n ​ ( s ) − ∑ y = 1 x − 1 ∑ k = 1 n − 1 p k reg ​ ( y ) ​ b n − k reg ​ ( x − y ) . nb_{n}(x)-p_{n}(s)-\sum_{y=1}^{x-1}\sum_{k=1}^{n-1}p^{\text{reg}}_{k}(y)b^{\text{reg}}_{n-k}(x-y). 
+ 
+ 
+ Therefore, we need an appropriate estimate for the corresponding coefficient of the function on the right hand side. 
+ 
+ 
+ If i ≤ r − 1 i\leq r-1 , j ≤ r j\leq r ans i + j i+j is even, then
+ [ s n ] ​ ( 1 − s ) ( i + j ) / 2 = 0 [s^{n}](1-s)^{(i+j)/2}=0 for all n ≥ r > ( i + j ) / 2 n\geq r>(i+j)/2 .
+Consider now the case when i + j i+j is odd and i + j ≥ r − 1 i+j\geq r-1 . Then for x ≤ n x\leq\sqrt{n} and 0 < y < x 0<y<x , applying ( 51 ), ( 52 ) and ( 56 ), we get 
+ 
+
+ 
+ 
+ | ψ i ​ ( y ) ​ q j ​ ( x − y ) ​ [ s n − 1 ] ​ ( 1 − s ) ( i + j ) / 2 | ≤ C ​ ( 1 + x ) i + j + 1 n ( i + j ) / 2 + 1 ≤ C ​ ( 1 + x ) r n ( r + 1 ) / 2 . \displaystyle|\psi_{i}(y)q_{j}(x-y)[s^{n-1}](1-s)^{(i+j)/2}|\leq C\frac{(1+x)^{i+j+1}}{n^{(i+j)/2+1}}\leq C\frac{(1+x)^{r}}{n^{(r+1)/2}}. 
+ 
+ 
+ Summing over y y we finally arrive at 
+ 
+
+ 
+ 
+ | [ s n − 1 ] ∑ y = 1 x − 1 ∑ i = − 1 r − 1 ∑ j = 0 r 𝟙 { i + j ≥ r − 1 } ψ i ( y ) q j ( x − y ) ( 1 − s ) ( i + j ) / 2 | ≤ C ( 1 + x ) r + 1 n ( r + 1 ) / 2 . \displaystyle\left|[s^{n-1}]\sum_{y=1}^{x-1}\sum_{i=-1}^{r-1}\sum_{j=0}^{r}\mathds{1}_{\{i+j\geq r-1\}}\psi_{i}(y)q_{j}(x-y)(1-s)^{(i+j)/2}\right|\leq C\frac{(1+x)^{r+1}}{n^{(r+1)/2}}. 
+ 
+ 
+ Combining Lemma  27 with the known asymptotics for a n ( j ) a_{n}^{(j)} , it is easy to see that 
+ 
+
+ 
+ 
+ | [ s n − 1 ​ ψ r − 1 ​ ( x ) ​ ( 1 − s ) ( r − 1 ) ​ 2 ] | ≤ C ​ ( 1 + x ) r + 1 n ( r + 1 ) / 2 . \left|[s^{n-1}\psi_{r-1}(x)(1-s)^{(r-1)2}]\right|\leq C\frac{(1+x)^{r+1}}{n^{(r+1)/2}}. 
+ 
+ 
+ This completes the proof.
+∎ 
+ 
+ 
+ 
+ We next turn to upper bounds for b n rest ​ ( x ) b_{n}^{\text{rest}}(x) .
+It turns out that the case x ≥ n x\geq\sqrt{n} is much simpler.
+Indeed, using ( 56 ) and the uniform bound b n ​ ( x ) ≤ C ⁡ ( 1 + x ) n 3 / 2 b_{n}(x)\leq\frac{C(1+x)}{n^{3/2}} one gets for n > r n>r the following estimate: 
+ 
+
+ 
+ 
+ | b n rest ​ ( x ) | ≤ | b n ​ ( x ) | + | b n reg | \displaystyle|b_{n}^{\text{rest}}(x)|\leq|b_{n}(x)|+|b_{n}^{\text{reg}}| 
+ ≤ C ⁡ ( 1 + x ) n 3 / 2 + ∑ j = 1 r | q j ​ ( x ) ​ [ s n ] ​ ( 1 − s ) j / 2 | \displaystyle\leq\frac{C(1+x)}{{n^{3/2}}}+\sum_{j=1}^{r}|q_{j}(x)[s^{n}](1-s)^{j/2}| 
+ 
+ 
+ 
+ 
+ = C ⁡ ( 1 + x ) n 3 / 2 + ∑ ℓ = 1 ⌊ r + 1 2 ⌋ | q 2 ​ ℓ − 1 ​ ( x ) ​ a n ( ℓ + 1 ) | \displaystyle=\frac{C(1+x)}{{n^{3/2}}}+\sum_{\ell=1}^{\lfloor\frac{r+1}{2}\rfloor}|q_{2\ell-1}(x)a_{n}^{(\ell+1)}| 
+ 
+ 
+ 
+ 
+ ≤ C ⁡ ( 1 + x ) n 3 / 2 + ∑ ℓ = 1 ⌊ r + 1 2 ⌋ C ​ ( 1 + x ) 2 ​ ℓ − 1 n ℓ + 1 / 2 ≤ C ​ ( 1 + x ) r + 1 n ( r + 3 ) / 2 . \displaystyle\leq\frac{C(1+x)}{{n^{3/2}}}+\sum_{\ell=1}^{\lfloor\frac{r+1}{2}\rfloor}\frac{C(1+x)^{2\ell-1}}{n^{\ell+1/2}}\leq\frac{C(1+x)^{r+1}}{n^{(r+3)/2}}. 
+ 
+ 
+ For the case x ≤ n x\leq\sqrt{n} we have a bit rougher estimate. 
+ 
+ 
+ Lemma 29 . 
+ 
+ For every n ≥ 2 n\geq 2 one has 
+ 
+
+ 
+ 
+ b n rest ​ ( x ) ≤ C ​ ( 1 + x ) r + 1 ​ log ⌊ r 2 ⌋ ⁡ n n ( r + 3 ) / 2 , x ≤ n . \displaystyle b_{n}^{\text{rest}}(x)\leq C(1+x)^{r+1}\frac{\log^{\lfloor\frac{r}{2}\rfloor}n}{n^{(r+3)/2}},\quad x\leq\sqrt{n}. 
+ 
+ 
+ 
+ 
+ 
+ Proof. 
+ 
+ It suffices to prove the desired bound for n n 
+large enough since for bounded n n we have to show only dependence in x x and it can be seen the same way as the case x ≥ n x\geq\sqrt{n} . Due to this observation, we shall assume that n > r + 2 n>r+2 . 
+ 
+ 
+ We shall obtain the desired estimate by induction.
+According to Lemma 20 from [ 20 ] , 
+ 
+
+ 
+ 
+ b n ​ ( x ) ≤ C ​ 1 + x n 3 / 2 . b_{n}(x)\leq C\frac{1+x}{n^{3/2}}. 
+ 
+ (60) 
+ 
+ This gives the desired bound for r = 0 r=0 .
+For every y ∈ ( 0 , x ) y\in(0,x) we split the sum
+ ∑ k = 1 n − 1 p k ​ ( y ) ​ b n − k ​ ( x − y ) \sum_{k=1}^{n-1}p_{k}(y)b_{n-k}(x-y) into two parts: 
+ 
+
+ 
+ 
+ ∑ k = 1 n − 1 p k ​ ( y ) ​ b n − k ​ ( x − y ) = ∑ k = 1 N − 1 p k ​ ( y ) ​ b n − k ​ ( x − y ) + ∑ k = N n − 1 p k ​ ( y ) ​ b n − k ​ ( x − y ) , \displaystyle\sum_{k=1}^{n-1}p_{k}(y)b_{n-k}(x-y)=\sum_{k=1}^{N-1}p_{k}(y)b_{n-k}(x-y)+\sum_{k=N}^{n-1}p_{k}(y)b_{n-k}(x-y), 
+ 
+ (61) 
+ 
+ where N = ⌈ n / 2 ⌉ N=\lceil{n/2}\rceil .
+To estimate the first sum we use the decomposition for b n ​ ( x − y ) b_{n}(x-y) : 
+ 
+
+ 
+ 
+ ∑ k = 1 N − 1 p k ​ ( y ) ​ b n − k ​ ( x − y ) = ∑ k = 1 N − 1 p k ​ ( y ) ​ b n − k reg ​ ( x − y ) + ∑ k = 1 N − 1 p k ​ ( y ) ​ b n − k rest ​ ( x − y ) . \displaystyle\sum_{k=1}^{N-1}p_{k}(y)b_{n-k}(x-y)=\sum_{k=1}^{N-1}p_{k}(y)b^{\text{reg}}_{n-k}(x-y)+\sum_{k=1}^{N-1}p_{k}(y)b^{\text{rest}}_{n-k}(x-y). 
+ 
+ 
+ Due to the local central limit theorem, p k ​ ( y ) ≤ C k p_{k}(y)\leq\frac{C}{\sqrt{k}} uniformly in y y . Moreover, it follows from the induction assumption that 
+ 
+
+ 
+ 
+ b n − k rest ​ ( x − y ) ≤ C ​ ( x − y ) r ​ log ⌊ r − 1 2 ⌋ ⁡ n n ( r + 2 ) / 2 b_{n-k}^{\text{rest}}(x-y)\leq C(x-y)^{r}\frac{\log^{\lfloor\frac{r-1}{2}\rfloor}n}{n^{(r+2)/2}} 
+ 
+ 
+ for every k < N k<N . Combining these estimates, we conclude that,
+uniformly in y y , 
+ 
+
+ 
+ 
+ ∑ k = 1 N − 1 p k ​ ( y ) ​ b n − k rest ​ ( x − y ) ≤ C ​ ( x − y ) r ​ log ⌊ r − 1 2 ⌋ ​ n n r + 2 2 ​ ∑ k = 1 N − 1 1 k ≤ C ​ x r ​ log ⌊ r − 1 2 ⌋ ​ n n r + 1 2 . \displaystyle\sum_{k=1}^{N-1}p_{k}(y)b^{\text{rest}}_{n-k}(x-y)\leq C\frac{(x-y)^{r}\log^{\lfloor\frac{r-1}{2}\rfloor}n}{n^{\frac{r+2}{2}}}\sum_{k=1}^{N-1}\frac{1}{\sqrt{k}}\leq C\frac{x^{r}\log^{\lfloor\frac{r-1}{2}\rfloor}n}{n^{\frac{r+1}{2}}}. 
+ 
+ (62) 
+ 
+ Applying the decomposition for p k ​ ( y ) p_{k}(y) and recalling that 
+ 
+
+ 
+ 
+ b n − k reg ​ ( x − y ) = ∑ j = 0 r q j ​ ( x − y ) ​ [ s n − k ] ​ ( 1 − s ) j / 2 , b^{\text{reg}}_{n-k}(x-y)=\sum_{j=0}^{r}q_{j}(x-y)[s^{n-k}](1-s)^{j/2}, 
+ 
+ 
+ we get 
+ 
+
+ 
+ 
+ ∑ k = 1 N − 1 p k ​ ( y ) ​ b n − k reg ​ ( x − y ) \displaystyle\sum_{k=1}^{N-1}p_{k}(y)b^{\text{reg}}_{n-k}(x-y) 
+ = ∑ k = 1 N − 1 p k reg ​ ( y ) ​ b n − k reg ​ ( x − y ) \displaystyle=\sum_{k=1}^{N-1}p^{\text{reg}}_{k}(y)b^{\text{reg}}_{n-k}(x-y) 
+ 
+ 
+ 
+ 
+ + ∑ j = 0 r q j ( x − y ) ∑ k = 1 N − 1 p k rest ( y ) [ s n − k ] ( 1 − s ) j / 2 . \displaystyle+\sum_{j=0}^{r}q_{j}(x-y)\sum_{k=1}^{N-1}p^{\text{rest}}_{k}(y)[s^{n-k}](1-s)^{j/2}. 
+ 
+ 
+ We first notice that if n > r n>r then [ s n − k ] ​ ( 1 − s ) ℓ = 0 [s^{n-k}](1-s)^{\ell}=0 for all integers 0 ≤ ℓ ≤ r / 2 0\leq\ell\leq r/2 and all k < N k<N . Therefore, 
+ 
+
+ 
+ 
+ 
+ ∑ j = 0 r q j ​ ( x − y ) ​ ∑ k = 1 N − 1 p k rest ​ ( y ) ​ [ s n − k ] ​ ( 1 − s ) j / 2 \displaystyle\sum_{j=0}^{r}q_{j}(x-y)\sum_{k=1}^{N-1}p^{\text{rest}}_{k}(y)[s^{n-k}](1-s)^{j/2} 
+ 
+ 
+ 
+ 
+ = ∑ ℓ = 1 ⌊ r + 1 2 ⌋ q 2 ​ ℓ − 1 ​ ( x − y ) ​ ∑ k = 1 N − 1 p k rest ​ ( y ) ​ [ s n − k ] ​ ( 1 − s ) ℓ − 1 / 2 \displaystyle\hskip 28.45274pt=\sum_{\ell=1}^{\lfloor\frac{r+1}{2}\rfloor}q_{2\ell-1}(x-y)\sum_{k=1}^{N-1}p^{\text{rest}}_{k}(y)[s^{n-k}](1-s)^{\ell-1/2} 
+ 
+ 
+ 
+ 
+ = ∑ ℓ = 1 ⌊ r + 1 2 ⌋ q 2 ​ ℓ − 1 ​ ( x − y ) ​ ∑ k = 1 N − 1 p k rest ​ ( y ) ​ a n − k ( ℓ + 1 ) . \displaystyle\hskip 28.45274pt=\sum_{\ell=1}^{\lfloor\frac{r+1}{2}\rfloor}q_{2\ell-1}(x-y)\sum_{k=1}^{N-1}p^{\text{rest}}_{k}(y)a_{n-k}^{(\ell+1)}. 
+ 
+ 
+ Set p 0 rest ​ ( y ) = 0 p_{0}^{\text{rest}}(y)=0 .
+By the definition, ∑ n = 1 ∞ p n rest ​ ( y ) ​ s n − 1 \sum_{n=1}^{\infty}p_{n}^{\text{rest}}(y)s^{n-1} belongs to ℋ r − 1 0 \mathcal{H}_{r-1}^{0} . Therefore, the function
+ ∑ n = 0 ∞ p n rest ​ ( y ) ​ s n \sum_{n=0}^{\infty}p_{n}^{\text{rest}}(y)s^{n} also belongs then to the same class ℋ r − 1 0 \mathcal{H}_{r-1}^{0} .
+Combining ( 56 ) and ( 58 )
+and applying Lemma  20 with j = ℓ + 1 j=\ell+1 , we get, uniformly in
+ y < x y<x , 
+ 
+
+ 
+ 
+ | q 2 ​ ℓ − 1 ( x − y ) ) ∑ k = 0 N − 1 p k rest ( y ) a n − k ( ℓ + 1 ) | ≤ C x 2 ​ ℓ − 1 ​ x r + 1 ​ log δ r − 1 ​ n n r + 2 ​ ℓ + 2 2 . \displaystyle\left|q_{2\ell-1}(x-y))\sum_{k=0}^{N-1}p^{\text{rest}}_{k}(y)a_{n-k}^{(\ell+1)}\right|\leq C\frac{x^{2\ell-1}x^{r+1}\log^{\delta_{r-1}}n}{n^{\frac{r+2\ell+2}{2}}}. 
+ 
+ 
+ Noting that 
+ 
+
+ 
+ 
+ x r + 2 ​ ℓ n r + 2 ​ ℓ + 2 2 ≤ x r n r + 1 2 for x ≤ n , \displaystyle\frac{x^{r+2\ell}}{n^{\frac{r+2\ell+2}{2}}}\leq\frac{x^{r}}{n^{\frac{r+1}{2}}}\quad\text{for}\quad x\leq\sqrt{n}, 
+ 
+ 
+ we conclude that 
+ 
+
+ 
+ 
+ | ∑ k = 1 N − 1 p k rest ​ ( y ) ​ b n − k reg ​ ( x − y ) | ≤ C ​ x r ​ log δ r − 1 ​ n n r + 1 2 \displaystyle\left|\sum_{k=1}^{N-1}p_{k}^{\text{rest}}(y)b_{n-k}^{\text{reg}}(x-y)\right|\leq C\frac{x^{r}\log^{\delta_{r-1}}n}{n^{\frac{r+1}{2}}} 
+ 
+ 
+ Combining this with ( 62 ), we arrive at the estimate for x ≤ n x\leq\sqrt{n} 
+ 
+
+ 
+ 
+ | ∑ k = 1 N − 1 p k ​ ( y ) ​ b n − k ​ ( x − y ) − ∑ k = 1 N − 1 p k reg ​ ( y ) ​ b n − k reg ​ ( x − y ) | ≤ C ​ x r ​ ( log ⁡ n ) ⌊ r 2 ⌋ n r + 1 2 , \displaystyle\left|\sum_{k=1}^{N-1}p_{k}(y)b_{n-k}(x-y)-\sum_{k=1}^{N-1}p^{\text{reg}}_{k}(y)b^{\text{reg}}_{n-k}(x-y)\right|\leq C\frac{x^{r}(\log n)^{\lfloor\frac{r}{2}\rfloor}}{n^{\frac{r+1}{2}}}, 
+ 
+ (63) 
+ 
+ where in the logarithm’s power we have used 
+ 
+
+ 
+ 
+ ⌊ r 2 ⌋ = ⌊ r − 1 2 ⌋ + δ r − 1 ≥ max ⁡ ( ⌊ r − 1 2 ⌋ , δ r − 1 ) , r ≥ 1 . \displaystyle\left\lfloor\frac{r}{2}\right\rfloor=\left\lfloor\frac{r-1}{2}\right\rfloor+\delta_{r-1}\geq\max\left(\left\lfloor\frac{r-1}{2}\right\rfloor,\delta_{r-1}\right),\quad\quad r\geq 1. 
+ 
+ (64) 
+ 
+ 
+ 
+ To estimate the second sum on the right hand side of ( 61 )
+we first decompose p k ​ ( y ) p_{k}(y) : 
+ 
+
+ 
+ 
+ ∑ k = N n − 1 p k ​ ( y ) ​ b n − k ​ ( x − y ) = ∑ k = N n − 1 p k reg ​ ( y ) ​ b n − k ​ ( x − y ) + ∑ k = N n − 1 p k rest ​ ( y ) ​ b n − k ​ ( x − y ) . \displaystyle\sum_{k=N}^{n-1}p_{k}(y)b_{n-k}(x-y)=\sum_{k=N}^{n-1}p^{\text{reg}}_{k}(y)b_{n-k}(x-y)+\sum_{k=N}^{n-1}p^{\text{rest}}_{k}(y)b_{n-k}(x-y). 
+ 
+ 
+ Recall that ∑ k = 1 ∞ b k ​ ( x − y ) = q 0 ​ ( x − y ) \sum_{k=1}^{\infty}b_{k}(x-y)=q_{0}(x-y) . Using ( 58 ) and ( 56 ), we obtain 
+ 
+
+ 
+ 
+ | ∑ k = N n − 1 p k rest ​ ( y ) ​ b n − k ​ ( x − y ) | \displaystyle\left|\sum_{k=N}^{n-1}p^{\text{rest}}_{k}(y)b_{n-k}(x-y)\right| 
+ ≤ C ​ y r + 1 n r + 2 2 ​ ∑ k = 1 n − N b k ​ ( x − y ) \displaystyle\leq C\frac{y^{r+1}}{n^{\frac{r+2}{2}}}\sum_{k=1}^{n-N}b_{k}(x-y) 
+ 
+ 
+ 
+ 
+ ≤ C ​ y r + 1 n r + 2 2 ​ q 0 ​ ( x − y ) ≤ C ​ x r + 1 n r + 2 2 \displaystyle\leq C\frac{y^{r+1}}{n^{\frac{r+2}{2}}}q_{0}(x-y)\leq C\frac{x^{r+1}}{n^{\frac{r+2}{2}}} 
+ 
+ 
+ uniformly in y < x y<x .
+This implies that 
+ 
+
+ 
+ 
+ ∑ k = N n − 1 p k rest ​ ( y ) ​ b n − k ​ ( x − y ) ≤ C ​ x r n r + 1 2 , x ≤ n . \displaystyle\sum_{k=N}^{n-1}p^{\text{rest}}_{k}(y)b_{n-k}(x-y)\leq C\frac{x^{r}}{n^{\frac{r+1}{2}}},\quad x\leq\sqrt{n}. 
+ 
+ (65) 
+ 
+ 
+ 
+ Recall that b 0 ​ ( x ) = 0 b_{0}(x)=0 .
+Decomposing b n − k b_{n-k} and using the definition of p k reg ​ ( y ) p^{\text{reg}}_{k}(y) ,
+we have 
+ 
+
+ 
+ 
+ 
+ ∑ k = N n − 1 p k reg ​ ( y ) ​ b n − k ​ ( x − y ) = ∑ k = N n p k reg ​ ( y ) ​ b n − k ​ ( x − y ) \displaystyle\sum_{k=N}^{n-1}p^{\text{reg}}_{k}(y)b_{n-k}(x-y)=\sum_{k=N}^{n}p^{\text{reg}}_{k}(y)b_{n-k}(x-y) 
+ 
+ 
+ 
+ 
+ = ∑ k = N n p k reg ​ ( y ) ​ b n − k reg ​ ( x − y ) + ∑ j = − 1 r − 1 ψ j ​ ( y ) ​ ∑ k = N n b n − k rest ​ ( x − y ) ​ [ s k ] ​ ( 1 − s ) j / 2 \displaystyle=\sum_{k=N}^{n}p^{\text{reg}}_{k}(y)b^{\text{reg}}_{n-k}(x-y)+\sum_{j=-1}^{r-1}\psi_{j}(y)\sum_{k=N}^{n}b^{\text{rest}}_{n-k}(x-y)[s^{k}](1-s)^{j/2} 
+ 
+ 
+ 
+ 
+ = ∑ k = N n p k reg ​ ( y ) ​ b n − k reg ​ ( x − y ) + ∑ j = − 1 r − 1 ψ j ​ ( y ) ​ ∑ k = 0 n − N b k rest ​ ( x − y ) ​ [ s n − k ] ​ ( 1 − s ) j / 2 . \displaystyle=\sum_{k=N}^{n}p^{\text{reg}}_{k}(y)b^{\text{reg}}_{n-k}(x-y)+\sum_{j=-1}^{r-1}\psi_{j}(y)\sum_{k=0}^{n-N}b^{\text{rest}}_{k}(x-y)[s^{n-k}](1-s)^{j/2}. 
+ 
+ 
+ If n > r + 2 n>r+2 then N > ( r − 1 ) / 2 N>(r-1)/2 and, consequently, [ s k ] ​ ( 1 − s ) ℓ = 0 [s^{k}](1-s)^{\ell}=0 for all k ≥ N k\geq N 
+and all ℓ ≤ ( r − 1 ) / 2 \ell\leq(r-1)/2 . Therefore, 
+ 
+
+ 
+ 
+ ∑ j = − 1 r − 1 ψ j ​ ( y ) ​ ∑ k = 0 n − N b k rest ​ ( x − y ) ​ [ s n − k ] ​ ( 1 − s ) j / 2 = ∑ ℓ = 0 ⌊ r 2 ⌋ ψ 2 ​ ℓ − 1 ​ ( y ) ​ ∑ k = 0 n − N b k rest ​ ( x − y ) ​ a n − k ( l + 1 ) . \sum_{j=-1}^{r-1}\psi_{j}(y)\sum_{k=0}^{n-N}b^{\text{rest}}_{k}(x-y)[s^{n-k}](1-s)^{j/2}=\sum_{\ell=0}^{\lfloor\frac{r}{2}\rfloor}\psi_{2\ell-1}(y)\sum_{k=0}^{n-N}b^{\text{rest}}_{k}(x-y)a_{n-k}^{(l+1)}. 
+ 
+ 
+ Recall that, according to the induction assumption,
+ b n rest ​ ( x − y ) ≤ C ​ ( x − y ) r ​ log ⌊ r − 1 2 ⌋ ⁡ n n ( r + 2 ) / 2 b_{n}^{\text{rest}}(x-y)\leq C(x-y)^{r}\frac{\log^{\lfloor\frac{r-1}{2}\rfloor}n}{n^{(r+2)/2}} and ∑ n = 0 ∞ b n rest ​ ( x ) ​ s n ∈ ℋ r − 1 0 \sum_{n=0}^{\infty}b_{n}^{\text{rest}}(x)s^{n}\in\mathcal{H}_{r-1}^{0} .
+Then, applying again Lemma 20 and recalling that
+ | ψ 2 ​ ℓ − 1 ​ ( y ) | ≤ C ​ y 2 ​ ℓ |\psi_{2\ell-1}(y)|\leq Cy^{2\ell} , one gets, uniformly in y < x y<x , 
+ 
+
+ 
+ 
+ | ψ 2 ​ ℓ − 1 ​ ( y ) ​ ∑ k = 0 n − N b k rest ​ ( x − y ) ​ a n − k ( l + 1 ) | \displaystyle\left|\psi_{2\ell-1}(y)\sum_{k=0}^{n-N}b^{\text{rest}}_{k}(x-y)a_{n-k}^{(l+1)}\right| 
+ ≤ C ​ y 2 ​ ℓ ​ ( x − y ) r ​ log ⌊ r − 1 2 ⌋ + δ r − 1 ⁡ n n ( r + 2 ​ ℓ + 1 ) / 2 \displaystyle\leq Cy^{2\ell}(x-y)^{r}\frac{\log^{\lfloor\frac{r-1}{2}\rfloor+\delta_{r-1}}n}{n^{(r+2\ell+1)/2}} 
+ 
+ 
+ 
+ 
+ ≤ C ​ x 2 ​ ℓ + r ​ log ⌊ r 2 ⌋ ⁡ n n ( r + 2 ​ ℓ + 1 ) / 2 . \displaystyle\leq Cx^{2\ell+r}\frac{\log^{\lfloor\frac{r}{2}\rfloor}n}{n^{(r+2\ell+1)/2}}. 
+ 
+ 
+ Here we have used ( 64 ) .
+Consequently, for x ≤ n x\leq\sqrt{n} , 
+ 
+
+ 
+ 
+ | ∑ j = − 1 r − 1 ψ j ​ ( y ) ​ ∑ k = 0 n − N b k rest ​ ( x − y ) ​ [ s k ] ​ ( 1 − s ) j / 2 | ≤ C ​ x r ​ log ⌊ r 2 ⌋ ⁡ n n ( r + 1 ) / 2 . \left|\sum_{j=-1}^{r-1}\psi_{j}(y)\sum_{k=0}^{n-N}b^{\text{rest}}_{k}(x-y)[s^{k}](1-s)^{j/2}\right|\leq Cx^{r}\frac{\log^{\lfloor\frac{r}{2}\rfloor}n}{n^{(r+1)/2}}. 
+ 
+ 
+ Combining this with ( 65 ), we conclude that 
+ 
+
+ 
+ 
+ | ∑ k = N n − 1 p k ​ ( y ) ​ b n − k ​ ( x − y ) − ∑ k = N n p k reg ​ ( y ) ​ b n − k reg ​ ( x − y ) | ≤ C ​ x r ​ log ⌊ r 2 ⌋ ⁡ n n ( r + 1 ) / 2 , \left|\sum_{k=N}^{n-1}p_{k}(y)b_{n-k}(x-y)-\sum_{k=N}^{n}p^{\text{reg}}_{k}(y)b^{\text{reg}}_{n-k}(x-y)\right|\leq Cx^{r}\frac{\log^{\lfloor\frac{r}{2}\rfloor}n}{n^{(r+1)/2}}, 
+ 
+ (66) 
+ 
+ for all x ≤ n x\leq\sqrt{n} . Combining now ( 63 ) and ( 66 ),
+we obtain, for x ≤ n x\leq\sqrt{n} , 
+ 
+
+ 
+ 
+ | ∑ k = 1 n − 1 p k ​ ( y ) ​ b n − k ​ ( x − y ) − ∑ k = 1 n p k reg ​ ( y ) ​ b n − k reg ​ ( x − y ) | ≤ C ​ x r ​ log ⌊ r 2 ⌋ ⁡ n n ( r + 1 ) / 2 \displaystyle\left|\sum_{k=1}^{n-1}p_{k}(y)b_{n-k}(x-y)-\sum_{k=1}^{n}p^{\text{reg}}_{k}(y)b^{\text{reg}}_{n-k}(x-y)\right|\leq Cx^{r}\frac{\log^{\lfloor\frac{r}{2}\rfloor}n}{n^{(r+1)/2}} 
+ 
+ 
+ Summing these estimates over y y and using relation ( 57 ) together with the bound ( 58 ) (with parameter r − 1 r-1 )
+gives 
+ 
+
+ 
+ 
+ | n ​ b n ​ ( x ) − p n reg ​ ( x ) − ∑ y = 1 x − 1 ∑ k = 1 n p k reg ​ ( y ) ​ b n − k reg ​ ( x − y ) | ≤ C ​ x r + 1 ​ log ⌊ r 2 ⌋ ⁡ n n ( r + 1 ) / 2 . \displaystyle\left|nb_{n}(x)-p^{\text{reg}}_{n}(x)-\sum_{y=1}^{x-1}\sum_{k=1}^{n}p^{\text{reg}}_{k}(y)b^{\text{reg}}_{n-k}(x-y)\right|\leq Cx^{r+1}\frac{\log^{\lfloor\frac{r}{2}\rfloor}n}{n^{(r+1)/2}}. 
+ 
+ 
+ So by definition of b n rest b_{n}^{\text{rest}} : 
+ 
+
+ 
+ 
+ | b n rest | ≤ 1 n ​ | n ​ b n reg ​ ( x ) − p n reg ​ ( x ) − ∑ y = 1 x − 1 ∑ k = 1 n p k reg ​ ( y ) ​ b n − k reg ​ ( x − y ) | + C ​ x r + 1 ​ log ⌊ r 2 ⌋ ⁡ n n ( r + 3 ) / 2 . \displaystyle|b_{n}^{\text{rest}}|\leq\frac{1}{n}\left|nb_{n}^{\text{reg}}(x)-p^{\text{reg}}_{n}(x)-\sum_{y=1}^{x-1}\sum_{k=1}^{n}p^{\text{reg}}_{k}(y)b^{\text{reg}}_{n-k}(x-y)\right|+Cx^{r+1}\frac{\log^{\lfloor\frac{r}{2}\rfloor}n}{n^{(r+3)/2}}. 
+ 
+ 
+ Combining the last inequality with the Lemma 28 
+we get the desired estimate for x ≤ n x\leq\sqrt{n} .
+Thus, the proof is complete.
+∎ 
+ 
+ 
+ 
+ 
+ 6.3. Asymptotic expansions for 𝐏 ⁡ ( S n = x , τ ¯ 0 > n ) \mathbf{P}(S_{n}=x,\overline{\tau}_{0}>n) . 
+
+ 
+ The probabilities 𝐏 ⁡ ( S n = x , τ ¯ 0 > n ) \mathbf{P}(S_{n}=x,\overline{\tau}_{0}>n) can be considered in the same way. In this short paragraph we just indicate differences caused by the change of conditioning. 
+ 
+ 
+ Define 
+ 
+
+ 
+ 
+ b ¯ n ​ ( x ) := 𝐏 ⁡ ( S n = x , τ ¯ 0 > n ) , x ≥ 0 . \overline{b}_{n}(x):=\mathbf{P}(S_{n}=x,\overline{\tau}_{0}>n),\quad x\geq 0. 
+ 
+ 
+ Instead of ( 44 ) one has the following recurrent equation 
+ 
+
+ 
+ 
+ b ¯ n ​ ( x ) = 𝐏 ⁡ ( S n = x ) + ∑ k = 1 n − 1 ∑ y = 0 x 𝐏 ⁡ ( S k = y ) ​ b ¯ n − k ​ ( x − y ) . \overline{b}_{n}(x)=\mathbf{P}(S_{n}=x)+\sum_{k=1}^{n-1}\sum_{y=0}^{x}\mathbf{P}(S_{k}=y)\overline{b}_{n-k}(x-y). 
+ 
+ (67) 
+ 
+ This equality can be proved by the same method, which was used in the proof of Lemma 17 in [ 20 ] . 
+ 
+ 
+ Repeating the arguments from Subsection  6.1 , one gets easily the representation 
+ 
+
+ 
+ 
+ B ¯ ​ ( x , s ) := ∑ n = 1 ∞ s n ​ b ¯ n ​ ( x ) = ∑ i = 0 m q ¯ i ​ ( x ) ​ ( 1 − s ) i / 2 + H B ¯ ​ ( x , s ) , \displaystyle\overline{B}(x,s):=\sum_{n=1}^{\infty}s^{n}\overline{b}_{n}(x)=\sum_{i=0}^{m}\overline{q}_{i}(x)(1-s)^{i/2}+H_{\overline{B}}(x,s), 
+ 
+ (68) 
+ 
+ where the functions q ¯ i ​ ( x ) \overline{q}_{i}(x) satisfy the recurrent equations 
+ 
+
+ 
+ 
+ − ℓ 2 ​ q ¯ ℓ ​ ( x ) = ψ ℓ − 2 + ∑ y = 0 x ∑ j = − 1 ℓ − 2 ψ j ​ ( y ) ​ q ¯ ℓ − 2 − j ​ ( x − y ) , ℓ ≥ 2 -\frac{\ell}{2}\overline{q}_{\ell}(x)=\psi_{\ell-2}+\sum_{y=0}^{x}\sum_{j=-1}^{\ell-2}\psi_{j}(y)\overline{q}_{\ell-2-j}(x-y),\quad\ell\geq 2 
+ 
+ (69) 
+ 
+ with starting conditions 
+ 
+
+ 
+ 
+ q ¯ 0 ​ ( x ) = ∑ n = 0 ∞ 𝐏 ⁡ ( S n = x , τ ¯ 0 > n ) , \overline{q}_{0}(x)=\sum_{n=0}^{\infty}\mathbf{P}(S_{n}=x,\overline{\tau}_{0}>n), 
+ 
+ 
+ 
+
+ 
+ 
+ q ¯ 1 ( x ) = − 2 π ∑ n = 0 ∞ 𝐏 ( S n ≤ x , τ ¯ 0 > n ) . \overline{q}_{1}(x)=-\sqrt{\frac{2}{\pi}}\sum_{n=0}^{\infty}\mathbf{P}(S_{n}\leq x,\overline{\tau}_{0}>n). 
+ 
+ 
+ All other arguments from the proofs for 𝐏 ⁡ ( S n = x , τ 0 > n ) \mathbf{P}(S_{n}=x,\tau_{0}>n) can be used without any adaption. 
+ 
+ 
+ 
+ 
+ 7. Asymptotic expansions for τ x \tau_{x} . 
+
+ 
+ 7.1. Left-continuous case. 
+
+ 
+ For any left-continuous random walk and any x > 0 x>0 one has the equality 
+ 
+
+ 
+ 
+ 𝐏 ⁡ ( τ x = n ) = x n ​ 𝐏 ​ ( S n = − x ) , n ≥ 1 . \mathbf{P}(\tau_{x}=n)=\frac{x}{n}\mathbf{P}(S_{n}=-x),\quad n\geq 1. 
+ 
+ 
+ Since 𝐄 ​ | X 1 | r + 3 \mathbf{E}|X_{1}|^{r+3} is assumed finite, we infer from Proposition  9 that 
+ 
+
+ 
+ 
+ 𝐏 ⁡ ( S n = − x ) = ∑ j = 0 ⌊ r 2 ⌋ θ j ​ ( − x ) ​ a n − 1 ( j + 1 ) + O ⁡ ( 1 + x r + 1 n ( r + 2 ) / 2 ) \mathbf{P}(S_{n}=-x)=\sum_{j=0}^{\lfloor\frac{r}{2}\rfloor}\theta_{j}(-x)a_{n-1}^{(j+1)}+O\left(\frac{1+x^{r+1}}{n^{(r+2)/2}}\right) 
+ 
+ 
+ uniformly in x ≥ 0 x\geq 0 . Consequently, 
+ 
+
+ 
+ 
+ 𝐏 ⁡ ( τ x = n ) = ∑ j = 0 ⌊ r 2 ⌋ x ​ θ j ​ ( − x ) ​ a n − 1 ( j + 1 ) n + O ⁡ ( 1 + x r + 2 n ( r + 4 ) / 2 ) . \mathbf{P}(\tau_{x}=n)=\sum_{j=0}^{\lfloor\frac{r}{2}\rfloor}x\theta_{j}(-x)\frac{a_{n-1}^{(j+1)}}{n}+O\left(\frac{1+x^{r+2}}{n^{(r+4)/2}}\right). 
+ 
+ 
+ Using the fact that a n − 1 ( j + 1 ) n = − a n ( j + 2 ) \frac{a_{n-1}^{(j+1)}}{n}=-a_{n}^{(j+2)} for all n ≥ 1 n\geq 1 , we arrive at the equality 
+ 
+
+ 
+ 
+ 𝐏 ⁡ ( τ x = n ) = ∑ j = 0 ⌊ r 2 ⌋ ( − x ) ​ θ j ​ ( − x ) ​ a n ( j + 2 ) + O ⁡ ( 1 + x r + 2 n ( r + 4 ) / 2 ) . \mathbf{P}(\tau_{x}=n)=\sum_{j=0}^{\lfloor\frac{r}{2}\rfloor}(-x)\theta_{j}(-x)a_{n}^{(j+2)}+O\left(\frac{1+x^{r+2}}{n^{(r+4)/2}}\right). 
+ 
+ 
+ Summing 𝐏 ⁡ ( τ x = k ) \mathbf{P}(\tau_{x}=k) from n + 1 n+1 to ∞ \infty , we obtain 
+ 
+
+ 
+ 
+ 𝐏 ⁡ ( τ x > n ) = ∑ j = 0 ⌊ r 2 ⌋ ( − x ) ​ θ j ​ ( − x ) ​ ∑ k = n + 1 ∞ a k ( j + 2 ) + O ⁡ ( 1 + x r + 2 n ( r + 2 ) / 2 ) . \mathbf{P}(\tau_{x}>n)=\sum_{j=0}^{\lfloor\frac{r}{2}\rfloor}(-x)\theta_{j}(-x)\sum_{k=n+1}^{\infty}a_{k}^{(j+2)}+O\left(\frac{1+x^{r+2}}{n^{(r+2)/2}}\right). 
+ 
+ 
+ Using now the equality 
+ 
+
+ 
+ 
+ ∑ k = n + 1 ∞ a k ( j + 2 ) = ∑ k = n + 1 ∞ ( a k ( j + 1 ) − a k − 1 ( j + 1 ) ) = − a n ( j + 1 ) , \sum_{k=n+1}^{\infty}a_{k}^{(j+2)}=\sum_{k=n+1}^{\infty}\left(a_{k}^{(j+1)}-a_{k-1}^{(j+1)}\right)=-a_{n}^{(j+1)}, 
+ 
+ 
+ we finally get 
+ 
+
+ 
+ 
+ 𝐏 ⁡ ( τ x > n ) = ∑ j = 0 ⌊ r 2 ⌋ x ​ θ j ​ ( − x ) ​ a n ( j + 1 ) + O ⁡ ( 1 + x r + 2 n ( r + 2 ) / 2 ) . \mathbf{P}(\tau_{x}>n)=\sum_{j=0}^{\lfloor\frac{r}{2}\rfloor}x\theta_{j}(-x)a_{n}^{(j+1)}+O\left(\frac{1+x^{r+2}}{n^{(r+2)/2}}\right). 
+ 
+ 
+ This is the desired equality with V j ​ ( x ) = x ​ θ j − 1 ​ ( − x ) V_{j}(x)=x\theta_{j-1}(-x) . It was shown in
+Proposition  9 that θ k \theta_{k} is a polynomial of degree 2 ​ k 2k .
+Consequently, V j V_{j} has degree 2 ​ j − 1 2j-1 . This completes the proof. 
+ 
+ 
+ 
+ 7.2. General case 
+
+ 
+ Let m n m_{n} be the running minimum of the walk S n S_{n} , that is, 
+ 
+
+ 
+ 
+ m n := min 0 ≤ k ≤ n ⁡ S k . m_{n}:=\min_{0\leq k\leq n}S_{k}. 
+ 
+ 
+ Define also 
+ 
+
+ 
+ 
+ θ n := max ⁡ { k ≤ n : S k = m n } . \theta_{n}:=\max\{k\leq n:S_{k}=m_{n}\}. 
+ 
+ 
+ The we have 
+ 
+
+ 
+ 
+ 𝐏 ⁡ ( τ x > n ) = 𝐏 ⁡ ( m n > − x ) = ∑ k = 0 n 𝐏 ⁡ ( m n > − x , θ n = k ) , n ≥ 1 . \mathbf{P}(\tau_{x}>n)=\mathbf{P}(m_{n}>-x)=\sum_{k=0}^{n}\mathbf{P}(m_{n}>-x,\theta_{n}=k),\quad n\geq 1. 
+ 
+ 
+ By the duality lemma for random walks, 
+ 
+
+ 
+ 
+ 
+ 𝐏 ⁡ ( m n > − x , θ n = k ) \displaystyle\mathbf{P}(m_{n}>-x,\theta_{n}=k) 
+ 
+ 
+ 
+ 
+ = 𝐏 ( S j ≥ S k  for all  j ≤ k , S k > − x , S l > S k  for all  l > k ) \displaystyle\hskip 28.45274pt=\mathbf{P}(S_{j}\geq S_{k}\text{ for all }j\leq k,S_{k}>-x,S_{l}>S_{k}\text{ for all }l>k) 
+ 
+ 
+ 
+ 
+ = 𝐏 ( S j ≥ S k  for all  j ≤ k , S k > − x ) \displaystyle\hskip 28.45274pt=\mathbf{P}(S_{j}\geq S_{k}\text{ for all }j\leq k,S_{k}>-x) 
+ 
+ 
+ 
+ 
+ 𝐏 ( X k + 1 > 0 , X k + 1 + X k + 2 > 0 , … , X k + 1 + … + X n > 0 ) \displaystyle\hskip 85.35826pt\mathbf{P}(X_{k+1}>0,X_{k+1}+X_{k+2}>0,\ldots,X_{k+1}+\ldots+X_{n}>0) 
+ 
+ 
+ 
+ 
+ = 𝐏 ( − S k < x , − S k ≥ − S j  for all  j ≤ k ) 𝐏 ( τ 0 > n − k ) \displaystyle\hskip 28.45274pt=\mathbf{P}(-S_{k}<x,-S_{k}\geq-S_{j}\text{ for all }j\leq k)\mathbf{P}(\tau_{0}>n-k) 
+ 
+ 
+ 
+ 
+ = 𝐏 ⁡ ( S k ~ ​ < x , τ ~ 0 > ​ k ) ​ 𝐏 ​ ( τ 0 > n − k ) , \displaystyle\hskip 28.45274pt=\mathbf{P}(\widetilde{S_{k}}<x,\widetilde{\tau}_{0}>k)\mathbf{P}(\tau_{0}>n-k), 
+ 
+ 
+ where S ~ n = − S n \widetilde{S}_{n}=-S_{n} , n ≥ 0 n\geq 0 and
+ τ ~ 0 = inf { n ≥ 1 : S n ~ < 0 } \widetilde{\tau}_{0}=\inf\{n\geq 1:\widetilde{S_{n}}<0\} .
+Therefore, 
+ 
+
+ 
+ 
+ 𝐏 ⁡ ( τ x > n ) = ∑ k = 0 n 𝐏 ⁡ ( S k ~ ​ < x , τ ~ 0 > ​ k ) ​ 𝐏 ​ ( τ 0 > n − k ) , n ≥ 1 . \mathbf{P}(\tau_{x}>n)=\sum_{k=0}^{n}\mathbf{P}(\widetilde{S_{k}}<x,\widetilde{\tau}_{0}>k)\mathbf{P}(\tau_{0}>n-k),\quad n\geq 1. 
+ 
+ 
+ In terms of the generating functions we then have 
+ 
+
+ 
+ 
+ ∑ n = 0 ∞ s n ​ 𝐏 ​ ( τ x > n ) = ( 1 + ∑ y = 0 x − 1 B ~ ​ ( s , y ) ) ​ ∑ n = 0 ∞ s n ​ 𝐏 ​ ( τ 0 > n ) , \sum_{n=0}^{\infty}s^{n}\mathbf{P}(\tau_{x}>n)=\left(1+\sum_{y=0}^{x-1}\widetilde{B}(s,y)\right)\sum_{n=0}^{\infty}s^{n}\mathbf{P}(\tau_{0}>n), 
+ 
+ (70) 
+ 
+ where 
+ 
+
+ 
+ 
+ B ~ ​ ( s , y ) = ∑ n = 1 ∞ s n ​ 𝐏 ​ ( S n ~ = y , τ ~ 0 > n ) . \widetilde{B}(s,y)=\sum_{n=1}^{\infty}s^{n}\mathbf{P}(\widetilde{S_{n}}=y,\widetilde{\tau}_{0}>n). 
+ 
+ 
+ 
+ 
+ Applying ( 68 ) to the random walk S ~ n \widetilde{S}_{n} , we get 
+ 
+
+ 
+ 
+ B ~ ​ ( s , y ) = ∑ j = 0 r q ~ j ​ ( y ) ​ ( 1 − s ) j / 2 + H ~ y ​ ( s ) . \widetilde{B}(s,y)=\sum_{j=0}^{r}\widetilde{q}_{j}(y)(1-s)^{j/2}+\widetilde{H}_{y}(s). 
+ 
+ 
+ Therefore, 
+ 
+
+ 
+ 
+ ∑ y = 0 x − 1 B ~ ​ ( s , y ) = ∑ j = 0 r Q ~ j ​ ( x ) ​ ( 1 − s ) j / 2 + H ~ ​ ( x , s ) , \displaystyle\sum_{y=0}^{x-1}\widetilde{B}(s,y)=\sum_{j=0}^{r}\widetilde{Q}_{j}(x)(1-s)^{j/2}+\widetilde{H}(x,s), 
+ 
+ (71) 
+ 
+ where 
+ 
+
+ 
+ 
+ Q ~ j ​ ( x ) := ∑ y = 0 x − 1 q ~ j ​ ( y ) \widetilde{Q}_{j}(x):=\sum_{y=0}^{x-1}\widetilde{q}_{j}(y) 
+ 
+ 
+ and 
+ 
+
+ 
+ 
+ H ~ ​ ( x , s ) := ∑ y = 0 x − 1 H ~ y ​ ( s ) . \widetilde{H}(x,s):=\sum_{y=0}^{x-1}\widetilde{H}_{y}(s). 
+ 
+ 
+ In Lemma  29 we have shown that 
+ 
+
+ 
+ 
+ | [ s n ] ​ H y ​ ( s ) | ≤ C ⁡ ( 1 + y r + 1 ) ​ log ⌊ r 2 ⌋ ⁡ n n ( r + 3 ) / 2 , n ≥ 2 . |[s^{n}]H_{y}(s)|\leq C(1+y^{r+1})\frac{\log^{\lfloor\frac{r}{2}\rfloor}n}{n^{(r+3)/2}},n\geq 2. 
+ 
+ 
+ Consequently, 
+ 
+
+ 
+ 
+ | [ s n ] ​ H ~ ​ ( x , s ) | ≤ C ⁡ ( 1 + x r + 2 ) ​ log ⌊ r 2 ⌋ ⁡ n n ( r + 3 ) / 2 , n ≥ 2 |[s^{n}]\widetilde{H}(x,s)|\leq C(1+x^{r+2})\frac{\log^{\lfloor\frac{r}{2}\rfloor}n}{n^{(r+3)/2}},n\geq 2 
+ 
+ 
+ and 
+ 
+
+ 
+ 
+ | H ~ ​ ( x , s ) | ℋ r ⌊ r 2 ⌋ ≤ C ⁡ ( 1 + x r + 2 ) . \left|\widetilde{H}(x,s)\right|_{\mathcal{H}_{r}^{\lfloor\frac{r}{2}\rfloor}}\leq C(1+x^{r+2}). 
+ 
+ (72) 
+ 
+ Furthermore, according to ( 42 ), 
+ 
+
+ 
+ 
+ ∑ n = 0 ∞ s n ​ 𝐏 ​ ( τ 0 > n ) = ∑ k = − 1 r − 1 μ k + 1 ​ ( 1 − s ) k / 2 + H 0 ​ ( s ) , H 0 ​ ( s ) ∈ ℋ r − 1 1 . \sum_{n=0}^{\infty}s^{n}\mathbf{P}(\tau_{0}>n)=\sum_{k=-1}^{r-1}\mu_{k+1}(1-s)^{k/2}+H_{0}(s),\quad H_{0}(s)\in\mathcal{H}^{1}_{r-1}. 
+ 
+ 
+ Plugging this equality and ( 71 ) into ( 70 ), we obtain 
+ 
+
+ 
+ 
+ ∑ n = 0 ∞ s n ​ 𝐏 ​ ( τ x > n ) = ∑ j = − 1 r − 1 Q j ​ ( x ) ​ ( 1 − s ) j / 2 + H ⁡ ( x , s ) , \sum_{n=0}^{\infty}s^{n}\mathbf{P}(\tau_{x}>n)=\sum_{j=-1}^{r-1}Q_{j}(x)(1-s)^{j/2}+H(x,s), 
+ 
+ (73) 
+ 
+ where 
+ 
+
+ 
+ 
+ Q j ( x ) = μ j + 1 + ∑ k = − 1 j μ k + 1 Q ~ j − k ( x ) , j = 1 , 2 , … , r − 1 \displaystyle Q_{j}(x)=\mu_{j+1}+\sum_{k=-1}^{j}\mu_{k+1}\widetilde{Q}_{j-k}(x),\quad j=1,2,\ldots,r-1 
+ 
+ (74) 
+ 
+ and 
+ 
+
+ 
+ 
+ H ⁡ ( x , s ) \displaystyle H(x,s) 
+ = H 0 ​ ( s ) ​ ( 1 + ∑ j = 0 r Q ~ j ​ ( x ) ​ ( 1 − s ) j / 2 + H ~ ​ ( x , s ) ) \displaystyle=H_{0}(s)\left(1+\sum_{j=0}^{r}\widetilde{Q}_{j}(x)(1-s)^{j/2}+\widetilde{H}(x,s)\right) 
+ 
+ 
+ 
+ 
+ + H ~ ( x , s ) ∑ k = − 1 r − 1 μ k + 1 ( 1 − s ) k / 2 \displaystyle\hskip 28.45274pt+\widetilde{H}(x,s)\sum_{k=-1}^{r-1}\mu_{k+1}(1-s)^{k/2} 
+ 
+ 
+ 
+ 
+ + ∑ j = r 2 ​ r − 1 ∑ k = j − r j μ k + 1 Q ~ j − k ( x ) ( 1 − s ) j / 2 . \displaystyle\hskip 28.45274pt+\sum_{j=r}^{2r-1}\sum_{k=j-r}^{j}\mu_{k+1}\widetilde{Q}_{j-k}(x)(1-s)^{j/2}. 
+ 
+ 
+ It follows from Lemma  16 that 
+ 
+
+ 
+ 
+ H ~ 1 ​ ( x , s ) := ∑ j = r 2 ​ r − 1 ∑ k = j − r j μ k + 1 ​ Q ~ j − k ​ ( x ) ​ ( 1 − s ) j / 2 ∈ ℋ r − 1 0 . \widetilde{H}_{1}(x,s):=\sum_{j=r}^{2r-1}\sum_{k=j-r}^{j}\mu_{k+1}\widetilde{Q}_{j-k}(x)(1-s)^{j/2}\in\mathcal{H}_{r-1}^{0}. 
+ 
+ 
+ Since q ~ j ​ ( x ) ≤ C ⁡ ( 1 + x j ) \widetilde{q}_{j}(x)\leq C(1+x^{j}) , Q ~ j ​ ( x ) ≤ C ⁡ ( 1 + x j + 1 ) \widetilde{Q}_{j}(x)\leq C(1+x^{j+1}) . This implies that 
+ 
+
+ 
+ 
+ | H ~ 1 ​ ( x , s ) | ℋ r − 1 0 ≤ C ⁡ ( 1 + x r + 1 ) . \displaystyle\left|\widetilde{H}_{1}(x,s)\right|_{\mathcal{H}_{r-1}^{0}}\leq C(1+x^{r+1}). 
+ 
+ (75) 
+ 
+ Applying Lemmata  13 and 18 , we infer that 
+ 
+
+ 
+ 
+ H ~ 2 ​ ( x , s ) := H 0 ​ ( s ) ​ ( 1 + ∑ j = 0 r Q ~ j ​ ( x ) ​ ( 1 − s ) j / 2 + H ~ ​ ( x , s ) ) ∈ ℋ r − 1 0 \widetilde{H}_{2}(x,s):=H_{0}(s)\left(1+\sum_{j=0}^{r}\widetilde{Q}_{j}(x)(1-s)^{j/2}+\widetilde{H}(x,s)\right)\in\mathcal{H}_{r-1}^{0} 
+ 
+ 
+ and, due to ( 72 ), 
+ 
+
+ 
+ 
+ | H ~ 2 ​ ( x , s ) | ℋ r − 1 0 ≤ C ⁡ ( 1 + x r + 2 ) . \displaystyle\left|\widetilde{H}_{2}(x,s)\right|_{\mathcal{H}_{r-1}^{0}}\leq C(1+x^{r+2}). 
+ 
+ (76) 
+ 
+ Using Lemma 18 once again, we conclude that 
+ 
+
+ 
+ 
+ H ~ 3 ​ ( x , s ) := H ~ ​ ( x , s ) ​ ∑ k = 0 r − 1 μ k + 1 ​ ( 1 − s ) k / 2 ∈ ℋ r ⌊ r 2 ⌋ \widetilde{H}_{3}(x,s):=\widetilde{H}(x,s)\sum_{k=0}^{r-1}\mu_{k+1}(1-s)^{k/2}\in\mathcal{H}_{r}^{\lfloor\frac{r}{2}\rfloor} 
+ 
+ 
+ and 
+ 
+
+ 
+ 
+ | H ~ 3 ​ ( x , s ) | ℋ r ⌊ r 2 ⌋ ≤ C ⁡ ( 1 + x r + 2 ) . \displaystyle\left|\widetilde{H}_{3}(x,s)\right|_{\mathcal{H}_{r}^{\lfloor\frac{r}{2}\rfloor}}\leq C(1+x^{r+2}). 
+ 
+ (77) 
+ 
+ Finally, according to Lemma  19 and to ( 72 ), 
+ 
+
+ 
+ 
+ H ~ 4 ( x , s ) := μ 0 H ~ ( x , s ) ( 1 − s ) − 1 / 2 ∈ ℋ r − 1 ⌊ r 2 ⌋ + δ r \widetilde{H}_{4}(x,s):=\mu_{0}\widetilde{H}(x,s)(1-s)^{-1/2}\in\mathcal{H}_{r-1}^{\lfloor\frac{r}{2}\rfloor+\delta_{r}} 
+ 
+ 
+ and 
+ 
+
+ 
+ 
+ | H ~ 4 ​ ( x , s ) | ℋ r − 1 ⌊ r 2 ⌋ + δ r ≤ C ⁡ ( 1 + x r + 2 ) \displaystyle\left|\widetilde{H}_{4}(x,s)\right|_{\mathcal{H}_{r-1}^{\lfloor\frac{r}{2}\rfloor+\delta_{r}}}\leq C(1+x^{r+2}) 
+ 
+ (78) 
+ 
+ Combining ( 75 ) — ( 78 ), we conclude that H ⁡ ( x , s ) H(x,s) 
+belongs to ℋ r − 1 ⌊ r 2 ⌋ + δ r \mathcal{H}_{r-1}^{\lfloor\frac{r}{2}\rfloor+\delta_{r}} and that the corresponding norm is bounded by C ⁡ ( 1 + x r + 2 ) C(1+x^{r+2}) . Thus, applying now Lemma  22 to the representation ( 73 ) and noting that ⌊ r + 1 2 ⌋ = ⌊ r 2 ⌋ + δ r \lfloor\frac{r+1}{2}\rfloor=\lfloor\frac{r}{2}\rfloor+\delta_{r} , we finish the proof. 
+ 
+ 
+ 
+ 
+ 8. Polyharmonicity of coefficients 
+
+ 
+ 8.1. Proof of the Theorem  5 
+
+ 
+ Applying the total probability law, we obtain 
+ 
+
+ 
+ 
+ 𝐏 ⁡ ( τ x > n + 1 ) = ∑ y = 1 ∞ 𝐏 ⁡ ( X 1 = y − x ) ​ 𝐏 ​ ( τ y > n ) . \displaystyle\mathbf{P}(\tau_{x}>n+1)=\sum_{y=1}^{\infty}\mathbf{P}(X_{1}=y-x)\mathbf{P}(\tau_{y}>n). 
+ 
+ (79) 
+ 
+ The assumption 𝐄 ​ | X 1 | r < ∞ \mathbf{E}|X_{1}|^{r}<\infty implies that 
+ 
+
+ 
+ 
+ 𝐏 ( X 1 > n ) = o ( n − r / 2 ) . \displaystyle\mathbf{P}(X_{1}>\sqrt{n})=o(n^{-r/2}). 
+ 
+ 
+ Then, for every fixed x x , 
+ 
+
+ 
+ 
+ ∑ y ≥ n 𝐏 ⁡ ( X 1 = y − x ) ​ 𝐏 ​ ( τ y > n ) \displaystyle\sum_{y\geq\sqrt{n}}\mathbf{P}(X_{1}=y-x)\mathbf{P}(\tau_{y}>n) 
+ ≤ ∑ y = ⌊ n ⌋ + 1 ∞ 𝐏 ⁡ ( X 1 = y − x ) \displaystyle\leq\sum_{y=\lfloor\sqrt{n}\rfloor+1}^{\infty}\mathbf{P}(X_{1}=y-x) 
+ 
+ 
+ 
+ 
+ = 𝐏 ( X 1 + x ≥ n ) = o ( n − r / 2 ) . \displaystyle=\mathbf{P}(X_{1}+x\geq\sqrt{n})=o(n^{-r/2}). 
+ 
+ (80) 
+ 
+ We next apply the asymptotic expansion from Theorem 4 
+to 𝐏 ⁡ ( τ x > n + 1 ) \mathbf{P}(\tau_{x}>n+1) and to 𝐏 ⁡ ( τ y > n ) \mathbf{P}(\tau_{y}>n) with y ≤ n y\leq\sqrt{n} .
+That expansion can be written in the following way: 
+ 
+
+ 
+ 
+ 𝐏 ⁡ ( τ y > n ) = ∑ j = 1 ⌊ r 2 ⌋ + 1 V j ​ ( y ) ​ a n ( j ) + R y , n , \mathbf{P}(\tau_{y}>n)=\sum_{j=1}^{\lfloor\frac{r}{2}\rfloor+1}V_{j}(y)a_{n}^{(j)}+R_{y,n}, 
+ 
+ 
+ where R y , n R_{y,n} is the remainder term.
+Plugging this and ( 80 ) into ( 79 ),
+we obtain 
+ 
+
+ 
+ 
+ 
+ ∑ j = 1 ⌊ r 2 ⌋ + 1 V j ​ ( x ) ​ a n + 1 ( j ) + R x , n + 1 \displaystyle\sum_{j=1}^{\lfloor\frac{r}{2}\rfloor+1}V_{j}(x)a_{n+1}^{(j)}+R_{x,n+1} 
+ 
+ 
+ 
+ 
+ = ∑ y = 1 ⌊ n ⌋ 𝐏 ( X 1 = y − x ) ( ∑ j = 1 ⌊ r 2 ⌋ + 1 V j ( y ) a n ( j ) + R y , n ) + o ( n − r / 2 ) . \displaystyle\hskip 28.45274pt=\sum_{y=1}^{\lfloor\sqrt{n}\rfloor}\mathbf{P}(X_{1}=y-x)\left(\sum_{j=1}^{\lfloor\frac{r}{2}\rfloor+1}V_{j}(y)a_{n}^{(j)}+R_{y,n}\right)+o(n^{-r/2}). 
+ 
+ 
+ Changing the order of summation leads then to the equality 
+ 
+
+ 
+ 
+ ∑ j = 1 ⌊ r 2 ⌋ + 1 V j ( x ) a n + 1 ( j ) = ∑ j = 1 ⌊ r 2 ⌋ + 1 a n ( j ) ∑ y = 1 ⌊ n ⌋ V j ( y ) 𝐏 ( X 1 = y − x ) + R n + o ( n − r / 2 ) . \displaystyle\sum_{j=1}^{\lfloor\frac{r}{2}\rfloor+1}V_{j}(x)a_{n+1}^{(j)}=\sum_{j=1}^{\lfloor\frac{r}{2}\rfloor+1}a_{n}^{(j)}\sum_{y=1}^{\lfloor\sqrt{n}\rfloor}V_{j}(y)\mathbf{P}(X_{1}=y-x)+R_{n}+o(n^{-r/2}). 
+ 
+ 
+ where 
+ 
+
+ 
+ 
+ R n = − R x , n + 1 + ∑ y = 1 ⌊ n ⌋ 𝐏 ⁡ ( X 1 = y − x ) ​ R y , n . \displaystyle R_{n}=-R_{x,n+1}+\sum_{y=1}^{\lfloor\sqrt{n}\rfloor}\mathbf{P}(X_{1}=y-x)R_{y,n}. 
+ 
+ 
+ According to Theorem 4 , 
+ 
+
+ 
+ 
+ R y , n = O ⁡ ( log r / 2 − 2 ⁡ n ​ 1 + | y | r − 2 n ( r − 2 ) / 2 ) R_{y,n}=O\left(\log^{r/2-2}n\frac{1+|y|^{r-2}}{n^{(r-2)/2}}\right) 
+ 
+ 
+ Then there exists a constant C C such that 
+ 
+
+ 
+ 
+ 1 C ​ | R n | \displaystyle\frac{1}{C}|R_{n}| 
+ ≤ log r / 2 − 2 ⁡ n ​ ( 1 + | x | ) r − 2 n ( r − 2 ) / 2 + ∑ y = 1 ⌊ n ⌋ 𝐏 ⁡ ( X 1 = y − x ) ​ log r / 2 − 2 ​ n ​ ( 1 + | y | ) r − 2 n ( r − 2 ) / 2 \displaystyle\leq\log^{r/2-2}n\frac{(1+|x|)^{r-2}}{n^{(r-2)/2}}+\sum_{y=1}^{\lfloor\sqrt{n}\rfloor}\mathbf{P}(X_{1}=y-x)\log^{r/2-2}n\frac{(1+|y|)^{r-2}}{n^{(r-2)/2}} 
+ 
+ 
+ 
+ 
+ ≤ log r / 2 − 2 ⁡ n n ( r − 2 ) / 2 ​ ( ( 1 + | x | ) r − 2 + ∑ y = 1 ⌊ n ⌋ 𝐏 ⁡ ( X 1 = y − x ) ​ ( 1 + | y | ) r − 2 ) . \displaystyle\leq\frac{\log^{r/2-2}n}{n^{(r-2)/2}}\left((1+|x|)^{r-2}+\sum_{y=1}^{\lfloor\sqrt{n}\rfloor}\mathbf{P}(X_{1}=y-x)(1+|y|)^{r-2}\right). 
+ 
+ 
+ Since 𝐄 ​ X 1 r − 2 \mathbf{E}X_{1}^{r-2} is finite, we conclude that 
+ 
+
+ 
+ 
+ | R n | = O ⁡ ( log r / 2 − 2 ⁡ n n ( r − 2 ) / 2 ) . |R_{n}|=O\left(\frac{\log^{r/2-2}n}{n^{(r-2)/2}}\right). 
+ 
+ 
+ And hence we obtain 
+ 
+
+ 
+ 
+ ∑ j = 1 ⌊ r 2 ⌋ + 1 V j ​ ( x ) ​ a n + 1 ( j ) = ∑ j = 1 ⌊ r 2 ⌋ + 1 a n ( j ) ​ ∑ y = 1 ⌊ n ⌋ V j ​ ( y ) ​ 𝐏 ​ ( X 1 = y − x ) + O ⁡ ( log r / 2 − 2 ⁡ n n ( r − 2 ) / 2 ) . \displaystyle\sum_{j=1}^{\lfloor\frac{r}{2}\rfloor+1}V_{j}(x)a_{n+1}^{(j)}=\sum_{j=1}^{\lfloor\frac{r}{2}\rfloor+1}a_{n}^{(j)}\sum_{y=1}^{\lfloor\sqrt{n}\rfloor}V_{j}(y)\mathbf{P}(X_{1}=y-x)+O\left(\frac{\log^{r/2-2}n}{n^{(r-2)/2}}\right). 
+ 
+ (81) 
+ 
+ 
+ 
+ We next notice that 
+ 
+
+ 
+ 
+ ∑ y = 1 ⌊ n ⌋ V j ( y ) 𝐏 ( X 1 = y − x ) = 𝐄 [ V j ( x + X ) ; x + X > 0 ] − 𝐄 [ V j ( x + X ) ; x + X > n ] . \sum_{y=1}^{\lfloor\sqrt{n}\rfloor}V_{j}(y)\mathbf{P}(X_{1}=y-x)=\mathbf{E}[V_{j}(x+X);x+X>0]-\mathbf{E}[V_{j}(x+X);x+X>\sqrt{n}]. 
+ 
+ 
+ Recalling that V j ​ ( x ) ≤ C j ​ ( 1 + x ) 2 ​ j − 1 V_{j}(x)\leq C_{j}(1+x)^{2j-1} and using the Markov inequality, one gets 
+ 
+
+ 
+ 
+ 𝐄 [ V j ( x + X ) ; x + X > n ] = o ( n j − 1 / 2 − r / 2 ) \mathbf{E}[V_{j}(x+X);x+X>\sqrt{n}]=o(n^{j-1/2-r/2}) 
+ 
+ 
+ for every j ≤ ( r + 1 ) / 2 j\leq(r+1)/2 .
+Recalling that a n ( j ) ∼ n − j + 1 / 2 a_{n}^{(j)}\sim n^{-j+1/2} , we finally obtain 
+ 
+
+ 
+ 
+ a n ( j ) 𝐄 [ V j ( x + X ) ; x + X > n ] = o ( n − r / 2 ) . \displaystyle a_{n}^{(j)}\mathbf{E}[V_{j}(x+X);x+X>\sqrt{n}]=o\left({n^{-r/2}}\right). 
+ 
+ 
+ Applying this to ( 81 ) we have 
+ 
+
+ 
+ 
+ ∑ j = 1 ⌊ r 2 ⌋ + 1 V j ( x ) a n + 1 ( j ) = ∑ j = 1 ⌊ r 2 ⌋ + 1 a n ( j ) 𝐄 [ V j ( x + X 1 ) , x + X 1 > 0 ] + O ( log r / 2 − 2 ⁡ n n ( r − 2 ) / 2 ) . \displaystyle\sum_{j=1}^{\lfloor\frac{r}{2}\rfloor+1}V_{j}(x)a_{n+1}^{(j)}=\sum_{j=1}^{\lfloor\frac{r}{2}\rfloor+1}a_{n}^{(j)}\mathbf{E}[V_{j}(x+X_{1}),x+X_{1}>0]+O\left(\frac{\log^{r/2-2}n}{n^{(r-2)/2}}\right). 
+ 
+ 
+ Let us remind relation ( i ) form Lemma 7 for the elements a n j a_{n}^{j} : 
+ 
+
+ 
+ 
+ a n ( j ) = a n + 1 ( j ) − a n + 1 ( j + 1 ) \displaystyle a_{n}^{(j)}=a_{n+1}^{(j)}-a_{n+1}^{(j+1)} 
+ 
+ 
+ Then one has 
+ 
+
+ 
+ 
+ ∑ j = 1 ⌊ r 2 ⌋ + 1 V j ( x ) a n + 1 ( j ) = ∑ j = 1 ⌊ r 2 ⌋ + 1 \displaystyle\sum_{j=1}^{\lfloor\frac{r}{2}\rfloor+1}V_{j}(x)a_{n+1}^{(j)}=\sum_{j=1}^{\lfloor\frac{r}{2}\rfloor+1} 
+ ( a n + 1 ( j ) − a n + 1 ( j + 1 ) ) 𝐄 [ V j ( x + X 1 ) , x + X 1 > 0 ] \displaystyle(a_{n+1}^{(j)}-a_{n+1}^{(j+1)})\mathbf{E}[V_{j}(x+X_{1}),x+X_{1}>0] 
+ 
+ 
+ 
+ 
+ + O ⁡ ( log r / 2 − 2 ⁡ n n ( r − 2 ) / 2 ) . \displaystyle+O\left(\frac{\log^{r/2-2}n}{n^{(r-2)/2}}\right). 
+ 
+ (82) 
+ 
+ Dividing both sides by a n + 1 ( 1 ) a_{n+1}^{(1)} and letting n → ∞ n\to\infty , we conclude that
+ V 1 ( x ) = 𝐄 [ V 1 ( x + X ) ; x + X > 0 ] V_{1}(x)=\mathbf{E}[V_{1}(x+X);x+X>0] . In other words, V 1 V_{1} is a harmonic function. Using this
+equality we can rewrite ( 82 ): 
+ 
+
+ 
+ 
+ ∑ j = 2 ⌊ r 2 ⌋ + 1 V j ( x ) a n + 1 ( j ) = − a n + 1 ( 2 ) V 1 ( x ) + ∑ j = 2 ⌊ r 2 ⌋ + 1 \displaystyle\sum_{j=2}^{\lfloor\frac{r}{2}\rfloor+1}V_{j}(x)a_{n+1}^{(j)}=-a_{n+1}^{(2)}V_{1}(x)+\sum_{j=2}^{\lfloor\frac{r}{2}\rfloor+1} 
+ ( a n + 1 ( j ) − a n + 1 ( j + 1 ) ) 𝐄 ( V j ( x + X 1 ) , x + X 1 ≥ 0 ) \displaystyle(a_{n+1}^{(j)}-a_{n+1}^{(j+1)})\mathbf{E}\big(V_{j}(x+X_{1}),x+X_{1}\geq 0\big) 
+ 
+ 
+ 
+ 
+ + O ⁡ ( log r / 2 − 2 ⁡ n n ( r − 2 ) / 2 ) . \displaystyle+O\left(\frac{\log^{r/2-2}n}{n^{(r-2)/2}}\right). 
+ 
+ 
+ Dividing this time both sides by a n + 1 ( 2 ) a_{n+1}^{(2)} and letting again n → ∞ n\to\infty , we get 
+ 
+
+ 
+ 
+ V 2 ( x ) = − V 1 ( x ) + 𝐄 [ V 2 ( x + X ) ; x + X > 0 ] . V_{2}(x)=-V_{1}(x)+\mathbf{E}[V_{2}(x+X);x+X>0]. 
+ 
+ 
+ Using the definition of the operator P P , we can rewrite this equality in the following way: 
+ 
+
+ 
+ 
+ P ​ V 2 ​ ( x ) − V 2 ​ ( x ) = V 1 ​ ( x ) . PV_{2}(x)-V_{2}(x)=V_{1}(x). 
+ 
+ 
+ Recalling that V 1 V_{1} is harmonic, we also have the equality 
+ 
+
+ 
+ 
+ ( P − I ) 2 ​ V 2 = 0 . (P-I)^{2}V_{2}=0. 
+ 
+ 
+ Thus, V 2 V_{2} is polyharmonic of order 2. Repeating this argument k k times we infer that V k V_{k} is polyharmonic of order k k . 
+ 
+ 
+ The functions U k U_{k} can be considered in the same manner.
+Instead of ( 79 ) one can use the following obvious equality 
+ 
+
+ 
+ 
+ 𝐏 ⁡ ( S n + 1 = x , τ 0 > n + 1 ) \displaystyle\mathbf{P}(S_{n+1}=x,\tau_{0}>n+1) 
+ = ∑ y = 1 ∞ 𝐏 ⁡ ( S n = y , τ 0 > n ) ​ 𝐏 ​ ( y + X n + 1 = x ) \displaystyle=\sum_{y=1}^{\infty}\mathbf{P}(S_{n}=y,\tau_{0}>n)\mathbf{P}(y+X_{n+1}=x) 
+ 
+ 
+ 
+ 
+ = ∑ y = 1 ∞ 𝐏 ⁡ ( x − X = y ) ​ 𝐏 ​ ( S n = y , τ 0 > n ) . \displaystyle=\sum_{y=1}^{\infty}\mathbf{P}(x-X=y)\mathbf{P}(S_{n}=y,\tau_{0}>n). 
+ 
+ 
+ Applying now the asymptotic expansions from Theorem  3 
+and repeating the arguments from the proof of polyharmonicity of functions V k V_{k} ,
+one gets easily the desired property of functions U k U_{k} . 
+ 
+ 
+ 
+ 8.2. Proof of Theorem  6 
+
+ 
+ We start by considering functions ψ j ​ ( y ) \psi_{j}(y) . Recall that they are defined by the
+decomposition 
+ 
+
+ 
+ 
+ ∑ n = 1 ∞ s n − 1 ​ 𝐏 ​ ( S n = y ) = ∑ j = − 1 m ψ j ​ ( x ) ​ ( 1 − s ) j / 2 + H Ψ ​ ( x , s ) , H Ψ ∈ ℋ m 0 . \displaystyle\sum_{n=1}^{\infty}s^{n-1}\mathbf{P}(S_{n}=y)=\sum_{j=-1}^{{m}}\psi_{j}(x)(1-s)^{j/2}+H_{\Psi}(x,s),\quad H_{\Psi}\in\mathcal{H}_{{m}}^{0}. 
+ 
+ (83) 
+ 
+ 
+ 
+ Lemma 30 . 
+ 
+ For every j ≤ m / 2 j\leq m/2 there exists a polynomial P j ψ ​ ( x ) P^{\psi}_{j}(x) of degree 2 ​ j + 1 2j+1 such that 
+ 
+
+ 
+ 
+ ψ 2 ​ j ​ ( x ) = P j ψ ​ ( x ) + O ⁡ ( e − ε ​ x ) . \displaystyle\psi_{2j}(x)=P_{j}^{\psi}(x)+O(e^{-\varepsilon x}). 
+ 
+ 
+ 
+ 
+ 
+ Proof. 
+ 
+ Let Δ \Delta denote the standard difference operator, that is, 
+ 
+
+ 
+ 
+ Δ ​ G ​ ( x ) = G ⁡ ( x + 1 ) − G ⁡ ( x ) \displaystyle\Delta G(x)=G(x+1)-G(x) 
+ 
+ 
+ for every function G G . It is clear that if P ⁡ ( x ) P(x) is a polynomial of degree m m then
+ Δ m + 1 ​ P ​ ( x ) ≡ 0 \Delta^{m+1}P(x)\equiv 0 .
+Thus, the lemma will be proven if we show that 
+ 
+
+ 
+ 
+ Δ 2 ​ j + 2 ​ ψ 2 ​ j ​ ( x ) = O ⁡ ( e − ε ​ x ) . \displaystyle\Delta^{2j+2}\psi_{2j}(x)=O(e^{-\varepsilon x}). 
+ 
+ (84) 
+ 
+ Differentiating ( 83 ) j j times, we obtain 
+ 
+
+ 
+ 
+ ψ 2 ​ j ​ ( x ) = ( − 1 ) j j ! ​ ∑ n = j + 1 ∞ ( n − 1 ) ! ( n − 1 − j ) ! ​ ( 𝐏 ⁡ ( S n = x ) − ∑ i = 0 j ψ 2 ​ i − 1 ​ ( x ) ​ a n − 1 ( j + 1 ) ) . \displaystyle\psi_{2j}(x)=\frac{(-1)^{j}}{j!}\sum_{n=j+1}^{\infty}\frac{(n-1)!}{(n-1-j)!}\big(\mathbf{P}(S_{n}=x)-\sum_{i=0}^{j}\psi_{2i-1}(x)a_{n-1}^{(j+1)}\big). 
+ 
+ 
+ We already know from Proposition 9 that ψ 2 ​ ℓ − 1 ​ ( x ) = θ ℓ ​ ( x ) \psi_{2\ell-1}(x)=\theta_{\ell}(x) is a polynomial of degree 2 ​ ℓ 2\ell . Therefore, 
+ 
+
+ 
+ 
+ Δ 2 ​ j + 2 ​ ψ 2 ​ j ​ ( x ) = ( − 1 ) j j ! ​ ∑ n = j + 1 ∞ ( n − 1 ) ! ( n − 1 − j ) ! ​ Δ 2 ​ j + 2 ​ 𝐏 ​ ( S n = x ) . \displaystyle\Delta^{2j+2}\psi_{2j}(x)=\frac{(-1)^{j}}{j!}\sum_{n=j+1}^{\infty}\frac{(n-1)!}{(n-1-j)!}\Delta^{2j+2}\mathbf{P}(S_{n}=x). 
+ 
+ 
+ Let f ⁡ ( t ) f(t) be characteristic function of X 1 X_{1} . Then, due to the inversion formula, 
+ 
+
+ 
+ 
+ 𝐏 ⁡ ( S n = x ) = 1 2 ​ π ​ ∫ − π π e − i ​ t ​ x ​ f n ​ ( t ) ​ 𝑑 t . \displaystyle\mathbf{P}(S_{n}=x)=\frac{1}{2\pi}\int_{-\pi}^{\pi}{e^{-itx}}f^{n}(t)dt. 
+ 
+ 
+ This implies that 
+ 
+
+ 
+ 
+ ( n − 1 ) ! ( n − 1 − j ) ! ​ Δ 2 ​ j + 2 ​ 𝐏 ​ ( S n = x ) \displaystyle\frac{(n-1)!}{(n-1-j)!}\Delta^{2j+2}\mathbf{P}(S_{n}=x) 
+ = 1 2 ​ π ​ ∫ − π π Δ 2 ​ j + 2 ​ e − i ​ t ​ x ​ ( n − 1 ) ! ( n − 1 − j ) ! ​ f n ​ ( t ) ​ 𝑑 t . \displaystyle=\frac{1}{2\pi}\int_{-\pi}^{\pi}\Delta^{2j+2}{e^{-itx}}\frac{(n-1)!}{(n-1-j)!}f^{n}(t)dt. 
+ 
+ 
+ Consequently, 
+ 
+
+ 
+ 
+ Δ 2 ​ j + 2 ​ ψ 2 ​ j ​ ( x ) \displaystyle\Delta^{2j+2}\psi_{2j}(x) 
+ = ( − 1 ) j j ! ​ ∑ n = j + 1 ∞ 1 2 ​ π ​ ∫ − π π Δ 2 ​ j + 2 ​ e − i ​ t ​ x ​ ( n − 1 ) ! ( n − 1 − j ) ! ​ f n ​ ( t ) ​ 𝑑 t \displaystyle=\frac{(-1)^{j}}{j!}\sum_{n=j+1}^{\infty}\frac{1}{2\pi}\int_{-\pi}^{\pi}\Delta^{2j+2}{e^{-itx}}\frac{(n-1)!}{(n-1-j)!}f^{n}(t)dt 
+ 
+ 
+ 
+ 
+ = ( − 1 ) j j ! ​ 1 2 ​ π ​ ∫ − π π Δ 2 ​ j + 2 ​ e − i ​ t ​ x ​ ( ∑ n = j ∞ n ! ( n − j ) ! ​ f n + 1 ​ ( t ) ) ​ 𝑑 t . \displaystyle=\frac{(-1)^{j}}{j!}\frac{1}{2\pi}\int_{-\pi}^{\pi}\Delta^{2j+2}{e^{-itx}}\left(\sum_{n=j}^{\infty}\frac{n!}{(n-j)!}f^{n+1}(t)\right)dt. 
+ 
+ 
+ We next notice that 
+ 
+
+ 
+ 
+ ∑ n = j ∞ n ! ( n − j ) ! ​ λ n − j = d j d ​ λ j ​ ( ∑ n = 0 ∞ λ n ) ( j ) = ( 1 1 − λ ) = j ! ( 1 − λ ) j + 1 . \displaystyle\sum_{n=j}^{\infty}\frac{n!}{(n-j)!}\lambda^{n-j}=\frac{d^{j}}{d\lambda^{j}}\left(\sum_{n=0}^{\infty}\lambda^{n}\right)^{(j)}=\left(\frac{1}{1-\lambda}\right)=\frac{j!}{(1-\lambda)^{j+1}}. 
+ 
+ 
+ Using this equality, we finally get the following representation 
+ 
+
+ 
+ 
+ Δ 2 ​ j + 2 ​ ψ 2 ​ j ​ ( x ) \displaystyle\Delta^{2j+2}\psi_{2j}(x) 
+ = ( − 1 ) j 2 ​ π ​ ∫ − π π Δ 2 ​ j + 2 ​ e − i ​ t ​ x ​ f j + 1 ​ ( t ) ( 1 − f ⁡ ( t ) ) j + 1 ​ 𝑑 t \displaystyle=\frac{(-1)^{j}}{2\pi}\int_{-\pi}^{\pi}\Delta^{2j+2}e^{-itx}\frac{f^{j+1}(t)}{(1-f(t))^{j+1}}dt 
+ 
+ 
+ 
+ 
+ = j ! 2 ​ π ​ ∫ − π π e − i ​ t ​ x ​ g 2 ​ j + 2 ​ ( t ) ​ f j + 1 ​ ( t ) ( 1 − f ⁡ ( t ) ) j + 1 ​ 𝑑 t \displaystyle=\frac{j!}{2\pi}\int_{-\pi}^{\pi}e^{-itx}\frac{g_{2j+2}(t)f^{j+1}(t)}{(1-f(t))^{j+1}}dt 
+ 
+ (85) 
+ 
+ where 
+ 
+
+ 
+ 
+ g m ​ ( t ) := e i ​ t ​ x ⋅ Δ m ​ e − i ​ t ​ x = ∑ y = 0 m ( − 1 ) y ​ ( m y ) ​ e − i ​ t ​ y . \displaystyle g_{m}(t):=e^{itx}\cdot\Delta^{m}{e^{-itx}}=\sum_{y=0}^{m}(-1)^{y}\binom{m}{y}e^{-ity}. 
+ 
+ 
+ We next show that the function in the integral on the right hand side of ( 85 ) is analytic in some neighborhood Ω \Omega of the set 
+ 
+
+ 
+ 
+ Π := { t | Re t ∈ [ − π , π ] , Im t ∈ [ − ε , 0 ] } \displaystyle\Pi:=\big\{t\big|\mathop{\mathrm{Re}}\nolimits t\in[-\pi,\pi],\;\mathop{\mathrm{Im}}\nolimits t\in[-\varepsilon,0]\big\} 
+ 
+ 
+ for every sufficiently small ε > 0 \varepsilon>0 .
+First, We notice that f ⁡ ( t ) f(t) is analytic in Ω \Omega for sufficiently small ε \varepsilon due to the assumption 𝐄 ​ e λ ​ | X | < ∞ \mathbf{E}e^{\lambda|X|}<\infty for some λ > 0 \lambda>0 .
+Second, we have 
+ 
+
+ 
+ 
+ e − i ​ t ​ x ​ g 2 ​ j + 2 ​ ( t ) ( 1 − f ⁡ ( t ) ) j + 1 = e − i ​ t ​ x ⋅ g 2 ​ j + 2 ​ ( t ) t 2 ​ j + 2 ⋅ ( t 2 1 − f ⁡ ( t ) ) j + 1 \displaystyle e^{-itx}\frac{g_{2j+2}(t)}{(1-f(t))^{j+1}}=e^{-itx}\cdot\frac{g_{2j+2}(t)}{t^{2j+2}}\cdot\left(\frac{t^{2}}{1-f(t)}\right)^{j+1} 
+ 
+ 
+ Since f ⁡ ( t ) f(t) is a characteristic function of the discrete random variable with zero mean we have that ( 1 − f ⁡ ( t ) ) / t 2 (1-f(t))/t^{2} is analytic and does not have any zeroes in Ω \Omega for sufficiently small ε \varepsilon . Therefore its inverse is also analytic in Ω \Omega .
+As a result we have the desired analiticity. Consequently, 
+ 
+
+ 
+ 
+ ∫ ∂ Π e − i ​ t ​ x ​ g 2 ​ j + 2 ​ ( t ) ​ f j + 1 ​ ( t ) ( 1 − f ⁡ ( t ) ) j + 1 ​ 𝑑 t = 0 \displaystyle\int_{\partial\Pi}e^{-itx}\frac{g_{2j+2}(t)f^{j+1}(t)}{(1-f(t))^{j+1}}dt=0 
+ 
+ 
+ We can rewrite the last integral into 4 integrals over the sets: 
+ 
+
+ 
+ 
+ Γ 1 \displaystyle\Gamma_{1} 
+ = { t | Re t ∈ [ − π , π ] , Im t = 0 } , \displaystyle=\big\{t\big|\mathop{\mathrm{Re}}\nolimits t\in[-\pi,\pi],\;\mathop{\mathrm{Im}}\nolimits t=0\big\}, 
+ 
+ 
+ 
+ Γ 2 \displaystyle\Gamma_{2} 
+ = { t | Re t = π , Im t ∈ [ − ε , 0 ] } , \displaystyle=\big\{t\big|\mathop{\mathrm{Re}}\nolimits t=\pi,\;\mathop{\mathrm{Im}}\nolimits t\in[-\varepsilon,0]\big\}, 
+ 
+ 
+ 
+ Γ 3 \displaystyle\Gamma_{3} 
+ = { t | Re t ∈ [ − π , π ] , ; Im t = − ε } , \displaystyle=\big\{t\big|\mathop{\mathrm{Re}}\nolimits t\in[-\pi,\pi],;\mathop{\mathrm{Im}}\nolimits t=-\varepsilon\big\}, 
+ 
+ 
+ 
+ Γ 4 \displaystyle\Gamma_{4} 
+ = { t | Re t = − π , Im t ∈ [ − ε , 0 ] } . \displaystyle=\big\{t\big|\mathop{\mathrm{Re}}\nolimits t=-\pi,\;\mathop{\mathrm{Im}}\nolimits t\in[-\varepsilon,0]\big\}. 
+ 
+ 
+ Since the function in the integral is 2 ​ π 2\pi -periodic, the integrals over Γ 2 \Gamma_{2} and Γ 4 \Gamma_{4} cancel each other out. This implies that 
+ 
+
+ 
+ 
+ | ∫ − π π e − i ​ t ​ x ​ g 2 ​ j + 2 ​ ( t ) ​ f j + 1 ​ ( t ) ( 1 − f ⁡ ( t ) ) j + 1 ​ 𝑑 t | \displaystyle\left|\int_{-\pi}^{\pi}e^{-itx}\frac{g_{2j+2}(t)f^{j+1}(t)}{(1-f(t))^{j+1}}dt\right| 
+ = | ∫ − π π e − i ⁡ ( t − ε ​ i ) ​ x ​ g 2 ​ j + 2 ​ ( t − ε ​ i ) ​ f j + 1 ​ ( t − ε ​ i ) ( 1 − f ⁡ ( t − i ​ ε ) ) j + 1 ​ 𝑑 t | \displaystyle=\left|\int_{-\pi}^{\pi}e^{-i(t-\varepsilon i)x}\frac{g_{2j+2}(t-\varepsilon i)f^{j+1}(t-\varepsilon i)}{(1-f(t-i\varepsilon))^{j+1}}dt\right| 
+ 
+ 
+ 
+ 
+ = e − ε ​ x ​ ∫ − π π e − i ​ t ​ x ​ | g 2 ​ j + 2 ​ ( t − ε ​ i ) ​ f j + 1 ​ ( t − ε ​ i ) ( 1 − f ⁡ ( t − i ​ ε ) ) j + 1 | ​ 𝑑 t \displaystyle=e^{-\varepsilon x}\int_{-\pi}^{\pi}e^{-itx}\left|\frac{g_{2j+2}(t-\varepsilon i)f^{j+1}(t-\varepsilon i)}{(1-f(t-i\varepsilon))^{j+1}}\right|dt 
+ 
+ 
+ 
+ 
+ ≤ e − ε ​ x ​ ∫ − π π | g 2 ​ j + 2 ​ ( t − ε ​ i ) ​ f j + 1 ​ ( t − ε ​ i ) ( 1 − f ⁡ ( t − i ​ ε ) ) j + 1 | ​ 𝑑 t ≤ e − ε ​ x . \displaystyle\leq e^{-\varepsilon x}\int_{-\pi}^{\pi}\left|\frac{g_{2j+2}(t-\varepsilon i)f^{j+1}(t-\varepsilon i)}{(1-f(t-i\varepsilon))^{j+1}}\right|dt\leq e^{-\varepsilon x}. 
+ 
+ 
+ Plugging this into ( 85 ), we conclude that ( 84 ) holds. Thus, the proof of the lemma is complete.
+∎ 
+ 
+ 
+ 
+ In the lemma we analyse the properties of polynomial approximation under the convolution. 
+ 
+ 
+ Lemma 31 . 
+ 
+ Let P P and Q Q be polynomials. Assume that functions u , v u,v satisfy the representations 
+ 
+
+ 
+ 
+ u ⁡ ( x ) = P ⁡ ( x ) + O ⁡ ( e − ε ​ x ) , v ⁡ ( x ) = Q ⁡ ( x ) + O ⁡ ( e − ε ​ x ) , \displaystyle u(x)=P(x)+O(e^{-\varepsilon x}),\quad v(x)=Q(x)+O(e^{-\varepsilon x}), 
+ 
+ (86) 
+ 
+ where ε > 0 \varepsilon>0 .
+Then there exist a polynomial R R of degree deg ⁡ P + deg ⁡ Q + 1 \deg P+\deg Q+1 and a natural number r ≥ 1 r\geq 1 such that 
+ 
+
+ 
+ 
+ ∑ y = 1 x − 1 u ⁡ ( y ) ​ v ​ ( x − y ) = R ⁡ ( x ) + O ⁡ ( x r ​ e − ε ​ x ) . \displaystyle\sum_{y=1}^{x-1}u(y)v(x-y)=R(x)+O(x^{r}e^{-\varepsilon x}). 
+ 
+ 
+ 
+ 
+ 
+ Proof. 
+ 
+ Define 
+ 
+
+ 
+ 
+ h u ​ ( x ) = u ⁡ ( x ) − P ⁡ ( x ) and h v ​ ( x ) = v ⁡ ( x ) − Q ⁡ ( x ) . h_{u}(x)=u(x)-P(x)\quad\text{and}\quad h_{v}(x)=v(x)-Q(x). 
+ 
+ 
+ The assumption ( 86 ) implies that, for all x > 0 x>0 and some constant C C , 
+ 
+
+ 
+ 
+ | h u ​ ( x ) | ≤ C ​ e − ε ​ x and | h v ​ ( x ) | ≤ C ​ e − ε ​ x . |h_{u}(x)|\leq Ce^{-\varepsilon x}\quad\text{and}\quad|h_{v}(x)|\leq Ce^{-\varepsilon x}. 
+ 
+ (87) 
+ 
+ Then we have 
+ 
+
+ 
+ 
+ ∑ y = 1 x − 1 u ⁡ ( y ) ​ v ​ ( x − y ) = \displaystyle\sum_{y=1}^{x-1}u(y)v(x-y)= 
+ ∑ y = 1 x − 1 P ⁡ ( y ) ​ Q ​ ( x − y ) + ∑ y = 1 x − 1 h u ​ ( y ) ​ Q ​ ( x − y ) \displaystyle\sum_{y=1}^{x-1}P(y)Q(x-y)+\sum_{y=1}^{x-1}h_{u}(y)Q(x-y) 
+ 
+ 
+ 
+ 
+ + ∑ y = 1 x − 1 P ( y ) h v ( x − y ) + ∑ y = 1 x − 1 h u ( y ) h v ( x − y ) . \displaystyle+\sum_{y=1}^{x-1}P(y)h_{v}(x-y)+\sum_{y=1}^{x-1}h_{u}(y)h_{v}(x-y). 
+ 
+ 
+ Let m m and n n denote the degrees of polynomials P P and Q Q respectively.
+Then, clearly, ∑ y = 1 x − 1 P ⁡ ( y ) ​ Q ​ ( x − y ) \sum_{y=1}^{x-1}P(y)Q(x-y) is a polynomial of degree n + m + 1 n+m+1 . Furthermore, ( 87 ) implies that 
+ 
+
+ 
+ 
+ | ∑ y = 1 x − 1 h u ​ ( y ) ​ h v ​ ( x − y ) | ≤ C 2 ​ ( x − 1 ) ​ e − ε ​ x . \displaystyle\left|\sum_{y=1}^{x-1}h_{u}(y)h_{v}(x-y)\right|\leq C^{2}(x-1)e^{-\varepsilon x}. 
+ 
+ 
+ Therefore, it remains to show that the sums ∑ y = 1 x − 1 h u ​ ( y ) ​ Q ​ ( x − y ) \sum_{y=1}^{x-1}h_{u}(y)Q(x-y) , ∑ y = 1 x − 1 P ⁡ ( y ) ​ h v ​ ( x − y ) \sum_{y=1}^{x-1}P(y)h_{v}(x-y) can also be approximated by appropriate polynomials. Due to the symmetry, it suffices to consider one sum only. Moreover, it suffices to consider monomials. For every k ≥ 1 k\geq 1 we have 
+ 
+
+ 
+ 
+ ∑ y = 1 x − 1 ( x − y ) k ​ h u ​ ( y ) \displaystyle\sum_{y=1}^{x-1}(x-y)^{k}h_{u}(y) 
+ = ∑ j = 0 k ( k j ) ​ x k − j ​ ( − 1 ) j ​ ∑ y = 1 x − 1 y j ​ h u ​ ( y ) \displaystyle=\sum_{j=0}^{k}{k\choose j}x^{k-j}(-1)^{j}\sum_{y=1}^{x-1}y^{j}h_{u}(y) 
+ 
+ 
+ 
+ 
+ = ∑ j = 0 k ( k j ) ​ x k − j ​ ( − 1 ) j ​ ∑ y = 1 ∞ y j ​ h u ​ ( y ) − ∑ j = 0 k ( k j ) ​ x k − j ​ ( − 1 ) j ​ ∑ y = x ∞ y j ​ h u ​ ( y ) . \displaystyle=\sum_{j=0}^{k}{k\choose j}x^{k-j}(-1)^{j}\sum_{y=1}^{\infty}y^{j}h_{u}(y)-\sum_{j=0}^{k}{k\choose j}x^{k-j}(-1)^{j}\sum_{y=x}^{\infty}y^{j}h_{u}(y). 
+ 
+ 
+ The first sum over j j is a polynomial of degree k k . To estimate the second sum, we notice that ( 87 ) yields 
+ 
+
+ 
+ 
+ | ∑ y = x ∞ y j ​ h u ​ ( y ) | ≤ C ^ ​ x j ​ e − ε ​ x . \left|\sum_{y=x}^{\infty}y^{j}h_{u}(y)\right|\leq\widehat{C}x^{j}e^{-\varepsilon x}. 
+ 
+ 
+ Therefore, 
+ 
+
+ 
+ 
+ ∑ j = 0 k ( k j ) ​ x k − j ​ ( − 1 ) j ​ ∑ y = x ∞ y j ​ h u ​ ( y ) = O ⁡ ( x k ​ e − ε ​ x ) . \sum_{j=0}^{k}{k\choose j}x^{k-j}(-1)^{j}\sum_{y=x}^{\infty}y^{j}h_{u}(y)=O\left(x^{k}e^{-\varepsilon x}\right). 
+ 
+ 
+ This completes the proof of the lemma and show that one can take r = max ⁡ { n , m , 1 } r=\max\{n,m,1\} .
+∎ 
+ 
+ 
+ 
+ Using this lemma we can now consider polynomial approximations for the functions q ℓ q_{\ell} and q ¯ ℓ \overline{q}_{\ell} defined in ( 50 ) and ( 69 ) respectively. 
+ 
+ 
+ Lemma 32 . 
+ 
+ For every ℓ ≥ 1 \ell\geq 1 there exist polynomials Q ℓ ​ ( x ) Q_{\ell}(x) , Q ¯ ℓ ​ ( x ) \overline{Q}_{\ell}(x) of degree ℓ \ell such that 
+ 
+
+ 
+ 
+ 
+ q ℓ ​ ( x ) = Q ℓ ​ ( x ) + O ⁡ ( x ℓ ​ e − ε ​ x ) , \displaystyle q_{\ell}(x)=Q_{\ell}(x)+O(x^{\ell}e^{-\varepsilon x}), 
+ 
+ 
+ 
+ 
+ q ¯ ℓ ​ ( x ) = Q ¯ ℓ ​ ( x ) + O ⁡ ( x ℓ ​ e − ε ​ x ) \displaystyle\overline{q}_{\ell}(x)=\overline{Q}_{\ell}(x)+O(x^{\ell}e^{-\varepsilon x}) 
+ 
+ 
+ for some ε > 0 \varepsilon>0 . 
+ 
+ 
+ 
+ Proof. 
+ 
+ We consider the functions q ℓ q_{\ell} only. 
+ 
+ 
+ Recall that 
+ 
+
+ 
+ 
+ q 0 ​ ( x ) = ∑ n = 1 ∞ 𝐏 ⁡ ( S n = x , τ 0 > n ) = V ⁡ ( x + 1 ) − V ⁡ ( x ) q_{0}(x)=\sum_{n=1}^{\infty}\mathbf{P}(S_{n}=x,\tau_{0}>n)=V(x+1)-V(x) 
+ 
+ 
+ and 
+ 
+
+ 
+ 
+ q 1 ​ ( x ) = − 2 π ​ V ​ ( x ) , q_{1}(x)=-\sqrt{\frac{2}{\pi}}V(x), 
+ 
+ 
+ where V ⁡ ( x ) V(x) is the renewal function of ladder heights. It is known that the assumption
+ 𝐄 ​ e λ ​ | X | < ∞ \mathbf{E}e^{\lambda|X|}<\infty implies that V ⁡ ( x ) = a ​ x + b + O ⁡ ( e − ε ​ x ) V(x)=ax+b+O(e^{-\varepsilon x}) for appropriate
+constants a a and b b . This implies the desired approximations for q 0 ​ ( x ) q_{0}(x) and q 1 ​ ( x ) q_{1}(x) . 
+ 
+ 
+ Assume now that ℓ ≥ 2 \ell\geq 2 . Since ψ − 1 ​ ( x ) ≡ 1 2 ​ π \psi_{-1}(x)\equiv\frac{1}{\sqrt{2\pi}} we can rewrite ( 50 ) as follows 
+ 
+
+ 
+ 
+ − ℓ 2 ​ q ℓ ​ ( x ) = ψ ℓ − 2 ​ ( x ) + 1 2 ​ π ​ ∑ y = 1 x − 1 q ℓ − 1 ​ ( x − y ) + ∑ y = 1 x − 1 ∑ j = 0 ℓ − 2 ψ j ​ ( y ) ​ q ℓ − 2 − j ​ ( x − y ) . -\frac{\ell}{2}q_{\ell}(x)=\psi_{\ell-2}(x)+\frac{1}{\sqrt{2\pi}}\sum_{y=1}^{x-1}q_{\ell-1}(x-y)+\sum_{y=1}^{x-1}\sum_{j=0}^{\ell-2}\psi_{j}(y)q_{\ell-2-j}(x-y). 
+ 
+ 
+ This equality allows one to use the induction. Assume that the lemma holds for q j q_{j} with j ≤ ℓ − 1 j\leq\ell-1 . Then, using Lemma  31 with u ⁡ ( y ) ≡ 1 u(y)\equiv 1 and
+ v ​ ( y ) = Q ℓ − 1 ​ ( y ) v(y)=Q_{\ell-1}(y) , we conclude that there exists a polynomial P ℓ P_{\ell} of degree ℓ \ell such that 
+ 
+
+ 
+ 
+ ∑ y = 1 x − 1 q ℓ − 1 ​ ( x − y ) = P ℓ ​ ( x ) + O ⁡ ( x ℓ ​ e − ε ​ x ) . \displaystyle\sum_{y=1}^{x-1}q_{\ell-1}(x-y)=P_{\ell}(x)+O\left(x^{\ell}e^{-\varepsilon x}\right). 
+ 
+ 
+ 
+ 
+ If the index j j is odd then ψ j ​ ( x ) \psi_{j}(x) is a polynomial of degree j + 1 j+1 .
+Moreover, if j j is even, then one can approximate ψ j ​ ( x ) \psi_{j}(x) by a polynomial of degree j + 1 j+1 . This allows us to apply again Lemma  31 and to conclude that 
+ 
+
+ 
+ 
+ ∑ y = 1 x − 1 ψ j ​ ( y ) ​ q ℓ − 2 − j ​ ( x − y ) = R ⁡ ( x ) + O ⁡ ( x ℓ ​ e − ε ​ x ) \displaystyle\sum_{y=1}^{x-1}\psi_{j}(y)q_{\ell-2-j}(x-y)=R(x)+O(x^{\ell}e^{-\varepsilon x}) 
+ 
+ 
+ for some polynomial R R of degree ( j + 1 ) + ( ℓ − 2 − j ) + 1 = ℓ (j+1)+(\ell-2-j)+1=\ell .
+This complets the proof.
+∎ 
+ 
+ 
+ 
+ Recalling that 
+ 
+
+ 
+ 
+ U j ​ ( x ) = q 2 ​ j − 1 ​ ( x ) and U ¯ j ​ ( x ) = q ¯ 2 ​ j − 1 ​ ( x ) \displaystyle U_{j}(x)=q_{2j-1}(x)\quad\text{and}\quad\overline{U}_{j}(x)=\overline{q}_{2j-1}(x) 
+ 
+ 
+ and applying Lemma  32 , we get the desired approximations for the functions
+ U j U_{j} and U ¯ j \overline{U}_{j} . To obtain the polynomial approximations for V j V_{j} , it is sufficient to recall that V j = Q 2 ​ j − 3 V_{j}=Q_{2j-3} with Q ℓ Q_{\ell} defined in ( 74 ) and to apply once again Lemma  32 . 
+ 
+ 
+ 
+ 
+ 9. Proofs of Propositions  8 and  9 
+
+ 
+ Proof of Proposition  8 . 
+ 
+ Assume first that the distribution of X 1 X_{1} is non-lattice and that 
+ 
+
+ 
+ 
+ lim sup | t | → ∞ | 𝐄 ​ e i ​ t ​ X 1 | < 1 . \limsup_{|t|\to\infty}\left|\mathbf{E}e^{itX_{1}}\right|<1. 
+ 
+ 
+ In view of existence of ( r + 3 ) (r+3) th moment
+it follows from Theorem VI.3.4. in Petrov’s book [ 18 ] that 
+ 
+
+ 
+ 
+ 𝐏 ⁡ ( S n ≤ x ​ σ ​ n ) = Φ ⁡ ( x ) + ∑ ν = 1 r + 1 Q ν ​ ( x ) n ν / 2 + o ⁡ ( 1 n ( r + 1 ) / 2 ) . \mathbf{P}(S_{n}\leq x\sigma\sqrt{n})=\Phi(x)+\sum_{\nu=1}^{r+1}\frac{Q_{\nu}(x)}{n^{\nu/2}}+o\left(\frac{1}{n^{(r+1)/2}}\right). 
+ 
+ (88) 
+ 
+ uniformly in x ∈ ℝ x\in\mathbb{R} . Here Φ ⁡ ( x ) \Phi(x) denotes the distribution function of the standard normal distribution. The coefficients Q ν ​ ( x ) Q_{\nu}(x) can be expressed in terms of cumulants and Hermite polynomials, see  [ 18 , Chapter 6, (1.13)] , 
+ 
+
+ 
+ 
+ Q ν ( x ) = − 1 2 ​ π e − x 2 / 2 ∑ H ν + 2 ​ s − 1 ( x ) ∏ m = 1 ν 1 k m ! ( γ m + 2 ( m + 2 ) ! ​ σ m + 2 ) k m , Q_{\nu}(x)=-\frac{1}{\sqrt{2\pi}}e^{-x^{2}/2}\sum H_{\nu+2s-1}(x)\prod_{m=1}^{\nu}\frac{1}{k_{m}!}\left(\frac{\gamma_{m+2}}{(m+2)!\sigma^{m+2}}\right)^{k_{m}}, 
+ 
+ (89) 
+ 
+ where the sum is taken over all integer non-negative solutions ( k 1 , k 2 , … , k ν ) (k_{1},k_{2},\dots,k_{\nu}) to the equation k 1 + 2 ​ k 2 + … ​ ν ​ k ν = ν k_{1}+2k_{2}+\dots\nu k_{\nu}=\nu 
+and s s denotes the sum of all k i k_{i} ’s, that is, s = k 1 + k 2 + ⋯ + k ν s=k_{1}+k_{2}+\dots+k_{\nu} .
+Here γ ν \gamma_{\nu} is the cumulant of order ν \nu of the random variable X 1 X_{1} , and H m ​ ( x ) H_{m}(x) is the m m th Hermite polynomial: 
+ 
+
+ 
+ 
+ H m ( x ) = ( − 1 ) m e x 2 / 2 d m d ​ x m e − x 2 / 2 . H_{m}(x)=(-1)^{m}e^{x^{2}/2}\frac{d^{m}}{dx^{m}}e^{-x^{2}/2}. 
+ 
+ 
+ For these polynomials one has also the following representation: 
+ 
+
+ 
+ 
+ H m ​ ( x ) = m ! ​ ∑ k = 0 ⌊ m 2 ⌋ ( − 1 ) k ​ x m − 2 ​ k k ! ​ ( m − 2 ​ k ) ! ​ 2 k . H_{m}(x)=m!\sum_{k=0}^{\lfloor\frac{m}{2}\rfloor}\frac{(-1)^{k}x^{m-2k}}{k!(m-2k)!2^{k}}. 
+ 
+ (90) 
+ 
+ Since e − x 2 / 2 e^{-x^{2}/2} is even, Hermite polynomials H m ​ ( x ) H_{m}(x) are even for even m m and odd for odd m m .
+Then it follows from the representation ( 89 ) that
+ Q ν ​ ( x ) Q_{\nu}(x) is even for odd ν \nu and odd for even ν \nu .
+Consequently, Q ν ​ ( 0 ) = 0 Q_{\nu}(0)=0 for all even indices ν \nu .
+From this observation and from ( 88 ) we infer that 
+ 
+
+ 
+ 
+ 𝐏 ⁡ ( S n ≤ 0 ) \displaystyle\mathbf{P}(S_{n}\leq 0) 
+ = 1 2 + ∑ ν = 1 r + 1 Q ν ​ ( 0 ) n ν / 2 + o ⁡ ( 1 n ( r + 1 ) / 2 ) \displaystyle=\frac{1}{2}+\sum_{\nu={1}}^{r+1}\frac{Q_{\nu}(0)}{n^{\nu/2}}+o\left(\frac{1}{n^{(r+1)/2}}\right) 
+ 
+ 
+ 
+ 
+ = 1 2 + ∑ j = 1 ⌊ r / 2 ⌋ + 1 Q 2 ​ j − 1 ​ ( 0 ) n j − 1 / 2 + o ⁡ ( 1 n ( r + 1 ) / 2 ) \displaystyle=\frac{1}{2}+\sum_{j=1}^{\lfloor r/2\rfloor+1}\frac{Q_{2j-1}(0)}{n^{j-1/2}}+o\left(\frac{1}{n^{(r+1)/2}}\right) 
+ 
+ 
+ and, consequently, 
+ 
+
+ 
+ 
+ Δ n n = − ∑ j = 1 ⌊ r / 2 ⌋ + 1 Q 2 ​ j − 1 ​ ( 0 ) n j + 1 / 2 + o ( 1 n ( r + 3 ) / 2 ) . \displaystyle\frac{\Delta_{n}}{n}=-\sum_{j=1}^{\lfloor r/2\rfloor+1}\frac{Q_{2j-1}(0)}{n^{j+1/2}}+o\left(\frac{1}{n^{(r+3)/2}}\right). 
+ 
+ (91) 
+ 
+ 
+ 
+ We next derive a similar decomposition in the lattice case. Here,
+in view of existence of ( r + 3 ) (r+3) th moment
+we can apply Theorem VI.3.6. in [ 18 ] to get the following expression 
+ 
+
+ 
+ 
+ 𝐏 ⁡ ( S n ≤ x ​ σ ​ n ) = U r ​ ( x ) + ∑ ν = 1 r + 1 δ ν ​ ( 1 σ ​ n ) ν ​ S ν ​ ( x ​ σ ​ n ) ​ d ν d ​ x ν ​ U r ​ ( x ) + o ⁡ ( 1 n ( r + 1 ) / 2 ) , \mathbf{P}(S_{n}\leq x\sigma\sqrt{n})=U_{r}(x)+\sum_{\nu=1}^{r+1}\delta_{\nu}\left(\frac{1}{\sigma\sqrt{n}}\right)^{\nu}S_{\nu}\left(x\sigma\sqrt{n}\right)\frac{d^{\nu}}{dx^{\nu}}U_{r}(x)\\
++o\left(\frac{1}{n^{(r+1)/2}}\right), 
+ 
+ (92) 
+ 
+ where 
+ 
+
+ 
+ 
+ U r ​ ( x ) = Φ ⁡ ( x ) + ∑ j = 1 r + 1 Q j ​ ( x ) n j / 2 , U_{r}(x)=\Phi(x)+\sum_{j=1}^{r+1}\frac{Q_{j}(x)}{n^{j/2}}, 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ S 2 ​ k ​ ( x ) = 2 ​ ∑ ℓ = 1 ∞ cos ⁡ 2 ​ π ​ ℓ ​ x ( 2 ​ π ​ ℓ ) 2 ​ k , S 2 ​ k + 1 ​ ( x ) = 2 ​ ∑ ℓ = 1 ∞ sin ⁡ 2 ​ π ​ ℓ ​ x ( 2 ​ π ​ ℓ ) 2 ​ k + 1 , S_{2k}(x)=2\sum_{\ell=1}^{\infty}\frac{\cos 2\pi\ell x}{(2\pi\ell)^{2k}},\quad S_{2k+1}(x)=2\sum_{\ell=1}^{\infty}\frac{\sin 2\pi\ell x}{(2\pi\ell)^{2k+1}}, 
+ 
+ 
+ and 
+ 
+
+ 
+ 
+ δ ν = { + 1 ,  if  ​ ν = 4 ​ m + 1 , 4 ​ m + 2 , − 1 ,  if  ​ ν = 4 ​ m + 3 , 4 ​ m . \delta_{\nu}=\begin{cases}+1,\text{ if }\nu=4m+1,4m+2,\\
+-1,\text{ if }\nu=4m+3,4m.\end{cases} 
+ 
+ 
+ In case of x = 0 x=0 we then have 
+ 
+
+ 
+ 
+ S 2 ​ k ​ ( 0 ) = 2 ​ ∑ ℓ = 1 ∞ 1 ( 2 ​ π ​ ℓ ) 2 ​ k , S 2 ​ k + 1 ​ ( 0 ) = 0 . S_{2k}(0)=2\sum_{\ell=1}^{\infty}\frac{1}{(2\pi\ell)^{2k}},\quad S_{2k+1}(0)=0. 
+ 
+ 
+ Our next goal is to show that for ν = 0 , … , r + 1 \nu=0,\dots,r+1 the expression 
+ 
+
+ 
+ 
+ ( 1 σ ​ n ) ν ​ [ d ν d ​ x ν ​ U r ​ ( x ) ] x = 0 \left(\frac{1}{\sigma\sqrt{n}}\right)^{\nu}\left[\frac{d^{\nu}}{dx^{\nu}}U_{r}(x)\right]_{x=0} 
+ 
+ (93) 
+ 
+ contains only odd powers of n \sqrt{n} .
+For that note that
+when ν \nu is even
+and j j is odd 
+ 
+
+ 
+ 
+ [ d ν d ​ x ν ​ Q j ​ ( x ) ] x = 0 = 0 \left[\frac{d^{\nu}}{dx^{\nu}}Q_{j}(x)\right]_{x=0}=0 
+ 
+ 
+ since Q j ​ ( x ) Q_{j}(x) is an even function.
+Similarly,
+when ν \nu is odd
+and j j is even the same equality holds. 
+ 
+ 
+ Hence after substituting x = 0 x=0 we obtain only odd powers of n \sqrt{n} and, consequently, 
+ 
+
+ 
+ 
+ Δ n n = 1 2 − 𝐏 ⁡ ( S n ≤ 0 ) \displaystyle\frac{\Delta_{n}}{n}=\frac{1}{2}-\mathbf{P}(S_{n}\leq 0) 
+ = ∑ j = 1 ⌊ r / 2 ⌋ + 1 Q ~ j n j + 1 / 2 + o ⁡ ( 1 n ( r + 3 ) / 2 ) , \displaystyle=\sum_{j=1}^{\lfloor r/2\rfloor+1}\frac{\widetilde{Q}_{{j}}}{n^{j+1/2}}+o\left(\frac{1}{n^{(r+3)/2}}\right), 
+ 
+ (94) 
+ 
+ where Q ~ j \widetilde{Q}_{j} are some real numbers.
+Using the asymptic expansion ( 12 )
+with ( 91 ) and ( 94 ), we obtain the desired representation for Δ n / n \Delta_{n}/n .
+∎ 
+ 
+ 
+ 
+ Proof of Proposition  9 . 
+ 
+ In the lattice case, by Theorem VII.3.13. in [ 18 ] with k = r + 3 k=r+3 we have,
+uniformly in x x , 
+ 
+
+ 
+ 
+ σ n p n ( x ) = 1 2 ​ π e − t 2 / 2 + ∑ ν = 1 r + 1 q ν ​ ( t ) n ν / 2 + o ( 1 n ( r + 1 ) / 2 ) , \displaystyle\sigma\sqrt{n}p_{n}(x)=\frac{1}{\sqrt{2\pi}}e^{-t^{2}/2}+\sum_{\nu=1}^{r+1}\frac{q_{\nu}(t)}{n^{\nu/2}}+o\left(\frac{1}{n^{(r+1)/2}}\right), 
+ 
+ (95) 
+ 
+ where 
+ 
+
+ 
+ 
+ t = x σ ​ n t=\frac{x}{\sigma\sqrt{n}} 
+ 
+ 
+ and 
+ 
+
+ 
+ 
+ q ν ( t ) = 1 2 ​ π e − t 2 / 2 ∑ H ν + 2 ​ s ( t ) ∏ m = 1 ν 1 k m ! ( γ m + 2 ( m + 2 ) ! ​ σ m + 2 ) k m . \displaystyle q_{\nu}(t)=\frac{1}{\sqrt{2\pi}}e^{-t^{2}/2}\sum H_{\nu+2s}(t)\prod_{m=1}^{\nu}\frac{1}{k_{m}!}\left(\frac{\gamma_{m+2}}{(m+2)!\sigma^{m+2}}\right)^{k_{m}}. 
+ 
+ 
+ As before, the sum is taken over all integer non-negative solutions ( k 1 , k 2 , … , k ν ) (k_{1},k_{2},\dots,k_{\nu}) to the equation k 1 + 2 ​ k 2 + … ​ ν ​ k ν = ν k_{1}+2k_{2}+\dots\nu k_{\nu}=\nu 
+and s s denotes the sum of all k i k_{i} ’s, that is, s = k 1 + k 2 + ⋯ + k ν s=k_{1}+k_{2}+\dots+k_{\nu} . Furthermore, γ ν \gamma_{\nu} is the cumulant of order ν \nu of the random variable X 1 X_{1} and H m ​ ( t ) H_{m}(t) is the m m -th Hermite polynomial. 
+ 
+ 
+ Before we start to analyse the behaviour of functions q ν ​ ( t ) q_{\nu}(t) , we show that ( 95 ) holds also in the absolute continuous case. By Theorem VII.3.15. in [ 18 ] again with k = r + 3 k=r+3 we have 
+ 
+
+ 
+ 
+ d d ​ t 𝐏 ( 1 σ ​ n ∑ i = 1 n X i ∈ ( 0 , t ) ) = 1 2 ​ π e − t 2 / 2 + ∑ ν = 1 r + 1 q ν ​ ( t ) n ν / 2 + o ( 1 n ( r + 1 ) / 2 ) . \displaystyle\frac{d}{dt}\mathbf{P}\bigg(\frac{1}{\sigma\sqrt{n}}\sum_{i=1}^{n}X_{i}\in(0,t)\bigg)=\frac{1}{\sqrt{2\pi}}e^{-t^{2}/2}+\sum_{\nu=1}^{r+1}\frac{q_{\nu}(t)}{n^{\nu/2}}+o\left(\frac{1}{n^{(r+1)/2}}\right). 
+ 
+ 
+ For t = x / ( σ ​ n ) t=x/(\sigma\sqrt{n}) we have 
+ 
+
+ 
+ 
+ d d ​ t ​ 𝐏 ​ ( 1 σ ​ n ​ ∑ i = 1 n X i ∈ ( 0 , t ) ) = σ ​ n ​ d d ​ x ​ ( 𝐏 ⁡ ( S n ∈ ( 0 , x ) ) ) x ′ . \frac{d}{dt}\mathbf{P}\big(\frac{1}{\sigma\sqrt{n}}\sum_{i=1}^{n}X_{i}\in(0,t)\big)=\sigma\sqrt{n}\frac{d}{dx}\bigg(\mathbf{P}\big(S_{n}\in(0,x)\big)\bigg)^{\prime}_{x}. 
+ 
+ 
+ This gives one validity of ( 95 ) in the absolute continuous case. 
+ 
+ 
+ Due to the asymptotic expansion of the binomial coefficients ( 12 ) in order to prove the proposition it suffices to show that for all
+ ν , s ≥ 0 \nu,s\geq 0 there exist polynomials ξ j , ν , s \xi_{j,\nu,s} of degree at most 2 ​ j 2j such that 
+ 
+
+ 
+ 
+ | exp ( − x 2 2 ​ σ ​ n ) H ν + 2 ​ s ( x σ ​ n ) n − ν / 2 − ∑ j = 0 ⌊ r / 2 ⌋ ξ j , ν , s ​ ( x ) n j | ≤ C ν , s , r ( 1 + | x | ) r + 1 n ( r + 1 ) / 2 . \displaystyle\left|\exp\left(-\frac{x^{2}}{2\sigma n}\right)H_{\nu+2s}\left(\frac{x}{\sigma\sqrt{n}}\right)n^{-{\nu/2}}-\sum_{j=0}^{\lfloor r/2\rfloor}\frac{\xi_{j,\nu,s}(x)}{n^{{j}}}\right|\leq C_{\nu,s,r}\frac{(1+|x|)^{r+1}}{n^{(r+1)/2}}. 
+ 
+ (96) 
+ 
+ (Note that H 0 ​ ( x ) = 1 H_{0}(x)=1 so the term e − t 2 / 2 / 2 ​ π e^{-t^{2}/2}/\sqrt{2\pi} is also covered.) Indeed, we can straightforwardly sum up such estimates to get the desired expansion for σ ​ n ​ p n ​ ( x ) \sigma\sqrt{n}p_{n}(x) . Then dividing it by σ ​ n \sigma\sqrt{n} and changing the basis from n − ( j + 1 / 2 ) n^{-(j+1/2)} to a n − 1 ( j + 1 ) a_{n-1}^{(j+1)} one obtains ( 14 ). 
+ 
+ 
+ It follows from ( 90 ) that 
+ 
+
+ 
+ 
+ H m ​ ( x σ ​ n ) = m ! ​ ∑ k = 0 ⌊ m 2 ⌋ 1 n m / 2 − k ​ ( − 1 ) k ​ x m − 2 ​ k k ! ​ ( m − 2 ​ k ) ! ​ 2 k ​ σ m − 2 ​ k = : ∑ k = 0 ⌊ m 2 ⌋ w k , m ​ ( x ) n m / 2 − k . H_{m}\left(\frac{x}{\sigma\sqrt{n}}\right)=m!\sum_{k=0}^{\lfloor\frac{m}{2}\rfloor}\frac{1}{n^{m/2-k}}\frac{(-1)^{k}x^{m-2k}}{k!(m-2k)!2^{k}\sigma^{m-2k}}=:\sum_{k=0}^{\lfloor\frac{m}{2}\rfloor}\frac{w_{k,m}(x)}{n^{m/2-k}}. 
+ 
+ 
+ Therefore, 
+ 
+
+ 
+ 
+ H ν + 2 ​ s ​ ( x σ ​ n ) n ν / 2 = 1 n ν / 2 ​ ∑ k = 0 ⌊ ν + 2 ​ s 2 ⌋ w k , ν + 2 ​ s ​ ( x ) n ν / 2 + s − k = ∑ k = 0 ⌊ ν + 2 ​ s 2 ⌋ w k , ν + 2 ​ s ​ ( x ) n ν + s − k . \frac{H_{\nu+2s}(\frac{x}{\sigma\sqrt{n}})}{n^{\nu/2}}=\frac{1}{n^{\nu/2}}\sum_{k=0}^{\lfloor\frac{\nu+2s}{2}\rfloor}\frac{w_{k,\nu+2s}(x)}{n^{\nu/2+s-k}}=\sum_{k=0}^{\lfloor\frac{\nu+2s}{2}\rfloor}\frac{w_{k,\nu+2s}(x)}{n^{\nu+s-k}}. 
+ 
+ (97) 
+ 
+ Here notice that in the last formula we have monomials x a / n b x^{a}/n^{b} with b = ( a + ν ) / 2 b=(a+\nu)/2 . This implies that the left hand side is bounded by some constant for all | x | ≤ n |x|\leq\sqrt{n} . 
+ 
+ 
+ Fix some m ≥ 1 m\geq 1 . By the series representation for e − t e^{-t} , for every t ≥ 0 t\geq 0 there exists θ = θ ⁡ ( t ) ∈ [ 0 , t ] \theta=\theta(t)\in[0,t] such that 
+ 
+
+ 
+ 
+ e − t = ∑ k = 0 m ( − 1 ) k ​ t k k ! + ( − 1 ) m + 1 ​ e − θ ( m + 1 ) ! ​ t m + 1 . \displaystyle e^{-t}=\sum_{k=0}^{m}\frac{(-1)^{k}t^{k}}{k!}+\frac{(-1)^{m+1}e^{-\theta}}{(m+1)!}t^{m+1}. 
+ 
+ 
+ Therefore, 
+ 
+
+ 
+ 
+ | e − t − ∑ k = 0 m ( − 1 ) k ​ t k k ! | ≤ t m + 1 ( m + 1 ) ! . \displaystyle\left|e^{-t}-\sum_{k=0}^{m}\frac{(-1)^{k}t^{k}}{k!}\right|\leq\frac{t^{m+1}}{(m+1)!}. 
+ 
+ 
+ Let 
+ 
+
+ 
+ 
+ y m ​ ( t ) = e − t − ∑ k = 0 m ( − 1 ) k ​ t k k ! . \displaystyle y_{m}(t)=e^{-t}-\sum_{k=0}^{m}\frac{(-1)^{k}t^{k}}{k!}. 
+ 
+ 
+ Consequently, 
+ 
+
+ 
+ 
+ | y m ​ ( − x 2 2 ​ σ 2 ​ n ) | ≤ 1 2 m + 1 ​ σ 2 ​ m + 2 ​ ( m + 1 ) ! ​ x 2 ​ m + 2 n m + 1 . \displaystyle\left|y_{m}\left(-{\frac{x^{2}}{2\sigma^{2}n}}\right)\right|\leq\frac{1}{2^{m+1}\sigma^{2m+2}(m+1)!}\frac{x^{2m+2}}{n^{m+1}}. 
+ 
+ (98) 
+ 
+ Setting d k = ( − 1 ) k / ( k ! ​ ( 2 ​ σ 2 ) k ) d_{k}=(-1)^{k}/\big(k!(2\sigma^{2})^{k}\big) , we arrive at the following representation: 
+ 
+
+ 
+ 
+ exp ⁡ ( − x 2 2 ​ σ 2 ​ n ) = ∑ k = 0 m d k ​ x 2 ​ k n k + y m ​ ( − x 2 2 ​ σ 2 ​ n ) . \displaystyle\exp\left(-\frac{x^{2}}{2\sigma^{2}n}\right)=\sum_{k=0}^{m}d_{k}\frac{x^{2k}}{n^{k}}+y_{m}\left(-{\frac{x^{2}}{2\sigma^{2}n}}\right). 
+ 
+ (99) 
+ 
+ Substituting ( 99 ) and ( 97 ) into ( 96 ), we obtain 
+ 
+
+ 
+ 
+ exp ⁡ ( − x 2 2 ​ σ ​ n ) ​ H ν + 2 ​ s \displaystyle\exp\left(-\frac{x^{2}}{2\sigma n}\right)H_{\nu+2s} 
+ ( x σ ​ n ) ​ n − ν \displaystyle\left(\frac{x}{\sigma\sqrt{n}}\right)n^{-\nu} 
+ 
+ 
+ 
+ 
+ = ( ∑ k = 0 m d k ​ x 2 ​ k n k + y m ​ ( − x 2 2 ​ σ 2 ​ n ) ) ​ ( ∑ k = 0 ⌊ ν + 2 ​ s 2 ⌋ w k , ν + 2 ​ s ​ ( x ) n ν + s − k ) . \displaystyle=\left(\sum_{k=0}^{m}d_{k}\frac{x^{2k}}{n^{k}}+y_{m}\left(-{\frac{x^{2}}{2\sigma^{2}n}}\right)\right)\left(\sum_{k=0}^{\lfloor\frac{\nu+2s}{2}\rfloor}\frac{w_{k,\nu+2s}(x)}{n^{\nu+s-k}}\right). 
+ 
+ 
+ As we have already mentioned, the second factor s bounded by a constant in the case when | x | ≤ n |x|\leq\sqrt{n} . Consequently, there exists a constant C C such that 
+ 
+
+ 
+ 
+ | y m ​ ( − x 2 2 ​ σ 2 ​ n ) ​ ( ∑ k = 0 ⌊ ν + 2 ​ s 2 ⌋ w k , ν + 2 ​ s ​ ( x ) n ν + s − k ) | ≤ C ​ x 2 ​ m + 2 n m + 1 , | x | ≤ n . \displaystyle\left|y_{m}\left(-{\frac{x^{2}}{2\sigma^{2}n}}\right)\left(\sum_{k=0}^{\lfloor\frac{\nu+2s}{2}\rfloor}\frac{w_{k,\nu+2s}(x)}{n^{\nu+s-k}}\right)\right|\leq C\frac{x^{2m+2}}{n^{m+1}},\quad|x|\leq\sqrt{n}. 
+ 
+ 
+ By the same reason there are some polynomials ξ j , ν , s \xi_{j,\nu,s} of degree 2 ​ j 2j such that, uniformly in | x | ≤ n |x|\leq\sqrt{n} , 
+ 
+
+ 
+ 
+ | ( ∑ k = 0 m d k ​ x 2 ​ k n k ) ​ ( ∑ k = 0 ⌊ ν + 2 ​ s 2 ⌋ w k , ν + 2 ​ s ​ ( x ) n ν + s − k ) − ∑ j = 0 m ξ j , ν , s ​ ( x ) n j | ≤ C ​ ( 1 + | x | ) 2 ​ m + 2 n m + 1 . \displaystyle\left|\left(\sum_{k=0}^{m}d_{k}\frac{x^{2k}}{n^{k}}\right)\left(\sum_{k=0}^{\lfloor\frac{\nu+2s}{2}\rfloor}\frac{w_{k,\nu+2s}(x)}{n^{\nu+s-k}}\right)-\sum_{j=0}^{m}\frac{\xi_{j,\nu,s}(x)}{n^{j}}\right|\leq C\frac{(1+|x|)^{2m+2}}{n^{m+1}}. 
+ 
+ 
+ In order to obtain ( 96 ) we choose 
+ 
+
+ 
+ 
+ m = ⌊ r / 2 ⌋ := { ( r − 1 ) / 2 , r ≡ 1 mod 2 , r / 2 , else. \displaystyle m=\lfloor r/2\rfloor:=\begin{cases}(r-1)/2,\quad&r\equiv 1\mod 2,\\
+r/2,&\text{else.}\end{cases} 
+ 
+ 
+ For odd r r we immediately got ( 96 ) for | x | ≤ n |x|\leq\sqrt{n} and for even r r we additionally apply estimation 
+ 
+
+ 
+ 
+ ( 1 + | x | ) r + 2 n ( r + 2 ) / 2 ≤ 1 + | x | n ​ ( 1 + | x | ) r + 1 n ( r + 1 ) / 2 ≤ 2 ​ ( 1 + | x | ) r + 1 n ( r + 1 ) / 2 , n ≥ 1 . \displaystyle\frac{(1+|x|)^{r+2}}{n^{(r+2)/2}}\leq\frac{1+|x|}{\sqrt{n}}\frac{(1+|x|)^{r+1}}{n^{(r+1)/2}}\leq 2\frac{(1+|x|)^{r+1}}{n^{(r+1)/2}},\quad n\geq 1. 
+ 
+ 
+ So now we can conclude that one has 
+ 
+
+ 
+ 
+ p n ​ ( x ) = ∑ j = 0 ⌊ r / 2 ⌋ θ j ​ ( x ) ​ a n − 1 ( j + 1 ) + h n ​ ( x ) , \displaystyle p_{n}(x)=\sum_{j=0}^{\lfloor r/2\rfloor}\theta_{j}(x)a_{n-1}^{(j+1)}+h_{n}(x), 
+ 
+ 
+ where θ j \theta_{j} is a polynomial of degree 2 ​ j 2j as a linear combination over ν \nu and s s of ξ j , ν , s \xi_{j,\nu,s} and for | x | ≤ n |x|\leq\sqrt{n} it holds 
+ 
+
+ 
+ 
+ | h n ​ ( x ) | ≤ C r ​ ( | x | + 1 ) r + 1 n ( r + 2 ) / 2 , n ≥ 1 . \displaystyle|h_{n}(x)|\leq C_{r}\frac{(|x|+1)^{r+1}}{n^{(r+2)/2}},\quad n\geq 1. 
+ 
+ (100) 
+ 
+ 
+ 
+ Now, the final step is to show validity of ( 100 )
+in case | x | ≥ n |x|\geq\sqrt{n} . One can write 
+ 
+
+ 
+ 
+ | p n ​ ( x ) − ∑ j = 0 ⌊ r / 2 ⌋ θ j ​ ( x ) ​ a n − 1 ( j + 1 ) | ≤ | p n ​ ( x ) | + ∑ j = 0 ⌊ r / 2 ⌋ | θ j ​ ( x ) ​ a n − 1 ( j + 1 ) | . \displaystyle\left|p_{n}(x)-\sum_{j=0}^{\lfloor r/2\rfloor}\theta_{j}(x)a_{n-1}^{(j+1)}\right|\leq|p_{n}(x)|+\sum_{j=0}^{\lfloor r/2\rfloor}\left|\theta_{j}(x)a_{n-1}^{(j+1)}\right|. 
+ 
+ 
+ For the first term one infers from the local central limit theorem that 
+ 
+
+ 
+ 
+ | p n ​ ( x ) | ≤ c n 1 / 2 ≤ c ​ x r + 1 n ( r + 2 ) / 2 . \displaystyle|p_{n}(x)|\leq\frac{c}{n^{1/2}}\leq\frac{cx^{r+1}}{n^{(r+2)/2}}. 
+ 
+ 
+ Moreover, for every j j and all x x with | x | ≥ n |x|\geq\sqrt{n} one has the estimate 
+ 
+
+ 
+ 
+ | θ j ​ ( x ) ​ a n ( j + 1 ) | ≤ | θ j ​ ( x ) | ⋅ | a n − 1 ( j + 1 ) | ≤ c j ​ | x | 2 ​ j n j + 1 / 2 ≤ c j ​ | x | r + 1 n ( r + 2 ) / 2 . \displaystyle\left|\theta_{j}(x)a_{n}^{(j+1)}\right|\leq\left|\theta_{j}(x)\right|\cdot\left|a_{n-1}^{(j+1)}\right|\leq c_{j}\frac{|x|^{2j}}{n^{j+1/2}}\leq c_{j}\frac{|x|^{r+1}}{n^{(r+2)/2}}. 
+ 
+ 
+ This gives the desired bound in case | x | ≥ n |x|\geq\sqrt{n} . The proof is then complete.
+∎ 
+ 
+ 
+ 
+ 
+ References 
+
+ 
+ 
+ [1] 
+ Bertoin, J. and Doney, R.A. 
+ 
+ On conditioning
+a random walk to stay nonnegative. 
+ 
+ Ann. Probab. ,
+22:2152–2167, 1994.
+
+ 
+ 
+ [2] 
+ Bingham N.H., Goldie C.M., Teugels J.L.
+
+ 
+ Regular variation. 
+
+ 
+ Cambridge University Press, 1987.
+
+ 
+ 
+ [3] 
+ Borovkov, A.A.
+
+ 
+ New limit theorems in boundary-value problems for sums of independent terms.
+
+ 
+ Siberian Math. J. 3 :645–694, 1962.
+
+ 
+ 
+ [4] 
+ Borovkov, A.A.
+
+ 
+ Probability Theory. 
+
+ 
+ Springer-Verlag, London, 2013.
+
+ 
+ 
+ [5] 
+ Chapon, F., Fusy, E. and Raschel, K.
+
+ 
+ Polyharmonic functions and random processes in cones.
+
+ 
+ International Conference on Probabilistic, Combinatorial and Asymptotic
+Methods for the Analysis of Algorithms , 2020.
+
+ 
+ 
+ [6] 
+ Denisov, D. and Wachtel, V.
+Random walks in cones.
+ Ann. Probab. , 43 : 992-1044, 2015.
+
+ 
+ 
+ [7] 
+ 
+Denisov, D. and FitzGerald, W.
+
+ 
+ Ordered exponential random walks.
+
+ 
+ ALEA, Lat. Am. J. Probab. Math. Stat. 20 :1211–1246, 2023.
+
+ 
+ 
+ [8] 
+ Doney, R.A.
+
+ 
+ Local behaviour of first passage probabilities.
+
+ 
+ Probab. Theory Relat. Fields ,
+ 152 :559–588, 2012.
+
+ 
+ 
+ [9] 
+ Elvey-Price, A., Nessmann, A. and Raschel, K.
+
+ 
+ Logarithmic terms in discrete heat kernel expansions in the quadrant.
+
+ 
+ ArXiv: 2309.15209.
+
+ 
+ 
+ [10] 
+ Feller, W.
+
+ 
+ An Introduction to Probability Theory and Its Applications ,
+Vol. 2, 2nd ed.
+
+ 
+ Wiley, New York, 1971.
+
+ 
+ 
+ [11] 
+ Flajolet, P. and Sedgewick, R.
+
+ 
+ Analytic Combinatorics. 
+
+ 
+ Cambridge University Press, 2009.
+
+ 
+ 
+ [12] 
+ Grama, I. and Xiao, H.
+
+ 
+ Conditioned local limit theorems for random walks on the real line
+
+ 
+ ArXiv preprint: 2110.05123.
+
+ 
+ 
+ [13] 
+ Gelfond, A. O.
+
+ 
+ An estimate for the remainder term in the limit theorem for recurrent events.(Russian. English summary)
+
+ 
+ Teor. Verojatnost. i Primenen. , 9 :327–331, 1964.
+
+ 
+ 
+ [14] 
+ Koroljuk, V. S.
+
+ 
+ Asymptotic analysis of distributions of maximum deviation on a lattice
+random walk.
+
+ 
+ Teor. Verojatnost. i Primenen. 7 : 393–409, 1962.
+
+ 
+ 
+ [15] 
+ Nagaev, S. V.
+
+ 
+ Asymptotic expansions for the distribution function of the maximum of the sums of independent identically distributed random variables.
+
+ 
+ Siberian Math. J. 11 :288–309, 1970.
+
+ 
+ 
+ [16] 
+ Nessmann, A.
+
+ 
+ Polyharmonic functions in the quarter plane.
+
+ 
+ ArXiv: 2212.07258.
+
+ 
+ 
+ [17] 
+ Nessmann, A.
+
+ 
+ Full asymptotic expansions for orbit-summable quadrant walks and discrete
+polyharmonic functions.
+
+ 
+ ArXiv: 2307.11539.
+
+ 
+ 
+ [18] 
+ Petrov, V. V.
+
+ 
+ Sums of independent random variables. 
+Ergebnisse der Mathematik und ihrer Grenzgebiete, Band 82.
+
+ 
+ Springer-Verlag, New York-Heidelberg, 1975.
+
+ 
+ 
+ [19] 
+ Rogozin B.A.
+
+ 
+ On the distribution of the first ladder moment and height and fluctuations of a random walk.
+
+ 
+ Theory Probab. Appl., 16 :575-595, 1971.
+
+ 
+ 
+ [20] 
+ Vatutin, V.A. and Wachtel, V.
+
+ 
+ Local probabilities for random walks conditioned to stay positive.
+
+ 
+ Probab. Theory Relat. Fields, 143 :177–217, 2009.
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Experimental support, please
+ view the build logs 
+ for errors. Generated by
+ 
+ 
+ L
+ A 
+ T
+ E 
+ 
+ xml 
+ 
+ .
+ 
+ 
+ Instructions for reporting errors 
+ We are continuing to improve HTML versions of papers, and your feedback helps enhance accessibility and mobile
+ support. To report errors in the HTML that will help us improve conversion and rendering, choose any of the
+ methods listed below: 
+ 
+ Click the "Report Issue" ( 
+ 
+ ) button, located in the page header. 
+ 
+ Tip: You can select the relevant text first, to include it in your report. 
+ Our team has already identified the following issues . We appreciate your time reviewing and reporting rendering errors we
+ may not have found yet. Your efforts will help us improve the HTML versions for all readers, because disability
+ should not be a barrier to accessing research. Thank you for your continued support in championing open access for
+ all. 
+ Have a free development cycle? Help support accessibility at arXiv! Our collaborators at LaTeXML maintain a list of packages that need conversion , and welcome developer contributions . 
+ 
+ 
+ 
+ 
+ 
+ We gratefully acknowledge support from our major funders ,
+ member institutions , ,
+ and all contributors.
+ 
+ 
+ About · 
+ Help · 
+ Contact · 
+ Subscribe · 
+ Copyright · 
+ Privacy · 
+ Accessibility · 
+ Operational Status (opens in new tab) 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 

@@ -1,0 +1,12 @@
+{
+  "negative_half_moment_upper": "19/20",
+  "delay_probability_envelope": "6K*exp(-l/20)",
+  "holder_exponent": "1/60",
+  "delay_cubic_upper": "46914911424216/125",
+  "single_shell_cube_exponent": 39,
+  "summed_shell_cube_exponent": 45,
+  "weak_endpoint_K_upper": "(13/5)*2^38",
+  "fixed_suffix_annular_coefficient": 1054,
+  "log2_addend": 168,
+  "denominator_improvement_vs_352": "2108/375"
+}

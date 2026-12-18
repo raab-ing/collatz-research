@@ -1,0 +1,567 @@
+{
+  "theorem": "W2-COMP-B3 Full-Stack Composed Explicit Positive Lower Density Theorem (B3 Zero-Case-3 Fourier + Lowered n0 + W2-VMVT)",
+  "arithmetic_engine": {
+    "stdlib_only": true,
+    "imports": [
+      "bisect",
+      "decimal",
+      "fractions",
+      "json",
+      "math.isqrt"
+    ],
+    "third_party_imports": [],
+    "time_import": false,
+    "float_operations": 0,
+    "dyadic_interval_precision_bits": 200,
+    "self_test_passed": true
+  },
+  "fourier_profiles": {
+    "B3_eff_with_B5_o": {
+      "DF_b": 2884194,
+      "A_b": "17/10",
+      "log2_BF_b_enclosure": [
+        "41.423266",
+        "41.423267"
+      ],
+      "DF_o": 17089923393354,
+      "A_o": "21193/10000",
+      "log2_BF_o_enclosure": [
+        "99.321210",
+        "99.321211"
+      ]
+    },
+    "B3_eff_with_B3_1D_o": {
+      "DF_b": 2884194,
+      "A_b": "17/10",
+      "log2_BF_b_enclosure": [
+        "41.423266",
+        "41.423267"
+      ],
+      "DF_o": 445000000000000,
+      "A_o": "21193/10000",
+      "log2_BF_o_enclosure": [
+        "109.287403",
+        "109.287404"
+      ]
+    },
+    "B3_cons_with_B5_o": {
+      "DF_b": 13000006,
+      "A_b": "17/10",
+      "log2_BF_b_enclosure": [
+        "45.116129",
+        "45.116130"
+      ],
+      "DF_o": 17089923393354,
+      "A_o": "21193/10000",
+      "log2_BF_o_enclosure": [
+        "99.321210",
+        "99.321211"
+      ]
+    }
+  },
+  "module_1_lemma_4_3": {
+    "envelope": "(193/100)/(x + 31/20)",
+    "bins": 5120,
+    "exact_stitch_zero_upward_jump": true,
+    "all_5120_bins_verified": true
+  },
+  "module_2_joint_law_windows": {
+    "grid_points": 4649,
+    "certified_for_D_ge": 134,
+    "int64_headroom_lt_2_58_verified": true,
+    "w2_q13": {
+      "q": 13,
+      "y_star": 1205075,
+      "interval": "(304/512, 322/512]",
+      "M0_lo_dec_lo": "0.1285885",
+      "density_lo_dec_lo": "3.657628",
+      "rho_ub_dec_hi": "1.78734"
+    }
+  },
+  "module_3_lowered_lemma_4_6_n0": {
+    "lemma_4_6_1_const_lt_39_40": true,
+    "c_deg": 16,
+    "K_clk": 40,
+    "rows": {
+      "n_2_pow_36": {
+        "n_exp2": 36,
+        "c_q": 46,
+        "c_r": "47/20",
+        "eps": "3/10000",
+        "RN_ub": "1.0321281",
+        "p_max_ub": "0.5000429",
+        "rho_max_ub": "0.9659480",
+        "t2_plus_t3_ub": "1.269e-3",
+        "C_cond_ub": "1.993874",
+        "target_C_cond": "2",
+        "decimal_outward_crosscheck_passed": true
+      },
+      "n_2_pow_38": {
+        "n_exp2": 38,
+        "c_q": 46,
+        "c_r": "47/20",
+        "eps": "1/5000",
+        "RN_ub": "1.0172870",
+        "p_max_ub": "0.5000220",
+        "rho_max_ub": "0.9659373",
+        "t2_plus_t3_ub": "7.279e-4",
+        "C_cond_ub": "1.964485",
+        "target_C_cond": "983/500",
+        "decimal_outward_crosscheck_passed": true
+      },
+      "n_2_pow_40": {
+        "n_exp2": 40,
+        "c_q": 46,
+        "c_r": "47/20",
+        "eps": "1/10000",
+        "RN_ub": "1.0092946",
+        "p_max_ub": "0.5000113",
+        "rho_max_ub": "0.9659317",
+        "t2_plus_t3_ub": "4.482e-4",
+        "C_cond_ub": "1.948582",
+        "target_C_cond": "1949/1000",
+        "decimal_outward_crosscheck_passed": true
+      },
+      "n_2_pow_42": {
+        "n_exp2": 42,
+        "c_q": 46,
+        "c_r": "47/20",
+        "eps": "1/20000",
+        "RN_ub": "1.0049880",
+        "p_max_ub": "0.5000058",
+        "rho_max_ub": "0.9659289",
+        "t2_plus_t3_ub": "2.764e-4",
+        "C_cond_ub": "1.940001",
+        "target_C_cond": "1941/1000",
+        "decimal_outward_crosscheck_passed": true
+      },
+      "n_2_pow_44": {
+        "n_exp2": 44,
+        "c_q": 46,
+        "c_r": "47/20",
+        "eps": "1/50000",
+        "RN_ub": "1.0026705",
+        "p_max_ub": "0.5000030",
+        "rho_max_ub": "0.9659274",
+        "t2_plus_t3_ub": "1.798e-4",
+        "C_cond_ub": "1.935373",
+        "target_C_cond": "242/125",
+        "decimal_outward_crosscheck_passed": true
+      },
+      "n_2_pow_50": {
+        "n_exp2": 50,
+        "c_q": 46,
+        "c_r": "5/2",
+        "eps": "1/100000",
+        "RN_ub": "1.0004163",
+        "p_max_ub": "0.5000004",
+        "rho_max_ub": "0.9659261",
+        "t2_plus_t3_ub": "1.050e-5",
+        "C_cond_ub": "1.930834",
+        "target_C_cond": "1931/1000",
+        "decimal_outward_crosscheck_passed": true
+      },
+      "n_2_pow_60": {
+        "n_exp2": 60,
+        "c_q": 46,
+        "c_r": "5/2",
+        "eps": "1/100000",
+        "RN_ub": "1.0000171",
+        "p_max_ub": "0.5000001",
+        "rho_max_ub": "0.9659259",
+        "t2_plus_t3_ub": "1.719e-7",
+        "C_cond_ub": "1.930053",
+        "target_C_cond": "19301/10000",
+        "decimal_outward_crosscheck_passed": true
+      }
+    }
+  },
+  "module_4_propagation_and_downstream": {
+    "B3_eff_with_B5_o": {
+      "name": "HEADLINE W2-COMP-B3: B3-eff (41.42) + B5-o (99.32) + Lowered n0=2^40 + q=13",
+      "D0": "52776558133248",
+      "delta_1": "6502071962016",
+      "log2_delta_1_enclosure": [
+        "42.564036",
+        "42.564037"
+      ],
+      "d0": "59278630095264",
+      "q_sel": 13,
+      "y_sel": 1205075,
+      "log2_d0_enclosure": [
+        "45.752577",
+        "45.752578"
+      ],
+      "log2_1step_enclosure": [
+        "46.417060",
+        "46.417061"
+      ],
+      "E_1step": 47,
+      "M0_eff_lo": "0.1273893",
+      "H0_ub": "1.44481e+6",
+      "eps_A3_lo": "2.28647e-3",
+      "fix_4_1_neg_lc_knots_clamped": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "c_final_lo": "0.093186",
+      "Z_final_lo": "0.008683700",
+      "Jc": 1701,
+      "log2_d_Jc_enclosure": [
+        "109.6288",
+        "109.6289"
+      ],
+      "fix_4_2_log2_B_true_ub": "115.026305",
+      "B_bits": 116,
+      "fix_4_3_lemma_6_8_ratio_ub": "2.234e-13",
+      "fix_4_4_T_Jc_ub": "1.582e-9",
+      "fix_4_5_C_acc_ub": "186.7222",
+      "C_acc": 187,
+      "fix_4_5_C_ord_ub": "482.6699",
+      "C_ord": 483,
+      "prop_7_1_linear_excess_ub": "2.539e-14"
+    },
+    "B3_eff_with_B3_1D_o_zero_case3": {
+      "name": "ZERO-CASE-3 END-TO-END: B3-eff (41.42) + B3-Pure-1D-o (109.29) + Lowered n0=2^40 + q=13",
+      "D0": "52776558133248",
+      "delta_1": "6502071962016",
+      "log2_delta_1_enclosure": [
+        "42.564036",
+        "42.564037"
+      ],
+      "d0": "59278630095264",
+      "q_sel": 13,
+      "y_sel": 1205075,
+      "log2_d0_enclosure": [
+        "45.752577",
+        "45.752578"
+      ],
+      "log2_1step_enclosure": [
+        "46.417060",
+        "46.417061"
+      ],
+      "E_1step": 47,
+      "M0_eff_lo": "0.1273893",
+      "H0_ub": "1.44481e+6",
+      "eps_A3_lo": "2.28647e-3",
+      "fix_4_1_neg_lc_knots_clamped": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "c_final_lo": "0.093186",
+      "Z_final_lo": "0.008683700",
+      "Jc": 2231,
+      "log2_d_Jc_enclosure": [
+        "117.2371",
+        "117.2372"
+      ],
+      "fix_4_2_log2_B_true_ub": "122.634611",
+      "B_bits": 123,
+      "fix_4_3_lemma_6_8_ratio_ub": "1.654e-14",
+      "fix_4_4_T_Jc_ub": "1.279e-9",
+      "fix_4_5_C_acc_ub": "186.6310",
+      "C_acc": 187,
+      "fix_4_5_C_ord_ub": "482.4339",
+      "C_ord": 483,
+      "prop_7_1_linear_excess_ub": "1.878e-15"
+    },
+    "B3_cons_with_B5_o": {
+      "name": "CONSERVATIVE B3 (2*D_*+6): B3-cons (45.12) + B5-o (99.32) + Lowered n0=2^44 + q=13",
+      "D0": "422212465065984",
+      "delta_1": "52016575696129",
+      "log2_delta_1_enclosure": [
+        "45.564036",
+        "45.564037"
+      ],
+      "d0": "474229040762113",
+      "q_sel": 13,
+      "y_sel": 1205075,
+      "log2_d0_enclosure": [
+        "48.752577",
+        "48.752578"
+      ],
+      "log2_1step_enclosure": [
+        "49.417060",
+        "49.417061"
+      ],
+      "E_1step": 50,
+      "M0_eff_lo": "0.1273893",
+      "H0_ub": "4.08646e+6",
+      "eps_A3_lo": "2.26412e-3",
+      "fix_4_1_neg_lc_knots_clamped": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "c_final_lo": "0.064864",
+      "Z_final_lo": "0.004207388",
+      "Jc": 1656,
+      "log2_d_Jc_enclosure": [
+        "109.6974",
+        "109.6975"
+      ],
+      "fix_4_2_log2_B_true_ub": "115.094914",
+      "B_bits": 116,
+      "fix_4_3_lemma_6_8_ratio_ub": "2.179e-13",
+      "fix_4_4_T_Jc_ub": "1.482e-9",
+      "fix_4_5_C_acc_ub": "186.4230",
+      "C_acc": 187,
+      "fix_4_5_C_ord_ub": "481.8964",
+      "C_ord": 482,
+      "prop_7_1_linear_excess_ub": "2.475e-14"
+    }
+  },
+  "module_5_seed_tiers": {
+    "B3_eff": {
+      "d0": "59278630095264",
+      "tier_0_1step": {
+        "tier": "0",
+        "name": "1-Step Seed (Lau Prop. 7.3 + Fix 5.2 shifted a_circ)",
+        "log2_1step_enclosure": [
+          "46.417060",
+          "46.417061"
+        ],
+        "E_target": 47,
+        "bits_saved_vs_lau": 116,
+        "D_A": "2^(2^(2^47))"
+      },
+      "tier_1_A1_weyl": {
+        "tier": "1",
+        "name": "A1 Elementary Weyl + Holder + Rankin (ZERO VMVT, all intervals exact)",
+        "D_step": 30,
+        "p_cap": 7,
+        "m_a1": "2963931504763",
+        "ell_a1": "2329076498681",
+        "worst_interval_d": 30,
+        "s_min_lo": "31.94431",
+        "log2_3_DA_ub": "41.747344",
+        "E_target": 42,
+        "bits_saved_vs_lau": 121,
+        "D_A": "2^(2^(2^42))"
+      },
+      "tier_2_A4_karatsuba": {
+        "tier": "2",
+        "name": "A4 Self-Contained Karatsuba p-adic VMVT (Bertrand-only)",
+        "d_max": 1000,
+        "L": "90696314045",
+        "k": "1185572601905",
+        "sav_unif_lo": "111.99243",
+        "log2_3_DA_ub": "37.064774",
+        "E_target": 38,
+        "bits_saved_vs_lau": 125,
+        "D_A": "2^(2^(2^38))"
+      },
+      "tier_3A_A3_double_shift": {
+        "tier": "3A",
+        "name": "A3 Double-Shift Korobov-Karatsuba VMVT (coupled to A6 Phi(y) at q=13)",
+        "L": "29300000000",
+        "k": "41915919340361",
+        "d_crit_range": [
+          3803,
+          6493
+        ],
+        "reg3b_subintervals": 44,
+        "C_cert_lo": "0.0004212",
+        "margin_lo": "2.5057e+12",
+        "log2_3_DA_ub": "35.434631",
+        "E_target": 36,
+        "bits_saved_vs_lau": 127,
+        "D_A": "2^(2^(2^36))"
+      },
+      "tier_3B_W2_VMVT_12phase": {
+        "tier": "3B",
+        "name": "W2-VMVT 12-Phase Optimal-(m, r) Double-Shift (coupled to A6 Phi(y) at q=13)",
+        "L": "25600000000",
+        "k": "41915919340361",
+        "d_crit_range": [
+          4390,
+          7494
+        ],
+        "reg3b_subintervals": 44,
+        "C_cert_lo": "0.0006177",
+        "margin_lo": "8.7898e+11",
+        "log2_3_DA_ub": "35.239874",
+        "E_target": 36,
+        "bits_saved_vs_lau": 127,
+        "D_A": "2^(2^(2^36))"
+      }
+    },
+    "B3_cons": {
+      "d0": "474229040762113",
+      "tier_0_1step": {
+        "tier": "0",
+        "name": "1-Step Seed (Lau Prop. 7.3 + Fix 5.2 shifted a_circ)",
+        "log2_1step_enclosure": [
+          "49.417060",
+          "49.417061"
+        ],
+        "E_target": 50,
+        "bits_saved_vs_lau": 113,
+        "D_A": "2^(2^(2^50))"
+      },
+      "tier_1_A1_weyl": {
+        "tier": "1",
+        "name": "A1 Elementary Weyl + Holder + Rankin (ZERO VMVT, all intervals exact)",
+        "D_step": 34,
+        "p_cap": 7,
+        "m_a1": "23711452038105",
+        "ell_a1": "16503170618621",
+        "worst_interval_d": 34,
+        "s_min_lo": "22.14212",
+        "log2_3_DA_ub": "44.572258",
+        "E_target": 45,
+        "bits_saved_vs_lau": 118,
+        "D_A": "2^(2^(2^45))"
+      },
+      "tier_2_A4_karatsuba": {
+        "tier": "2",
+        "name": "A4 Self-Contained Karatsuba p-adic VMVT (Bertrand-only)",
+        "d_max": 1500,
+        "L": "483713631577",
+        "k": "9484580815242",
+        "sav_unif_lo": "600.02696",
+        "log2_3_DA_ub": "39.479811",
+        "E_target": 40,
+        "bits_saved_vs_lau": 123,
+        "D_A": "2^(2^(2^40))"
+      },
+      "tier_3A_A3_double_shift": {
+        "tier": "3A",
+        "name": "A3 Double-Shift Korobov-Karatsuba VMVT (coupled to A6 Phi(y) at q=13)",
+        "L": "117000000000",
+        "k": "335327354722890",
+        "d_crit_range": [
+          7620,
+          13008
+        ],
+        "reg3b_subintervals": 48,
+        "C_cert_lo": "0.0004272",
+        "margin_lo": "2.5288e+13",
+        "log2_3_DA_ub": "37.432167",
+        "E_target": 38,
+        "bits_saved_vs_lau": 125,
+        "D_A": "2^(2^(2^38))"
+      },
+      "tier_3B_W2_VMVT_12phase": {
+        "tier": "3B",
+        "name": "W2-VMVT 12-Phase Optimal-(m, r) Double-Shift (coupled to A6 Phi(y) at q=13)",
+        "L": "102000000000",
+        "k": "335327354722890",
+        "d_crit_range": [
+          8815,
+          15048
+        ],
+        "reg3b_subintervals": 48,
+        "C_cert_lo": "0.0006286",
+        "margin_lo": "1.0306e+13",
+        "log2_3_DA_ub": "37.234227",
+        "E_target": 38,
+        "bits_saved_vs_lau": 125,
+        "D_A": "2^(2^(2^38))"
+      }
+    }
+  },
+  "module_6_E2_census": {
+    "B3_eff": {
+      "standalone_Z_29_1000": {
+        "label": "Standalone (Z=29/1000)",
+        "C0": 27,
+        "max_ratio_ub": "0.765009",
+        "lt_1": true
+      },
+      "standalone_Z_2_neg29": {
+        "label": "Standalone (Z=2^-29)",
+        "C0": 75,
+        "max_ratio_ub": "0.678516",
+        "lt_1": true
+      },
+      "composed_Z_final": {
+        "label": "Composed (t_1 >= 2^(2 D_0))",
+        "C0": 26,
+        "max_ratio_ub": "0.705860",
+        "lt_1": true,
+        "Z_comp_lo": "0.008683698"
+      },
+      "uniform_density_c_star": {
+        "formula": "1 / (t^2 * (1 + 2^(-C) * log(t)) * D_A)",
+        "C_min": 2,
+        "C_max_zero_cost": "2^34",
+        "strictly_dominates_t_neg_25_11_for_all_t_ge_2": true,
+        "zero_cost_to_DA": "2^(2^(2^36))"
+      }
+    },
+    "B3_cons": {
+      "standalone_Z_29_1000": {
+        "label": "Standalone (Z=29/1000)",
+        "C0": 28,
+        "max_ratio_ub": "0.830665",
+        "lt_1": true
+      },
+      "standalone_Z_2_neg29": {
+        "label": "Standalone (Z=2^-29)",
+        "C0": 76,
+        "max_ratio_ub": "0.739466",
+        "lt_1": true
+      },
+      "composed_Z_final": {
+        "label": "Composed (t_1 >= 2^(2 D_0))",
+        "C0": 28,
+        "max_ratio_ub": "0.754312",
+        "lt_1": true,
+        "Z_comp_lo": "0.004207386"
+      },
+      "uniform_density_c_star": {
+        "formula": "1 / (t^2 * (1 + 2^(-C) * log(t)) * D_A)",
+        "C_min": 2,
+        "C_max_zero_cost": "2^36",
+        "strictly_dominates_t_neg_25_11_for_all_t_ge_2": true,
+        "zero_cost_to_DA": "2^(2^(2^38))"
+      }
+    }
+  },
+  "headline_summary": {
+    "B3_eff_d0": "59278630095264",
+    "B3_eff_log2_d0": [
+      "45.752577",
+      "45.752578"
+    ],
+    "B3_eff_D_A_tier_0_1step": "2^(2^(2^47))",
+    "B3_eff_D_A_tier_1_A1_weyl": "2^(2^(2^42))",
+    "B3_eff_D_A_tier_2_A4_karatsuba": "2^(2^(2^38))",
+    "B3_eff_D_A_tier_3A_A3_double_shift": "2^(2^(2^36))",
+    "B3_eff_D_A_tier_3B_W2_VMVT": "2^(2^(2^36))",
+    "B3_eff_B_with_B5_o": "< 2^116 (log2 <= 115.026305)",
+    "B3_eff_B_with_B3_1D_o_zero_case3": "< 2^123 (log2 <= 122.634611)",
+    "B3_eff_E2_C0_composed": 26,
+    "B3_eff_E2_C0_standalone_Z_29_1000": 27,
+    "B3_eff_E2_C0_standalone_Z_2_neg29": 75,
+    "B3_eff_C_acc": 187,
+    "B3_eff_C_ord": 483,
+    "B3_cons_d0": "474229040762113",
+    "B3_cons_D_A_tier_0_1step": "2^(2^(2^50))",
+    "B3_cons_D_A_tier_1_A1_weyl": "2^(2^(2^45))",
+    "B3_cons_D_A_tier_2_A4_karatsuba": "2^(2^(2^40))",
+    "B3_cons_D_A_tier_3A_A3_double_shift": "2^(2^(2^38))",
+    "B3_cons_D_A_tier_3B_W2_VMVT": "2^(2^(2^38))",
+    "B3_cons_E2_C0_composed": 28,
+    "theorem_1_3_linear_excess_ub": "< 2^(-2^33)",
+    "all_checks_passed": true
+  }
+}

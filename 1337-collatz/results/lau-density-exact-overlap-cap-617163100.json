@@ -1,0 +1,12 @@
+{
+  "width": 617163036,
+  "conditional_pair_cap": 597,
+  "conditional_last_cap": 26,
+  "pair_overlap_scale": "13522*2^-41",
+  "end_strip_scale": "1/700000000",
+  "legal_mass_lower": "7*q/2^25",
+  "R": 155816294806794960842,
+  "annular_coefficient": 2200,
+  "log2_addend": 160,
+  "effective_denominator_ratio_vs_361": "<2^(-187*M)"
+}

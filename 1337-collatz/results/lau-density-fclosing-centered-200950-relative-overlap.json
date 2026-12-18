@@ -1,0 +1,10 @@
+{
+  "width": 617190000,
+  "k": 155834557692,
+  "Q": 96179530504856542308,
+  "R": 152440949342998708080,
+  "overlap_units": "3473/2^47",
+  "retained_relative_lower": "1/250000",
+  "annulus_multiplier": "123/100",
+  "denominator_log2_saving_in_M": ">769/100"
+}

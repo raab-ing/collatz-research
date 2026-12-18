@@ -1,0 +1,15 @@
+{
+  "n": 1289946015,
+  "first_descent": 54,
+  "tail_split": 20,
+  "initial_roots": 60,
+  "short_nodes": 491,
+  "long_sources": 2454,
+  "long_bridge_odd_steps": 1181,
+  "first": [
+    48,
+    8492037347,
+    994038207,
+    "OEOOOOOO"
+  ]
+}

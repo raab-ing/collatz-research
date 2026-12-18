@@ -1,0 +1,19 @@
+{
+  "known_witness": [
+    180500631575004063,
+    178071159596635807,
+    10,
+    29,
+    385502813725130750,
+    "OOOOOEOOOEOOOEOOOEOOEOOEEEEEO"
+  ],
+  "known_odd_runs": 7,
+  "screen": {
+    "n": 180500631575004063,
+    "run_cap": 6,
+    "clock_mod_4": 3,
+    "nodes": 4784516,
+    "result": null,
+    "descended_or_hit": 111
+  }
+}

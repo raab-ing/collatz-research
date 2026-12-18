@@ -1,0 +1,73 @@
+{
+  "cap": 2000,
+  "floor": 2361183241434822606848,
+  "input_sha256": "6491487a6bc8d871483c276d83d1d371acbdb317a70cfd641b8eb5238cfc9251",
+  "parents": {
+    "1": {
+      "6": {
+        "below_floor": 0,
+        "bound": 0,
+        "completed": 0,
+        "literal_max": 0,
+        "literal_witness": null,
+        "prefixes": 0,
+        "seeds": 0
+      }
+    },
+    "2": {
+      "6": {
+        "below_floor": 0,
+        "bound": 0,
+        "completed": 0,
+        "literal_max": 0,
+        "literal_witness": null,
+        "prefixes": 0,
+        "seeds": 0
+      }
+    },
+    "3": {
+      "6": {
+        "below_floor": 0,
+        "bound": 0,
+        "completed": 0,
+        "literal_max": 0,
+        "literal_witness": null,
+        "prefixes": 0,
+        "seeds": 0
+      }
+    },
+    "4": {
+      "6": {
+        "below_floor": 0,
+        "bound": 0,
+        "completed": 0,
+        "literal_max": 0,
+        "literal_witness": null,
+        "prefixes": 0,
+        "seeds": 0
+      }
+    },
+    "5": {
+      "6": {
+        "below_floor": 0,
+        "bound": 0,
+        "completed": 0,
+        "literal_max": 0,
+        "literal_witness": null,
+        "prefixes": 0,
+        "seeds": 0
+      }
+    },
+    "6": {
+      "6": {
+        "below_floor": 33175778,
+        "bound": 769,
+        "completed": 414862473,
+        "literal_max": 769,
+        "literal_witness": 30916300184138066757562815127455898754391418637651479989257882011905720961163212549775737149922939977850740166327464224776238643136709081535175209964259672081327666524849183,
+        "prefixes": 23169117,
+        "seeds": 21
+      }
+    }
+  }
+}

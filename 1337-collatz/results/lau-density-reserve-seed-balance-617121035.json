@@ -1,0 +1,11 @@
+{
+  "width": 617120971,
+  "log2_M_floor": 978113598,
+  "reserve_exponent": 978113621,
+  "continuous_minimizer_bracket": [
+    978113619,
+    978113621
+  ],
+  "integer_log_excess_at_most": 318584576214,
+  "log_gain_lower_power": 1580
+}

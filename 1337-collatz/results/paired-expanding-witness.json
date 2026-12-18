@@ -1,0 +1,106 @@
+[
+  {
+    "t": 0,
+    "x": 1465,
+    "clock": 13,
+    "odds": 5,
+    "endpoint": 44,
+    "expands_coeff": false
+  },
+  {
+    "t": 1,
+    "x": 10681,
+    "clock": 14,
+    "odds": 6,
+    "endpoint": 476,
+    "expands_coeff": false
+  },
+  {
+    "t": 2,
+    "x": 16825,
+    "clock": 15,
+    "odds": 7,
+    "endpoint": 1124,
+    "expands_coeff": false
+  },
+  {
+    "t": 3,
+    "x": 20921,
+    "clock": 16,
+    "odds": 8,
+    "endpoint": 2096,
+    "expands_coeff": false
+  },
+  {
+    "t": 4,
+    "x": 111033,
+    "clock": 17,
+    "odds": 9,
+    "endpoint": 16676,
+    "expands_coeff": false
+  },
+  {
+    "t": 5,
+    "x": 258489,
+    "clock": 18,
+    "odds": 10,
+    "endpoint": 58229,
+    "expands_coeff": false
+  },
+  {
+    "t": 6,
+    "x": 94649,
+    "clock": 19,
+    "odds": 11,
+    "endpoint": 31985,
+    "expands_coeff": false
+  },
+  {
+    "t": 7,
+    "x": 684473,
+    "clock": 20,
+    "odds": 12,
+    "endpoint": 346913,
+    "expands_coeff": false
+  },
+  {
+    "t": 8,
+    "x": 1077689,
+    "clock": 21,
+    "odds": 13,
+    "endpoint": 819305,
+    "expands_coeff": false
+  },
+  {
+    "t": 9,
+    "x": 1339833,
+    "clock": 22,
+    "odds": 14,
+    "endpoint": 1527893,
+    "expands_coeff": true
+  },
+  {
+    "t": 10,
+    "x": 7107001,
+    "clock": 23,
+    "odds": 15,
+    "endpoint": 12156713,
+    "expands_coeff": true
+  },
+  {
+    "t": 11,
+    "x": 16544185,
+    "clock": 24,
+    "odds": 16,
+    "endpoint": 42448850,
+    "expands_coeff": true
+  },
+  {
+    "t": 12,
+    "x": 6058425,
+    "clock": 25,
+    "odds": 17,
+    "endpoint": 23316974,
+    "expands_coeff": true
+  }
+]

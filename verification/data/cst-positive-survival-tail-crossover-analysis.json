@@ -1,0 +1,310 @@
+{
+  "seed_bound": 1000000000,
+  "spacing_convention": "odd residue classes",
+  "rows": [
+    {
+      "length": 20,
+      "observed": 26061974,
+      "expected": 26062011.71875,
+      "ratio": 0.9999985527306792,
+      "modulus_over_X": 0.001048576
+    },
+    {
+      "length": 25,
+      "observed": 17081602,
+      "expected": 17081558.70437622,
+      "ratio": 1.0000025346412778,
+      "modulus_over_X": 0.033554432
+    },
+    {
+      "length": 30,
+      "observed": 11894128,
+      "expected": 11894175.78279972,
+      "ratio": 0.9999959826724782,
+      "modulus_over_X": 1.073741824
+    },
+    {
+      "length": 35,
+      "observed": 7678263,
+      "expected": 7678794.703679159,
+      "ratio": 0.9999307568831206,
+      "modulus_over_X": 34.359738368
+    },
+    {
+      "length": 40,
+      "observed": 5823631,
+      "expected": 5823344.508826267,
+      "ratio": 1.0000491970161303,
+      "modulus_over_X": 1099.511627776
+    },
+    {
+      "length": 50,
+      "observed": 3317331,
+      "expected": 3316689.0828795205,
+      "ratio": 1.0001935415423149,
+      "modulus_over_X": 1125899.906842624
+    },
+    {
+      "length": 75,
+      "observed": 824215,
+      "expected": 823809.9282089596,
+      "ratio": 1.0004917054009304,
+      "modulus_over_X": 37778931862957.164
+    },
+    {
+      "length": 100,
+      "observed": 239273,
+      "expected": 238678.28362647395,
+      "ratio": 1.0024917070983164,
+      "modulus_over_X": 1.2676506002282295e+21
+    },
+    {
+      "length": 150,
+      "observed": 25324,
+      "expected": 25692.7351021341,
+      "ratio": 0.9856482736980591,
+      "modulus_over_X": 1.42724769270596e+36
+    },
+    {
+      "length": 200,
+      "observed": 3069,
+      "expected": 3060.4236615202412,
+      "ratio": 1.002802337005687,
+      "modulus_over_X": 1.6069380442589904e+51
+    },
+    {
+      "length": 250,
+      "observed": 439,
+      "expected": 409.52910395506495,
+      "ratio": 1.0719628855686132,
+      "modulus_over_X": 1.8092513943330657e+66
+    },
+    {
+      "length": 300,
+      "observed": 63,
+      "expected": 54.667076222820164,
+      "ratio": 1.1524303905190625,
+      "modulus_over_X": 2.0370359763344862e+81
+    },
+    {
+      "length": 350,
+      "observed": 10,
+      "expected": 8.114145931602744,
+      "ratio": 1.2324155966991284,
+      "modulus_over_X": 2.2934986159900717e+96
+    },
+    {
+      "length": 394,
+      "observed": 1,
+      "expected": 1.4922026167631535,
+      "ratio": 0.6701502790346083,
+      "modulus_over_X": 4.034765434510795e+109
+    }
+  ],
+  "binomial_scale_analysis": [
+    {
+      "length": 20,
+      "observed": 26061974,
+      "expected": 26062011.71875,
+      "ratio": 0.9999985527306792,
+      "z_binomial_scale": -0.007388449749138879
+    },
+    {
+      "length": 25,
+      "observed": 17081602,
+      "expected": 17081558.70437622,
+      "ratio": 1.0000025346412778,
+      "z_binomial_scale": 0.010475632447451042
+    },
+    {
+      "length": 30,
+      "observed": 11894128,
+      "expected": 11894175.78279972,
+      "ratio": 0.9999959826724782,
+      "z_binomial_scale": -0.013854932565135635
+    },
+    {
+      "length": 35,
+      "observed": 7678263,
+      "expected": 7678794.703679159,
+      "ratio": 0.9999307568831206,
+      "z_binomial_scale": -0.19187709608288148
+    },
+    {
+      "length": 40,
+      "observed": 5823631,
+      "expected": 5823344.508826267,
+      "ratio": 1.0000491970161303,
+      "z_binomial_scale": 0.11872030532024648
+    },
+    {
+      "length": 50,
+      "observed": 3317331,
+      "expected": 3316689.0828795205,
+      "ratio": 1.0001935415423149,
+      "z_binomial_scale": 0.35247358700468345
+    },
+    {
+      "length": 75,
+      "observed": 824215,
+      "expected": 823809.9282089596,
+      "ratio": 1.0004917054009304,
+      "z_binomial_scale": 0.4462913705406621
+    },
+    {
+      "length": 100,
+      "observed": 239273,
+      "expected": 238678.28362647395,
+      "ratio": 1.0024917070983164,
+      "z_binomial_scale": 1.217316314439203
+    },
+    {
+      "length": 150,
+      "observed": 25324,
+      "expected": 25692.7351021341,
+      "ratio": 0.9856482736980591,
+      "z_binomial_scale": -2.3004315385915755
+    },
+    {
+      "length": 200,
+      "observed": 3069,
+      "expected": 3060.4236615202412,
+      "ratio": 1.002802337005687,
+      "z_binomial_scale": 0.15502835448757984
+    },
+    {
+      "length": 250,
+      "observed": 439,
+      "expected": 409.52910395506495,
+      "ratio": 1.0719628855686132,
+      "z_binomial_scale": 1.45630035352813
+    },
+    {
+      "length": 300,
+      "observed": 63,
+      "expected": 54.667076222820164,
+      "ratio": 1.1524303905190625,
+      "z_binomial_scale": 1.1270274289124929
+    },
+    {
+      "length": 350,
+      "observed": 10,
+      "expected": 8.114145931602744,
+      "ratio": 1.2324155966991284,
+      "z_binomial_scale": 0.6620437286116582
+    },
+    {
+      "length": 394,
+      "observed": 1,
+      "expected": 1.4922026167631535,
+      "ratio": 0.6701502790346083,
+      "z_binomial_scale": -0.40293038579606005
+    }
+  ],
+  "conditional_survival_analysis": [
+    {
+      "from": 20,
+      "to": 25,
+      "survivors_from": 26061974,
+      "survivors_to": 17081602,
+      "deaths": 8980372,
+      "conditional_survival": 0.6554224173502744
+    },
+    {
+      "from": 25,
+      "to": 30,
+      "survivors_from": 17081602,
+      "survivors_to": 11894128,
+      "deaths": 5187474,
+      "conditional_survival": 0.6963122077191589
+    },
+    {
+      "from": 30,
+      "to": 35,
+      "survivors_from": 11894128,
+      "survivors_to": 7678263,
+      "deaths": 4215865,
+      "conditional_survival": 0.6455507288974862
+    },
+    {
+      "from": 35,
+      "to": 40,
+      "survivors_from": 7678263,
+      "survivors_to": 5823631,
+      "deaths": 1854632,
+      "conditional_survival": 0.7584568280612425
+    },
+    {
+      "from": 40,
+      "to": 50,
+      "survivors_from": 5823631,
+      "survivors_to": 3317331,
+      "deaths": 2506300,
+      "conditional_survival": 0.5696327600426607
+    },
+    {
+      "from": 50,
+      "to": 75,
+      "survivors_from": 3317331,
+      "survivors_to": 824215,
+      "deaths": 2493116,
+      "conditional_survival": 0.24845726881037797
+    },
+    {
+      "from": 75,
+      "to": 100,
+      "survivors_from": 824215,
+      "survivors_to": 239273,
+      "deaths": 584942,
+      "conditional_survival": 0.2903041075447547
+    },
+    {
+      "from": 100,
+      "to": 150,
+      "survivors_from": 239273,
+      "survivors_to": 25324,
+      "deaths": 213949,
+      "conditional_survival": 0.10583726538305617
+    },
+    {
+      "from": 150,
+      "to": 200,
+      "survivors_from": 25324,
+      "survivors_to": 3069,
+      "deaths": 22255,
+      "conditional_survival": 0.1211893855631022
+    },
+    {
+      "from": 200,
+      "to": 250,
+      "survivors_from": 3069,
+      "survivors_to": 439,
+      "deaths": 2630,
+      "conditional_survival": 0.1430433365917237
+    },
+    {
+      "from": 250,
+      "to": 300,
+      "survivors_from": 439,
+      "survivors_to": 63,
+      "deaths": 376,
+      "conditional_survival": 0.14350797266514806
+    },
+    {
+      "from": 300,
+      "to": 350,
+      "survivors_from": 63,
+      "survivors_to": 10,
+      "deaths": 53,
+      "conditional_survival": 0.15873015873015872
+    },
+    {
+      "from": 350,
+      "to": 394,
+      "survivors_from": 10,
+      "survivors_to": 1,
+      "deaths": 9,
+      "conditional_survival": 0.1
+    }
+  ]
+}

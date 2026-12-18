@@ -1,0 +1,150 @@
+{
+  "date_local": "2026-12-06",
+  "hardware": {
+    "gpu": "NVIDIA GeForce GTX 1080 Ti",
+    "compute_capability": "6.1",
+    "cpu": "Intel Core i7-9700F",
+    "driver": "580.196.07",
+    "cuda": "12.9.86"
+  },
+  "task": "Exhaustive convergence of positive starts below 2^N, including runtime initialization and sieves.",
+  "instructions": "verification/cuda/README.md",
+  "upstream": {
+    "repository": "https://github.com/vigleik0/collatz",
+    "commit": "414cf394bedfd7739afd2430988b77bb0687fff5",
+    "N": 50,
+    "cases": 55,
+    "processes": 8,
+    "checksum": "9B4A1985",
+    "prior_seconds": 237.4405,
+    "control_seconds": 236.43986329499967,
+    "control_spot_checks": 4
+  },
+  "optimized": {
+    "N": 50,
+    "positive_starts": 1125899906842623,
+    "final_candidates": 393369434107,
+    "checksum": "622DA198",
+    "gmp_replays": 0,
+    "full_process_wall_seconds": [
+      44.63,
+      44.87,
+      44.88
+    ],
+    "program_seconds": [
+      44.611982,
+      44.860008,
+      44.863158
+    ],
+    "median_wall_seconds": 44.87,
+    "speedup_vs_fresh_control": 5.2694,
+    "effective_starts_per_second": 25092487337701
+  },
+  "partition_replay": {
+    "cases": 55,
+    "seconds": 46.678613,
+    "final_candidates": 393369434107,
+    "checksum": "622DA198"
+  },
+  "adjacent_full_runs": [
+    {
+      "scope": "all_positive_below_bound",
+      "bits": 49,
+      "starts_in_full_prefix": 562949953421311,
+      "final_candidates": 206908409512,
+      "checksum": "E50D7567",
+      "gmp_replays": 0,
+      "seconds": 24.804636
+    },
+    {
+      "scope": "all_positive_below_bound",
+      "bits": 51,
+      "starts_in_full_prefix": 2251799813685247,
+      "final_candidates": 758526980664,
+      "checksum": "51B24BBC",
+      "gmp_replays": 0,
+      "seconds": 90.45933
+    }
+  ],
+  "independent_replay": {
+    "reverse_entries_matched": 797161,
+    "gpu_to_gmp_start": 1254251874774375,
+    "slices": [
+      {
+        "residue": 69872367,
+        "depth": 28,
+        "lifts": 4194304,
+        "final_candidates": 13969,
+        "checksum": "07B77655"
+      },
+      {
+        "residue": 40136943,
+        "depth": 28,
+        "lifts": 4194304,
+        "final_candidates": 222210,
+        "checksum": "D80A44CB"
+      },
+      {
+        "residue": 46887215,
+        "depth": 28,
+        "lifts": 4194304,
+        "final_candidates": 658136,
+        "checksum": "45D5F27F"
+      },
+      {
+        "residue": 268435455,
+        "depth": 28,
+        "lifts": 4194304,
+        "final_candidates": 1053539,
+        "checksum": "8DDD7E5F"
+      }
+    ]
+  },
+  "development_full_runs": [
+    {
+      "method": "Batched affine lifts with upstream rolling trajectory checksum",
+      "N": 50,
+      "seconds": 267.308974,
+      "checksum": "9B4A1985"
+    },
+    {
+      "method": "16-step jumps with the original sieves",
+      "N": 50,
+      "seconds": 89.596419,
+      "checksum": "8E75E9FE"
+    },
+    {
+      "method": "Ternary predecessor sieve and exact jumps, before block compaction",
+      "N": 50,
+      "seconds": 51.8501,
+      "checksum": "622DA198"
+    },
+    {
+      "method": "Block-local compaction before sharing affine setup across masks",
+      "N": 50,
+      "seconds": 46.982206,
+      "checksum": "622DA198"
+    }
+  ],
+  "sha256": {
+    "verification/cuda/verify.cu": "fb024652ce523e4258691bb98277d7813e6ce20d90a7a589a1e3545228e0bb3d",
+    "verification/cuda/audit.hpp": "010099b3557379dd9cb8e59b8b65343c6f7c66b1da3d58ee6b95c58bc98c85f2",
+    "installed_50_bit_executable": "e4fdc3127f791e142cf14c6108327d65ffdb14db7de3629cf6a2c6c6740f3a97"
+  },
+  "edge_width_audits": [
+    {
+      "bits": 40,
+      "residue_classes_matched": 4,
+      "lifts_compared": 16777216,
+      "reverse_entries_matched": 797161,
+      "high_endpoint_replay_matched": true
+    },
+    {
+      "bits": 54,
+      "residue_classes_matched": 4,
+      "lifts_compared": 16777216,
+      "reverse_entries_matched": 797161,
+      "high_endpoint_replay_matched": true
+    }
+  ]
+}

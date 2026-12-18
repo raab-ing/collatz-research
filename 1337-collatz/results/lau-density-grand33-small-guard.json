@@ -1,0 +1,77 @@
+{
+  "propagation": {
+    "name": "H24 Tier 1C with segmented terminal clocks",
+    "D0": "4250000000000",
+    "delta_1": "523600000000",
+    "log2_delta_1_enclosure": [
+      "38.929674",
+      "38.929675"
+    ],
+    "d0": "4773600000000",
+    "q_sel": 13,
+    "y_sel": 481580,
+    "log2_d0_enclosure": [
+      "42.118214",
+      "42.118215"
+    ],
+    "log2_1step_enclosure": [
+      "42.782697",
+      "42.782698"
+    ],
+    "E_1step": 43,
+    "M0_eff_lo": "5.54966e-4",
+    "H0_ub": "7.75847e+2",
+    "eps_A3_lo": "8.86036e-6",
+    "fix_4_1_neg_lc_knots_clamped": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "c_final_lo": "0.000325",
+    "Z_final_lo": "1.06078e-7",
+    "Jc": 1326,
+    "log2_d_Jc_enclosure": [
+      "104.4202",
+      "104.4203"
+    ],
+    "fix_4_2_log2_B_true_ub": "109.817661",
+    "B_bits": 110,
+    "fix_4_3_lemma_6_8_ratio_ub": "1.317e-12",
+    "fix_4_4_T_Jc_ub": "7.936e-13",
+    "fix_4_5_C_acc_ub": "169.8077",
+    "C_acc": 170,
+    "fix_4_5_C_ord_ub": "438.9464",
+    "C_ord": 439,
+    "prop_7_1_linear_excess_ub": "1.372e-13"
+  },
+  "seed": {
+    "tier": "3B",
+    "name": "W2-VMVT triangular bound with the unrestricted weak-L2 selector",
+    "L": "4720000000",
+    "k": "2873865035507",
+    "d_crit_range": [
+      1917,
+      3071
+    ],
+    "integer_degree_buckets_including_crossing": 2905,
+    "last_beta_ge_one": "1.000503081148",
+    "first_beta_lt_one": "0.999888631150",
+    "max_margin_k": "3399269097218",
+    "max_margin_lo": "3.62435e+10",
+    "margin_lo": "9.1206e-2",
+    "log2_3_DA_ub": "32.800589",
+    "E_target": 33,
+    "bits_saved_vs_lau": 130,
+    "D_A": "2^(2^(2^33))"
+  },
+  "count": {
+    "uniform_log2_addend": 201,
+    "seed_log2_discount": "4554968313412",
+    "terminal_mass_gt": "1/9500000"
+  }
+}

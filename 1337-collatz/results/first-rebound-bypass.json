@@ -1,0 +1,54 @@
+{
+  "shadow": [
+    5461,
+    8192
+  ],
+  "cap": 28,
+  "max_odds": [
+    0,
+    1,
+    1,
+    1,
+    2,
+    3,
+    4,
+    4,
+    6,
+    7,
+    7,
+    9,
+    9,
+    13,
+    14,
+    16,
+    16,
+    20,
+    21,
+    23,
+    23,
+    27,
+    28,
+    30,
+    30,
+    34,
+    35,
+    37,
+    37
+  ],
+  "contracting_even_budgets": [],
+  "memoized_nodes": 534334,
+  "cycle_entrance": "FFFFFGFFGFGGF",
+  "cycle": "GGFFFGGGFGG",
+  "entrance_node": [
+    -294912,
+    8192
+  ],
+  "repeat_endpoint": [
+    -294912,
+    8192
+  ],
+  "repetitions": 71,
+  "landing_even_count": 293,
+  "landing_odd_count": 501,
+  "gain_strictly_below_24_over_25": true
+}

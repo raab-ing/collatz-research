@@ -1,0 +1,5 @@
+Recovered 19-control: part lengths (1, 1, 151); slopes [11, 11, 11]; translation 6
+n k requested_e least_odd_period v11_D v11_b floor_minimum prefix_residues
+1073 81 1 3219 1 1 27582 [1, 5, 7]
+9869 745 2 29607 2 2 94779 [1, 5, 7]
+5418 409 3 16254 3 3 40652 [1, 5, 7]

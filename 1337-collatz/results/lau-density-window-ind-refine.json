@@ -1,0 +1,72 @@
+{
+  "name": "Independent coupling-free Tier 1C window certificate",
+  "window": {
+    "q": 13,
+    "y_star": 481580,
+    "interval": "(5978/8192, 5979/8192]",
+    "width": "1/8192"
+  },
+  "quantity": "3^q (F_{D,q}(y, x_hi) - F_{D,q}(y, x_lo)), F_{D,q}(r,x) = P(off(W_{<=D}) <= x, [off(W_{<=q})]_q = r)",
+  "inputs": {
+    "offset_tail": "Lau Lemma 4.3: P(off(W_{<=n}) >= x) <= 7/(x+2)",
+    "coupling": "none (upper tables iterate F_1 <= 1 for n_levels levels)"
+  },
+  "tables": {
+    "S": 268435456,
+    "SC_bits": 48,
+    "xi_max": "2^25",
+    "AREL": 13,
+    "SHCAP": 40,
+    "levels": [
+      {
+        "res": 1024,
+        "sweeps": 200,
+        "grid_points": 9726,
+        "table_terms_per_sweep": 125937
+      },
+      {
+        "res": 4096,
+        "sweeps": 60,
+        "grid_points": 38901,
+        "table_terms_per_sweep": 503714
+      },
+      {
+        "res": 16384,
+        "sweeps": 64,
+        "grid_points": 155601,
+        "table_terms_per_sweep": 2014820
+      },
+      {
+        "res": 32768,
+        "sweeps": 36,
+        "grid_points": 311201,
+        "table_terms_per_sweep": 4029628
+      }
+    ],
+    "n_levels": 361,
+    "lower_certificate": "floor prolongation and monotone lower sweeps; last sweep of each level equals plain recomputation",
+    "upper_check": "last packed sweep of each level equals plain T_hi",
+    "gap1_ub": "0.000019993",
+    "sha256_lower": "e581173f26046f955cf8f2efdd05a6a54aebda6d82ec78de90dd996823a33ad4",
+    "sha256_upper": "0fb615245832685c12db1e8ae26eafd3773fbab2ae28e4106fe02bbdf5cee80c"
+  },
+  "evaluation": {
+    "depth": 6,
+    "deg_max": 60,
+    "u_cap": 4000,
+    "unfold_width": "1/4",
+    "unfold_vcap": 64,
+    "words_enumerated": 2394,
+    "words_positive": 1768,
+    "max_deg_positive": 47
+  },
+  "valid_for_D_ge": 380,
+  "composition_D": 16544,
+  "M0_lo_exact": "55891441877926499397472383/79228162514264337593543950336",
+  "M0_lo_dec_lo": "0.000705449174",
+  "density_lo": "5.779039",
+  "M0_pin": "705449/1000000000",
+  "M0_pin_dec": "0.000705449",
+  "same_words_upper_dec_up": "0.000729821493",
+  "ratio_to_published_576722e-9": "1.223204"
+}

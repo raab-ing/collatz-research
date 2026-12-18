@@ -1,0 +1,18 @@
+{
+  "n": 180500631575004063,
+  "first_descent": 111,
+  "external_seed_cap": 447,
+  "external_states": 692,
+  "maximum_transient": 91,
+  "segment_cap": 2,
+  "height_caps": [
+    180500631575004062,
+    28518739532812896215
+  ],
+  "cycle_odd_cap": 47,
+  "uniform_odd_cap_for_N_ge_n": 221,
+  "single_window_gain_upper": "5559060566555523/35184372088832",
+  "single_window_offset_upper": 526,
+  "comparisons": 62680,
+  "first": null
+}

@@ -1,0 +1,84 @@
+{
+  "schema": "cst-joint-resonance-scan/v1",
+  "method": "finite endpoint-gap automaton modulo 18 coupled to the exactly scaled additive memory phase",
+  "python_validation_length27": {
+    "magnitude": 0.3049331714890578,
+    "real": -0.29832171065357854,
+    "imag": -0.06315374911355374
+  },
+  "rows": [
+    {
+      "length": 27,
+      "crossing_weight": 17,
+      "resonance_population_normalized": 0.30493317148905785,
+      "resonance_real": -0.30081361288429564,
+      "resonance_imag": 0.049954072685540855
+    },
+    {
+      "length": 46,
+      "crossing_weight": 29,
+      "resonance_population_normalized": 0.25969521139518414,
+      "resonance_real": -0.22165989667956307,
+      "resonance_imag": 0.13530888006925046
+    },
+    {
+      "length": 65,
+      "crossing_weight": 41,
+      "resonance_population_normalized": 0.2325547140967852,
+      "resonance_real": -0.1650026744561772,
+      "resonance_imag": 0.16387743124343362
+    },
+    {
+      "length": 149,
+      "crossing_weight": 94,
+      "resonance_population_normalized": 0.17703124928948152,
+      "resonance_real": -0.07071007795438894,
+      "resonance_imag": 0.16229648209581993
+    },
+    {
+      "length": 233,
+      "crossing_weight": 147,
+      "resonance_population_normalized": 0.1562718414174928,
+      "resonance_real": -0.04612174072082055,
+      "resonance_imag": 0.14931066088158415
+    },
+    {
+      "length": 317,
+      "crossing_weight": 200,
+      "resonance_population_normalized": 0.14599623533871228,
+      "resonance_real": -0.03611447912117709,
+      "resonance_imag": 0.14145898745177954
+    },
+    {
+      "length": 401,
+      "crossing_weight": 253,
+      "resonance_population_normalized": 0.13995563647302578,
+      "resonance_real": -0.03079689960089902,
+      "resonance_imag": 0.13652520337117938
+    },
+    {
+      "length": 485,
+      "crossing_weight": 306,
+      "resonance_population_normalized": 0.1359841674455286,
+      "resonance_real": -0.02746964743583495,
+      "resonance_imag": 0.13318075035681579
+    },
+    {
+      "length": 1539,
+      "crossing_weight": 971,
+      "resonance_population_normalized": 0.12382277769409754,
+      "resonance_real": -0.019398758177558602,
+      "resonance_imag": 0.12229377930643287
+    },
+    {
+      "length": 2593,
+      "crossing_weight": 1636,
+      "resonance_population_normalized": 0.12162002168282486,
+      "resonance_real": -0.018115193616509574,
+      "resonance_imag": 0.12026333370719089
+    }
+  ],
+  "failures": [],
+  "seconds": 31.371981620788574,
+  "phase_correction": "rows include deterministic memory contributions from the two forced initial ones; earlier artifact versions omitted that constant phase but had correct magnitudes"
+}

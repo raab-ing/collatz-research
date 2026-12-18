@@ -1,0 +1,77 @@
+{
+  "step_cap": 12000,
+  "levels": {
+    "2": {
+      "nodes": 1,
+      "max_steps": 4,
+      "least_maximizer": 3,
+      "maximizers": 1,
+      "max_start_bits": 2,
+      "unresolved": [],
+      "sha256": "4777d21f8f9eefa854e78c485eb2610c455c7b49fce670d43019c7439ffd02a1"
+    },
+    "3": {
+      "nodes": 2,
+      "max_steps": 7,
+      "least_maximizer": 7,
+      "maximizers": 1,
+      "max_start_bits": 4,
+      "unresolved": [],
+      "sha256": "2a8badd3ee3db16d3202d797cb02fa439233f317d1e5d2b6515113135cd0af58"
+    },
+    "4": {
+      "nodes": 5,
+      "max_steps": 59,
+      "least_maximizer": 27,
+      "maximizers": 1,
+      "max_start_bits": 7,
+      "unresolved": [],
+      "sha256": "83e90b2770e2c1a978bf33079b48a2c0ec13cfb657dc8b3dd200ac5791f25749"
+    },
+    "5": {
+      "nodes": 103,
+      "max_steps": 137,
+      "least_maximizer": 549755813915,
+      "maximizers": 1,
+      "max_start_bits": 59,
+      "unresolved": [],
+      "sha256": "c0fb0b4f79c79f23c04c31cc9a2d19794d1582e777fb9c02af0ab87ef6ad719d"
+    },
+    "6": {
+      "nodes": 1786,
+      "max_steps": 214,
+      "least_maximizer": 598134325510171,
+      "maximizers": 1,
+      "max_start_bits": 137,
+      "unresolved": [],
+      "sha256": "f0f2bfe7e7a9d12f09f5640e58c1fdcda2dff118540213696d3454e032a1e264"
+    },
+    "7": {
+      "nodes": 31207,
+      "max_steps": 365,
+      "least_maximizer": 316912650057057491661419970631,
+      "maximizers": 1,
+      "max_start_bits": 214,
+      "unresolved": [],
+      "sha256": "b99f15dee641bbbcb6d2e814e755a59837d65c52a415f833647b919937420410"
+    },
+    "8": {
+      "nodes": 585311,
+      "max_steps": 552,
+      "least_maximizer": 1119872371088902105278721140284222139060822748617324767449994550481895935906993122747496238297223528519,
+      "maximizers": 1,
+      "max_start_bits": 365,
+      "unresolved": [],
+      "sha256": "b0ea25d03f57920c10d17b113d420be38916082575120b1ef791611cd48f74f0"
+    },
+    "9": {
+      "nodes": 11713071,
+      "max_steps": 634,
+      "least_maximizer": 2839213766779714416208296124563637584690000467290114894114855312688433041941577962760383786401120823907635593147224753791166761140295,
+      "maximizers": 1,
+      "max_start_bits": 552,
+      "unresolved": [],
+      "sha256": "e414d5b3c8557f88da60f034c90bdd4dfe11c5725fc47e90989f74fc2be63dd8"
+    }
+  }
+}

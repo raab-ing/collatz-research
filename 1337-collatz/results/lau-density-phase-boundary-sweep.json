@@ -1,0 +1,17 @@
+{
+  "crossing_cells_and_points": 217,
+  "phase_transitions": 7915,
+  "last_checked_depth": 192,
+  "old_recipe_bound": "98848491/1000000",
+  "recipe_support": 64,
+  "new_recipe_changes": 617,
+  "worst_cell": 49,
+  "worst_transition": 0,
+  "repriced_finite_bound": "9838257967/100000000",
+  "large_sum_upper": "246044481/2500000",
+  "large_inverse_cap": "842529/1000000",
+  "large_inverse_depth": 320,
+  "weak_K_upper": "(1843331/500000)*2^33",
+  "annular_coefficient": "2927/400000",
+  "log2_addend": 158
+}

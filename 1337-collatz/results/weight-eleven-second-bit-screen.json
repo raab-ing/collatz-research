@@ -1,0 +1,887 @@
+{
+  "cap": 2000,
+  "floor": 2361183241434822606848,
+  "reverse_cap": 8,
+  "rows": [
+    {
+      "first_bit": 45,
+      "first_descent": 89,
+      "parent": 27,
+      "seconds": [
+        {
+          "bit": 46,
+          "witness": null
+        },
+        {
+          "bit": 47,
+          "witness": null
+        },
+        {
+          "bit": 48,
+          "witness": null
+        },
+        {
+          "bit": 49,
+          "witness": null
+        },
+        {
+          "bit": 50,
+          "witness": null
+        },
+        {
+          "bit": 51,
+          "witness": null
+        },
+        {
+          "bit": 52,
+          "witness": null
+        },
+        {
+          "bit": 53,
+          "witness": null
+        },
+        {
+          "bit": 54,
+          "witness": null
+        },
+        {
+          "bit": 55,
+          "witness": null
+        },
+        {
+          "bit": 56,
+          "witness": null
+        },
+        {
+          "bit": 57,
+          "witness": null
+        },
+        {
+          "bit": 58,
+          "witness": null
+        },
+        {
+          "bit": 59,
+          "witness": null
+        },
+        {
+          "bit": 60,
+          "witness": null
+        },
+        {
+          "bit": 61,
+          "witness": null
+        },
+        {
+          "bit": 62,
+          "witness": null
+        },
+        {
+          "bit": 63,
+          "witness": null
+        },
+        {
+          "bit": 64,
+          "witness": null
+        },
+        {
+          "bit": 65,
+          "witness": null
+        },
+        {
+          "bit": 66,
+          "witness": null
+        },
+        {
+          "bit": 67,
+          "witness": null
+        },
+        {
+          "bit": 68,
+          "witness": null
+        },
+        {
+          "bit": 69,
+          "witness": null
+        },
+        {
+          "bit": 70,
+          "witness": null
+        },
+        {
+          "bit": 71,
+          "witness": null
+        },
+        {
+          "bit": 72,
+          "witness": null
+        },
+        {
+          "bit": 73,
+          "witness": null
+        },
+        {
+          "bit": 74,
+          "witness": null
+        },
+        {
+          "bit": 75,
+          "witness": null
+        },
+        {
+          "bit": 76,
+          "witness": null
+        },
+        {
+          "bit": 77,
+          "witness": null
+        },
+        {
+          "bit": 78,
+          "witness": null
+        },
+        {
+          "bit": 79,
+          "witness": null
+        },
+        {
+          "bit": 80,
+          "witness": null
+        },
+        {
+          "bit": 81,
+          "witness": null
+        },
+        {
+          "bit": 82,
+          "witness": null
+        },
+        {
+          "bit": 83,
+          "witness": {
+            "a": 84,
+            "b": 1,
+            "kind": "merger",
+            "q": 53,
+            "r": 1,
+            "seed": 6461081889250178577916151,
+            "target": 9691622833875267866874227
+          }
+        },
+        {
+          "bit": 84,
+          "witness": null
+        },
+        {
+          "bit": 85,
+          "witness": null
+        },
+        {
+          "bit": 86,
+          "witness": null
+        },
+        {
+          "bit": 87,
+          "witness": {
+            "a": 87,
+            "b": 1,
+            "kind": "merger",
+            "q": 55,
+            "r": 1,
+            "seed": 116299474006106562819637237,
+            "target": 174449211009159844229455856
+          }
+        },
+        {
+          "bit": 88,
+          "witness": {
+            "a": 87,
+            "b": 1,
+            "kind": "merger",
+            "q": 55,
+            "r": 1,
+            "seed": 232598948012186682200417575,
+            "target": 348898422018280023300626363
+          }
+        }
+      ]
+    },
+    {
+      "first_bit": 46,
+      "first_descent": 116,
+      "parent": 27,
+      "seconds": [
+        {
+          "bit": 47,
+          "witness": null
+        },
+        {
+          "bit": 48,
+          "witness": null
+        },
+        {
+          "bit": 49,
+          "witness": null
+        },
+        {
+          "bit": 50,
+          "witness": null
+        },
+        {
+          "bit": 51,
+          "witness": null
+        },
+        {
+          "bit": 52,
+          "witness": null
+        },
+        {
+          "bit": 53,
+          "witness": null
+        },
+        {
+          "bit": 54,
+          "witness": null
+        },
+        {
+          "bit": 55,
+          "witness": null
+        },
+        {
+          "bit": 56,
+          "witness": null
+        },
+        {
+          "bit": 57,
+          "witness": null
+        },
+        {
+          "bit": 58,
+          "witness": null
+        },
+        {
+          "bit": 59,
+          "witness": null
+        },
+        {
+          "bit": 60,
+          "witness": null
+        },
+        {
+          "bit": 61,
+          "witness": null
+        },
+        {
+          "bit": 62,
+          "witness": null
+        },
+        {
+          "bit": 63,
+          "witness": null
+        },
+        {
+          "bit": 64,
+          "witness": null
+        },
+        {
+          "bit": 65,
+          "witness": null
+        },
+        {
+          "bit": 66,
+          "witness": null
+        },
+        {
+          "bit": 67,
+          "witness": null
+        },
+        {
+          "bit": 68,
+          "witness": null
+        },
+        {
+          "bit": 69,
+          "witness": null
+        },
+        {
+          "bit": 70,
+          "witness": null
+        },
+        {
+          "bit": 71,
+          "witness": null
+        },
+        {
+          "bit": 72,
+          "witness": null
+        },
+        {
+          "bit": 73,
+          "witness": null
+        },
+        {
+          "bit": 74,
+          "witness": null
+        },
+        {
+          "bit": 75,
+          "witness": null
+        },
+        {
+          "bit": 76,
+          "witness": null
+        },
+        {
+          "bit": 77,
+          "witness": null
+        },
+        {
+          "bit": 78,
+          "witness": null
+        },
+        {
+          "bit": 79,
+          "witness": null
+        },
+        {
+          "bit": 80,
+          "witness": null
+        },
+        {
+          "bit": 81,
+          "witness": null
+        },
+        {
+          "bit": 82,
+          "witness": null
+        },
+        {
+          "bit": 83,
+          "witness": null
+        },
+        {
+          "bit": 84,
+          "witness": null
+        },
+        {
+          "bit": 85,
+          "witness": null
+        },
+        {
+          "bit": 86,
+          "witness": null
+        },
+        {
+          "bit": 87,
+          "witness": null
+        },
+        {
+          "bit": 88,
+          "witness": null
+        },
+        {
+          "bit": 89,
+          "witness": {
+            "a": 90,
+            "b": 1,
+            "kind": "merger",
+            "q": 57,
+            "r": 1,
+            "seed": 523347633027420034950939519,
+            "target": 785021449541130052426409279
+          }
+        },
+        {
+          "bit": 90,
+          "witness": null
+        },
+        {
+          "bit": 91,
+          "witness": null
+        },
+        {
+          "bit": 92,
+          "witness": {
+            "a": 93,
+            "b": 1,
+            "kind": "merger",
+            "q": 59,
+            "r": 1,
+            "seed": 4710128697246311769876210187,
+            "target": 7065193045869467654814315281
+          }
+        },
+        {
+          "bit": 93,
+          "witness": null
+        },
+        {
+          "bit": 94,
+          "witness": null
+        },
+        {
+          "bit": 95,
+          "witness": null
+        },
+        {
+          "bit": 96,
+          "witness": null
+        },
+        {
+          "bit": 97,
+          "witness": null
+        },
+        {
+          "bit": 98,
+          "witness": null
+        },
+        {
+          "bit": 99,
+          "witness": null
+        },
+        {
+          "bit": 100,
+          "witness": null
+        },
+        {
+          "bit": 101,
+          "witness": null
+        },
+        {
+          "bit": 102,
+          "witness": null
+        },
+        {
+          "bit": 103,
+          "witness": null
+        },
+        {
+          "bit": 104,
+          "witness": null
+        },
+        {
+          "bit": 105,
+          "witness": null
+        },
+        {
+          "bit": 106,
+          "witness": {
+            "a": 106,
+            "b": 1,
+            "kind": "merger",
+            "q": 67,
+            "r": 1,
+            "seed": 61806308765265224777449710996369,
+            "target": 92709463147897837166174566494554
+          }
+        },
+        {
+          "bit": 107,
+          "witness": {
+            "a": 106,
+            "b": 1,
+            "kind": "merger",
+            "q": 67,
+            "r": 1,
+            "seed": 123612617530530449501290994603427,
+            "target": 185418926295795674251936491905141
+          }
+        },
+        {
+          "bit": 108,
+          "witness": {
+            "a": 106,
+            "b": 1,
+            "kind": "merger",
+            "q": 67,
+            "r": 1,
+            "seed": 247225235061060898948973561817543,
+            "target": 370837852591591348423460342726315
+          }
+        },
+        {
+          "bit": 109,
+          "witness": {
+            "a": 106,
+            "b": 1,
+            "kind": "merger",
+            "q": 67,
+            "r": 1,
+            "seed": 494450470122121797844338696245775,
+            "target": 741675705183182696766508044368663
+          }
+        },
+        {
+          "bit": 110,
+          "witness": {
+            "a": 106,
+            "b": 1,
+            "kind": "merger",
+            "q": 67,
+            "r": 1,
+            "seed": 988900940244243595635068965102239,
+            "target": 1483351410366365393452603447653359
+          }
+        },
+        {
+          "bit": 111,
+          "witness": {
+            "a": 106,
+            "b": 1,
+            "kind": "merger",
+            "q": 67,
+            "r": 1,
+            "seed": 1977801880488487191216529502815167,
+            "target": 2966702820732730786824794254222751
+          }
+        },
+        {
+          "bit": 112,
+          "witness": {
+            "a": 106,
+            "b": 1,
+            "kind": "merger",
+            "q": 67,
+            "r": 1,
+            "seed": 3955603760976974382379450578241023,
+            "target": 5933405641465461573569175867361535
+          }
+        },
+        {
+          "bit": 113,
+          "witness": {
+            "a": 106,
+            "b": 1,
+            "kind": "merger",
+            "q": 67,
+            "r": 1,
+            "seed": 7911207521953948764705292729092735,
+            "target": 11866811282930923147057939093639103
+          }
+        },
+        {
+          "bit": 114,
+          "witness": {
+            "a": 106,
+            "b": 1,
+            "kind": "merger",
+            "q": 67,
+            "r": 1,
+            "seed": 15822415043907897529356977030796159,
+            "target": 23733622565861846294035465546194239
+          }
+        },
+        {
+          "bit": 115,
+          "witness": {
+            "a": 106,
+            "b": 1,
+            "kind": "merger",
+            "q": 67,
+            "r": 1,
+            "seed": 31644830087815795058660345634203007,
+            "target": 47467245131723692587990518451304511
+          }
+        }
+      ]
+    },
+    {
+      "first_bit": 49,
+      "first_descent": 92,
+      "parent": 27,
+      "seconds": [
+        {
+          "bit": 50,
+          "witness": null
+        },
+        {
+          "bit": 51,
+          "witness": null
+        },
+        {
+          "bit": 52,
+          "witness": null
+        },
+        {
+          "bit": 53,
+          "witness": null
+        },
+        {
+          "bit": 54,
+          "witness": null
+        },
+        {
+          "bit": 55,
+          "witness": null
+        },
+        {
+          "bit": 56,
+          "witness": null
+        },
+        {
+          "bit": 57,
+          "witness": null
+        },
+        {
+          "bit": 58,
+          "witness": null
+        },
+        {
+          "bit": 59,
+          "witness": null
+        },
+        {
+          "bit": 60,
+          "witness": null
+        },
+        {
+          "bit": 61,
+          "witness": null
+        },
+        {
+          "bit": 62,
+          "witness": null
+        },
+        {
+          "bit": 63,
+          "witness": null
+        },
+        {
+          "bit": 64,
+          "witness": null
+        },
+        {
+          "bit": 65,
+          "witness": null
+        },
+        {
+          "bit": 66,
+          "witness": null
+        },
+        {
+          "bit": 67,
+          "witness": null
+        },
+        {
+          "bit": 68,
+          "witness": null
+        },
+        {
+          "bit": 69,
+          "witness": null
+        },
+        {
+          "bit": 70,
+          "witness": null
+        },
+        {
+          "bit": 71,
+          "witness": null
+        },
+        {
+          "bit": 72,
+          "witness": null
+        },
+        {
+          "bit": 73,
+          "witness": null
+        },
+        {
+          "bit": 74,
+          "witness": null
+        },
+        {
+          "bit": 75,
+          "witness": null
+        },
+        {
+          "bit": 76,
+          "witness": null
+        },
+        {
+          "bit": 77,
+          "witness": null
+        },
+        {
+          "bit": 78,
+          "witness": null
+        },
+        {
+          "bit": 79,
+          "witness": null
+        },
+        {
+          "bit": 80,
+          "witness": null
+        },
+        {
+          "bit": 81,
+          "witness": null
+        },
+        {
+          "bit": 82,
+          "witness": null
+        },
+        {
+          "bit": 83,
+          "witness": null
+        },
+        {
+          "bit": 84,
+          "witness": null
+        },
+        {
+          "bit": 85,
+          "witness": null
+        },
+        {
+          "bit": 86,
+          "witness": null
+        },
+        {
+          "bit": 87,
+          "witness": null
+        },
+        {
+          "bit": 88,
+          "witness": null
+        },
+        {
+          "bit": 89,
+          "witness": null
+        },
+        {
+          "bit": 90,
+          "witness": null
+        },
+        {
+          "bit": 91,
+          "witness": null
+        }
+      ]
+    },
+    {
+      "first_bit": 44,
+      "first_descent": 70,
+      "parent": 71,
+      "seconds": [
+        {
+          "bit": 45,
+          "witness": null
+        },
+        {
+          "bit": 46,
+          "witness": null
+        },
+        {
+          "bit": 47,
+          "witness": null
+        },
+        {
+          "bit": 48,
+          "witness": null
+        },
+        {
+          "bit": 49,
+          "witness": null
+        },
+        {
+          "bit": 50,
+          "witness": null
+        },
+        {
+          "bit": 51,
+          "witness": null
+        },
+        {
+          "bit": 52,
+          "witness": null
+        },
+        {
+          "bit": 53,
+          "witness": null
+        },
+        {
+          "bit": 54,
+          "witness": null
+        },
+        {
+          "bit": 55,
+          "witness": null
+        },
+        {
+          "bit": 56,
+          "witness": null
+        },
+        {
+          "bit": 57,
+          "witness": null
+        },
+        {
+          "bit": 58,
+          "witness": null
+        },
+        {
+          "bit": 59,
+          "witness": null
+        },
+        {
+          "bit": 60,
+          "witness": null
+        },
+        {
+          "bit": 61,
+          "witness": null
+        },
+        {
+          "bit": 62,
+          "witness": null
+        },
+        {
+          "bit": 63,
+          "witness": null
+        },
+        {
+          "bit": 64,
+          "witness": null
+        },
+        {
+          "bit": 65,
+          "witness": null
+        },
+        {
+          "bit": 66,
+          "witness": null
+        },
+        {
+          "bit": 67,
+          "witness": null
+        },
+        {
+          "bit": 68,
+          "witness": {
+            "a": 68,
+            "b": 1,
+            "kind": "merger",
+            "q": 43,
+            "r": 1,
+            "seed": 1969541817410982423549,
+            "target": 2954312726116473635324
+          }
+        },
+        {
+          "bit": 69,
+          "witness": {
+            "a": 68,
+            "b": 1,
+            "kind": "merger",
+            "q": 43,
+            "r": 1,
+            "seed": 2188379795674007141967,
+            "target": 3282569693511010712951
+          }
+        }
+      ]
+    }
+  ]
+}

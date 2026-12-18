@@ -1,0 +1,9 @@
+{
+  "incoming_even_cap": 25,
+  "localization_clock": 26,
+  "shadow_numerator": 2541865828329,
+  "shadow_denominator": 268435456,
+  "shadow_zero_reachable": false,
+  "max_incoming_odds": 69,
+  "minimum_sufficient_first_rise": 47
+}

@@ -1,0 +1,23 @@
+{
+  "reference_weights_2pow20": {
+    "21": 373474,
+    "24": 10389,
+    "26": 164322,
+    "54": 19703,
+    "71": 6344,
+    "85": 194098,
+    "92": 15984,
+    "93": 264262
+  },
+  "worst_bin": 85,
+  "worst_phase_interval": [
+    "277/288",
+    "139/144"
+  ],
+  "finite_upper": "449328572129/4294967296",
+  "fixed_table_relaxation_lower": "54849189/524288",
+  "weighted_sum_upper": "104653/1000",
+  "weak_K_upper": "(96523/25000)*2^33",
+  "annular_coefficient": "319/250",
+  "log2_addend": 158
+}

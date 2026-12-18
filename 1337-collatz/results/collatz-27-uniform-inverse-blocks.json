@@ -1,0 +1,129 @@
+{
+  "finite_shadow": {
+    "reference": 27,
+    "descent": [
+      59,
+      23
+    ],
+    "largest_site": 4616,
+    "source_limit": 29,
+    "source_states_replayed": 331
+  },
+  "uniform_blocks": [
+    {
+      "odd_block": 1,
+      "modulus": 9,
+      "max_doublings": 3,
+      "maximizers": [
+        7
+      ]
+    },
+    {
+      "odd_block": 2,
+      "modulus": 27,
+      "max_doublings": 5,
+      "maximizers": [
+        25
+      ]
+    },
+    {
+      "odd_block": 3,
+      "modulus": 81,
+      "max_doublings": 7,
+      "maximizers": [
+        79
+      ]
+    },
+    {
+      "odd_block": 4,
+      "modulus": 243,
+      "max_doublings": 8,
+      "maximizers": [
+        79,
+        196,
+        214
+      ]
+    },
+    {
+      "odd_block": 5,
+      "modulus": 729,
+      "max_doublings": 9,
+      "maximizers": [
+        79,
+        115,
+        196,
+        268,
+        322,
+        466,
+        565,
+        619,
+        700
+      ]
+    },
+    {
+      "odd_block": 6,
+      "modulus": 2187,
+      "max_doublings": 11,
+      "maximizers": [
+        2023
+      ]
+    },
+    {
+      "odd_block": 7,
+      "modulus": 6561,
+      "max_doublings": 12,
+      "maximizers": [
+        565,
+        2023,
+        2158
+      ]
+    },
+    {
+      "odd_block": 8,
+      "modulus": 19683,
+      "max_doublings": 13,
+      "maximizers": [
+        1654,
+        2023,
+        4345,
+        13687,
+        17611,
+        19276
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "budget": 0,
+      "exponent_bound": 23,
+      "cost": 9,
+      "n": 35609116457144134986079666203,
+      "m": 1624546701401872404010762239,
+      "reverse": "EEOEOEOEOEEOEOEOOOOOOOOOOOOOOOOOO"
+    },
+    {
+      "budget": 1,
+      "exponent_bound": 47,
+      "cost": 15,
+      "n": 13207288397876858743028530479467360944155,
+      "m": 2290732727813706357163883090589777919,
+      "reverse": "EEOEOEOEOEEOEOEOOEOEOEEEOOOEOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO"
+    },
+    {
+      "budget": 9,
+      "exponent_bound": 95,
+      "cost": 35,
+      "n": 541480349815610724389541490156077752222040749402128562761236507,
+      "m": 347506505134168284389225144124397325248495847725833650175,
+      "reverse": "EEOEOEOEOEEOEOEOOEOEOEEEOOOEOOOEEEOEEEOEOEEOEEEOOOEOEEOEOOEOEOEOEOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO"
+    },
+    {
+      "budget": 20,
+      "exponent_bound": 143,
+      "cost": 51,
+      "n": 13183204963711318090813132481215854014224738062452270788908417568633930163532702154779,
+      "m": 1956594093478010116174051276475812082369462619468382004797374543298518056959,
+      "reverse": "EEOEOEOEOEEOEOEOOEOEOEEEOOOEOOOEEEOEEEOEOEEOEEEOOOEOEEOEOOEOEOEOEOOEEOOEEOEEOOOEOEOEEEEOOOOEOEEOOEOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "scale": 137438953472,
+  "leaf_depth": 9,
+  "leaf_modulus": 729,
+  "leaf_minimum": 143931063583,
+  "edge_depth": 18,
+  "root_modulus": 14348907,
+  "minimum": 137805101109,
+  "residue": 9380563,
+  "previous": 137805074220,
+  "gain": 26889
+}

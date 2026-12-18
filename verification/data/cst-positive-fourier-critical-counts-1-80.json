@@ -1,0 +1,646 @@
+{
+  "rows": [
+    {
+      "length": 1,
+      "critical_weight": 1,
+      "total_positive": 1,
+      "minimum_weight_count": 1,
+      "minimum_weight_end1": 1,
+      "fraction_positive": 1.0
+    },
+    {
+      "length": 2,
+      "critical_weight": 2,
+      "total_positive": 1,
+      "minimum_weight_count": 1,
+      "minimum_weight_end1": 1,
+      "fraction_positive": 1.0
+    },
+    {
+      "length": 3,
+      "critical_weight": 2,
+      "total_positive": 2,
+      "minimum_weight_count": 1,
+      "minimum_weight_end1": 0,
+      "fraction_positive": 0.5
+    },
+    {
+      "length": 4,
+      "critical_weight": 3,
+      "total_positive": 3,
+      "minimum_weight_count": 2,
+      "minimum_weight_end1": 1,
+      "fraction_positive": 0.6666666666666666
+    },
+    {
+      "length": 5,
+      "critical_weight": 4,
+      "total_positive": 4,
+      "minimum_weight_count": 3,
+      "minimum_weight_end1": 2,
+      "fraction_positive": 0.75
+    },
+    {
+      "length": 6,
+      "critical_weight": 4,
+      "total_positive": 8,
+      "minimum_weight_count": 3,
+      "minimum_weight_end1": 0,
+      "fraction_positive": 0.375
+    },
+    {
+      "length": 7,
+      "critical_weight": 5,
+      "total_positive": 13,
+      "minimum_weight_count": 7,
+      "minimum_weight_end1": 3,
+      "fraction_positive": 0.5384615384615384
+    },
+    {
+      "length": 8,
+      "critical_weight": 6,
+      "total_positive": 19,
+      "minimum_weight_count": 12,
+      "minimum_weight_end1": 7,
+      "fraction_positive": 0.631578947368421
+    },
+    {
+      "length": 9,
+      "critical_weight": 6,
+      "total_positive": 38,
+      "minimum_weight_count": 12,
+      "minimum_weight_end1": 0,
+      "fraction_positive": 0.3157894736842105
+    },
+    {
+      "length": 10,
+      "critical_weight": 7,
+      "total_positive": 64,
+      "minimum_weight_count": 30,
+      "minimum_weight_end1": 12,
+      "fraction_positive": 0.46875
+    },
+    {
+      "length": 11,
+      "critical_weight": 7,
+      "total_positive": 128,
+      "minimum_weight_count": 30,
+      "minimum_weight_end1": 0,
+      "fraction_positive": 0.234375
+    },
+    {
+      "length": 12,
+      "critical_weight": 8,
+      "total_positive": 226,
+      "minimum_weight_count": 85,
+      "minimum_weight_end1": 30,
+      "fraction_positive": 0.37610619469026546
+    },
+    {
+      "length": 13,
+      "critical_weight": 9,
+      "total_positive": 367,
+      "minimum_weight_count": 173,
+      "minimum_weight_end1": 85,
+      "fraction_positive": 0.4713896457765668
+    },
+    {
+      "length": 14,
+      "critical_weight": 9,
+      "total_positive": 734,
+      "minimum_weight_count": 173,
+      "minimum_weight_end1": 0,
+      "fraction_positive": 0.2356948228882834
+    },
+    {
+      "length": 15,
+      "critical_weight": 10,
+      "total_positive": 1295,
+      "minimum_weight_count": 476,
+      "minimum_weight_end1": 173,
+      "fraction_positive": 0.3675675675675676
+    },
+    {
+      "length": 16,
+      "critical_weight": 11,
+      "total_positive": 2114,
+      "minimum_weight_count": 961,
+      "minimum_weight_end1": 476,
+      "fraction_positive": 0.4545884578997162
+    },
+    {
+      "length": 17,
+      "critical_weight": 11,
+      "total_positive": 4228,
+      "minimum_weight_count": 961,
+      "minimum_weight_end1": 0,
+      "fraction_positive": 0.2272942289498581
+    },
+    {
+      "length": 18,
+      "critical_weight": 12,
+      "total_positive": 7495,
+      "minimum_weight_count": 2652,
+      "minimum_weight_end1": 961,
+      "fraction_positive": 0.35383589059372916
+    },
+    {
+      "length": 19,
+      "critical_weight": 12,
+      "total_positive": 14990,
+      "minimum_weight_count": 2652,
+      "minimum_weight_end1": 0,
+      "fraction_positive": 0.17691794529686458
+    },
+    {
+      "length": 20,
+      "critical_weight": 13,
+      "total_positive": 27328,
+      "minimum_weight_count": 8045,
+      "minimum_weight_end1": 2652,
+      "fraction_positive": 0.2943867096018735
+    },
+    {
+      "length": 21,
+      "critical_weight": 14,
+      "total_positive": 46611,
+      "minimum_weight_count": 17637,
+      "minimum_weight_end1": 8045,
+      "fraction_positive": 0.37838707601210014
+    },
+    {
+      "length": 22,
+      "critical_weight": 14,
+      "total_positive": 93222,
+      "minimum_weight_count": 17637,
+      "minimum_weight_end1": 0,
+      "fraction_positive": 0.18919353800605007
+    },
+    {
+      "length": 23,
+      "critical_weight": 15,
+      "total_positive": 168807,
+      "minimum_weight_count": 51033,
+      "minimum_weight_end1": 17637,
+      "fraction_positive": 0.3023156622651904
+    },
+    {
+      "length": 24,
+      "critical_weight": 16,
+      "total_positive": 286581,
+      "minimum_weight_count": 108950,
+      "minimum_weight_end1": 51033,
+      "fraction_positive": 0.3801717489994103
+    },
+    {
+      "length": 25,
+      "critical_weight": 16,
+      "total_positive": 573162,
+      "minimum_weight_count": 108950,
+      "minimum_weight_end1": 0,
+      "fraction_positive": 0.19008587449970515
+    },
+    {
+      "length": 26,
+      "critical_weight": 17,
+      "total_positive": 1037374,
+      "minimum_weight_count": 312455,
+      "minimum_weight_end1": 108950,
+      "fraction_positive": 0.30119802501315823
+    },
+    {
+      "length": 27,
+      "critical_weight": 18,
+      "total_positive": 1762293,
+      "minimum_weight_count": 663535,
+      "minimum_weight_end1": 312455,
+      "fraction_positive": 0.3765179797003109
+    },
+    {
+      "length": 28,
+      "critical_weight": 18,
+      "total_positive": 3524586,
+      "minimum_weight_count": 663535,
+      "minimum_weight_end1": 0,
+      "fraction_positive": 0.18825898985015546
+    },
+    {
+      "length": 29,
+      "critical_weight": 19,
+      "total_positive": 6385637,
+      "minimum_weight_count": 1900470,
+      "minimum_weight_end1": 663535,
+      "fraction_positive": 0.29761635370128303
+    },
+    {
+      "length": 30,
+      "critical_weight": 19,
+      "total_positive": 12771274,
+      "minimum_weight_count": 1900470,
+      "minimum_weight_end1": 0,
+      "fraction_positive": 0.14880817685064152
+    },
+    {
+      "length": 31,
+      "critical_weight": 20,
+      "total_positive": 23642078,
+      "minimum_weight_count": 5936673,
+      "minimum_weight_end1": 1900470,
+      "fraction_positive": 0.25110622678767913
+    },
+    {
+      "length": 32,
+      "critical_weight": 21,
+      "total_positive": 41347483,
+      "minimum_weight_count": 13472296,
+      "minimum_weight_end1": 5936673,
+      "fraction_positive": 0.32583110318952185
+    },
+    {
+      "length": 33,
+      "critical_weight": 21,
+      "total_positive": 82694966,
+      "minimum_weight_count": 13472296,
+      "minimum_weight_end1": 0,
+      "fraction_positive": 0.16291555159476093
+    },
+    {
+      "length": 34,
+      "critical_weight": 22,
+      "total_positive": 151917636,
+      "minimum_weight_count": 39993895,
+      "minimum_weight_end1": 13472296,
+      "fraction_positive": 0.26326038275108493
+    },
+    {
+      "length": 35,
+      "critical_weight": 23,
+      "total_positive": 263841377,
+      "minimum_weight_count": 87986917,
+      "minimum_weight_end1": 39993895,
+      "fraction_positive": 0.3334841486974198
+    },
+    {
+      "length": 36,
+      "critical_weight": 23,
+      "total_positive": 527682754,
+      "minimum_weight_count": 87986917,
+      "minimum_weight_end1": 0,
+      "fraction_positive": 0.1667420743487099
+    },
+    {
+      "length": 37,
+      "critical_weight": 24,
+      "total_positive": 967378591,
+      "minimum_weight_count": 257978502,
+      "minimum_weight_end1": 87986917,
+      "fraction_positive": 0.2666779112129431
+    },
+    {
+      "length": 38,
+      "critical_weight": 24,
+      "total_positive": 1934757182,
+      "minimum_weight_count": 257978502,
+      "minimum_weight_end1": 0,
+      "fraction_positive": 0.13333895560647155
+    },
+    {
+      "length": 39,
+      "critical_weight": 25,
+      "total_positive": 3611535862,
+      "minimum_weight_count": 820236724,
+      "minimum_weight_end1": 257978502,
+      "fraction_positive": 0.22711576330458158
+    },
+    {
+      "length": 40,
+      "critical_weight": 26,
+      "total_positive": 6402835000,
+      "minimum_weight_count": 1899474678,
+      "minimum_weight_end1": 820236724,
+      "fraction_positive": 0.2966615066607214
+    },
+    {
+      "length": 41,
+      "critical_weight": 26,
+      "total_positive": 12805670000,
+      "minimum_weight_count": 1899474678,
+      "minimum_weight_end1": 0,
+      "fraction_positive": 0.1483307533303607
+    },
+    {
+      "length": 42,
+      "critical_weight": 27,
+      "total_positive": 23711865322,
+      "minimum_weight_count": 5723030586,
+      "minimum_weight_end1": 1899474678,
+      "fraction_positive": 0.241357249135948
+    },
+    {
+      "length": 43,
+      "critical_weight": 28,
+      "total_positive": 41700700058,
+      "minimum_weight_count": 12809477536,
+      "minimum_weight_end1": 5723030586,
+      "fraction_positive": 0.3071765586233267
+    },
+    {
+      "length": 44,
+      "critical_weight": 28,
+      "total_positive": 83401400116,
+      "minimum_weight_count": 12809477536,
+      "minimum_weight_end1": 0,
+      "fraction_positive": 0.15358827931166336
+    },
+    {
+      "length": 45,
+      "critical_weight": 29,
+      "total_positive": 153993322696,
+      "minimum_weight_count": 38036848410,
+      "minimum_weight_end1": 12809477536,
+      "fraction_positive": 0.2470032319848633
+    },
+    {
+      "length": 46,
+      "critical_weight": 30,
+      "total_positive": 269949796982,
+      "minimum_weight_count": 84141805077,
+      "minimum_weight_end1": 38036848410,
+      "fraction_positive": 0.31169427062992194
+    },
+    {
+      "length": 47,
+      "critical_weight": 30,
+      "total_positive": 539899593964,
+      "minimum_weight_count": 84141805077,
+      "minimum_weight_end1": 0,
+      "fraction_positive": 0.15584713531496097
+    },
+    {
+      "length": 48,
+      "critical_weight": 31,
+      "total_positive": 995657382851,
+      "minimum_weight_count": 248369601964,
+      "minimum_weight_end1": 84141805077,
+      "fraction_positive": 0.24945288031994484
+    },
+    {
+      "length": 49,
+      "critical_weight": 31,
+      "total_positive": 1991314765702,
+      "minimum_weight_count": 248369601964,
+      "minimum_weight_end1": 0,
+      "fraction_positive": 0.12472644015997242
+    },
+    {
+      "length": 50,
+      "critical_weight": 32,
+      "total_positive": 3734259929440,
+      "minimum_weight_count": 794919136728,
+      "minimum_weight_end1": 248369601964,
+      "fraction_positive": 0.21287193493442977
+    },
+    {
+      "length": 51,
+      "critical_weight": 33,
+      "total_positive": 6673600722152,
+      "minimum_weight_count": 1857112329035,
+      "minimum_weight_end1": 794919136728,
+      "fraction_positive": 0.2782774107043292
+    },
+    {
+      "length": 52,
+      "critical_weight": 33,
+      "total_positive": 13347201444304,
+      "minimum_weight_count": 1857112329035,
+      "minimum_weight_end1": 0,
+      "fraction_positive": 0.1391387053521646
+    },
+    {
+      "length": 53,
+      "critical_weight": 34,
+      "total_positive": 24837290559573,
+      "minimum_weight_count": 5636545892795,
+      "minimum_weight_end1": 1857112329035,
+      "fraction_positive": 0.22693883937443066
+    },
+    {
+      "length": 54,
+      "critical_weight": 35,
+      "total_positive": 44038035226351,
+      "minimum_weight_count": 12732900345928,
+      "minimum_weight_end1": 5636545892795,
+      "fraction_positive": 0.28913416051561325
+    },
+    {
+      "length": 55,
+      "critical_weight": 35,
+      "total_positive": 88076070452702,
+      "minimum_weight_count": 12732900345928,
+      "minimum_weight_end1": 0,
+      "fraction_positive": 0.14456708025780662
+    },
+    {
+      "length": 56,
+      "critical_weight": 36,
+      "total_positive": 163419240559476,
+      "minimum_weight_count": 38088111350198,
+      "minimum_weight_end1": 12732900345928,
+      "fraction_positive": 0.23306993240086643
+    },
+    {
+      "length": 57,
+      "critical_weight": 36,
+      "total_positive": 326838481118952,
+      "minimum_weight_count": 38088111350198,
+      "minimum_weight_end1": 0,
+      "fraction_positive": 0.11653496620043322
+    },
+    {
+      "length": 58,
+      "critical_weight": 37,
+      "total_positive": 615588850887706,
+      "minimum_weight_count": 123110229387834,
+      "minimum_weight_end1": 38088111350198,
+      "fraction_positive": 0.19998775028219512
+    },
+    {
+      "length": 59,
+      "critical_weight": 38,
+      "total_positive": 1108067472387578,
+      "minimum_weight_count": 290838337577435,
+      "minimum_weight_end1": 123110229387834,
+      "fraction_positive": 0.26247349085228455
+    },
+    {
+      "length": 60,
+      "critical_weight": 38,
+      "total_positive": 2216134944775156,
+      "minimum_weight_count": 290838337577435,
+      "minimum_weight_end1": 0,
+      "fraction_positive": 0.13123674542614228
+    },
+    {
+      "length": 61,
+      "critical_weight": 39,
+      "total_positive": 4141431551972877,
+      "minimum_weight_count": 889949312454085,
+      "minimum_weight_end1": 290838337577435,
+      "fraction_positive": 0.21488929643908636
+    },
+    {
+      "length": 62,
+      "critical_weight": 40,
+      "total_positive": 7392913791491669,
+      "minimum_weight_count": 2029460152095008,
+      "minimum_weight_end1": 889949312454085,
+      "fraction_positive": 0.27451424557806503
+    },
+    {
+      "length": 63,
+      "critical_weight": 40,
+      "total_positive": 14785827582983338,
+      "minimum_weight_count": 2029460152095008,
+      "minimum_weight_end1": 0,
+      "fraction_positive": 0.13725712278903252
+    },
+    {
+      "length": 64,
+      "critical_weight": 41,
+      "total_positive": 27542195013871668,
+      "minimum_weight_count": 6113392816333320,
+      "minimum_weight_end1": 2029460152095008,
+      "fraction_positive": 0.22196461876964782
+    },
+    {
+      "length": 65,
+      "critical_weight": 42,
+      "total_positive": 48970997211410016,
+      "minimum_weight_count": 13759389839553008,
+      "minimum_weight_end1": 6113392816333320,
+      "fraction_positive": 0.28097017873973645
+    },
+    {
+      "length": 66,
+      "critical_weight": 42,
+      "total_positive": 97941994422820032,
+      "minimum_weight_count": 13759389839553008,
+      "minimum_weight_end1": 0,
+      "fraction_positive": 0.14048508936986823
+    },
+    {
+      "length": 67,
+      "critical_weight": 43,
+      "total_positive": 182124599006087056,
+      "minimum_weight_count": 41156292958100112,
+      "minimum_weight_end1": 13759389839553008,
+      "fraction_positive": 0.2259787704829734
+    },
+    {
+      "length": 68,
+      "critical_weight": 43,
+      "total_positive": 364249198012174112,
+      "minimum_weight_count": 41156292958100112,
+      "minimum_weight_end1": 0,
+      "fraction_positive": 0.1129893852414867
+    },
+    {
+      "length": 69,
+      "critical_weight": 44,
+      "total_positive": 687342103066248112,
+      "minimum_weight_count": 133180667145777072,
+      "minimum_weight_end1": 41156292958100112,
+      "fraction_positive": 0.19376183497512406
+    },
+    {
+      "length": 70,
+      "critical_weight": 45,
+      "total_positive": 1241503538986719152,
+      "minimum_weight_count": 315356241137505268,
+      "minimum_weight_end1": 133180667145777072,
+      "fraction_positive": 0.25401155231091027
+    },
+    {
+      "length": 71,
+      "critical_weight": 45,
+      "total_positive": 2483007077973438304,
+      "minimum_weight_count": 315356241137505268,
+      "minimum_weight_end1": 0,
+      "fraction_positive": 0.12700577615545514
+    },
+    {
+      "length": 72,
+      "critical_weight": 46,
+      "total_positive": 4650657914809371340,
+      "minimum_weight_count": 967303800643232882,
+      "minimum_weight_end1": 315356241137505268,
+      "fraction_positive": 0.2079928944167209
+    },
+    {
+      "length": 73,
+      "critical_weight": 47,
+      "total_positive": 8334012028975509798,
+      "minimum_weight_count": 2213388970068123188,
+      "minimum_weight_end1": 967303800643232882,
+      "fraction_positive": 0.26558504623855367
+    },
+    {
+      "length": 74,
+      "critical_weight": 47,
+      "total_positive": 16668024057951019596,
+      "minimum_weight_count": 2213388970068123188,
+      "minimum_weight_end1": 0,
+      "fraction_positive": 0.13279252311927683
+    },
+    {
+      "length": 75,
+      "critical_weight": 48,
+      "total_positive": 31122659145833916004,
+      "minimum_weight_count": 6687324379116300569,
+      "minimum_weight_end1": 2213388970068123188,
+      "fraction_positive": 0.21486995528823463
+    },
+    {
+      "length": 76,
+      "critical_weight": 48,
+      "total_positive": 62245318291667832008,
+      "minimum_weight_count": 6687324379116300569,
+      "minimum_weight_end1": 0,
+      "fraction_positive": 0.10743497764411732
+    },
+    {
+      "length": 77,
+      "critical_weight": 49,
+      "total_positive": 117803312204219363447,
+      "minimum_weight_count": 21797112395398269352,
+      "minimum_weight_end1": 6687324379116300569,
+      "fraction_positive": 0.18502970746367148
+    },
+    {
+      "length": 78,
+      "critical_weight": 50,
+      "total_positive": 213809512013040457542,
+      "minimum_weight_count": 52028134169251235063,
+      "minimum_weight_end1": 21797112395398269352,
+      "fraction_positive": 0.24333872557586675
+    },
+    {
+      "length": 79,
+      "critical_weight": 50,
+      "total_positive": 427619024026080915084,
+      "minimum_weight_count": 52028134169251235063,
+      "minimum_weight_end1": 0,
+      "fraction_positive": 0.12166936278793337
+    },
+    {
+      "length": 80,
+      "critical_weight": 51,
+      "total_positive": 803209913882910595105,
+      "minimum_weight_count": 160509643506854706934,
+      "minimum_weight_end1": 52028134169251235063,
+      "fraction_positive": 0.19983523700661554
+    }
+  ],
+  "rough_end1_exponent_slope": 0.8686271549370376,
+  "note": "minimum weight is floor(L/log2(3))+1; nonminimal words cancel in odd Fourier modes by final-bit pairing"
+}

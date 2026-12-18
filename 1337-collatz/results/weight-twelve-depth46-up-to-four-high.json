@@ -1,0 +1,463 @@
+{
+  "cap": 2000,
+  "floor": 2361183241434822606848,
+  "input_sha256": "6ab50f6e7568e1e33804cd5cf35357daa4499074a0b70d27e94ff20608b792bc",
+  "parents": {
+    "103": {
+      "1": {
+        "below_floor": 0,
+        "bound": 0,
+        "completed": 0,
+        "literal_max": 0,
+        "literal_witness": null,
+        "prefixes": 0,
+        "seeds": 0
+      },
+      "2": {
+        "below_floor": 1094,
+        "bound": 333,
+        "completed": 3014,
+        "literal_max": 333,
+        "literal_witness": 748288838313422958734284526808673358033888055656551,
+        "prefixes": 211,
+        "seeds": 8
+      },
+      "3": {
+        "below_floor": 30835,
+        "bound": 517,
+        "completed": 230848,
+        "literal_max": 517,
+        "literal_witness": 713623867620627873087796952338630415862464615,
+        "prefixes": 15378,
+        "seeds": 32
+      },
+      "4": {
+        "below_floor": 169863,
+        "bound": 631,
+        "completed": 4770402,
+        "literal_max": 631,
+        "literal_witness": 2772669694120814859578414184143083703436437137541221126393809850037402326158230636327744074438055717257231947890301836049074094183,
+        "prefixes": 258661,
+        "seeds": 44
+      }
+    },
+    "1051": {
+      "1": {
+        "below_floor": 0,
+        "bound": 0,
+        "completed": 0,
+        "literal_max": 0,
+        "literal_witness": null,
+        "prefixes": 0,
+        "seeds": 0
+      },
+      "2": {
+        "below_floor": 242,
+        "bound": 330,
+        "completed": 680,
+        "literal_max": 330,
+        "literal_witness": 26959946667150639794667015087019630673637144422577466035221727036443,
+        "prefixes": 35,
+        "seeds": 1
+      },
+      "3": {
+        "below_floor": 3434,
+        "bound": 387,
+        "completed": 17803,
+        "literal_max": 387,
+        "literal_witness": 24519928653854221734065859433351175906269923694409171995,
+        "prefixes": 1438,
+        "seeds": 7
+      },
+      "4": {
+        "below_floor": 46331,
+        "bound": 497,
+        "completed": 786077,
+        "literal_max": 497,
+        "literal_witness": 49039857307708443467633258368283008359913916420038083611,
+        "prefixes": 47556,
+        "seeds": 10
+      }
+    },
+    "1095": {
+      "1": {
+        "below_floor": 0,
+        "bound": 0,
+        "completed": 0,
+        "literal_max": 0,
+        "literal_witness": null,
+        "prefixes": 0,
+        "seeds": 0
+      },
+      "2": {
+        "below_floor": 0,
+        "bound": 0,
+        "completed": 0,
+        "literal_max": 0,
+        "literal_witness": null,
+        "prefixes": 0,
+        "seeds": 0
+      },
+      "3": {
+        "below_floor": 0,
+        "bound": 0,
+        "completed": 0,
+        "literal_max": 0,
+        "literal_witness": null,
+        "prefixes": 0,
+        "seeds": 0
+      },
+      "4": {
+        "below_floor": 0,
+        "bound": 0,
+        "completed": 0,
+        "literal_max": 0,
+        "literal_witness": null,
+        "prefixes": 0,
+        "seeds": 0
+      }
+    },
+    "167": {
+      "1": {
+        "below_floor": 0,
+        "bound": 0,
+        "completed": 0,
+        "literal_max": 0,
+        "literal_witness": null,
+        "prefixes": 0,
+        "seeds": 0
+      },
+      "2": {
+        "below_floor": 361,
+        "bound": 222,
+        "completed": 222,
+        "literal_max": 222,
+        "literal_witness": 348449143727040986586495598357576322924711,
+        "prefixes": 33,
+        "seeds": 2
+      },
+      "3": {
+        "below_floor": 5837,
+        "bound": 375,
+        "completed": 33484,
+        "literal_max": 375,
+        "literal_witness": 187072209578355573532606959863698549093245606957223,
+        "prefixes": 2293,
+        "seeds": 8
+      },
+      "4": {
+        "below_floor": 75534,
+        "bound": 557,
+        "completed": 1680221,
+        "literal_max": 557,
+        "literal_witness": 784637716923335096840603145584750841492520836281923539111,
+        "prefixes": 87679,
+        "seeds": 12
+      }
+    },
+    "2075": {
+      "1": {
+        "below_floor": 0,
+        "bound": 0,
+        "completed": 0,
+        "literal_max": 0,
+        "literal_witness": null,
+        "prefixes": 0,
+        "seeds": 0
+      },
+      "2": {
+        "below_floor": 141,
+        "bound": 176,
+        "completed": 45,
+        "literal_max": 176,
+        "literal_witness": 158456325028546755556295055387,
+        "prefixes": 16,
+        "seeds": 1
+      },
+      "3": {
+        "below_floor": 1698,
+        "bound": 286,
+        "completed": 4115,
+        "literal_max": 286,
+        "literal_witness": 1393796574908163946346295986751348307662875,
+        "prefixes": 462,
+        "seeds": 3
+      },
+      "4": {
+        "below_floor": 17008,
+        "bound": 444,
+        "completed": 160963,
+        "literal_max": 444,
+        "literal_witness": 29931553532536891764811465374029476314778218285504539,
+        "prefixes": 11265,
+        "seeds": 6
+      }
+    },
+    "2119": {
+      "1": {
+        "below_floor": 0,
+        "bound": 0,
+        "completed": 0,
+        "literal_max": 0,
+        "literal_witness": null,
+        "prefixes": 0,
+        "seeds": 0
+      },
+      "2": {
+        "below_floor": 0,
+        "bound": 0,
+        "completed": 0,
+        "literal_max": 0,
+        "literal_witness": null,
+        "prefixes": 0,
+        "seeds": 0
+      },
+      "3": {
+        "below_floor": 0,
+        "bound": 0,
+        "completed": 0,
+        "literal_max": 0,
+        "literal_witness": null,
+        "prefixes": 0,
+        "seeds": 0
+      },
+      "4": {
+        "below_floor": 0,
+        "bound": 0,
+        "completed": 0,
+        "literal_max": 0,
+        "literal_witness": null,
+        "prefixes": 0,
+        "seeds": 0
+      }
+    },
+    "27": {
+      "1": {
+        "below_floor": 0,
+        "bound": 0,
+        "completed": 0,
+        "literal_max": 0,
+        "literal_witness": null,
+        "prefixes": 0,
+        "seeds": 0
+      },
+      "2": {
+        "below_floor": 8910,
+        "bound": 422,
+        "completed": 13480,
+        "literal_max": 422,
+        "literal_witness": 121416805764108066932466369176469931665150427440758720157466438122945921389839777819,
+        "prefixes": 1331,
+        "seeds": 71
+      },
+      "3": {
+        "below_floor": 258355,
+        "bound": 585,
+        "completed": 2010505,
+        "literal_max": 585,
+        "literal_witness": 615656346818663737691860001564743965704370926532382573613380981759032721556549285256794712361158783432505044369435,
+        "prefixes": 117665,
+        "seeds": 294
+      },
+      "4": {
+        "below_floor": 2091775,
+        "bound": 728,
+        "completed": 68690855,
+        "literal_max": 728,
+        "literal_witness": 2772669694120814859578414184143083703436437075375816575170479580614621310944176490733314788022034289701301790265324915954783617051,
+        "prefixes": 3540445,
+        "seeds": 468
+      }
+    },
+    "31": {
+      "1": {
+        "below_floor": 0,
+        "bound": 0,
+        "completed": 0,
+        "literal_max": 0,
+        "literal_witness": null,
+        "prefixes": 0,
+        "seeds": 0
+      },
+      "2": {
+        "below_floor": 1391,
+        "bound": 283,
+        "completed": 3678,
+        "literal_max": 283,
+        "literal_witness": 2493409503021160550367263,
+        "prefixes": 216,
+        "seeds": 8
+      },
+      "3": {
+        "below_floor": 39312,
+        "bound": 490,
+        "completed": 264837,
+        "literal_max": 490,
+        "literal_witness": 266998379490113760299377713271194014325338065294581596330492653063037185483688081288734940594207,
+        "prefixes": 16244,
+        "seeds": 38
+      },
+      "4": {
+        "below_floor": 325642,
+        "bound": 660,
+        "completed": 14881711,
+        "literal_max": 660,
+        "literal_witness": 2622597532432016536369292909065558934866107445842180130218638408986619186353680368149427778018377672096457831272786427935,
+        "prefixes": 746046,
+        "seeds": 63
+      }
+    },
+    "327": {
+      "1": {
+        "below_floor": 0,
+        "bound": 0,
+        "completed": 0,
+        "literal_max": 0,
+        "literal_witness": null,
+        "prefixes": 0,
+        "seeds": 0
+      },
+      "2": {
+        "below_floor": 0,
+        "bound": 0,
+        "completed": 0,
+        "literal_max": 0,
+        "literal_witness": null,
+        "prefixes": 0,
+        "seeds": 0
+      },
+      "3": {
+        "below_floor": 0,
+        "bound": 0,
+        "completed": 0,
+        "literal_max": 0,
+        "literal_witness": null,
+        "prefixes": 0,
+        "seeds": 0
+      },
+      "4": {
+        "below_floor": 0,
+        "bound": 0,
+        "completed": 0,
+        "literal_max": 0,
+        "literal_witness": null,
+        "prefixes": 0,
+        "seeds": 0
+      }
+    },
+    "47": {
+      "1": {
+        "below_floor": 0,
+        "bound": 0,
+        "completed": 0,
+        "literal_max": 0,
+        "literal_witness": null,
+        "prefixes": 0,
+        "seeds": 0
+      },
+      "2": {
+        "below_floor": 1232,
+        "bound": 368,
+        "completed": 2722,
+        "literal_max": 368,
+        "literal_witness": 2722258935369983587785567688173664862255,
+        "prefixes": 216,
+        "seeds": 10
+      },
+      "3": {
+        "below_floor": 34636,
+        "bound": 438,
+        "completed": 236675,
+        "literal_max": 438,
+        "literal_witness": 62165404551223330269422781018352605012557018871446536162998058782745645027312755802159,
+        "prefixes": 15271,
+        "seeds": 35
+      },
+      "4": {
+        "below_floor": 284116,
+        "bound": 622,
+        "completed": 8141342,
+        "literal_max": 622,
+        "literal_witness": 3978585891278293137243057985174566768694134858437808563222373326261384487511732154007599,
+        "prefixes": 431235,
+        "seeds": 59
+      }
+    },
+    "71": {
+      "1": {
+        "below_floor": 0,
+        "bound": 0,
+        "completed": 0,
+        "literal_max": 0,
+        "literal_witness": null,
+        "prefixes": 0,
+        "seeds": 0
+      },
+      "2": {
+        "below_floor": 7513,
+        "bound": 394,
+        "completed": 12517,
+        "literal_max": 394,
+        "literal_witness": 618970019786871450841907271,
+        "prefixes": 1199,
+        "seeds": 53
+      },
+      "3": {
+        "below_floor": 189464,
+        "bound": 585,
+        "completed": 1543884,
+        "literal_max": 585,
+        "literal_witness": 254629497056632148205932184065389356212545601413809038510446589352934728821489581833584711,
+        "prefixes": 89767,
+        "seeds": 216
+      },
+      "4": {
+        "below_floor": 1581352,
+        "bound": 658,
+        "completed": 41661411,
+        "literal_max": 658,
+        "literal_witness": 1725436586697640947232833387513560659989248453212161330861145518506055,
+        "prefixes": 2253997,
+        "seeds": 357
+      }
+    },
+    "91": {
+      "1": {
+        "below_floor": 0,
+        "bound": 0,
+        "completed": 0,
+        "literal_max": 0,
+        "literal_witness": null,
+        "prefixes": 0,
+        "seeds": 0
+      },
+      "2": {
+        "below_floor": 765,
+        "bound": 259,
+        "completed": 1277,
+        "literal_max": 259,
+        "literal_witness": 2361185559205602394203,
+        "prefixes": 132,
+        "seeds": 9
+      },
+      "3": {
+        "below_floor": 26507,
+        "bound": 473,
+        "completed": 191872,
+        "literal_max": 473,
+        "literal_witness": 150306725297525326584926758194517569752043683130132474863817489871401759525229814244786773161166341598986895451,
+        "prefixes": 11401,
+        "seeds": 35
+      },
+      "4": {
+        "below_floor": 204828,
+        "bound": 576,
+        "completed": 6285017,
+        "literal_max": 576,
+        "literal_witness": 509258994083621521567111422102344540262870021419758724547948269522189252018737313637990491,
+        "prefixes": 330910,
+        "seeds": 47
+      }
+    }
+  }
+}

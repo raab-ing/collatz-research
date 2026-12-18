@@ -1,0 +1,16 @@
+{
+  "deletion_gap_before_periodic_seed": "391/4000",
+  "first_dyadic_debit_pass": 388,
+  "positive_clock_reserves_q_sublinear_linear": [
+    [
+      1,
+      "745315123/31000000",
+      "554999999689783/310000000000000"
+    ],
+    [
+      3,
+      "2334957/6200000",
+      "641999999689783/310000000000000"
+    ]
+  ]
+}

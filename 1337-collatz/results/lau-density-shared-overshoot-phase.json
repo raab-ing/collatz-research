@@ -1,0 +1,15 @@
+{
+  "bins": 96,
+  "worst_bin": 26,
+  "worst_phase_interval": [
+    "109/144",
+    "73/96"
+  ],
+  "prior_finite_upper": "123553687/1048576",
+  "shared_finite_upper": "917456867993/8589934592",
+  "weighted_sum_upper": "53421/500",
+  "weak_K_upper": "(1960459/500000)*2^33",
+  "coefficient_at_first_hit_271_over_10": "7837/10",
+  "coefficient_at_first_hit_191_over_10": "6309/500",
+  "log2_addend": 158
+}

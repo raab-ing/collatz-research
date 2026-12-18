@@ -1,0 +1,198 @@
+{
+  "source": "https://web.archive.org/web/20240615141543id_/https://maa.org/sites/default/files/pdf/upload_library/22/Ford/lagarias97.pdf#page=6",
+  "table": 1,
+  "printed_page": 102,
+  "rows": [
+    {
+      "q": 5,
+      "k": 2,
+      "expected_product": 20,
+      "printed_products": {
+        "symbolic": "20",
+        "expanded": "20"
+      },
+      "after_dividing_by_2_to_k": {
+        "symbolic": "5",
+        "expanded": "5"
+      },
+      "mismatching_lines": []
+    },
+    {
+      "q": 7,
+      "k": 2,
+      "expected_product": 28,
+      "printed_products": {
+        "symbolic": "28",
+        "expanded": "28"
+      },
+      "after_dividing_by_2_to_k": {
+        "symbolic": "7",
+        "expanded": "7"
+      },
+      "mismatching_lines": []
+    },
+    {
+      "q": 11,
+      "k": 2,
+      "expected_product": 44,
+      "printed_products": {
+        "symbolic": "44",
+        "expanded": "44"
+      },
+      "after_dividing_by_2_to_k": {
+        "symbolic": "11",
+        "expanded": "11"
+      },
+      "mismatching_lines": []
+    },
+    {
+      "q": 13,
+      "k": 3,
+      "expected_product": 104,
+      "printed_products": {
+        "symbolic": "30056/121",
+        "expanded": "30056/121"
+      },
+      "after_dividing_by_2_to_k": {
+        "symbolic": "3757/121",
+        "expanded": "3757/121"
+      },
+      "mismatching_lines": [
+        "symbolic",
+        "expanded"
+      ]
+    },
+    {
+      "q": 17,
+      "k": 2,
+      "expected_product": 68,
+      "printed_products": {
+        "symbolic": "68",
+        "expanded": "68"
+      },
+      "after_dividing_by_2_to_k": {
+        "symbolic": "17",
+        "expanded": "17"
+      },
+      "mismatching_lines": []
+    },
+    {
+      "q": 19,
+      "k": 5,
+      "expected_product": 608,
+      "printed_products": {
+        "symbolic": "608",
+        "expanded": "608"
+      },
+      "after_dividing_by_2_to_k": {
+        "symbolic": "19",
+        "expanded": "19"
+      },
+      "mismatching_lines": []
+    },
+    {
+      "q": 23,
+      "k": 5,
+      "expected_product": 736,
+      "printed_products": {
+        "symbolic": "736",
+        "expanded": "736"
+      },
+      "after_dividing_by_2_to_k": {
+        "symbolic": "23",
+        "expanded": "23"
+      },
+      "mismatching_lines": []
+    },
+    {
+      "q": 29,
+      "k": 5,
+      "expected_product": 928,
+      "printed_products": {
+        "symbolic": "928",
+        "expanded": "928"
+      },
+      "after_dividing_by_2_to_k": {
+        "symbolic": "29",
+        "expanded": "29"
+      },
+      "mismatching_lines": []
+    },
+    {
+      "q": 31,
+      "k": 11,
+      "expected_product": 63488,
+      "printed_products": {
+        "symbolic": "63488",
+        "expanded": "38989568/2197"
+      },
+      "after_dividing_by_2_to_k": {
+        "symbolic": "31",
+        "expanded": "152303/17576"
+      },
+      "mismatching_lines": [
+        "expanded"
+      ]
+    },
+    {
+      "q": 37,
+      "k": 5,
+      "expected_product": 1184,
+      "printed_products": {
+        "symbolic": "1184",
+        "expanded": "1184"
+      },
+      "after_dividing_by_2_to_k": {
+        "symbolic": "37",
+        "expanded": "37"
+      },
+      "mismatching_lines": []
+    },
+    {
+      "q": 41,
+      "k": 10,
+      "expected_product": 41984,
+      "printed_products": {
+        "symbolic": "41984",
+        "expanded": "41984"
+      },
+      "after_dividing_by_2_to_k": {
+        "symbolic": "41",
+        "expanded": "41"
+      },
+      "mismatching_lines": []
+    },
+    {
+      "q": 43,
+      "k": 11,
+      "expected_product": 88064,
+      "printed_products": {
+        "symbolic": "88064",
+        "expanded": "606672896/7569"
+      },
+      "after_dividing_by_2_to_k": {
+        "symbolic": "43",
+        "expanded": "296227/7569"
+      },
+      "mismatching_lines": [
+        "expanded"
+      ]
+    },
+    {
+      "q": 47,
+      "k": 11,
+      "expected_product": 96256,
+      "printed_products": {
+        "symbolic": "96256",
+        "expanded": "59113216/2197"
+      },
+      "after_dividing_by_2_to_k": {
+        "symbolic": "47",
+        "expanded": "230911/17576"
+      },
+      "mismatching_lines": [
+        "expanded"
+      ]
+    }
+  ]
+}

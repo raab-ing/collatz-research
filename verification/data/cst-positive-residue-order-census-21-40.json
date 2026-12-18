@@ -1,0 +1,430 @@
+{
+  "scanner": "cst_positive_residue_order.rs",
+  "range": "21..40",
+  "keep_per_length": 5000,
+  "validation": "all populations agree with independent positive_prefix_counts dynamic program; length-20 minimum validated by direct seed simulation",
+  "all_counts_match": true,
+  "rows": [
+    {
+      "length": 21,
+      "count": 46611,
+      "count_matches_dp": true,
+      "minimum": 27,
+      "mean_spacing": 44.992641222029135,
+      "minimum_over_mean": 0.6000981330871582,
+      "first10": [
+        27,
+        31,
+        47,
+        63,
+        71,
+        91,
+        103,
+        111,
+        155,
+        167
+      ],
+      "odd_index_mean_spacing": 22.496320611014568
+    },
+    {
+      "length": 22,
+      "count": 93222,
+      "count_matches_dp": true,
+      "minimum": 27,
+      "mean_spacing": 44.992641222029135,
+      "minimum_over_mean": 0.6000981330871582,
+      "first10": [
+        27,
+        31,
+        47,
+        63,
+        71,
+        91,
+        103,
+        111,
+        155,
+        167
+      ],
+      "odd_index_mean_spacing": 22.496320611014568
+    },
+    {
+      "length": 23,
+      "count": 168807,
+      "count_matches_dp": true,
+      "minimum": 27,
+      "mean_spacing": 49.693484274941206,
+      "minimum_over_mean": 0.5433307886123657,
+      "first10": [
+        27,
+        31,
+        47,
+        63,
+        71,
+        91,
+        103,
+        111,
+        155,
+        167
+      ],
+      "odd_index_mean_spacing": 24.846742137470603
+    },
+    {
+      "length": 24,
+      "count": 286581,
+      "count_matches_dp": true,
+      "minimum": 27,
+      "mean_spacing": 58.54266682020092,
+      "minimum_over_mean": 0.46120208501815796,
+      "first10": [
+        27,
+        31,
+        47,
+        63,
+        71,
+        91,
+        103,
+        111,
+        155,
+        167
+      ],
+      "odd_index_mean_spacing": 29.27133341010046
+    },
+    {
+      "length": 25,
+      "count": 573162,
+      "count_matches_dp": true,
+      "minimum": 27,
+      "mean_spacing": 58.54266682020092,
+      "minimum_over_mean": 0.46120208501815796,
+      "first10": [
+        27,
+        31,
+        47,
+        63,
+        71,
+        91,
+        103,
+        111,
+        155,
+        167
+      ],
+      "odd_index_mean_spacing": 29.27133341010046
+    },
+    {
+      "length": 26,
+      "count": 1037374,
+      "count_matches_dp": true,
+      "minimum": 27,
+      "mean_spacing": 64.69109887080262,
+      "minimum_over_mean": 0.417368084192276,
+      "first10": [
+        27,
+        31,
+        47,
+        63,
+        71,
+        91,
+        103,
+        111,
+        155,
+        167
+      ],
+      "odd_index_mean_spacing": 32.34554943540131
+    },
+    {
+      "length": 27,
+      "count": 1762293,
+      "count_matches_dp": true,
+      "minimum": 27,
+      "mean_spacing": 76.16084725979165,
+      "minimum_over_mean": 0.35451286286115646,
+      "first10": [
+        27,
+        31,
+        47,
+        63,
+        71,
+        91,
+        103,
+        111,
+        155,
+        167
+      ],
+      "odd_index_mean_spacing": 38.080423629895826
+    },
+    {
+      "length": 28,
+      "count": 3524586,
+      "count_matches_dp": true,
+      "minimum": 27,
+      "mean_spacing": 76.16084725979165,
+      "minimum_over_mean": 0.35451286286115646,
+      "first10": [
+        27,
+        31,
+        47,
+        63,
+        71,
+        91,
+        103,
+        111,
+        155,
+        167
+      ],
+      "odd_index_mean_spacing": 38.080423629895826
+    },
+    {
+      "length": 29,
+      "count": 6385637,
+      "count_matches_dp": true,
+      "minimum": 27,
+      "mean_spacing": 84.07476215763596,
+      "minimum_over_mean": 0.32114274613559246,
+      "first10": [
+        27,
+        31,
+        47,
+        63,
+        71,
+        91,
+        103,
+        111,
+        155,
+        223
+      ],
+      "odd_index_mean_spacing": 42.03738107881798
+    },
+    {
+      "length": 30,
+      "count": 12771274,
+      "count_matches_dp": true,
+      "minimum": 27,
+      "mean_spacing": 84.07476215763596,
+      "minimum_over_mean": 0.32114274613559246,
+      "first10": [
+        27,
+        31,
+        47,
+        63,
+        71,
+        91,
+        103,
+        111,
+        155,
+        223
+      ],
+      "odd_index_mean_spacing": 42.03738107881798
+    },
+    {
+      "length": 31,
+      "count": 23642078,
+      "count_matches_dp": true,
+      "minimum": 27,
+      "mean_spacing": 90.83311746116395,
+      "minimum_over_mean": 0.2972484128549695,
+      "first10": [
+        27,
+        31,
+        47,
+        63,
+        71,
+        91,
+        103,
+        155,
+        447,
+        671
+      ],
+      "odd_index_mean_spacing": 45.416558730581976
+    },
+    {
+      "length": 32,
+      "count": 41347483,
+      "count_matches_dp": true,
+      "minimum": 27,
+      "mean_spacing": 103.87493952171164,
+      "minimum_over_mean": 0.2599279491696507,
+      "first10": [
+        27,
+        31,
+        47,
+        63,
+        71,
+        91,
+        103,
+        155,
+        447,
+        671
+      ],
+      "odd_index_mean_spacing": 51.93746976085582
+    },
+    {
+      "length": 33,
+      "count": 82694966,
+      "count_matches_dp": true,
+      "minimum": 27,
+      "mean_spacing": 103.87493952171164,
+      "minimum_over_mean": 0.2599279491696507,
+      "first10": [
+        27,
+        31,
+        47,
+        63,
+        71,
+        91,
+        103,
+        155,
+        447,
+        671
+      ],
+      "odd_index_mean_spacing": 51.93746976085582
+    },
+    {
+      "length": 34,
+      "count": 151917636,
+      "count_matches_dp": true,
+      "minimum": 27,
+      "mean_spacing": 113.08673328750324,
+      "minimum_over_mean": 0.23875479656271636,
+      "first10": [
+        27,
+        31,
+        47,
+        63,
+        71,
+        91,
+        103,
+        155,
+        447,
+        671
+      ],
+      "odd_index_mean_spacing": 56.54336664375162
+    },
+    {
+      "length": 35,
+      "count": 263841377,
+      "count_matches_dp": true,
+      "minimum": 27,
+      "mean_spacing": 130.2287713878934,
+      "minimum_over_mean": 0.20732745699933733,
+      "first10": [
+        27,
+        31,
+        47,
+        63,
+        71,
+        91,
+        103,
+        155,
+        447,
+        671
+      ],
+      "odd_index_mean_spacing": 65.1143856939467
+    },
+    {
+      "length": 36,
+      "count": 527682754,
+      "count_matches_dp": true,
+      "minimum": 27,
+      "mean_spacing": 130.2287713878934,
+      "minimum_over_mean": 0.20732745699933733,
+      "first10": [
+        27,
+        31,
+        47,
+        63,
+        71,
+        91,
+        103,
+        155,
+        447,
+        671
+      ],
+      "odd_index_mean_spacing": 65.1143856939467
+    },
+    {
+      "length": 37,
+      "count": 967378591,
+      "count_matches_dp": true,
+      "minimum": 27,
+      "mean_spacing": 142.0735942997523,
+      "minimum_over_mean": 0.19004235187458104,
+      "first10": [
+        27,
+        31,
+        47,
+        63,
+        71,
+        91,
+        103,
+        155,
+        447,
+        671
+      ],
+      "odd_index_mean_spacing": 71.03679714987615
+    },
+    {
+      "length": 38,
+      "count": 1934757182,
+      "count_matches_dp": true,
+      "minimum": 27,
+      "mean_spacing": 142.0735942997523,
+      "minimum_over_mean": 0.19004235187458104,
+      "first10": [
+        27,
+        31,
+        47,
+        63,
+        71,
+        91,
+        103,
+        155,
+        447,
+        671
+      ],
+      "odd_index_mean_spacing": 71.03679714987615
+    },
+    {
+      "length": 39,
+      "count": 3611535862,
+      "count_matches_dp": true,
+      "minimum": 27,
+      "mean_spacing": 152.22216666112672,
+      "minimum_over_mean": 0.177372327514604,
+      "first10": [
+        27,
+        31,
+        47,
+        63,
+        71,
+        91,
+        103,
+        155,
+        447,
+        703
+      ],
+      "odd_index_mean_spacing": 76.11108333056336
+    },
+    {
+      "length": 40,
+      "count": 6402835000,
+      "count_matches_dp": true,
+      "minimum": 27,
+      "mean_spacing": 171.72262408386285,
+      "minimum_over_mean": 0.1572303017383092,
+      "first10": [
+        27,
+        31,
+        47,
+        63,
+        71,
+        91,
+        103,
+        703,
+        1055,
+        1407
+      ],
+      "odd_index_mean_spacing": 85.86131204193143
+    }
+  ],
+  "spacing_convention": "mean_spacing is integer x-coordinate spacing 2^L/A_L; odd_index_mean_spacing is spacing 2^(L-1)/A_L in odd-seed index units"
+}

@@ -1,0 +1,17 @@
+{
+  "n": 983967,
+  "odd_tail_cap": 2,
+  "height_caps": [
+    983967,
+    2181295259,
+    627398514619377
+  ],
+  "max_checked_clock": 7,
+  "bridge_states": 32078,
+  "first": [
+    7,
+    5604005,
+    691071,
+    "EEOOOOOEEOOOOOOO"
+  ]
+}

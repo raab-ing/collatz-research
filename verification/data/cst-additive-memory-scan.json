@@ -1,0 +1,160 @@
+{
+  "schema": "cst-additive-memory-scan/v1",
+  "identity": "for a critical terminal-one word with parent weight d, q/2^k=2^-(k-d alpha)*(q/3^d), and q/3^d=sum 2^t/3^(W_t) over one-positions t with W_t the preceding weight",
+  "rows": [
+    {
+      "length": 2,
+      "crossing_weight": 1,
+      "memory_characteristic_real": 0.9257239692688903,
+      "memory_characteristic_imag": -0.3781998581716425,
+      "memory_characteristic_abs": 0.9999999999999999,
+      "mean_additive_memory": 1.6666666666666665,
+      "variance_additive_memory": 4.440892098500626e-16,
+      "exact_weight_scaled_count": 1.0,
+      "terminal_increment": 0.6666666666666666
+    },
+    {
+      "length": 5,
+      "crossing_weight": 3,
+      "memory_characteristic_real": 0.7759716012080367,
+      "memory_characteristic_imag": -0.6286463038322395,
+      "memory_characteristic_abs": 0.9986631570270832,
+      "mean_additive_memory": 2.9259259259259256,
+      "variance_additive_memory": 0.049382716049382935,
+      "exact_weight_scaled_count": 0.6666666666666666,
+      "terminal_increment": 0.5925925925925926
+    },
+    {
+      "length": 8,
+      "crossing_weight": 5,
+      "memory_characteristic_real": 0.6367174748246905,
+      "memory_characteristic_imag": -0.7647739078520517,
+      "memory_characteristic_abs": 0.9951322891346802,
+      "mean_additive_memory": 3.766607877718988,
+      "variance_additive_memory": 0.18006214831611267,
+      "exact_weight_scaled_count": 0.5384615384615385,
+      "terminal_increment": 0.5267489711934151
+    },
+    {
+      "length": 27,
+      "crossing_weight": 17,
+      "memory_characteristic_real": -0.026515628425167817,
+      "memory_characteristic_imag": -0.9358205255032375,
+      "memory_characteristic_abs": 0.9361960983169804,
+      "mean_additive_memory": 6.882982909029326,
+      "variance_additive_memory": 2.425110406977076,
+      "exact_weight_scaled_count": 0.3011980250131583,
+      "terminal_increment": 0.5196591241719258
+    },
+    {
+      "length": 46,
+      "crossing_weight": 29,
+      "memory_characteristic_real": -0.312000315194831,
+      "memory_characteristic_imag": -0.8070478488513885,
+      "memory_characteristic_abs": 0.8652574339566969,
+      "mean_additive_memory": 8.389781429179406,
+      "variance_additive_memory": 5.329386914617388,
+      "exact_weight_scaled_count": 0.2470032319848633,
+      "terminal_increment": 0.5126647038784183
+    },
+    {
+      "length": 65,
+      "crossing_weight": 41,
+      "memory_characteristic_real": -0.43120329357373227,
+      "memory_characteristic_imag": -0.6789218006900534,
+      "memory_characteristic_abs": 0.8042829675189317,
+      "mean_additive_memory": 9.30627962427422,
+      "variance_additive_memory": 8.07100529926106,
+      "exact_weight_scaled_count": 0.22196461876964788,
+      "terminal_increment": 0.5057644259043019
+    },
+    {
+      "length": 149,
+      "crossing_weight": 94,
+      "memory_characteristic_real": -0.5133945281171853,
+      "memory_characteristic_imag": -0.38672543463269027,
+      "memory_characteristic_abs": 0.64275228766027,
+      "mean_additive_memory": 11.264934811665173,
+      "variance_additive_memory": 17.33812629879216,
+      "exact_weight_scaled_count": 0.18345357095344036,
+      "terminal_increment": 0.504709424707163
+    },
+    {
+      "length": 233,
+      "crossing_weight": 147,
+      "memory_characteristic_real": -0.4938823629581644,
+      "memory_characteristic_imag": -0.29694946452775656,
+      "memory_characteristic_abs": 0.5762801167179563,
+      "mean_additive_memory": 12.051991940385436,
+      "variance_additive_memory": 22.903006993212614,
+      "exact_weight_scaled_count": 0.17138802514017207,
+      "terminal_increment": 0.5036566241937233
+    },
+    {
+      "length": 317,
+      "crossing_weight": 200,
+      "memory_characteristic_real": -0.4773219739501722,
+      "memory_characteristic_imag": -0.2588246343852696,
+      "memory_characteristic_abs": 0.5429792428632584,
+      "mean_additive_memory": 12.478787775836118,
+      "variance_additive_memory": 26.522051620112308,
+      "exact_weight_scaled_count": 0.165412017762338,
+      "terminal_increment": 0.5026060197734549
+    },
+    {
+      "length": 401,
+      "crossing_weight": 253,
+      "memory_characteristic_real": -0.4659789754939749,
+      "memory_characteristic_imag": -0.23872318519521127,
+      "memory_characteristic_abs": 0.5235696369654772,
+      "mean_additive_memory": 12.74526298943826,
+      "variance_additive_memory": 29.042866212347803,
+      "exact_weight_scaled_count": 0.16182998210943414,
+      "terminal_increment": 0.5015576068654091
+    },
+    {
+      "length": 485,
+      "crossing_weight": 306,
+      "memory_characteristic_real": -0.45805200374010674,
+      "memory_characteristic_imag": -0.22665017727340514,
+      "memory_characteristic_abs": 0.5110596256684662,
+      "mean_additive_memory": 12.926030201211198,
+      "variance_additive_memory": 30.88851469892799,
+      "exact_weight_scaled_count": 0.15943936513923265,
+      "terminal_increment": 0.5005113808981926
+    },
+    {
+      "length": 1539,
+      "crossing_weight": 971,
+      "memory_characteristic_real": -0.42940437518689284,
+      "memory_characteristic_imag": -0.18816883350286834,
+      "memory_characteristic_abs": 0.4688236633655302,
+      "mean_additive_memory": 13.62345666570641,
+      "variance_additive_memory": 38.81912387900297,
+      "exact_weight_scaled_count": 0.15129638233975043,
+      "terminal_increment": 0.500489531995866
+    },
+    {
+      "length": 2593,
+      "crossing_weight": 1636,
+      "memory_characteristic_real": -0.42377118880777065,
+      "memory_characteristic_imag": -0.1817473828010388,
+      "memory_characteristic_abs": 0.4611009993684448,
+      "mean_additive_memory": 13.767983553616162,
+      "variance_additive_memory": 40.68411455671466,
+      "exact_weight_scaled_count": 0.14970963271443655,
+      "terminal_increment": 0.5004676840472276
+    }
+  ],
+  "brute_validation_length27": {
+    "population": 312455,
+    "mean_additive_memory": 6.882982909029284,
+    "variance_additive_memory": 2.425110406977054,
+    "memory_characteristic_real": -0.026515628425166048,
+    "memory_characteristic_imag": -0.9358205255032452,
+    "memory_characteristic_abs": 0.936196098316988
+  },
+  "critical_ratio_validation_failures": [],
+  "failures": [],
+  "seconds": 11.336238384246826
+}

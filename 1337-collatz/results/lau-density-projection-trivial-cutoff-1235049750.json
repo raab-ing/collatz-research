@@ -1,0 +1,17 @@
+{
+  "width": 1235049750,
+  "charge": 103,
+  "threshold": "-1/1024",
+  "crossing_k": 452109097572,
+  "reported_candidate": {
+    "J": 975689256,
+    "G": 802867563,
+    "charge71_lower_margin": "-231036029668009784121313609487/604462909807314587353088"
+  },
+  "frontier": {
+    "best_cutoff_at_crossing": 975689256,
+    "depth_cap_unfloored_threshold_excess": "-258285896174245597255288077193/604462909807314587353088",
+    "crossing_unfloored_threshold_excess": "-115527405512684697987549386179/302231454903657293676544"
+  },
+  "all_cutoffs_excluded": true
+}

@@ -1,0 +1,85 @@
+{
+  "schema": "cst-endpoint-congruence/v1",
+  "theorem": "for every coefficient-positive terminal-one word with affine endpoint z, z is congruent to 2 modulo 3",
+  "rows": [
+    {
+      "length": 2,
+      "checked_terminal_positive_words": 1,
+      "endpoint_mod3_counts": {
+        "2": 1
+      }
+    },
+    {
+      "length": 3,
+      "checked_terminal_positive_words": 1,
+      "endpoint_mod3_counts": {
+        "2": 1
+      }
+    },
+    {
+      "length": 4,
+      "checked_terminal_positive_words": 2,
+      "endpoint_mod3_counts": {
+        "2": 2
+      }
+    },
+    {
+      "length": 5,
+      "checked_terminal_positive_words": 3,
+      "endpoint_mod3_counts": {
+        "2": 3
+      }
+    },
+    {
+      "length": 6,
+      "checked_terminal_positive_words": 4,
+      "endpoint_mod3_counts": {
+        "2": 4
+      }
+    },
+    {
+      "length": 7,
+      "checked_terminal_positive_words": 8,
+      "endpoint_mod3_counts": {
+        "2": 8
+      }
+    },
+    {
+      "length": 8,
+      "checked_terminal_positive_words": 13,
+      "endpoint_mod3_counts": {
+        "2": 13
+      }
+    },
+    {
+      "length": 9,
+      "checked_terminal_positive_words": 19,
+      "endpoint_mod3_counts": {
+        "2": 19
+      }
+    },
+    {
+      "length": 10,
+      "checked_terminal_positive_words": 38,
+      "endpoint_mod3_counts": {
+        "2": 38
+      }
+    },
+    {
+      "length": 11,
+      "checked_terminal_positive_words": 64,
+      "endpoint_mod3_counts": {
+        "2": 64
+      }
+    },
+    {
+      "length": 12,
+      "checked_terminal_positive_words": 128,
+      "endpoint_mod3_counts": {
+        "2": 128
+      }
+    }
+  ],
+  "failures": [],
+  "seconds": 0.002971649169921875
+}

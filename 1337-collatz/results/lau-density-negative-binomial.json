@@ -1,0 +1,70 @@
+{
+  "propagation": {
+    "name": "q13 at 59*2^61, negative-binomial degree tail",
+    "D0": "136044737543607943168",
+    "delta_1": "16760711665372498598",
+    "d0": "152805449208980441766",
+    "q_sel": 13,
+    "y_sel": 1205075,
+    "log2_d0_enclosure": [
+      "67.050257",
+      "67.050258"
+    ],
+    "log2_1step_enclosure": [
+      "67.714740",
+      "67.714741"
+    ],
+    "E_1step": 68,
+    "M0_eff_lo": "0.1273893",
+    "H0_ub": "2.31963e+9",
+    "eps_A3_lo": "2.20558e-4",
+    "sum_alpha_ub": "0.551088",
+    "sum_beta_ub": "1.8711e-3",
+    "fix_4_1_neg_lc_knots_clamped": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "alpha_tail_ub": "1.3833e-8",
+    "beta_tail_ub": "1.8945e-5",
+    "c_final_lo": "0.012078",
+    "Z_final_lo": "0.000145886",
+    "Jc": 1961,
+    "log2_d_Jc_enclosure": [
+      "116.3757",
+      "116.3758"
+    ],
+    "fix_4_2_log2_B_true_ub": "121.773144",
+    "B_bits": 122,
+    "fix_4_3_lemma_6_8_ratio_ub": "2.189e-14",
+    "fix_4_3_monotone_all_j_ge_Jc": true,
+    "fix_4_4_Q_term_lemma_16_3_verified": true,
+    "fix_4_4_3kj_over_X_lt_2_neg60000": true,
+    "fix_4_4_T_Jc_ub": "2.821e-12",
+    "fix_4_4_T_j_monotone_all_j_ge_Jc": true,
+    "fix_4_5_Delta_S_ln2_over_DJc_ub": "7.567e-17",
+    "fix_4_5_M_coeff_true_ub": "6.267973",
+    "fix_4_5_C_acc_ub": "183.9395",
+    "C_acc": 184,
+    "fix_4_5_C_ord_ub": "475.4767",
+    "C_ord": 476,
+    "fix_4_5_state_floor_verified": true,
+    "prop_7_1_linear_excess_ub": "2.485e-15"
+  },
+  "bridge": {
+    "L": "473863040470809",
+    "k": "108048733135670070372",
+    "coefficient_gt": "6395/10000000",
+    "d_lo_crit": 611398,
+    "d_hi_crit": 1043718,
+    "sub_count": 72,
+    "seed_log2_discount": "171253190270464485711",
+    "denominator_log2_addend": 181,
+    "tower_ceiling": 50
+  }
+}

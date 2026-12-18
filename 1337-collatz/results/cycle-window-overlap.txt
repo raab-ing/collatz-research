@@ -1,0 +1,20 @@
+period 2; halving total 4; denominator bit length 3
+H: nonzero seams; longest agreeing run; floor(1000 * max normalized error)
+1: 1; 1; 857
+2: 2; 0; 857
+3: 2; 0; 571
+4: 1; 1; 857
+5: 2; 0; 857
+6: 2; 0; 571
+period 306; halving total 485; denominator bit length 476
+H: nonzero seams; longest agreeing run; floor(1000 * max normalized error)
+1: 226; 5; 994
+2: 218; 4; 998
+4: 214; 4; 997
+8: 228; 3; 996
+13: 222; 6; 992
+14: 207; 5; 994
+16: 217; 5; 999
+32: 224; 4; 999
+64: 214; 4; 999
+306: 211; 10; 992

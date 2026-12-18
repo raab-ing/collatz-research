@@ -1,0 +1,19 @@
+[1/6] building scanner (-O2 -static)
+       scanner ready
+[2/6] scan input + memory-family scan (upper records, k <= 24727)
+       scan complete (34 record rows)
+[3/6] independent cross-validation of scan rows (numpy DP vs scanner)
+       max |dreal| 1.388e-15   max |dimag| 2.331e-15   max |dprob| 5.829e-16
+       CROSSCHECK: PASS
+[4/6] assembly computation
+       24 layers
+[5/6] increments, exponents, certified error budget
+       increments strictly decreasing: True  (23 intervals)
+       exponent floor: 2.0620   final exponent: 2.6742
+       last increment: 1.0818e-05  certified error: 3.2e-09  margin 3381x
+[6/6] CERTIFICATE VERDICT
+       tail bound (C8, floor 2.0): 2.538e-04   slack: 0.049
+       margin: 193.1x
+
+   CONDITIONAL CERTIFICATE VALID — conditional on Conjecture C8 only
+   verdict written to data/certificate-verdict.json

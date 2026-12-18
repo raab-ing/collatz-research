@@ -1,0 +1,361 @@
+{
+  "schema": "cst-boundary-carry/v1",
+  "length": 512,
+  "trace_failures": [],
+  "memory_checks": [
+    {
+      "length": 16,
+      "weight": 11,
+      "normalized_memory": 2.705137541138151,
+      "memory_over_weight": 0.2459215946489228,
+      "lower_linear_bound": 1.8333333333333333,
+      "upper_linear_bound": 5.5,
+      "linear_bounds_ok": true
+    },
+    {
+      "length": 32,
+      "weight": 21,
+      "normalized_memory": 5.164283505026116,
+      "memory_over_weight": 0.24591826214410079,
+      "lower_linear_bound": 3.5,
+      "upper_linear_bound": 10.5,
+      "linear_bounds_ok": true
+    },
+    {
+      "length": 64,
+      "weight": 41,
+      "normalized_memory": 9.997123112745461,
+      "memory_over_weight": 0.2438322710425722,
+      "lower_linear_bound": 6.833333333333333,
+      "upper_linear_bound": 20.5,
+      "linear_bounds_ok": true
+    },
+    {
+      "length": 128,
+      "weight": 81,
+      "normalized_memory": 19.685115779891767,
+      "memory_over_weight": 0.24302612073940452,
+      "lower_linear_bound": 13.5,
+      "upper_linear_bound": 40.5,
+      "linear_bounds_ok": true
+    },
+    {
+      "length": 256,
+      "weight": 162,
+      "normalized_memory": 39.209412061019826,
+      "memory_over_weight": 0.242033407784073,
+      "lower_linear_bound": 27.0,
+      "upper_linear_bound": 81.0,
+      "linear_bounds_ok": true
+    },
+    {
+      "length": 512,
+      "weight": 324,
+      "normalized_memory": 77.9559999935673,
+      "memory_over_weight": 0.24060493825175094,
+      "lower_linear_bound": 54.0,
+      "upper_linear_bound": 162.0,
+      "linear_bounds_ok": true
+    }
+  ],
+  "first_32_rows": [
+    {
+      "length": 0,
+      "bit": 1,
+      "weight": 0,
+      "endpoint_parity": 0,
+      "lift": 1,
+      "residue_ratio": 0,
+      "endpoint_minus_residue": 0
+    },
+    {
+      "length": 1,
+      "bit": 1,
+      "weight": 1,
+      "endpoint_parity": 0,
+      "lift": 1,
+      "residue_ratio": 0.5,
+      "endpoint_minus_residue": 1
+    },
+    {
+      "length": 2,
+      "bit": 0,
+      "weight": 2,
+      "endpoint_parity": 0,
+      "lift": 0,
+      "residue_ratio": 0.75,
+      "endpoint_minus_residue": 5
+    },
+    {
+      "length": 3,
+      "bit": 1,
+      "weight": 2,
+      "endpoint_parity": 0,
+      "lift": 1,
+      "residue_ratio": 0.375,
+      "endpoint_minus_residue": 1
+    },
+    {
+      "length": 4,
+      "bit": 1,
+      "weight": 3,
+      "endpoint_parity": 0,
+      "lift": 1,
+      "residue_ratio": 0.6875,
+      "endpoint_minus_residue": 9
+    },
+    {
+      "length": 5,
+      "bit": 0,
+      "weight": 4,
+      "endpoint_parity": 1,
+      "lift": 1,
+      "residue_ratio": 0.84375,
+      "endpoint_minus_residue": 44
+    },
+    {
+      "length": 6,
+      "bit": 1,
+      "weight": 4,
+      "endpoint_parity": 0,
+      "lift": 1,
+      "residue_ratio": 0.921875,
+      "endpoint_minus_residue": 17
+    },
+    {
+      "length": 7,
+      "bit": 1,
+      "weight": 5,
+      "endpoint_parity": 0,
+      "lift": 1,
+      "residue_ratio": 0.9609375,
+      "endpoint_minus_residue": 113
+    },
+    {
+      "length": 8,
+      "bit": 0,
+      "weight": 6,
+      "endpoint_parity": 1,
+      "lift": 1,
+      "residue_ratio": 0.98046875,
+      "endpoint_minus_residue": 468
+    },
+    {
+      "length": 9,
+      "bit": 1,
+      "weight": 6,
+      "endpoint_parity": 0,
+      "lift": 1,
+      "residue_ratio": 0.990234375,
+      "endpoint_minus_residue": 217
+    },
+    {
+      "length": 10,
+      "bit": 0,
+      "weight": 7,
+      "endpoint_parity": 0,
+      "lift": 0,
+      "residue_ratio": 0.9951171875,
+      "endpoint_minus_residue": 1161
+    },
+    {
+      "length": 11,
+      "bit": 1,
+      "weight": 7,
+      "endpoint_parity": 0,
+      "lift": 1,
+      "residue_ratio": 0.49755859375,
+      "endpoint_minus_residue": 71
+    },
+    {
+      "length": 12,
+      "bit": 1,
+      "weight": 8,
+      "endpoint_parity": 0,
+      "lift": 1,
+      "residue_ratio": 0.748779296875,
+      "endpoint_minus_residue": 1849
+    },
+    {
+      "length": 13,
+      "bit": 0,
+      "weight": 9,
+      "endpoint_parity": 0,
+      "lift": 0,
+      "residue_ratio": 0.8743896484375,
+      "endpoint_minus_residue": 10053
+    },
+    {
+      "length": 14,
+      "bit": 1,
+      "weight": 9,
+      "endpoint_parity": 0,
+      "lift": 1,
+      "residue_ratio": 0.43719482421875,
+      "endpoint_minus_residue": 1445
+    },
+    {
+      "length": 15,
+      "bit": 1,
+      "weight": 10,
+      "endpoint_parity": 1,
+      "lift": 0,
+      "residue_ratio": 0.718597412109375,
+      "endpoint_minus_residue": 18890
+    },
+    {
+      "length": 16,
+      "bit": 0,
+      "weight": 11,
+      "endpoint_parity": 0,
+      "lift": 0,
+      "residue_ratio": 0.3592987060546875,
+      "endpoint_minus_residue": 40109
+    },
+    {
+      "length": 17,
+      "bit": 1,
+      "weight": 11,
+      "endpoint_parity": 0,
+      "lift": 1,
+      "residue_ratio": 0.17964935302734375,
+      "endpoint_minus_residue": 8281
+    },
+    {
+      "length": 18,
+      "bit": 0,
+      "weight": 12,
+      "endpoint_parity": 1,
+      "lift": 1,
+      "residue_ratio": 0.5898246765136719,
+      "endpoint_minus_residue": 158844
+    },
+    {
+      "length": 19,
+      "bit": 1,
+      "weight": 12,
+      "endpoint_parity": 0,
+      "lift": 1,
+      "residue_ratio": 0.7949123382568359,
+      "endpoint_minus_residue": 5689
+    },
+    {
+      "length": 20,
+      "bit": 1,
+      "weight": 13,
+      "endpoint_parity": 0,
+      "lift": 1,
+      "residue_ratio": 0.897456169128418,
+      "endpoint_minus_residue": 489789
+    },
+    {
+      "length": 21,
+      "bit": 0,
+      "weight": 14,
+      "endpoint_parity": 1,
+      "lift": 1,
+      "residue_ratio": 0.948728084564209,
+      "endpoint_minus_residue": 2548118
+    },
+    {
+      "length": 22,
+      "bit": 1,
+      "weight": 14,
+      "endpoint_parity": 1,
+      "lift": 0,
+      "residue_ratio": 0.9743640422821045,
+      "endpoint_minus_residue": 573578
+    },
+    {
+      "length": 23,
+      "bit": 1,
+      "weight": 15,
+      "endpoint_parity": 0,
+      "lift": 1,
+      "residue_ratio": 0.48718202114105225,
+      "endpoint_minus_residue": 2903757
+    },
+    {
+      "length": 24,
+      "bit": 0,
+      "weight": 16,
+      "endpoint_parity": 1,
+      "lift": 1,
+      "residue_ratio": 0.7435910105705261,
+      "endpoint_minus_residue": 19533778
+    },
+    {
+      "length": 25,
+      "bit": 1,
+      "weight": 16,
+      "endpoint_parity": 1,
+      "lift": 0,
+      "residue_ratio": 0.8717955052852631,
+      "endpoint_minus_residue": 8275340
+    },
+    {
+      "length": 26,
+      "bit": 1,
+      "weight": 17,
+      "endpoint_parity": 1,
+      "lift": 0,
+      "residue_ratio": 0.43589775264263153,
+      "endpoint_minus_residue": 27039312
+    },
+    {
+      "length": 27,
+      "bit": 0,
+      "weight": 18,
+      "endpoint_parity": 1,
+      "lift": 1,
+      "residue_ratio": 0.21794887632131577,
+      "endpoint_minus_residue": 55185270
+    },
+    {
+      "length": 28,
+      "bit": 1,
+      "weight": 18,
+      "endpoint_parity": 1,
+      "lift": 0,
+      "residue_ratio": 0.6089744381606579,
+      "endpoint_minus_residue": 72458850
+    },
+    {
+      "length": 29,
+      "bit": 0,
+      "weight": 19,
+      "endpoint_parity": 0,
+      "lift": 0,
+      "residue_ratio": 0.30448721908032894,
+      "endpoint_minus_residue": 190423441
+    },
+    {
+      "length": 30,
+      "bit": 1,
+      "weight": 19,
+      "endpoint_parity": 0,
+      "lift": 1,
+      "residue_ratio": 0.15224360954016447,
+      "endpoint_minus_residue": 13476555
+    },
+    {
+      "length": 31,
+      "bit": 1,
+      "weight": 20,
+      "endpoint_parity": 0,
+      "lift": 1,
+      "residue_ratio": 0.5761218047700822,
+      "endpoint_minus_residue": 771600375
+    }
+  ],
+  "final": {
+    "x": "1436498611421592145844998722413148856909084789051165006396760905265899944064020400642906601872954910734645852892805395060473384295275460786017515610201083",
+    "v": "4142227615776329086177489859758391374069797266090221673629149543487923231490654475793098880259045144132220260068581350705501161987970676635033148920427672",
+    "q": "3013950227424053955429978974420295061354757473976082503096642759411619845988646520809441403763730793859375989610734782871356613944075948499182319245770877589",
+    "w": 324
+  },
+  "term_count": 324,
+  "term_min": 0.16683712696606862,
+  "term_max": 0.3333333333333333,
+  "seconds": 0.06567692756652832
+}

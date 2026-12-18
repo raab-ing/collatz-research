@@ -1,0 +1,28 @@
+{
+  "reference": "Kenny Lau, hexagon:2610.00249v2 (Proposition 7.3 & 7.4; Section 8 step bounds preserved)",
+  "method": "Independent-block Fourier + Ramanujan vanishing + zero-d!-loss binomial Weyl differencing + Holder + Rankin",
+  "lau_baseline_d0": "5 * 2^160",
+  "lau_baseline_D_A": "2^(2^(2^163))",
+  "theorem_1_m2": {
+    "point_to_point_exponent_c": "3/4",
+    "dense_G_good_exponent_c": "2/3",
+    "G_good_density_lower": "2^-132",
+    "G_good_coset_density_lower": "2^-120"
+  },
+  "theorem_2_D1_independent_blocks": {
+    "exponent_c": "1/2",
+    "certified_D_A": "2^(2^(2^162))"
+  },
+  "theorem_3_adaptive_weyl_holder_rankin": {
+    "asymptotic_bound": "deg(w) <= 3^((2 d_0 / log_2 d_0)(1 + o(1)))",
+    "point_to_point_intervals_D": 143,
+    "point_to_point_m": "floor(d_0 / 90)",
+    "point_to_point_ell_over_d0": "0.007457",
+    "point_to_point_middle_exp_reduction_vs_lau": "134.10x",
+    "point_to_point_certified_D_A": "2^(2^(2^156))",
+    "dense_G_good_intervals_D": 144,
+    "dense_G_good_middle_exp_reduction_vs_lau": "135.03x",
+    "dense_G_good_certified_D_A": "2^(2^(2^156))"
+  },
+  "all_exact_checks_passed": true
+}

@@ -1,0 +1,56 @@
+[
+  {
+    "X": 100000000000,
+    "odds": 50000000000,
+    "lambda1_reference_length": 526,
+    "rows": [
+      {
+        "length": 546,
+        "expected_positive_survivors": 0.47899210245869095
+      },
+      {
+        "length": 547,
+        "expected_positive_survivors": 0.44282384992380325
+      },
+      {
+        "length": 548,
+        "expected_positive_survivors": 0.44282384992380325
+      },
+      {
+        "length": 560,
+        "expected_positive_survivors": 0.27546447352390724
+      },
+      {
+        "length": 570,
+        "expected_positive_survivors": 0.19860352789857347
+      }
+    ]
+  },
+  {
+    "X": 710220447738,
+    "odds": 355110223869,
+    "lambda1_reference_length": 578,
+    "rows": [
+      {
+        "length": 546,
+        "expected_positive_survivors": 3.401899854711775
+      },
+      {
+        "length": 547,
+        "expected_positive_survivors": 3.1450255296194847
+      },
+      {
+        "length": 548,
+        "expected_positive_survivors": 3.1450255296194847
+      },
+      {
+        "length": 560,
+        "expected_positive_survivors": 1.9564050172206184
+      },
+      {
+        "length": 570,
+        "expected_positive_survivors": 1.4105228650647124
+      }
+    ]
+  }
+]

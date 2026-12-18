@@ -1,0 +1,68 @@
+{
+  "interior_layers": {
+    "2": {
+      "count": 3,
+      "max_A": 4,
+      "max_B": 1
+    },
+    "3": {
+      "count": 5,
+      "max_A": 8,
+      "max_B": 2
+    },
+    "4": {
+      "count": 7,
+      "max_A": 16,
+      "max_B": 5
+    },
+    "5": {
+      "count": 13,
+      "max_A": 32,
+      "max_B": 17
+    },
+    "6": {
+      "count": 28,
+      "max_A": 64,
+      "max_B": 35
+    },
+    "7": {
+      "count": 61,
+      "max_A": 128,
+      "max_B": 89
+    },
+    "8": {
+      "count": 130,
+      "max_A": 256,
+      "max_B": 203
+    }
+  },
+  "boundary": {
+    "root_count": 248,
+    "path_nodes": 1371,
+    "max_odd_inverses": 8,
+    "minimum_slope": "1"
+  },
+  "sharp_witness": {
+    "reverse_trace": "EEEEoEoEddoEoEdEdodddododod",
+    "detour_affine_slope": "1/2",
+    "detour_offset": "5/2",
+    "core_word": "OEOOEOOEOOEOEOEOOEOEOOOEOEOO",
+    "core_minimum_coefficient": "531441/1048576",
+    "guard_coefficient": "36472996377170786403/18446744073709551616",
+    "binary_modulus": 9903520314283042199192993792,
+    "binary_residue": 1813186318595456108937084923,
+    "ternary_modulus": 19683,
+    "ternary_residue": 1,
+    "representative": 186386065501125449644921080250363,
+    "visitor": 184261739215711050819298841774079,
+    "visitor_clock": 27,
+    "detour_even_inverses": 9,
+    "target_clock": 92,
+    "common_target": 531872906617382554643724917748926,
+    "after_forced_halving": 265936453308691277321862458874463,
+    "minimum_original_prefix_coefficient": "19383245667680019896796723/19342813113834066795298816",
+    "visitor_matches_affine_formula": true,
+    "all_original_prefixes_above_start": true,
+    "visitor_below_start": true
+  }
+}

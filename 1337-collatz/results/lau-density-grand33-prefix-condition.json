@@ -1,0 +1,78 @@
+{
+  "propagation": {
+    "name": "H24 Tier 1C with segmented terminal clocks",
+    "D0": "4225000000000",
+    "delta_1": "520520000000",
+    "log2_delta_1_enclosure": [
+      "38.921162",
+      "38.921163"
+    ],
+    "d0": "4745520000000",
+    "q_sel": 13,
+    "y_sel": 481580,
+    "log2_d0_enclosure": [
+      "42.109703",
+      "42.109704"
+    ],
+    "log2_1step_enclosure": [
+      "42.774186",
+      "42.774187"
+    ],
+    "E_1step": 43,
+    "M0_eff_lo": "5.54966e-4",
+    "H0_ub": "7.73562e+2",
+    "eps_A3_lo": "4.24529e-6",
+    "fix_4_1_neg_lc_knots_clamped": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "c_final_lo": "0.000302",
+    "Z_final_lo": "9.17146e-8",
+    "Jc": 1326,
+    "log2_d_Jc_enclosure": [
+      "104.4117",
+      "104.4118"
+    ],
+    "fix_4_2_log2_B_true_ub": "109.809150",
+    "B_bits": 110,
+    "fix_4_3_lemma_6_8_ratio_ub": "1.322e-12",
+    "fix_4_4_T_Jc_ub": "8.004e-13",
+    "fix_4_5_C_acc_ub": "169.8077",
+    "C_acc": 170,
+    "fix_4_5_C_ord_ub": "438.9464",
+    "C_ord": 439,
+    "prop_7_1_linear_excess_ub": "1.376e-13"
+  },
+  "seed": {
+    "tier": "3B",
+    "name": "Greedy integer W1 with prefix-conditioned Fourier lifts",
+    "L": "4687600000",
+    "k": "3286588583236",
+    "d_crit_range": [
+      1919,
+      3248
+    ],
+    "integer_degree_buckets_including_crossing": 2898,
+    "last_beta_ge_one": "1.000044822089",
+    "first_beta_lt_one": "0.999434152396",
+    "max_margin_k": "3353940657288",
+    "max_margin_lo": "5.47902e+8",
+    "margin_lo": "6.5533e-3",
+    "log2_3_DA_ub": "32.790652",
+    "E_target": 33,
+    "bits_saved_vs_lau": 130,
+    "D_A": "2^(2^(2^33))",
+    "prefix_digits": "2472362838"
+  },
+  "count": {
+    "uniform_log2_addend": 201,
+    "seed_log2_discount": "5209119659727",
+    "terminal_mass_gt": "1/11000000"
+  }
+}

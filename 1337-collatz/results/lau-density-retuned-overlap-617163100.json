@@ -1,0 +1,12 @@
+{
+  "width": 617163036,
+  "pair_overlap_scale": "12229*2^-41",
+  "end_strip_scale": "1/700000000",
+  "legal_mass_lower": "q/2^25",
+  "next_pair_scale": "12230*2^-41 fails without terminal charge",
+  "height_log2_discount": 252471852351,
+  "R": 155816294806794960842,
+  "annular_coefficient": 712,
+  "log2_addend": 162,
+  "effective_denominator_ratio_vs_359": "<2^(-288*M)"
+}

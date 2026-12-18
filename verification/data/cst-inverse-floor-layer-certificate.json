@@ -1,0 +1,27 @@
+{
+  "radius": 100000000000,
+  "positive_prefix_max_length": 546,
+  "inverse_floor_length": 548,
+  "low_layers_directly_verified": {
+    "layer_start": 1,
+    "layer_stop": 10000,
+    "bad_total": 0,
+    "artifacts": [
+      "data/cst-small-seed-verification-1-1000.json",
+      "data/cst-small-seed-verification-1001-10000.json"
+    ]
+  },
+  "high_layer_start": 10001,
+  "high_layer_stop_inclusive": 190535,
+  "first_q0_over_D_at_or_above_radius": {
+    "n": 190536,
+    "weight": 190537,
+    "length": 301994,
+    "q0_over_D_floor": 710220447737
+  },
+  "reproduction_script": "cst_inverse_layer_certificate.py",
+  "theorem": "For 10001<=n<=190535, exact recurrence evaluation gives q0/D<1e11. Since every first-crossing realizer of length at least 548 is odd and at least 1e11, no non-descending least realizer exists in these layers. Together with direct verification through layer 10000, this certifies coefficient-stopping descent through layer n=190535 (weight 190536).",
+  "fast_recurrence_scan": "data/cst-inverse-layer-scan-190537.json",
+  "fast_recurrence_scan_source": "cst_inverse_layer_scan.cpp",
+  "fast_scan_seconds": 2.1393
+}

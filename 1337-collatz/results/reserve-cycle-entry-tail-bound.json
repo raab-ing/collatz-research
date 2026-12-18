@@ -1,0 +1,27 @@
+{
+  "core_entries": 27,
+  "exceptions": [
+    {
+      "d": -36,
+      "s": 23,
+      "C": 53,
+      "even_cap": 1,
+      "larger_f_excluded": true,
+      "greater_reserves_excluded": true,
+      "visited": 7,
+      "max_tail_odds": 3,
+      "residual_states": []
+    },
+    {
+      "d": -33,
+      "s": 25,
+      "C": 53,
+      "even_cap": 5,
+      "larger_f_excluded": true,
+      "greater_reserves_excluded": true,
+      "visited": 80,
+      "max_tail_odds": 10,
+      "residual_states": []
+    }
+  ]
+}

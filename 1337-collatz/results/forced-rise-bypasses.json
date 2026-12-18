@@ -1,0 +1,54 @@
+[
+  {
+    "gaps": [
+      4,
+      3
+    ],
+    "shadow_trace": [
+      11,
+      59
+    ],
+    "shift_constant": 70,
+    "odd_tail": 13,
+    "fall_class": [
+      140043,
+      1062882
+    ],
+    "power_mod": 91106,
+    "congruence_left": 128,
+    "congruence_right": 128,
+    "fall_mod_486": 75,
+    "slope": [
+      1048576,
+      1594323
+    ],
+    "slope_below_2_over_3": true
+  },
+  {
+    "gaps": [
+      6,
+      0,
+      3
+    ],
+    "shadow_trace": [
+      43,
+      29,
+      155
+    ],
+    "shift_constant": 358,
+    "odd_tail": 17,
+    "fall_class": [
+      67740059,
+      86093442
+    ],
+    "power_mod": 51944648,
+    "congruence_left": 512,
+    "congruence_right": 512,
+    "fall_mod_486": 407,
+    "slope": [
+      67108864,
+      129140163
+    ],
+    "slope_below_2_over_3": true
+  }
+]

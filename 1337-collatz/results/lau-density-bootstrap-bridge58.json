@@ -1,0 +1,91 @@
+{
+  "bootstrap_D_F": 102405306002,
+  "bootstrap_A": "17/10",
+  "terminal_fourier": "original Lau",
+  "propagation": {
+    "track": "B5-R2 at the d=2^78 bridge period",
+    "E_target": 79,
+    "bits_saved_vs_lau": 84,
+    "j0": 441,
+    "D0": "283341988972178712821760",
+    "delta_j0": "18889465931478580854784",
+    "d0": "302231454903657293676544",
+    "log2_d0_enclosure": [
+      "77.999999",
+      "78.000001"
+    ],
+    "log2_317_200_d0_enclosure": [
+      "78.664482",
+      "78.664483"
+    ],
+    "headline_inequality_verified": true,
+    "window": {
+      "y_star": 4412,
+      "interval": "(19/32, 20/32]",
+      "width": "1/32",
+      "M0_eff_lo_dec": "0.08519745"
+    },
+    "fix3_prephase": {
+      "full_pre_def_sum_ub": "3.0075e-19",
+      "def_glob_ub": "7.4680e-10",
+      "loss_M0_ub": "4.8998e-6",
+      "Delta_tot": "4960199650764",
+      "direct_s_j0_ge_4_pow_delta_j0": true,
+      "direct_16_2_tail_lt_2_neg10000": true
+    },
+    "phase2": {
+      "R_prop_steps": 200,
+      "g_prop": "28/25",
+      "alpha_0_ub": "0.00001363",
+      "sum_alpha_ub": "0.00016494",
+      "sum_beta_ub": "8.6729e-5",
+      "c_at_J1_lo": "0.29165167",
+      "d_prev_at_J1_ub": "3.8648e-9",
+      "d_J1_bit_length": 107
+    },
+    "fix6_phase3_tail": {
+      "M_Delta": 201,
+      "r_alpha_ub": "0.98823042",
+      "r_beta_ub": "0.99659055",
+      "alpha_tail_sum_ub": "2.2084e-14",
+      "beta_tail_sum_ub": "3.3724e-7",
+      "d_tilde_0_ub": "7.8848e-9",
+      "ode_tail_side_conditions_verified": true,
+      "c_final_lo": "0.29164936",
+      "Z_final_lo": "8.5059e-2",
+      "Z_final_gt_2_neg28": true
+    },
+    "fix4_prop_6_11": {
+      "J1": 641,
+      "Jc": 45641,
+      "R_Jc": 844,
+      "log2_delta_Jc_lo": "752.6879",
+      "log2_cap_term_ub": "-70.2100",
+      "log2_cap_term_smooth_ub": "-69.2279",
+      "log2_Mo_term_ub": "-257.1825",
+      "log2_deg6_term_ub": "-3625.1677",
+      "log2_total_T_Jc_smooth_ub": "-69.2279",
+      "cap_step_ratio_ub": "0.997605",
+      "Mo_step_ratio_ub": "0.991436",
+      "deg6_step_ratio_ub": "0.951494",
+      "lt_2_neg29_for_all_j_ge_Jc": true
+    },
+    "fix5_section_8_and_downstream": {
+      "repaired_lemma_8_1_2_all_j_ge_Jc": true,
+      "lemma_6_8_ratio_closed_ub": "8.711e-110",
+      "prop_7_4_B_Jc_bit_length": 760,
+      "prop_7_4_verified": true
+    }
+  },
+  "bridge": {
+    "d": "302231454903657293676544",
+    "L": "90071992547409920",
+    "k": "302231454903657293676544",
+    "d_lo_crit": 6361920,
+    "d_hi_crit": 12723840,
+    "sub_count": 86,
+    "coefficient_gt": "6396/10000000",
+    "tower_ceiling": 58,
+    "census_log2_denominator_addend": 186
+  }
+}

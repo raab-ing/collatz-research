@@ -1,0 +1,88 @@
+{
+  "propagation": {
+    "name": "H24 Tier 1C with segmented terminal clocks",
+    "D0": "1526000000000",
+    "delta_1": "188003200000",
+    "log2_delta_1_enclosure": [
+      "37.451966",
+      "37.451967"
+    ],
+    "d0": "1714003200000",
+    "q_sel": 13,
+    "y_sel": 481580,
+    "log2_d0_enclosure": [
+      "40.640506",
+      "40.640507"
+    ],
+    "log2_1step_enclosure": [
+      "41.304989",
+      "41.304990"
+    ],
+    "E_1step": 43,
+    "M0_eff_lo": "6.71940e-4",
+    "H0_ub": "4.64978e+2",
+    "eps_A3_lo": "5.12157e-6",
+    "fix_4_1_neg_lc_knots_clamped": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "c_final_lo": "0.000363",
+    "Z_final_lo": "1.31786e-7",
+    "Jc": 1326,
+    "log2_d_Jc_enclosure": [
+      "102.9425",
+      "102.9426"
+    ],
+    "fix_4_2_log2_B_true_ub": "108.339953",
+    "B_bits": 109,
+    "fix_4_3_lemma_6_8_ratio_ub": "2.185e-12",
+    "fix_4_4_T_Jc_ub": "3.162e-12",
+    "fix_4_5_C_acc_ub": "169.8077",
+    "C_acc": 170,
+    "fix_4_5_C_ord_ub": "438.9464",
+    "C_ord": 439,
+    "prop_7_1_linear_excess_ub": "2.273e-13"
+  },
+  "seed": {
+    "tier": "3B",
+    "name": "Rounded 24-phase W1 integer-degree envelope with weak-L2 selector",
+    "L": "2379900000",
+    "k": "1196814272383",
+    "d_crit_range": [
+      1365,
+      2318
+    ],
+    "integer_degree_buckets_including_crossing": 2059,
+    "last_beta_ge_one": "1.000109653845",
+    "first_beta_lt_one": "0.999249426462",
+    "max_margin_k": "1211918088528",
+    "max_margin_lo": "7.36536e+7",
+    "margin_lo": "1.8488e-3",
+    "log2_3_DA_ub": "31.812703",
+    "E_target": 32,
+    "bits_saved_vs_lau": 131,
+    "D_A": "2^(2^(2^32))"
+  },
+  "count": {
+    "uniform_log2_addend": 206,
+    "seed_log2_discount": "1896905742054",
+    "terminal_mass_gt": "1/55000000"
+  },
+  "fourier_input": {
+    "A_b": "173/100",
+    "DF_b": 422300,
+    "DF_eff": "105574941290891/250000000",
+    "ladder": "H <= 24 zero-Case-3 B3, geometric lift + multi-threshold base case"
+  },
+  "window_input": {
+    "M0_lo": "349141/500000000",
+    "valid_for_D_ge": 343,
+    "source": "scripts/lau_density_window_ind.py"
+  }
+}

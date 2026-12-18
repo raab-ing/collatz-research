@@ -1,0 +1,89 @@
+[
+  {
+    "n": 52413343,
+    "m": 49082087,
+    "arrival": [
+      1,
+      78620015,
+      1,
+      "EEOOEOOOEOOO",
+      49082087
+    ],
+    "descent": [
+      18,
+      35418956,
+      11
+    ],
+    "nodes_4_then_3": [
+      9,
+      63
+    ],
+    "precision": 7,
+    "exponents_start": [
+      18,
+      7
+    ],
+    "exponents_source": [
+      29,
+      0
+    ]
+  },
+  {
+    "n": 513590175,
+    "m": 347064815,
+    "arrival": [
+      31,
+      833896091,
+      20,
+      "EEOOEOOOEOOOO",
+      520597223
+    ],
+    "descent": [
+      46,
+      500902612,
+      29
+    ],
+    "nodes_4_then_3": [
+      192,
+      55
+    ],
+    "precision": 4,
+    "exponents_start": [
+      46,
+      4
+    ],
+    "exponents_source": [
+      28,
+      15
+    ]
+  },
+  {
+    "n": 1359807391,
+    "m": 1033769703,
+    "arrival": [
+      34,
+      2483848766,
+      22,
+      "EEOOOEOOOEOOO",
+      1550654555
+    ],
+    "descent": [
+      35,
+      1241924383,
+      22
+    ],
+    "nodes_4_then_3": [
+      221,
+      11
+    ],
+    "precision": 4,
+    "exponents_start": [
+      35,
+      4
+    ],
+    "exponents_source": [
+      14,
+      17
+    ]
+  }
+]

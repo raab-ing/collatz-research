@@ -1,0 +1,236 @@
+[
+  {
+    "J": 586264931,
+    "empty_intervals": 0,
+    "first": 76,
+    "last": 853,
+    "numerator": 24320,
+    "width": 617121040,
+    "witness": null
+  },
+  {
+    "J": 589350535,
+    "empty_intervals": 0,
+    "first": 76,
+    "last": 849,
+    "numerator": 24448,
+    "width": 617121040,
+    "witness": null
+  },
+  {
+    "J": 592436140,
+    "empty_intervals": 0,
+    "first": 76,
+    "last": 844,
+    "numerator": 24576,
+    "width": 617121040,
+    "witness": null
+  },
+  {
+    "J": 595521745,
+    "empty_intervals": 1,
+    "first": 75,
+    "last": 840,
+    "numerator": 24704,
+    "width": 617121040,
+    "witness": {
+      "a": 10799618,
+      "j0": 83,
+      "j1": 82,
+      "saving": "595521745",
+      "v": 84
+    }
+  },
+  {
+    "J": 598607350,
+    "empty_intervals": 1,
+    "first": 75,
+    "last": 836,
+    "numerator": 24832,
+    "width": 617121040,
+    "witness": {
+      "a": 9256815,
+      "j0": 97,
+      "j1": 96,
+      "saving": "598607350",
+      "v": 98
+    }
+  },
+  {
+    "J": 601692955,
+    "empty_intervals": 5,
+    "first": 75,
+    "last": 831,
+    "numerator": 24960,
+    "width": 617121040,
+    "witness": {
+      "a": 7714013,
+      "j0": 75,
+      "j1": 74,
+      "saving": "0",
+      "v": 75
+    }
+  },
+  {
+    "J": 604778560,
+    "empty_intervals": 27,
+    "first": 74,
+    "last": 827,
+    "numerator": 25088,
+    "width": 617121040,
+    "witness": {
+      "a": 6171210,
+      "j0": 74,
+      "j1": 73,
+      "saving": "0",
+      "v": 74
+    }
+  },
+  {
+    "J": 607864165,
+    "empty_intervals": 60,
+    "first": 74,
+    "last": 823,
+    "numerator": 25216,
+    "width": 617121040,
+    "witness": {
+      "a": 4628408,
+      "j0": 74,
+      "j1": 73,
+      "saving": "0",
+      "v": 74
+    }
+  },
+  {
+    "J": 610949770,
+    "empty_intervals": 128,
+    "first": 73,
+    "last": 819,
+    "numerator": 25344,
+    "width": 617121040,
+    "witness": {
+      "a": 3085605,
+      "j0": 74,
+      "j1": 73,
+      "saving": "0",
+      "v": 73
+    }
+  },
+  {
+    "J": 586264931,
+    "empty_intervals": 0,
+    "first": 76,
+    "last": 853,
+    "numerator": 24320,
+    "width": 617120976,
+    "witness": null
+  },
+  {
+    "J": 589350535,
+    "empty_intervals": 0,
+    "first": 76,
+    "last": 849,
+    "numerator": 24448,
+    "width": 617120976,
+    "witness": null
+  },
+  {
+    "J": 592436140,
+    "empty_intervals": 0,
+    "first": 76,
+    "last": 844,
+    "numerator": 24576,
+    "width": 617120976,
+    "witness": null
+  },
+  {
+    "J": 595521745,
+    "empty_intervals": 1,
+    "first": 75,
+    "last": 840,
+    "numerator": 24704,
+    "width": 617120976,
+    "witness": {
+      "a": 10799586,
+      "j0": 83,
+      "j1": 82,
+      "saving": "595521745",
+      "v": 84
+    }
+  },
+  {
+    "J": 598607350,
+    "empty_intervals": 1,
+    "first": 75,
+    "last": 836,
+    "numerator": 24832,
+    "width": 617120976,
+    "witness": {
+      "a": 9256783,
+      "j0": 98,
+      "j1": 97,
+      "saving": "598607350",
+      "v": 99
+    }
+  },
+  {
+    "J": 601692955,
+    "empty_intervals": 6,
+    "first": 75,
+    "last": 831,
+    "numerator": 24960,
+    "width": 617120976,
+    "witness": {
+      "a": 7713981,
+      "j0": 75,
+      "j1": 74,
+      "saving": "0",
+      "v": 75
+    }
+  },
+  {
+    "J": 604778560,
+    "empty_intervals": 27,
+    "first": 74,
+    "last": 827,
+    "numerator": 25088,
+    "width": 617120976,
+    "witness": {
+      "a": 6171178,
+      "j0": 74,
+      "j1": 73,
+      "saving": "0",
+      "v": 74
+    }
+  },
+  {
+    "J": 607864165,
+    "empty_intervals": 60,
+    "first": 74,
+    "last": 823,
+    "numerator": 25216,
+    "width": 617120976,
+    "witness": {
+      "a": 4628376,
+      "j0": 74,
+      "j1": 73,
+      "saving": "0",
+      "v": 74
+    }
+  },
+  {
+    "J": 610949770,
+    "empty_intervals": 128,
+    "first": 73,
+    "last": 819,
+    "numerator": 25344,
+    "width": 617120976,
+    "witness": {
+      "a": 3085573,
+      "j0": 74,
+      "j1": 73,
+      "saving": "0",
+      "v": 73
+    }
+  }
+]

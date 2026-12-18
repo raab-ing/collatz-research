@@ -1,0 +1,1004 @@
+{
+  "schema": "cst-prefix-memory-factorization/v1",
+  "theorem": "on strict upper-record layers, the shift-three resonance is exactly sum_s (s-1) C^+_{k-1-s}(d-2)/F * Psi(s) * Phi_{k,s}, where Phi is the additive-memory characteristic of the positive prefix",
+  "rows": [
+    {
+      "length": 27,
+      "crossing_weight": 17,
+      "decomposition_population": "312455",
+      "resonance_abs": 0.3049331714890583,
+      "resonance_real": -0.30081361288429603,
+      "resonance_imag": 0.04995407268554111,
+      "nonzero_gap_sums": 9,
+      "first_term_values": [
+        {
+          "gap_sum": 3,
+          "per_pair_ratio": 0.1633291193931926,
+          "memory_characteristic_real": 0.19854809996668887,
+          "memory_characteristic_imag": -0.9303453879170029,
+          "memory_characteristic_abs": 0.9512958997172336,
+          "contribution_real": -0.24090562024755868,
+          "contribution_imag": 0.15616537914453338
+        },
+        {
+          "gap_sum": 4,
+          "per_pair_ratio": 0.10688259109311742,
+          "memory_characteristic_real": 0.26396712130770844,
+          "memory_characteristic_imag": -0.9174062573719041,
+          "memory_characteristic_abs": 0.9546270906467105,
+          "contribution_real": -0.06215169947996195,
+          "contribution_imag": -0.12201563467128204
+        },
+        {
+          "gap_sum": 5,
+          "per_pair_ratio": 0.0504360627930422,
+          "memory_characteristic_real": 0.371474057979181,
+          "memory_characteristic_imag": -0.8888425097043787,
+          "memory_characteristic_abs": 0.9633452043837134,
+          "contribution_real": -0.01227428517570915,
+          "contribution_imag": 0.011367652542647442
+        },
+        {
+          "gap_sum": 6,
+          "per_pair_ratio": 0.019737242162871454,
+          "memory_characteristic_real": 0.46837132484924104,
+          "memory_characteristic_imag": -0.8508514986763579,
+          "memory_characteristic_abs": 0.9712466065530615,
+          "contribution_real": 0.01459783994608926,
+          "contribution_imag": 0.005040688264461758
+        },
+        {
+          "gap_sum": 7,
+          "per_pair_ratio": 0.0062985069850058405,
+          "memory_characteristic_real": 0.5580796712952298,
+          "memory_characteristic_imag": -0.8053944458083327,
+          "memory_characteristic_abs": 0.9798536282791952,
+          "contribution_real": 0.0002535532115563105,
+          "contribution_imag": 0.0011810650756505243
+        },
+        {
+          "gap_sum": 8,
+          "per_pair_ratio": 0.0016322350418460259,
+          "memory_characteristic_real": 0.6317057156570632,
+          "memory_characteristic_imag": -0.7581661263859228,
+          "memory_characteristic_abs": 0.9868474990558761,
+          "contribution_real": 0.00024553081862988544,
+          "contribution_imag": -0.00164341410796392
+        },
+        {
+          "gap_sum": 9,
+          "per_pair_ratio": 0.0003264470083692052,
+          "memory_characteristic_real": 0.6904548176558032,
+          "memory_characteristic_imag": -0.7120926827328123,
+          "memory_characteristic_abs": 0.9918688643292127,
+          "contribution_real": -0.0005879924828011018,
+          "contribution_imag": -8.263985187850878e-05
+        },
+        {
+          "gap_sum": 10,
+          "per_pair_ratio": 4.480645212910659e-05,
+          "memory_characteristic_real": 0.7409397184306025,
+          "memory_characteristic_imag": -0.6660691221508545,
+          "memory_characteristic_abs": 0.9963130742045044,
+          "contribution_real": 1.0152557578447948e-05,
+          "contribution_imag": -5.9248808333516956e-05
+        },
+        {
+          "gap_sum": 11,
+          "per_pair_ratio": 3.2004608663647563e-06,
+          "memory_characteristic_real": 0.7837056307879109,
+          "memory_characteristic_imag": -0.6211324208824741,
+          "memory_characteristic_abs": 1.0,
+          "contribution_real": -1.0920321190176852e-06,
+          "contribution_imag": 2.250977059985934e-07
+        }
+      ],
+      "joint_automaton_complex_error": 4.657336792487875e-16
+    },
+    {
+      "length": 46,
+      "crossing_weight": 29,
+      "decomposition_population": "38036848410",
+      "resonance_abs": 0.25969521139518476,
+      "resonance_real": -0.22165989667956337,
+      "resonance_imag": 0.13530888006925115,
+      "nonzero_gap_sums": 16,
+      "first_term_values": [
+        {
+          "gap_sum": 3,
+          "per_pair_ratio": 0.15046016758042968,
+          "memory_characteristic_real": -0.15809594011516256,
+          "memory_characteristic_imag": -0.867361088472212,
+          "memory_characteristic_abs": 0.8816516228514512,
+          "contribution_real": -0.1394313733693992,
+          "contribution_imag": 0.2015901699927641
+        },
+        {
+          "gap_sum": 4,
+          "per_pair_ratio": 0.10052241623138199,
+          "memory_characteristic_real": -0.09304733930405922,
+          "memory_characteristic_imag": -0.8808805993183613,
+          "memory_characteristic_abs": 0.8857812583290753,
+          "contribution_real": -0.09028825523531149,
+          "contribution_imag": -0.07827868499038883
+        },
+        {
+          "gap_sum": 5,
+          "per_pair_ratio": 0.05058466488233429,
+          "memory_characteristic_real": 0.017765035053767232,
+          "memory_characteristic_imag": -0.8971189843012197,
+          "memory_characteristic_abs": 0.8972948614943215,
+          "contribution_real": -0.006764928864516993,
+          "contribution_imag": 0.014088529763742308
+        },
+        {
+          "gap_sum": 6,
+          "per_pair_ratio": 0.02221117971955553,
+          "memory_characteristic_real": 0.12611618533460894,
+          "memory_characteristic_imag": -0.9009348617907653,
+          "memory_characteristic_abs": 0.9097191420396181,
+          "contribution_real": 0.016270267757005744,
+          "contribution_imag": -0.0005149941815427179
+        },
+        {
+          "gap_sum": 7,
+          "per_pair_ratio": 0.008619629588286387,
+          "memory_characteristic_real": 0.23136466423318738,
+          "memory_characteristic_imag": -0.8947047513583166,
+          "memory_characteristic_abs": 0.9241353796705777,
+          "contribution_real": 0.0008339753034891684,
+          "contribution_imag": 0.0013173394765258575
+        },
+        {
+          "gap_sum": 8,
+          "per_pair_ratio": 0.003027683333767557,
+          "memory_characteristic_real": 0.3241066752519441,
+          "memory_characteristic_imag": -0.8798185592317102,
+          "memory_characteristic_abs": 0.9376171042122853,
+          "contribution_real": -0.0005628507588423687,
+          "contribution_imag": -0.0028738928204470127
+        },
+        {
+          "gap_sum": 9,
+          "per_pair_ratio": 0.0009662118849556915,
+          "memory_characteristic_real": 0.40421981069672636,
+          "memory_characteristic_imag": -0.8592898522428577,
+          "memory_characteristic_abs": 0.9496171362855925,
+          "contribution_real": -0.0016520867173957566,
+          "contribution_imag": 0.0003188304353898423
+        },
+        {
+          "gap_sum": 10,
+          "per_pair_ratio": 0.00027928825452339833,
+          "memory_characteristic_real": 0.4736989775931397,
+          "memory_characteristic_imag": -0.8353916375542569,
+          "memory_characteristic_abs": 0.9603488477987407,
+          "contribution_real": -5.505190128551066e-05,
+          "contribution_imag": -0.0003569474751195722
+        },
+        {
+          "gap_sum": 11,
+          "per_pair_ratio": 7.273620490788712e-05,
+          "memory_characteristic_real": 0.5328313516542416,
+          "memory_characteristic_imag": -0.8097032982077462,
+          "memory_characteristic_abs": 0.9692928765002807,
+          "contribution_real": -2.1292525135012723e-05,
+          "contribution_imag": 1.2244243025041975e-05
+        },
+        {
+          "gap_sum": 12,
+          "per_pair_ratio": 1.686956272200786e-05,
+          "memory_characteristic_real": 0.5831140040356165,
+          "memory_characteristic_imag": -0.7833288985922675,
+          "memory_characteristic_abs": 0.9765378154850041,
+          "contribution_real": 1.1654039687806573e-05,
+          "contribution_imag": 6.248358685193621e-06
+        },
+        {
+          "gap_sum": 13,
+          "per_pair_ratio": 3.422181527683513e-06,
+          "memory_characteristic_real": 0.6263399381412146,
+          "memory_characteristic_imag": -0.7568936372295809,
+          "memory_characteristic_abs": 0.9824406832930754,
+          "contribution_real": 7.784620579719678e-08,
+          "contribution_imag": 6.63816280509268e-07
+        },
+        {
+          "gap_sum": 14,
+          "per_pair_ratio": 5.916631093464455e-07,
+          "memory_characteristic_real": 0.6639209167759659,
+          "memory_characteristic_imag": -0.7307225305909879,
+          "memory_characteristic_abs": 0.98729245942929,
+          "contribution_real": 1.1679691473941248e-07,
+          "contribution_imag": -5.914844373742841e-07
+        },
+        {
+          "gap_sum": 15,
+          "per_pair_ratio": 8.386604393757659e-08,
+          "memory_characteristic_real": 0.6967948812897713,
+          "memory_characteristic_imag": -0.7049936632682269,
+          "memory_characteristic_abs": 0.9912311394624266,
+          "contribution_real": -1.506777429508843e-07,
+          "contribution_imag": -2.3024063114468904e-08
+        }
+      ],
+      "joint_automaton_complex_error": 7.580880525408319e-16
+    },
+    {
+      "length": 65,
+      "crossing_weight": 41,
+      "decomposition_population": "6113392816333320",
+      "resonance_abs": 0.23255471409678502,
+      "resonance_real": -0.165002674456177,
+      "resonance_imag": 0.16387743124343357,
+      "nonzero_gap_sums": 23,
+      "first_term_values": [
+        {
+          "gap_sum": 3,
+          "per_pair_ratio": 0.14557371646009445,
+          "memory_characteristic_real": -0.3315201173861996,
+          "memory_characteristic_imag": -0.7463709774829274,
+          "memory_characteristic_abs": 0.8166855112346367,
+          "contribution_real": -0.07890514244072702,
+          "contribution_imag": 0.20501620837042192
+        },
+        {
+          "gap_sum": 4,
+          "per_pair_ratio": 0.09799975118169876,
+          "memory_characteristic_real": -0.2744024472851983,
+          "memory_characteristic_imag": -0.7740555962995085,
+          "memory_characteristic_abs": 0.8212543876526284,
+          "contribution_real": -0.0958637115292825,
+          "contribution_imag": -0.04976583514952651
+        },
+        {
+          "gap_sum": 5,
+          "per_pair_ratio": 0.05042578590330307,
+          "memory_characteristic_real": -0.17529668382608232,
+          "memory_characteristic_imag": -0.8155723771694044,
+          "memory_characteristic_abs": 0.8341985553584799,
+          "contribution_real": -0.003106303930191164,
+          "contribution_imag": 0.014146902931054563
+        },
+        {
+          "gap_sum": 6,
+          "per_pair_ratio": 0.02298961204228809,
+          "memory_characteristic_real": -0.07453564975405477,
+          "memory_characteristic_imag": -0.8458097392792873,
+          "memory_characteristic_abs": 0.8490875562296005,
+          "contribution_real": 0.015202986826136258,
+          "contribution_imag": -0.004021836382761415
+        },
+        {
+          "gap_sum": 7,
+          "per_pair_ratio": 0.009460955756535092,
+          "memory_characteristic_real": 0.025916092173151713,
+          "memory_characteristic_imag": -0.8663361872477441,
+          "memory_characteristic_abs": 0.8667237352054492,
+          "contribution_real": 0.0011373224221736975,
+          "contribution_imag": 0.0011324843617244798
+        },
+        {
+          "gap_sum": 8,
+          "per_pair_ratio": 0.0036095432039253516,
+          "memory_characteristic_real": 0.11732266662049791,
+          "memory_characteristic_imag": -0.8760868532826819,
+          "memory_characteristic_abs": 0.8839076776438226,
+          "contribution_real": -0.0013216856610061985,
+          "contribution_imag": -0.003014263533241476
+        },
+        {
+          "gap_sum": 9,
+          "per_pair_ratio": 0.0012878884031020396,
+          "memory_characteristic_real": 0.19876002506988125,
+          "memory_characteristic_imag": -0.8776332597277471,
+          "memory_characteristic_abs": 0.8998587034341174,
+          "contribution_real": -0.0019510945634761774,
+          "contribution_imag": 0.0008425027635996153
+        },
+        {
+          "gap_sum": 10,
+          "per_pair_ratio": 0.000431293233470218,
+          "memory_characteristic_real": 0.2711722973305258,
+          "memory_characteristic_imag": -0.8733574899621527,
+          "memory_characteristic_abs": 0.9144876817718797,
+          "contribution_real": -0.00019096377296499363,
+          "contribution_imag": -0.000495582597634327
+        },
+        {
+          "gap_sum": 11,
+          "per_pair_ratio": 0.0001358478087806094,
+          "memory_characteristic_real": 0.33484658878262985,
+          "memory_characteristic_imag": -0.8647573548400194,
+          "memory_characteristic_abs": 0.9273227705439303,
+          "contribution_real": -3.257326322306543e-05,
+          "contribution_imag": 2.941268809294665e-05
+        },
+        {
+          "gap_sum": 12,
+          "per_pair_ratio": 4.0208537642511876e-05,
+          "memory_characteristic_real": 0.3909923337425219,
+          "memory_characteristic_imag": -0.8531467088825221,
+          "memory_characteristic_abs": 0.9384744599201954,
+          "contribution_real": 2.909329299326456e-05,
+          "contribution_imag": 8.427991675441075e-06
+        },
+        {
+          "gap_sum": 13,
+          "per_pair_ratio": 1.115387096586044e-05,
+          "memory_characteristic_real": 0.44087248574060334,
+          "memory_characteristic_imag": -0.8394760773927376,
+          "memory_characteristic_abs": 0.9482028439093588,
+          "contribution_real": 6.70237009961348e-07,
+          "contribution_imag": 1.9927853973959846e-06
+        },
+        {
+          "gap_sum": 14,
+          "per_pair_ratio": 2.8886083817188116e-06,
+          "memory_characteristic_real": 0.4854371113934241,
+          "memory_characteristic_imag": -0.8243842299840937,
+          "memory_characteristic_abs": 0.956691459021381,
+          "contribution_real": -2.9665392593232376e-08,
+          "contribution_imag": -2.8521095087593133e-06
+        },
+        {
+          "gap_sum": 15,
+          "per_pair_ratio": 6.947652445385444e-07,
+          "memory_characteristic_real": 0.5253825087809921,
+          "memory_characteristic_imag": -0.8083205477062708,
+          "memory_characteristic_abs": 0.9640585502847713,
+          "contribution_real": -1.2264891093584644e-06,
+          "contribution_imag": 6.330152111996613e-08
+        }
+      ],
+      "joint_automaton_complex_error": 2.0206364052201326e-16
+    },
+    {
+      "length": 149,
+      "crossing_weight": 94,
+      "decomposition_population": "1851651965537096155939804262166579952960",
+      "resonance_abs": 0.177031249289482,
+      "resonance_real": -0.0707100779543875,
+      "resonance_imag": 0.16229648209582104,
+      "nonzero_gap_sums": 54,
+      "first_term_values": [
+        {
+          "gap_sum": 3,
+          "per_pair_ratio": 0.1392489140169913,
+          "memory_characteristic_real": -0.467479855390994,
+          "memory_characteristic_imag": -0.4520365135424541,
+          "memory_characteristic_abs": 0.6502879552721256,
+          "contribution_real": 0.002809722605329107,
+          "contribution_imag": 0.16729448542297326
+        },
+        {
+          "gap_sum": 4,
+          "per_pair_ratio": 0.09464919615344584,
+          "memory_characteristic_real": -0.43331284385561153,
+          "memory_characteristic_imag": -0.49160723095227676,
+          "memory_characteristic_abs": 0.6553149549451796,
+          "contribution_real": -0.08284868777629714,
+          "contribution_imag": -0.008066462866807157
+        },
+        {
+          "gap_sum": 5,
+          "per_pair_ratio": 0.05004947828990039,
+          "memory_characteristic_real": -0.372717521593952,
+          "memory_characteristic_imag": -0.5561162512747126,
+          "memory_characteristic_abs": 0.6694651864249384,
+          "contribution_real": 0.001867593099948518,
+          "contribution_imag": 0.011384800360324795
+        },
+        {
+          "gap_sum": 6,
+          "per_pair_ratio": 0.023859268520536506,
+          "memory_characteristic_real": -0.3076328373238127,
+          "memory_characteristic_imag": -0.6140845486806132,
+          "memory_characteristic_abs": 0.6868317083013654,
+          "contribution_real": 0.010627494178656442,
+          "contribution_imag": -0.007832618344165817
+        },
+        {
+          "gap_sum": 7,
+          "per_pair_ratio": 0.010497468796985722,
+          "memory_characteristic_real": -0.2406340728219308,
+          "memory_characteristic_imag": -0.6654706818882851,
+          "memory_characteristic_abs": 0.7076411417206672,
+          "contribution_real": 0.0013355540665971836,
+          "contribution_imag": 0.0005747501264864866
+        },
+        {
+          "gap_sum": 8,
+          "per_pair_ratio": 0.00438298107087957,
+          "memory_characteristic_real": -0.1774468551984128,
+          "memory_characteristic_imag": -0.7067238720819357,
+          "memory_characteristic_abs": 0.728660426941309,
+          "contribution_real": -0.00234578078595508,
+          "contribution_imag": -0.0023133749735494953
+        },
+        {
+          "gap_sum": 9,
+          "per_pair_ratio": 0.0017564049200901406,
+          "memory_characteristic_real": -0.11938630370705343,
+          "memory_characteristic_imag": -0.7393135737018838,
+          "memory_characteristic_abs": 0.7488909465153678,
+          "contribution_real": -0.0016969901244716086,
+          "contribution_imag": 0.00171419306984214
+        },
+        {
+          "gap_sum": 10,
+          "per_pair_ratio": 0.0006800375487300703,
+          "memory_characteristic_real": -0.06641679914111065,
+          "memory_characteristic_imag": -0.7650937788354927,
+          "memory_characteristic_abs": 0.7679711463466088,
+          "contribution_real": -0.00048215247100894833,
+          "contribution_imag": -0.0005119366903398294
+        },
+        {
+          "gap_sum": 11,
+          "per_pair_ratio": 0.00025562893222634233,
+          "memory_characteristic_real": -0.018369134090951166,
+          "memory_characteristic_imag": -0.7852861893258192,
+          "memory_characteristic_abs": 0.7855010020573606,
+          "contribution_real": -3.001890615314793e-05,
+          "contribution_imag": 6.31861435525078e-05
+        },
+        {
+          "gap_sum": 12,
+          "per_pair_ratio": 9.355270028602932e-05,
+          "memory_characteristic_real": 0.025417813513178077,
+          "memory_characteristic_imag": -0.8011297764466397,
+          "memory_characteristic_abs": 0.8015328963637324,
+          "contribution_real": 5.9785741886898246e-05,
+          "contribution_imag": -6.969039804540063e-06
+        },
+        {
+          "gap_sum": 13,
+          "per_pair_ratio": 3.3392757753982724e-05,
+          "memory_characteristic_real": 0.06562522021426243,
+          "memory_characteristic_imag": -0.8135685150312947,
+          "memory_characteristic_abs": 0.8162110010152991,
+          "contribution_real": 3.6033338612567795e-06,
+          "contribution_imag": 4.046410750358628e-06
+        },
+        {
+          "gap_sum": 14,
+          "per_pair_ratio": 1.1639597067534726e-05,
+          "memory_characteristic_real": 0.10280987548609266,
+          "memory_characteristic_imag": -0.8232637174660818,
+          "memory_characteristic_abs": 0.8296583748709697,
+          "contribution_real": -4.04907524312045e-06,
+          "contribution_imag": -9.10752183246725e-06
+        },
+        {
+          "gap_sum": 15,
+          "per_pair_ratio": 3.965258607032855e-06,
+          "memory_characteristic_real": 0.1374196751617828,
+          "memory_characteristic_imag": -0.830699297878753,
+          "memory_characteristic_abs": 0.8419890086086772,
+          "contribution_real": -5.474585036336764e-06,
+          "contribution_imag": 2.739548179581317e-06
+        }
+      ],
+      "joint_automaton_complex_error": 1.8209011484034673e-15
+    },
+    {
+      "length": 233,
+      "crossing_weight": 147,
+      "decomposition_population": "993635499326765498246069027087455786762500240652152536226007160",
+      "resonance_abs": 0.15627184141749287,
+      "resonance_real": -0.04612174072081882,
+      "resonance_imag": 0.14931066088158476,
+      "nonzero_gap_sums": 85,
+      "first_term_values": [
+        {
+          "gap_sum": 3,
+          "per_pair_ratio": 0.1375621214500095,
+          "memory_characteristic_real": -0.4605779551460717,
+          "memory_characteristic_imag": -0.3540840401222559,
+          "memory_characteristic_abs": 0.5809540087096707,
+          "contribution_real": 0.01914053187729467,
+          "contribution_imag": 0.146422111405772
+        },
+        {
+          "gap_sum": 4,
+          "per_pair_ratio": 0.09373961819720947,
+          "memory_characteristic_real": -0.4344884109925371,
+          "memory_characteristic_imag": -0.39300617767325785,
+          "memory_characteristic_abs": 0.5858617882881287,
+          "contribution_real": -0.07369370115624041,
+          "contribution_imag": 0.001177228741714248
+        },
+        {
+          "gap_sum": 5,
+          "per_pair_ratio": 0.04991711494440943,
+          "memory_characteristic_real": -0.3880780830783134,
+          "memory_characteristic_imag": -0.456978251885714,
+          "memory_characteristic_abs": 0.5995279153319396,
+          "contribution_real": 0.002809871845276996,
+          "contribution_imag": 0.009913899064181643
+        },
+        {
+          "gap_sum": 6,
+          "per_pair_ratio": 0.024064398451300463,
+          "memory_characteristic_real": -0.33754777825697685,
+          "memory_characteristic_imag": -0.5157662866594894,
+          "memory_characteristic_abs": 0.616403573205688,
+          "contribution_real": 0.008741957189318339,
+          "contribution_imag": -0.008147653750312555
+        },
+        {
+          "gap_sum": 7,
+          "per_pair_ratio": 0.010762123053422048,
+          "memory_characteristic_real": -0.2853673519016093,
+          "memory_characteristic_imag": -0.5689577752503784,
+          "memory_characteristic_abs": 0.6365119602562053,
+          "contribution_real": 0.0012853995330799116,
+          "contribution_imag": 0.0003814317473026469
+        },
+        {
+          "gap_sum": 8,
+          "per_pair_ratio": 0.004590943086313685,
+          "memory_characteristic_real": -0.23610915478764957,
+          "memory_characteristic_imag": -0.6129120062720493,
+          "memory_characteristic_abs": 0.656817067688536,
+          "contribution_real": -0.002463618429174311,
+          "contribution_imag": -0.0018991755841530245
+        },
+        {
+          "gap_sum": 9,
+          "per_pair_ratio": 0.0018897860151820055,
+          "memory_characteristic_real": -0.19098819010846085,
+          "memory_characteristic_imag": -0.6488390560645713,
+          "memory_characteristic_abs": 0.6763642579525248,
+          "contribution_real": -0.0014263180566874314,
+          "contribution_imag": 0.0018600133281721325
+        },
+        {
+          "gap_sum": 10,
+          "per_pair_ratio": 0.000755852434900785,
+          "memory_characteristic_real": -0.15005903377956395,
+          "memory_characteristic_imag": -0.6784050981417739,
+          "memory_characteristic_abs": 0.6948029870428063,
+          "contribution_real": -0.0005479826411084828,
+          "contribution_imag": -0.00044700068995722256
+        },
+        {
+          "gap_sum": 11,
+          "per_pair_ratio": 0.000295236843931205,
+          "memory_characteristic_real": -0.11313750778899113,
+          "memory_characteristic_imag": -0.7027618840278738,
+          "memory_characteristic_abs": 0.711810621802675,
+          "contribution_real": -2.2145244139544165e-05,
+          "contribution_imag": 6.978440636364371e-05
+        },
+        {
+          "gap_sum": 12,
+          "per_pair_ratio": 0.00011296187207847938,
+          "memory_characteristic_real": -0.07965627755062102,
+          "memory_characteristic_imag": -0.7230798140985737,
+          "memory_characteristic_abs": 0.7274541498335476,
+          "contribution_real": 6.378671200709916e-05,
+          "contribution_imag": -1.6796644588871293e-05
+        },
+        {
+          "gap_sum": 13,
+          "per_pair_ratio": 4.242596208484182e-05,
+          "memory_characteristic_real": -0.049026146836748094,
+          "memory_characteristic_imag": -0.7402537468894814,
+          "memory_characteristic_abs": 0.7418754429535829,
+          "contribution_real": 4.799175166312327e-06,
+          "contribution_imag": 4.0147414446509066e-06
+        },
+        {
+          "gap_sum": 14,
+          "per_pair_ratio": 1.5665435811562646e-05,
+          "memory_characteristic_real": -0.020749553555540725,
+          "memory_characteristic_imag": -0.7549156093778692,
+          "memory_characteristic_abs": 0.7552007158730146,
+          "contribution_real": -6.589792820371933e-06,
+          "contribution_imag": -1.0279655561548047e-05
+        },
+        {
+          "gap_sum": 15,
+          "per_pair_ratio": 5.693262290868316e-06,
+          "memory_characteristic_real": 0.005580130925967957,
+          "memory_characteristic_imag": -0.7675269007799619,
+          "memory_characteristic_abs": 0.7675471850525181,
+          "contribution_real": -6.518150680766963e-06,
+          "contribution_imag": 4.659753897659301e-06
+        }
+      ],
+      "joint_automaton_complex_error": 1.8325118278696578e-15
+    },
+    {
+      "length": 317,
+      "crossing_weight": 200,
+      "decomposition_population": "656806675415484094200100898233709221596805033311728420917526057942832163142676382702260",
+      "resonance_abs": 0.14599623533871228,
+      "resonance_real": -0.03611447912117452,
+      "resonance_imag": 0.1414589874517802,
+      "nonzero_gap_sums": 116,
+      "first_term_values": [
+        {
+          "gap_sum": 3,
+          "per_pair_ratio": 0.13678052085978487,
+          "memory_characteristic_real": -0.4489128871960316,
+          "memory_characteristic_imag": -0.31036160963600007,
+          "memory_characteristic_abs": 0.5457537072952651,
+          "contribution_real": 0.024760826191673004,
+          "contribution_imag": 0.135691739397222
+        },
+        {
+          "gap_sum": 4,
+          "per_pair_ratio": 0.09331589125847488,
+          "memory_characteristic_real": -0.4264228791208804,
+          "memory_characteristic_imag": -0.34818832859849114,
+          "memory_characteristic_abs": 0.550519376598092,
+          "contribution_real": -0.06879128541012029,
+          "contribution_imag": 0.004584306678850826
+        },
+        {
+          "gap_sum": 5,
+          "per_pair_ratio": 0.0498512616571649,
+          "memory_characteristic_real": -0.38638594261755055,
+          "memory_characteristic_imag": -0.41044789437268214,
+          "memory_characteristic_abs": 0.5637034421106736,
+          "contribution_real": 0.0031111332622141457,
+          "contribution_imag": 0.009162078749224385
+        },
+        {
+          "gap_sum": 6,
+          "per_pair_ratio": 0.02415557611861105,
+          "memory_characteristic_real": -0.34254924656630703,
+          "memory_characteristic_imag": -0.46800187144275157,
+          "memory_characteristic_abs": 0.5799704630384743,
+          "contribution_real": 0.007842544582889285,
+          "contribution_imag": -0.008116521480554091
+        },
+        {
+          "gap_sum": 7,
+          "per_pair_ratio": 0.010882910453436902,
+          "memory_characteristic_real": -0.29730872763153104,
+          "memory_characteristic_imag": -0.5202908895620427,
+          "memory_characteristic_abs": 0.5992454332634849,
+          "contribution_real": 0.001241613486720151,
+          "contribution_imag": 0.00029624188659454684
+        },
+        {
+          "gap_sum": 8,
+          "per_pair_ratio": 0.00468734047226602,
+          "memory_characteristic_real": -0.25472643411992024,
+          "memory_characteristic_imag": -0.5637523591410507,
+          "memory_characteristic_abs": 0.6186293548454925,
+          "contribution_real": -0.0024687577960031343,
+          "contribution_imag": -0.0016891764582415694
+        },
+        {
+          "gap_sum": 9,
+          "per_pair_ratio": 0.001952638406571717,
+          "memory_characteristic_real": -0.21595641333513804,
+          "memory_characteristic_imag": -0.5995021707553192,
+          "memory_characteristic_abs": 0.637212700125254,
+          "contribution_real": -0.0012783456767006406,
+          "contribution_imag": 0.0018899704855318024
+        },
+        {
+          "gap_sum": 10,
+          "per_pair_ratio": 0.0007922729086770485,
+          "memory_characteristic_real": -0.18107995345106817,
+          "memory_characteristic_imag": -0.6291281190343907,
+          "memory_characteristic_abs": 0.6546694889038219,
+          "contribution_real": -0.0005677521436848255,
+          "contribution_imag": -0.00040677405087564955
+        },
+        {
+          "gap_sum": 11,
+          "per_pair_ratio": 0.00031470141991009516,
+          "memory_characteristic_real": -0.14990680281651117,
+          "memory_characteristic_imag": -0.6537601764512162,
+          "memory_characteristic_abs": 0.670726783306134,
+          "contribution_real": -1.758720442142957e-05,
+          "contribution_imag": 7.140241670034447e-05
+        },
+        {
+          "gap_sum": 12,
+          "per_pair_ratio": 0.00012275643089396478,
+          "memory_characteristic_real": -0.1219076049243714,
+          "memory_characteristic_imag": -0.6745400662409854,
+          "memory_characteristic_abs": 0.685467552188132,
+          "contribution_real": 6.397372736871519e-05,
+          "contribution_imag": -2.1666783525711823e-05
+        },
+        {
+          "gap_sum": 13,
+          "per_pair_ratio": 4.712563397151373e-05,
+          "memory_characteristic_real": -0.0965296742619294,
+          "memory_characteristic_imag": -0.6923433744643187,
+          "memory_characteristic_abs": 0.6990402893809154,
+          "contribution_real": 5.313797743249957e-06,
+          "contribution_imag": 3.827631217956506e-06
+        },
+        {
+          "gap_sum": 14,
+          "per_pair_ratio": 1.783381465050234e-05,
+          "memory_characteristic_real": -0.073298846029332,
+          "memory_characteristic_imag": -0.7077930024546802,
+          "memory_characteristic_abs": 0.7115782846272382,
+          "contribution_real": -7.88241243454516e-06,
+          "contribution_imag": -1.0460311896656292e-05
+        },
+        {
+          "gap_sum": 15,
+          "per_pair_ratio": 6.660967129530191e-06,
+          "memory_characteristic_real": -0.05182406064580547,
+          "memory_characteristic_imag": -0.7213449496287189,
+          "memory_characteristic_abs": 0.723204168694207,
+          "contribution_real": -6.757744635674213e-06,
+          "contribution_imag": 5.687805288047766e-06
+        }
+      ],
+      "joint_automaton_complex_error": 2.6524007038628485e-15
+    },
+    {
+      "length": 401,
+      "crossing_weight": 253,
+      "decomposition_population": "484191448994484140914487401835997466375231964300210692319031468405637828920909218877274033366812531028910004800",
+      "resonance_abs": 0.139955636473026,
+      "resonance_real": -0.030796899600897286,
+      "resonance_imag": 0.13652520337118002,
+      "nonzero_gap_sums": 147,
+      "first_term_values": [
+        {
+          "gap_sum": 3,
+          "per_pair_ratio": 0.13632963185320165,
+          "memory_characteristic_real": -0.4400581699751337,
+          "memory_characteristic_imag": -0.2860049052449895,
+          "memory_characteristic_abs": 0.5248333057134037,
+          "contribution_real": 0.02744046787790886,
+          "contribution_imag": 0.1293287132071734
+        },
+        {
+          "gap_sum": 4,
+          "per_pair_ratio": 0.09307080330154716,
+          "memory_characteristic_real": -0.41955831166476404,
+          "memory_characteristic_imag": -0.3229961588856839,
+          "memory_characteristic_abs": 0.5294862562351295,
+          "contribution_real": -0.06583617301012204,
+          "contribution_imag": 0.006286613861935891
+        },
+        {
+          "gap_sum": 5,
+          "per_pair_ratio": 0.04981197474989266,
+          "memory_characteristic_real": -0.3830480530318853,
+          "memory_characteristic_imag": -0.3838870876986575,
+          "memory_characteristic_abs": 0.5423053632717224,
+          "contribution_real": 0.0032456134208954167,
+          "contribution_imag": 0.008716616558176404
+        },
+        {
+          "gap_sum": 6,
+          "per_pair_ratio": 0.024207055243550265,
+          "memory_characteristic_real": -0.34294200836090827,
+          "memory_characteristic_imag": -0.44029351661271515,
+          "memory_characteristic_abs": 0.5580928254957275,
+          "contribution_real": 0.007325449138215279,
+          "contribution_imag": -0.008049562856248957
+        },
+        {
+          "gap_sum": 7,
+          "per_pair_ratio": 0.010952044161411087,
+          "memory_characteristic_real": -0.3015872183410974,
+          "memory_characteristic_imag": -0.4915767565195507,
+          "memory_characteristic_abs": 0.5767170517827632,
+          "contribution_real": 0.001210878613239082,
+          "contribution_imag": 0.00024932593092920227
+        },
+        {
+          "gap_sum": 8,
+          "per_pair_ratio": 0.004742940882366219,
+          "memory_characteristic_real": -0.26276671552505365,
+          "memory_characteristic_imag": -0.5342470589570858,
+          "memory_characteristic_abs": 0.5953706969545279,
+          "contribution_real": -0.0024566466753937494,
+          "contribution_imag": -0.0015654262256034127
+        },
+        {
+          "gap_sum": 9,
+          "per_pair_ratio": 0.0019891832704191895,
+          "memory_characteristic_real": -0.2275989944696622,
+          "memory_characteristic_imag": -0.5693721447753236,
+          "memory_characteristic_abs": 0.6131769251444915,
+          "contribution_real": -0.0011884523152398238,
+          "contribution_imag": 0.0018948688438694778
+        },
+        {
+          "gap_sum": 10,
+          "per_pair_ratio": 0.0008136476746859511,
+          "memory_characteristic_real": -0.19617934871672496,
+          "memory_characteristic_imag": -0.5984966846889612,
+          "memory_characteristic_abs": 0.6298290390626621,
+          "contribution_real": -0.0005752377751018544,
+          "contribution_imag": -0.0003811606332008797
+        },
+        {
+          "gap_sum": 11,
+          "per_pair_ratio": 0.00032625063646621224,
+          "memory_characteristic_real": -0.16831703905645304,
+          "memory_characteristic_imag": -0.6227402430141465,
+          "memory_characteristic_abs": 0.645086068603291,
+          "contribution_real": -1.4777061684891323e-05,
+          "contribution_imag": 7.181634285857856e-05
+        },
+        {
+          "gap_sum": 12,
+          "per_pair_ratio": 0.00012864224903500957,
+          "memory_characteristic_real": -0.14350532100489233,
+          "memory_characteristic_imag": -0.6432288409603656,
+          "memory_characteristic_abs": 0.6590425775319319,
+          "contribution_real": 6.351476660725454e-05,
+          "contribution_imag": -2.4435529890642994e-05
+        },
+        {
+          "gap_sum": 13,
+          "per_pair_ratio": 4.999117015452559e-05,
+          "memory_characteristic_real": -0.12121306758272433,
+          "memory_characteristic_imag": -0.6608280881723951,
+          "memory_characteristic_abs": 0.6718529376808565,
+          "contribution_real": 5.5799757943755075e-06,
+          "contribution_imag": 3.6666432510662283e-06
+        },
+        {
+          "gap_sum": 14,
+          "per_pair_ratio": 1.9177887321457443e-05,
+          "memory_characteristic_real": -0.10098061237477676,
+          "memory_characteristic_imag": -0.6761571900582063,
+          "memory_characteristic_abs": 0.683656075627939,
+          "contribution_real": -8.62238337668125e-06,
+          "contribution_imag": -1.0429488483730985e-05
+        },
+        {
+          "gap_sum": 15,
+          "per_pair_ratio": 7.271963449225041e-06,
+          "memory_characteristic_real": -0.0824268943796369,
+          "memory_characteristic_imag": -0.6896707370702587,
+          "memory_characteristic_abs": 0.6945789505075041,
+          "contribution_real": -6.79612880737415e-06,
+          "contribution_imag": 6.291644683567118e-06
+        }
+      ],
+      "joint_automaton_complex_error": 1.8484567385625758e-15
+    },
+    {
+      "length": 485,
+      "crossing_weight": 306,
+      "decomposition_population": "381768687590501342719113296902203476284823783911185165650970497613109977075495867013208702756690177216983766251062051490153778562647128",
+      "resonance_abs": 0.1359841674455288,
+      "resonance_real": -0.027469647435831707,
+      "resonance_imag": 0.13318075035681665,
+      "nonzero_gap_sums": 178,
+      "first_term_values": [
+        {
+          "gap_sum": 3,
+          "per_pair_ratio": 0.1360362116988515,
+          "memory_characteristic_real": -0.43360123578334037,
+          "memory_characteristic_imag": -0.2703733938645101,
+          "memory_characteristic_abs": 0.5109910016650523,
+          "contribution_real": 0.029012096396732114,
+          "contribution_imag": 0.12512436344256514
+        },
+        {
+          "gap_sum": 4,
+          "per_pair_ratio": 0.09291105558123951,
+          "memory_characteristic_real": -0.41436972204309425,
+          "memory_characteristic_imag": -0.3067527517980679,
+          "memory_characteristic_abs": 0.5155574820345042,
+          "contribution_real": -0.06386786110271882,
+          "contribution_imag": 0.007314409830974134
+        },
+        {
+          "gap_sum": 5,
+          "per_pair_ratio": 0.04978589946362752,
+          "memory_characteristic_real": -0.38010360171016044,
+          "memory_characteristic_imag": -0.36662525456463785,
+          "memory_characteristic_abs": 0.5281030442230208,
+          "contribution_real": 0.003320769519256891,
+          "contribution_imag": 0.008421876449888458
+        },
+        {
+          "gap_sum": 6,
+          "per_pair_ratio": 0.02424011506427633,
+          "memory_characteristic_real": -0.342374711104615,
+          "memory_characteristic_imag": -0.42213711336537596,
+          "memory_characteristic_abs": 0.5435256988261188,
+          "contribution_real": 0.006987923800068672,
+          "contribution_imag": -0.007989400211478037
+        },
+        {
+          "gap_sum": 7,
+          "per_pair_ratio": 0.010996815976861302,
+          "memory_characteristic_real": -0.30349512917364563,
+          "memory_characteristic_imag": -0.4725989910933017,
+          "memory_characteristic_abs": 0.5616574577218169,
+          "contribution_real": 0.0011888436780302537,
+          "contribution_imag": 0.00021940592829791476
+        },
+        {
+          "gap_sum": 8,
+          "per_pair_ratio": 0.004779115795057783,
+          "memory_characteristic_real": -0.26707183492957626,
+          "memory_characteristic_imag": -0.5145764601709425,
+          "memory_characteristic_abs": 0.5797553780472487,
+          "contribution_real": -0.0024431311844072493,
+          "contribution_imag": -0.0014834777566143076
+        },
+        {
+          "gap_sum": 9,
+          "per_pair_ratio": 0.0020130746519703064,
+          "memory_characteristic_real": -0.23420079440869238,
+          "memory_characteristic_imag": -0.5491071898638729,
+          "memory_characteristic_abs": 0.5969662620800793,
+          "contribution_real": -0.0011279283323892767,
+          "contribution_imag": 0.001893220721743787
+        },
+        {
+          "gap_sum": 10,
+          "per_pair_ratio": 0.0008276992201325832,
+          "memory_characteristic_real": -0.20498679734895547,
+          "memory_characteristic_imag": -0.5777080216039356,
+          "memory_characteristic_abs": 0.6129976715395541,
+          "contribution_real": -0.0005785058316065946,
+          "contribution_imag": -0.00036347856973315077
+        },
+        {
+          "gap_sum": 11,
+          "per_pair_ratio": 0.0003338923226512972,
+          "memory_characteristic_real": -0.17924076161156155,
+          "memory_characteristic_imag": -0.6014920265439984,
+          "memory_characteristic_abs": 0.6276303917267699,
+          "contribution_real": -1.287595437586686e-05,
+          "contribution_imag": 7.186334511345822e-05
+        },
+        {
+          "gap_sum": 12,
+          "per_pair_ratio": 0.00013256597852481645,
+          "memory_characteristic_real": -0.15647172411099308,
+          "memory_characteristic_imag": -0.6215750745417766,
+          "memory_characteristic_abs": 0.6409672173659757,
+          "contribution_real": 6.296983392367153e-05,
+          "contribution_imag": -2.620633341915268e-05
+        },
+        {
+          "gap_sum": 13,
+          "per_pair_ratio": 5.1917882136821595e-05,
+          "memory_characteristic_real": -0.13616350598005808,
+          "memory_characteristic_imag": -0.6388165298667342,
+          "memory_characteristic_abs": 0.653166945881187,
+          "contribution_real": 5.737409916048522e-06,
+          "contribution_imag": 3.539444599013466e-06
+        },
+        {
+          "gap_sum": 14,
+          "per_pair_ratio": 2.009038483066457e-05,
+          "memory_characteristic_real": -0.11786690890057228,
+          "memory_characteristic_imag": -0.653833584167383,
+          "memory_characteristic_abs": 0.6643726093081669,
+          "contribution_real": -9.093487977666395e-06,
+          "contribution_imag": -1.0348519942251044e-05
+        },
+        {
+          "gap_sum": 15,
+          "per_pair_ratio": 7.6912763661566e-06,
+          "memory_characteristic_real": -0.10120836412927019,
+          "memory_characteristic_imag": -0.6670804174913535,
+          "memory_characteristic_abs": 0.6747143220431603,
+          "contribution_real": -6.774592347660675e-06,
+          "contribution_imag": 6.681620414309656e-06
+        }
+      ],
+      "joint_automaton_complex_error": 3.356103116833871e-15
+    }
+  ],
+  "failures": [],
+  "seconds": 0.9259750843048096
+}

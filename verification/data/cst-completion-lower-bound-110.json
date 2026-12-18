@@ -1,0 +1,322 @@
+{
+  "theorem": "110-block free-choice completion lower bound",
+  "max_length": 14,
+  "depth": 18,
+  "validated_rows": 936,
+  "failures": [],
+  "sample_rows": [
+    {
+      "length": 1,
+      "weight": 1,
+      "zero_free_bits": {
+        "ok": true,
+        "final_length": 19,
+        "final_weight": 13,
+        "first_block": [
+          {
+            "position": 1,
+            "weight": 2,
+            "positive": true
+          },
+          {
+            "position": 2,
+            "weight": 3,
+            "positive": true
+          },
+          {
+            "position": 3,
+            "weight": 3,
+            "positive": true
+          }
+        ]
+      }
+    },
+    {
+      "length": 2,
+      "weight": 2,
+      "zero_free_bits": {
+        "ok": true,
+        "final_length": 20,
+        "final_weight": 14,
+        "first_block": [
+          {
+            "position": 1,
+            "weight": 3,
+            "positive": true
+          },
+          {
+            "position": 2,
+            "weight": 4,
+            "positive": true
+          },
+          {
+            "position": 3,
+            "weight": 4,
+            "positive": true
+          }
+        ]
+      }
+    },
+    {
+      "length": 3,
+      "weight": 2,
+      "zero_free_bits": {
+        "ok": true,
+        "final_length": 21,
+        "final_weight": 14,
+        "first_block": [
+          {
+            "position": 1,
+            "weight": 3,
+            "positive": true
+          },
+          {
+            "position": 2,
+            "weight": 4,
+            "positive": true
+          },
+          {
+            "position": 3,
+            "weight": 4,
+            "positive": true
+          }
+        ]
+      }
+    },
+    {
+      "length": 3,
+      "weight": 3,
+      "zero_free_bits": {
+        "ok": true,
+        "final_length": 21,
+        "final_weight": 15,
+        "first_block": [
+          {
+            "position": 1,
+            "weight": 4,
+            "positive": true
+          },
+          {
+            "position": 2,
+            "weight": 5,
+            "positive": true
+          },
+          {
+            "position": 3,
+            "weight": 5,
+            "positive": true
+          }
+        ]
+      }
+    },
+    {
+      "length": 4,
+      "weight": 3,
+      "zero_free_bits": {
+        "ok": true,
+        "final_length": 22,
+        "final_weight": 15,
+        "first_block": [
+          {
+            "position": 1,
+            "weight": 4,
+            "positive": true
+          },
+          {
+            "position": 2,
+            "weight": 5,
+            "positive": true
+          },
+          {
+            "position": 3,
+            "weight": 5,
+            "positive": true
+          }
+        ]
+      }
+    },
+    {
+      "length": 4,
+      "weight": 4,
+      "zero_free_bits": {
+        "ok": true,
+        "final_length": 22,
+        "final_weight": 16,
+        "first_block": [
+          {
+            "position": 1,
+            "weight": 5,
+            "positive": true
+          },
+          {
+            "position": 2,
+            "weight": 6,
+            "positive": true
+          },
+          {
+            "position": 3,
+            "weight": 6,
+            "positive": true
+          }
+        ]
+      }
+    },
+    {
+      "length": 5,
+      "weight": 4,
+      "zero_free_bits": {
+        "ok": true,
+        "final_length": 23,
+        "final_weight": 16,
+        "first_block": [
+          {
+            "position": 1,
+            "weight": 5,
+            "positive": true
+          },
+          {
+            "position": 2,
+            "weight": 6,
+            "positive": true
+          },
+          {
+            "position": 3,
+            "weight": 6,
+            "positive": true
+          }
+        ]
+      }
+    },
+    {
+      "length": 5,
+      "weight": 5,
+      "zero_free_bits": {
+        "ok": true,
+        "final_length": 23,
+        "final_weight": 17,
+        "first_block": [
+          {
+            "position": 1,
+            "weight": 6,
+            "positive": true
+          },
+          {
+            "position": 2,
+            "weight": 7,
+            "positive": true
+          },
+          {
+            "position": 3,
+            "weight": 7,
+            "positive": true
+          }
+        ]
+      }
+    },
+    {
+      "length": 6,
+      "weight": 4,
+      "zero_free_bits": {
+        "ok": true,
+        "final_length": 24,
+        "final_weight": 16,
+        "first_block": [
+          {
+            "position": 1,
+            "weight": 5,
+            "positive": true
+          },
+          {
+            "position": 2,
+            "weight": 6,
+            "positive": true
+          },
+          {
+            "position": 3,
+            "weight": 6,
+            "positive": true
+          }
+        ]
+      }
+    },
+    {
+      "length": 6,
+      "weight": 5,
+      "zero_free_bits": {
+        "ok": true,
+        "final_length": 24,
+        "final_weight": 17,
+        "first_block": [
+          {
+            "position": 1,
+            "weight": 6,
+            "positive": true
+          },
+          {
+            "position": 2,
+            "weight": 7,
+            "positive": true
+          },
+          {
+            "position": 3,
+            "weight": 7,
+            "positive": true
+          }
+        ]
+      }
+    },
+    {
+      "length": 6,
+      "weight": 6,
+      "zero_free_bits": {
+        "ok": true,
+        "final_length": 24,
+        "final_weight": 18,
+        "first_block": [
+          {
+            "position": 1,
+            "weight": 7,
+            "positive": true
+          },
+          {
+            "position": 2,
+            "weight": 8,
+            "positive": true
+          },
+          {
+            "position": 3,
+            "weight": 8,
+            "positive": true
+          }
+        ]
+      }
+    },
+    {
+      "length": 7,
+      "weight": 5,
+      "zero_free_bits": {
+        "ok": true,
+        "final_length": 25,
+        "final_weight": 17,
+        "first_block": [
+          {
+            "position": 1,
+            "weight": 6,
+            "positive": true
+          },
+          {
+            "position": 2,
+            "weight": 7,
+            "positive": true
+          },
+          {
+            "position": 3,
+            "weight": 7,
+            "positive": true
+          }
+        ]
+      }
+    }
+  ],
+  "lower_bound": "C_{r+3m}(r,w) >= 2^m for every coefficient-positive state"
+}

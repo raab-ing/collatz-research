@@ -1,0 +1,39 @@
+{
+  "C": 161,
+  "limit": 190,
+  "layer_cap": 400000,
+  "rows": [
+    {
+      "q": 185,
+      "clock": 293,
+      "peak": 101414,
+      "visits": 2412729,
+      "stop": 7,
+      "status": "excluded"
+    },
+    {
+      "q": 187,
+      "clock": 296,
+      "peak": 191837,
+      "visits": 4604418,
+      "stop": 4,
+      "status": "excluded"
+    },
+    {
+      "q": 189,
+      "clock": 299,
+      "peak": 363228,
+      "visits": 8789337,
+      "stop": 4,
+      "status": "excluded"
+    },
+    {
+      "q": 190,
+      "clock": 301,
+      "peak": 578398,
+      "visits": 706419,
+      "stop": 252,
+      "status": "cap"
+    }
+  ]
+}

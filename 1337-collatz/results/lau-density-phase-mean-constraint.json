@@ -1,0 +1,28 @@
+{
+  "min_barrier": 8000,
+  "mean_cap": "16851/20000",
+  "phase_price": "19189/1000",
+  "reference_weights_2pow20": {
+    "0": 14039,
+    "21": 547747,
+    "54": 62098,
+    "81": 38331,
+    "85": 22151,
+    "88": 72615,
+    "92": 237285,
+    "93": 54310
+  },
+  "worst_dual_bin": 81,
+  "worst_dual_phase_interval": [
+    "91/96",
+    "137/144"
+  ],
+  "finite_large_upper": "402244664735636063/4026531840000000",
+  "finite_uniform_upper": "6890683568773/68719476736",
+  "weighted_large_sum_upper": "49967/500",
+  "weighted_uniform_sum_upper": "25077/250",
+  "weak_K_upper": "(186487/50000)*2^33",
+  "annular_coefficient": "100769/1000000",
+  "conditional_five_skew_coefficient": "7149/1000000",
+  "log2_addend": 158
+}

@@ -1,0 +1,101 @@
+{
+  "cap": 2000,
+  "floor": 2361183241434822606848,
+  "input_sha256": "7e998cafb445017ed222760379d8144e90332b7c3f3b871cfb617abc2b56dc00",
+  "parents": {
+    "27": {
+      "1": {
+        "below_floor": 0,
+        "bound": 0,
+        "completed": 0,
+        "literal_max": 0,
+        "literal_witness": null,
+        "prefixes": 0,
+        "seeds": 0
+      },
+      "2": {
+        "below_floor": 0,
+        "bound": 0,
+        "completed": 0,
+        "literal_max": 0,
+        "literal_witness": null,
+        "prefixes": 0,
+        "seeds": 0
+      },
+      "3": {
+        "below_floor": 1611,
+        "bound": 260,
+        "completed": 852,
+        "literal_max": 260,
+        "literal_witness": 309485009821520991591858203,
+        "prefixes": 207,
+        "seeds": 1
+      },
+      "4": {
+        "below_floor": 20898,
+        "bound": 517,
+        "completed": 108980,
+        "literal_max": 517,
+        "literal_witness": 113078212145842308102039183891955456406436428001679968567971551945787703323,
+        "prefixes": 6674,
+        "seeds": 2
+      },
+      "5": {
+        "below_floor": 115357,
+        "bound": 506,
+        "completed": 587347,
+        "literal_max": 506,
+        "literal_witness": 107839786668602559178668060348163593286278812307208725197128508375067,
+        "prefixes": 39932,
+        "seeds": 4
+      }
+    },
+    "71": {
+      "1": {
+        "below_floor": 0,
+        "bound": 0,
+        "completed": 0,
+        "literal_max": 0,
+        "literal_witness": null,
+        "prefixes": 0,
+        "seeds": 0
+      },
+      "2": {
+        "below_floor": 0,
+        "bound": 0,
+        "completed": 0,
+        "literal_max": 0,
+        "literal_witness": null,
+        "prefixes": 0,
+        "seeds": 0
+      },
+      "3": {
+        "below_floor": 0,
+        "bound": 0,
+        "completed": 0,
+        "literal_max": 0,
+        "literal_witness": null,
+        "prefixes": 0,
+        "seeds": 0
+      },
+      "4": {
+        "below_floor": 44152,
+        "bound": 482,
+        "completed": 222874,
+        "literal_max": 482,
+        "literal_witness": 3618502795406117773774253230188250892169594694281156132781110226513020584007,
+        "prefixes": 14383,
+        "seeds": 2
+      },
+      "5": {
+        "below_floor": 170394,
+        "bound": 538,
+        "completed": 765429,
+        "literal_max": 538,
+        "literal_witness": 2085924839766513752338888384931203236916703635113918807763693751899752067601235008633691963463,
+        "prefixes": 57735,
+        "seeds": 4
+      }
+    }
+  }
+}

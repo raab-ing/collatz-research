@@ -1,0 +1,15 @@
+{
+  "phase_survival_last_delay": 256,
+  "bins_per_survival_group": 2,
+  "recipe_support": 64,
+  "new_recipe_changes": 618,
+  "worst_open_cell": 49,
+  "worst_transition": 0,
+  "finite_large_shell_bound": "976780267/10000000",
+  "large_shell_sum_upper": "9771323937/100000000",
+  "z_L": "4300747/7812500",
+  "weak_K_upper": "(18334247/5000000)*2^33",
+  "annular_coefficient": "8427/500000",
+  "same_seed_width": 617121236,
+  "log2_addend": 158
+}

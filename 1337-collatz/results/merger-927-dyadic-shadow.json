@@ -1,0 +1,43 @@
+{
+  "cap": 2000,
+  "other_source_count": 927,
+  "max_other_orbit": 125252,
+  "reference_clocks_to_cycle": 74,
+  "max_reference_orbit": 7928,
+  "reference_sites_0_to_16": [
+    927,
+    1391,
+    2087,
+    3131,
+    4697,
+    7046,
+    3523,
+    5285,
+    7928,
+    3964,
+    1982,
+    991,
+    1487,
+    2231,
+    3347,
+    5021,
+    7532
+  ],
+  "reference_sites_reached_by_other_sources": [],
+  "reference_visits_to_7532": [
+    16
+  ],
+  "one_or_two_even_bridges": [
+    22597,
+    67794,
+    67793
+  ],
+  "bridges_reached_by_any_source_at_most_928": [],
+  "least_three_even_bridge": 203383,
+  "one_halving_restart_bridges": [
+    22598,
+    67795
+  ],
+  "restart_bridges_reached_by_any_source_at_most_928": [],
+  "least_two_even_restart_bridge": 203387
+}

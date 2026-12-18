@@ -1,0 +1,371 @@
+{
+  "schema": "cst-positive-fourier-alias/v1",
+  "laws": [
+    "x odd implies S_L(2^(L-1)-a) = -conj(S_L(a))",
+    "x == 3 mod 4 implies S_L(2^(L-2)+a) = exp(3pi i/2) S_L(a) = -i S_L(a)"
+  ],
+  "rows": [
+    {
+      "length": 4,
+      "frequency": 1,
+      "negative_alias_frequency": 7,
+      "edge_alias_frequency": 5,
+      "negative_alias_abs_defect": 4.577566798522237e-16,
+      "edge_alias_abs_defect": 2.220446049250313e-16
+    },
+    {
+      "length": 4,
+      "frequency": 2,
+      "negative_alias_frequency": 6,
+      "edge_alias_frequency": 6,
+      "negative_alias_abs_defect": 1.1801832636420706e-15,
+      "edge_alias_abs_defect": 1.1102230246251565e-16
+    },
+    {
+      "length": 4,
+      "frequency": 3,
+      "negative_alias_frequency": 5,
+      "edge_alias_frequency": 7,
+      "negative_alias_abs_defect": 1.2262814116578437e-15,
+      "edge_alias_abs_defect": 8.08254562088053e-16
+    },
+    {
+      "length": 4,
+      "frequency": 5,
+      "negative_alias_frequency": 3,
+      "edge_alias_frequency": 9,
+      "negative_alias_abs_defect": 1.2262814116578437e-15,
+      "edge_alias_abs_defect": 2.220446049250313e-16
+    },
+    {
+      "length": 4,
+      "frequency": 7,
+      "negative_alias_frequency": 1,
+      "edge_alias_frequency": 11,
+      "negative_alias_abs_defect": 4.577566798522237e-16,
+      "edge_alias_abs_defect": 1.5700924586837752e-16
+    },
+    {
+      "length": 5,
+      "frequency": 1,
+      "negative_alias_frequency": 15,
+      "edge_alias_frequency": 9,
+      "negative_alias_abs_defect": 1.0235750533041806e-15,
+      "edge_alias_abs_defect": 6.206335383118183e-16
+    },
+    {
+      "length": 5,
+      "frequency": 2,
+      "negative_alias_frequency": 14,
+      "edge_alias_frequency": 10,
+      "negative_alias_abs_defect": 1.1102230246251565e-15,
+      "edge_alias_abs_defect": 3.1401849173675503e-16
+    },
+    {
+      "length": 5,
+      "frequency": 3,
+      "negative_alias_frequency": 13,
+      "edge_alias_frequency": 11,
+      "negative_alias_abs_defect": 3.2023728339893768e-15,
+      "edge_alias_abs_defect": 1.4043333874306805e-15
+    },
+    {
+      "length": 5,
+      "frequency": 5,
+      "negative_alias_frequency": 11,
+      "edge_alias_frequency": 13,
+      "negative_alias_abs_defect": 9.930136612989092e-16,
+      "edge_alias_abs_defect": 9.930136612989092e-16
+    },
+    {
+      "length": 5,
+      "frequency": 7,
+      "negative_alias_frequency": 9,
+      "edge_alias_frequency": 15,
+      "negative_alias_abs_defect": 1.4271872719387392e-15,
+      "edge_alias_abs_defect": 2.220446049250313e-16
+    },
+    {
+      "length": 6,
+      "frequency": 1,
+      "negative_alias_frequency": 31,
+      "edge_alias_frequency": 17,
+      "negative_alias_abs_defect": 6.901322157724297e-16,
+      "edge_alias_abs_defect": 3.3306690738754696e-16
+    },
+    {
+      "length": 6,
+      "frequency": 2,
+      "negative_alias_frequency": 30,
+      "edge_alias_frequency": 18,
+      "negative_alias_abs_defect": 2.0471501066083613e-15,
+      "edge_alias_abs_defect": 1.2412670766236366e-15
+    },
+    {
+      "length": 6,
+      "frequency": 3,
+      "negative_alias_frequency": 29,
+      "edge_alias_frequency": 19,
+      "negative_alias_abs_defect": 2.7755575615628914e-16,
+      "edge_alias_abs_defect": 0.0
+    },
+    {
+      "length": 6,
+      "frequency": 5,
+      "negative_alias_frequency": 27,
+      "edge_alias_frequency": 21,
+      "negative_alias_abs_defect": 5.4672143489065705e-16,
+      "edge_alias_abs_defect": 5.551115123125783e-17
+    },
+    {
+      "length": 6,
+      "frequency": 7,
+      "negative_alias_frequency": 25,
+      "edge_alias_frequency": 23,
+      "negative_alias_abs_defect": 5.978733960281817e-16,
+      "edge_alias_abs_defect": 0.0
+    },
+    {
+      "length": 7,
+      "frequency": 1,
+      "negative_alias_frequency": 63,
+      "edge_alias_frequency": 33,
+      "negative_alias_abs_defect": 2.220446049250313e-15,
+      "edge_alias_abs_defect": 8.881784197001252e-16
+    },
+    {
+      "length": 7,
+      "frequency": 2,
+      "negative_alias_frequency": 62,
+      "edge_alias_frequency": 34,
+      "negative_alias_abs_defect": 1.6011864169946884e-15,
+      "edge_alias_abs_defect": 9.155133597044475e-16
+    },
+    {
+      "length": 7,
+      "frequency": 3,
+      "negative_alias_frequency": 61,
+      "edge_alias_frequency": 35,
+      "negative_alias_abs_defect": 3.0201331455116262e-15,
+      "edge_alias_abs_defect": 0.0
+    },
+    {
+      "length": 7,
+      "frequency": 5,
+      "negative_alias_frequency": 59,
+      "edge_alias_frequency": 37,
+      "negative_alias_abs_defect": 3.155846784686366e-15,
+      "edge_alias_abs_defect": 9.155133597044475e-16
+    },
+    {
+      "length": 7,
+      "frequency": 7,
+      "negative_alias_frequency": 57,
+      "edge_alias_frequency": 39,
+      "negative_alias_abs_defect": 2.318213734067276e-15,
+      "edge_alias_abs_defect": 4.440892098500626e-16
+    },
+    {
+      "length": 8,
+      "frequency": 1,
+      "negative_alias_frequency": 127,
+      "edge_alias_frequency": 65,
+      "negative_alias_abs_defect": 2.1460373426418275e-15,
+      "edge_alias_abs_defect": 4.577566798522237e-16
+    },
+    {
+      "length": 8,
+      "frequency": 2,
+      "negative_alias_frequency": 126,
+      "edge_alias_frequency": 66,
+      "negative_alias_abs_defect": 2.288783399261119e-15,
+      "edge_alias_abs_defect": 9.485749680535094e-16
+    },
+    {
+      "length": 8,
+      "frequency": 3,
+      "negative_alias_frequency": 125,
+      "edge_alias_frequency": 67,
+      "negative_alias_abs_defect": 2.914203267236168e-15,
+      "edge_alias_abs_defect": 1.1102230246251565e-16
+    },
+    {
+      "length": 8,
+      "frequency": 5,
+      "negative_alias_frequency": 123,
+      "edge_alias_frequency": 69,
+      "negative_alias_abs_defect": 1.897149936107019e-15,
+      "edge_alias_abs_defect": 1.2008898127460164e-15
+    },
+    {
+      "length": 8,
+      "frequency": 7,
+      "negative_alias_frequency": 121,
+      "edge_alias_frequency": 71,
+      "negative_alias_abs_defect": 2.0014830212433605e-15,
+      "edge_alias_abs_defect": 8.08254562088053e-16
+    },
+    {
+      "length": 9,
+      "frequency": 1,
+      "negative_alias_frequency": 255,
+      "edge_alias_frequency": 129,
+      "negative_alias_abs_defect": 8.032219285545915e-16,
+      "edge_alias_abs_defect": 3.3306690738754696e-16
+    },
+    {
+      "length": 9,
+      "frequency": 2,
+      "negative_alias_frequency": 254,
+      "edge_alias_frequency": 130,
+      "negative_alias_abs_defect": 4.477173088141931e-15,
+      "edge_alias_abs_defect": 9.485749680535094e-16
+    },
+    {
+      "length": 9,
+      "frequency": 3,
+      "negative_alias_frequency": 253,
+      "edge_alias_frequency": 131,
+      "negative_alias_abs_defect": 4.661470218455653e-16,
+      "edge_alias_abs_defect": 3.510833468576701e-16
+    },
+    {
+      "length": 9,
+      "frequency": 5,
+      "negative_alias_frequency": 251,
+      "edge_alias_frequency": 133,
+      "negative_alias_abs_defect": 7.899680058268652e-16,
+      "edge_alias_abs_defect": 5.578801654593729e-16
+    },
+    {
+      "length": 9,
+      "frequency": 7,
+      "negative_alias_frequency": 249,
+      "edge_alias_frequency": 135,
+      "negative_alias_abs_defect": 5.594315114139762e-16,
+      "edge_alias_abs_defect": 4.965068306494546e-16
+    },
+    {
+      "length": 10,
+      "frequency": 1,
+      "negative_alias_frequency": 511,
+      "edge_alias_frequency": 257,
+      "negative_alias_abs_defect": 6.5002586283855235e-15,
+      "edge_alias_abs_defect": 6.280369834735101e-16
+    },
+    {
+      "length": 10,
+      "frequency": 2,
+      "negative_alias_frequency": 510,
+      "edge_alias_frequency": 258,
+      "negative_alias_abs_defect": 1.0916377626985478e-14,
+      "edge_alias_abs_defect": 4.965068306494546e-16
+    },
+    {
+      "length": 10,
+      "frequency": 3,
+      "negative_alias_frequency": 509,
+      "edge_alias_frequency": 259,
+      "negative_alias_abs_defect": 7.578847845246988e-15,
+      "edge_alias_abs_defect": 4.440892098500626e-16
+    },
+    {
+      "length": 10,
+      "frequency": 5,
+      "negative_alias_frequency": 507,
+      "edge_alias_frequency": 261,
+      "negative_alias_abs_defect": 8.215650382226158e-15,
+      "edge_alias_abs_defect": 3.1264164235997256e-15
+    },
+    {
+      "length": 10,
+      "frequency": 7,
+      "negative_alias_frequency": 505,
+      "edge_alias_frequency": 263,
+      "negative_alias_abs_defect": 3.8778423131653425e-15,
+      "edge_alias_abs_defect": 0.0
+    },
+    {
+      "length": 11,
+      "frequency": 1,
+      "negative_alias_frequency": 1023,
+      "edge_alias_frequency": 513,
+      "negative_alias_abs_defect": 1.693048399138302e-15,
+      "edge_alias_abs_defect": 7.947987303456224e-16
+    },
+    {
+      "length": 11,
+      "frequency": 2,
+      "negative_alias_frequency": 1022,
+      "edge_alias_frequency": 514,
+      "negative_alias_abs_defect": 1.3220514147075765e-14,
+      "edge_alias_abs_defect": 1.4217791915866692e-15
+    },
+    {
+      "length": 11,
+      "frequency": 3,
+      "negative_alias_frequency": 1021,
+      "edge_alias_frequency": 515,
+      "negative_alias_abs_defect": 1.826571562874135e-15,
+      "edge_alias_abs_defect": 1.2412670766236366e-16
+    },
+    {
+      "length": 11,
+      "frequency": 5,
+      "negative_alias_frequency": 1019,
+      "edge_alias_frequency": 517,
+      "negative_alias_abs_defect": 1.7520707107365752e-16,
+      "edge_alias_abs_defect": 4.710277376051325e-16
+    },
+    {
+      "length": 11,
+      "frequency": 7,
+      "negative_alias_frequency": 1017,
+      "edge_alias_frequency": 519,
+      "negative_alias_abs_defect": 1.845618604479982e-15,
+      "edge_alias_abs_defect": 0.0
+    },
+    {
+      "length": 12,
+      "frequency": 1,
+      "negative_alias_frequency": 2047,
+      "edge_alias_frequency": 1025,
+      "negative_alias_abs_defect": 1.0146247982941381e-14,
+      "edge_alias_abs_defect": 0.0
+    },
+    {
+      "length": 12,
+      "frequency": 2,
+      "negative_alias_frequency": 2046,
+      "edge_alias_frequency": 1026,
+      "negative_alias_abs_defect": 1.9929972195927004e-15,
+      "edge_alias_abs_defect": 6.206335383118183e-16
+    },
+    {
+      "length": 12,
+      "frequency": 3,
+      "negative_alias_frequency": 2045,
+      "edge_alias_frequency": 1027,
+      "negative_alias_abs_defect": 4.989831893063952e-15,
+      "edge_alias_abs_defect": 1.1102230246251565e-15
+    },
+    {
+      "length": 12,
+      "frequency": 5,
+      "negative_alias_frequency": 2043,
+      "edge_alias_frequency": 1029,
+      "negative_alias_abs_defect": 4.680087186316848e-15,
+      "edge_alias_abs_defect": 2.318213734067276e-15
+    },
+    {
+      "length": 12,
+      "frequency": 7,
+      "negative_alias_frequency": 2041,
+      "edge_alias_frequency": 1031,
+      "negative_alias_abs_defect": 4.930190325141863e-15,
+      "edge_alias_abs_defect": 0.0
+    }
+  ],
+  "max_abs_defect": 1.3220514147075765e-14,
+  "seconds": 0.006029844284057617
+}

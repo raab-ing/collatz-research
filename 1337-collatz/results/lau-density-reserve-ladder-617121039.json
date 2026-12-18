@@ -1,0 +1,7 @@
+{
+  "a": "7/4096",
+  "rho_min": 145,
+  "rho_max": 200,
+  "uniform_log_gain_over_M_gt": "2^-126",
+  "adjacent_log_gain_over_M_gt": "2^-179"
+}

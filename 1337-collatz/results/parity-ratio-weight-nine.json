@@ -1,0 +1,78 @@
+{
+  "step_cap": 12000,
+  "levels": {
+    "2": {
+      "nodes": 1,
+      "max_steps": 4,
+      "least_maximizer": 3,
+      "maximizers": 1,
+      "max_start_bits": 2,
+      "unresolved": [],
+      "sha256": "4777d21f8f9eefa854e78c485eb2610c455c7b49fce670d43019c7439ffd02a1"
+    },
+    "3": {
+      "nodes": 2,
+      "max_steps": 7,
+      "least_maximizer": 7,
+      "maximizers": 1,
+      "max_start_bits": 4,
+      "unresolved": [],
+      "sha256": "2a8badd3ee3db16d3202d797cb02fa439233f317d1e5d2b6515113135cd0af58"
+    },
+    "4": {
+      "nodes": 5,
+      "max_steps": 59,
+      "least_maximizer": 27,
+      "maximizers": 1,
+      "max_start_bits": 7,
+      "unresolved": [],
+      "sha256": "83e90b2770e2c1a978bf33079b48a2c0ec13cfb657dc8b3dd200ac5791f25749"
+    },
+    "5": {
+      "nodes": 103,
+      "max_steps": 137,
+      "least_maximizer": 549755813915,
+      "maximizers": 1,
+      "max_start_bits": 59,
+      "unresolved": [],
+      "sha256": "f005008ea183baaddaa34bb38a54ac5016a2b712ad3a996f939ddcddbfbc4faa"
+    },
+    "6": {
+      "nodes": 1799,
+      "max_steps": 221,
+      "least_maximizer": 4835703278459066454638619,
+      "maximizers": 1,
+      "max_start_bits": 137,
+      "unresolved": [],
+      "sha256": "8af8e28ba3360b952d44b31b144275df824687ac0476a7c23953f59633cd5894"
+    },
+    "7": {
+      "nodes": 32093,
+      "max_steps": 366,
+      "least_maximizer": 316912650057057491661419970631,
+      "maximizers": 1,
+      "max_start_bits": 221,
+      "unresolved": [],
+      "sha256": "499fe9488c8eb49aedbb0866c42dcde7477c4b72489d1d16279fecde7f27ebcb"
+    },
+    "8": {
+      "nodes": 614318,
+      "max_steps": 585,
+      "least_maximizer": 1119872371088902105278721140284222139060822748617324767449994550481895935906993122747496238297223528519,
+      "maximizers": 1,
+      "max_start_bits": 366,
+      "unresolved": [],
+      "sha256": "75296e1d8a2a7c281709bd9727fa567506c3484304273afbf3e40fe3d28f3629"
+    },
+    "9": {
+      "nodes": 12553368,
+      "max_steps": 707,
+      "least_maximizer": 10086913586276986678343434265636766105434859366103689806725716523246358094706705442592461824264060200739183074513780763,
+      "maximizers": 1,
+      "max_start_bits": 585,
+      "unresolved": [],
+      "sha256": "c79e5de2148a7f1c76f28aa7fb133eb2969776794c8945c978e5c07bb6c2e33e"
+    }
+  },
+  "stopping_rule": "27 * odd_inputs <= 17 * shortcut_steps, with positive length"
+}

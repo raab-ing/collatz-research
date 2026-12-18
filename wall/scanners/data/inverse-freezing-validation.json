@@ -1,0 +1,58 @@
+{
+  "universal_alternative": {
+    "max_len": 12,
+    "first_crossing_words": 56,
+    "split_tests": 517,
+    "exact_hits": 19,
+    "positive_wraps": 498,
+    "bad_count": 0,
+    "bad": []
+  },
+  "illustrative_cutoffs": [
+    {
+      "k": 100,
+      "s": 82,
+      "E": 60
+    },
+    {
+      "k": 100,
+      "s": 25,
+      "E": 59
+    },
+    {
+      "k": 1000,
+      "s": 82,
+      "E": 88
+    },
+    {
+      "k": 1000,
+      "s": 250,
+      "E": 89
+    },
+    {
+      "k": 10000,
+      "s": 82,
+      "E": 116
+    },
+    {
+      "k": 10000,
+      "s": 2500,
+      "E": 119
+    },
+    {
+      "k": 1000000,
+      "s": 82,
+      "E": 172
+    },
+    {
+      "k": 1000000,
+      "s": 250000,
+      "E": 179
+    }
+  ],
+  "notes": [
+    "The small-word validation tests exact finite algebra only.",
+    "E values use the worst-case Rhin roof and are therefore loose at small k.",
+    "No output here is evidence for or against the Collatz conjecture itself."
+  ]
+}

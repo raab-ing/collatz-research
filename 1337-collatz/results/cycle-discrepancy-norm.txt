@@ -1,0 +1,5 @@
+r s raised_intervals changed_labels valuation_threes span raw_D_bits cancellation exact_norm
+5 8 ((2, 3),) 2 1 7/5 4 1 35
+41 65 ((8, 20),) 24 3 60/41 59 1 1323094961
+41 65 ((3, 6), (8, 10)) 10 0 50/41 59 1 44245671525
+306 485 ((61, 153),) 184 26 458/306 476 1 not expanded

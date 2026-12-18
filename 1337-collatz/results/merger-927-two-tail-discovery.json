@@ -1,0 +1,24 @@
+{
+  "t": 240,
+  "H": 6,
+  "n": 983967,
+  "D": 31,
+  "at": 7,
+  "y": 5604005,
+  "witness": [
+    777455,
+    "EEOOOOOOEOOOO",
+    2
+  ],
+  "screened": 1,
+  "bridge_scan": {
+    "n": 983967,
+    "first_descent": 31,
+    "tail_split": 13,
+    "initial_roots": 34,
+    "short_nodes": 81,
+    "long_sources": 236,
+    "long_bridge_odd_steps": 124,
+    "first": null
+  }
+}

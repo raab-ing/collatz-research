@@ -1,0 +1,43 @@
+{
+  "start": 10573308525478815,
+  "first_descent": [
+    165,
+    9437829151263479
+  ],
+  "descent_coefficient_below_one": true,
+  "incoming_even_budget": 24,
+  "signed_caps": [
+    0,
+    0,
+    1,
+    1,
+    1,
+    2,
+    2,
+    3,
+    4,
+    5,
+    6,
+    9,
+    9,
+    12,
+    13,
+    13,
+    14,
+    15,
+    17,
+    17,
+    19,
+    20,
+    21,
+    22,
+    24
+  ],
+  "reverse_nodes": 21698802,
+  "smaller_visitor_sites": [],
+  "required_ternary_precision": 131,
+  "max_outgoing_even": 60,
+  "max_forward_offset_over_slope": "91414101981747145837257125424693758817698312138113/41745579179292917813953351511015323088870709282081",
+  "largest_contraction": "706965049015104706497203195837614914543357369/713623846352979940529142984724747568191373312",
+  "transport_gap_suffices": true
+}

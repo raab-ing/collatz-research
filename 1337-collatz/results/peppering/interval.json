@@ -1,0 +1,21 @@
+{
+  "anchor_mapping": {
+    "leader": "0",
+    "merge_stage": "64",
+    "offset": "524288",
+    "parent": "507903"
+  },
+  "anchor_offset": 524288,
+  "anchor_sha256": "8d4f73052271b03072543d5c2a5ce7abcb338004927106df07b95d8ecef962f9",
+  "base_bits": 13295630,
+  "base_sha256": "0db08384c1e73c5a18c4816fe8d8ce7f86a4a0f62899320392f1c3d49da6b9df",
+  "count": 1048576,
+  "group_leader_offset": 0,
+  "group_low_sha256": "ea174a1ed676a6cf0c6ee2f687b6c494747fc5bbd6fa3d2f86262af8a3463c9b",
+  "group_multiplicity": 1048576,
+  "group_odd_count": 525212,
+  "group_stage": 1048576,
+  "known_ordinary_steps": 96206743,
+  "leader_count": 1,
+  "mapping_sha256": "48a30807f34159462949cc3ed2863641762a44f431f9c110db1daca09f19cbc5"
+}

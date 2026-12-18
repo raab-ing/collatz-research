@@ -1,0 +1,109 @@
+{
+  "schema": "cst-roof-interval-certificate/v1",
+  "created_utc": "2026-12-11T01:34:17.761092+00:00",
+  "result": "certified_no_roof_crossing_through_weight_10781273",
+  "theorem": {
+    "statement": "For every integer weight d with 1 <= d <= 10781273, the exact roof quotient q0(d)/(2^k-3^d), k=floor(d log2(3))+1, is strictly below the radius X.",
+    "radius_X": 710220447738,
+    "weight_end": 10781273,
+    "layer_end_if_weight_minus_one": 10781272,
+    "next_expected_upper_convergent_weight": 10781274,
+    "next_expected_upper_convergent_length": 17087915
+  },
+  "exact_integer_base_scan": {
+    "artifact": "data/cst-inverse-layer-scan-2000000.json",
+    "weight_range_inclusive": [
+      1,
+      2000000
+    ],
+    "result": {
+      "radius": 710220447738,
+      "weight_stop": 2000000,
+      "first_weight": -1,
+      "length": 0,
+      "compare_sign": 0,
+      "seconds": 263.944
+    },
+    "meaning": "first_weight=-1 means the exact integer recurrence found no weight in this range with q0 >= X(2^k-3^d)."
+  },
+  "fixed_point_interval_tail_scan": {
+    "weight_range_inclusive": [
+      2000001,
+      10781273
+    ],
+    "result": {
+      "start": 2000001,
+      "stop": 10781273,
+      "radius": 710220447738,
+      "first_upper_crossing": 0,
+      "tail_best_upper_integer": 710218098945,
+      "tail_best_weight": 2095907,
+      "radius_margin": 2348793,
+      "block": 4096
+    },
+    "meaning": "tail_best_upper_integer is an integer ceiling of a rigorous upper enclosure for the maximum tail roof quotient; first_upper_crossing=0 means no upper enclosure reached X.",
+    "production_command": "./cst_roof_interval_scan.exe 2000001 10781273 710220447738 4096",
+    "block_invariance": {
+      "block_sizes": [
+        1,
+        7,
+        4096
+      ],
+      "identical_results": true,
+      "tail_best_upper_integer": 710218098945,
+      "tail_best_weight": 2095907,
+      "radius_margin": 2348793
+    }
+  },
+  "arithmetic_specification": {
+    "rotation_identity": "q0/D = M_d/delta_d, M_d=sum_{j=0}^{d-1} 2^(-alpha-{j alpha}), delta_d=2^(1-{d alpha})-1, alpha=log2(3).",
+    "alpha_constant": "floor(alpha*2^256), stored little-endian in four uint64 limbs.",
+    "alpha_constant_verified_against_mpmath": true,
+    "max_weight": 10781273,
+    "alpha_propagated_fraction_error_absolute_bound": "< 10781273*2^-256 < 9.311e-71",
+    "alpha_propagated_error_in_fixed63_ulps": "< 8.588e-52",
+    "fraction_input_padding_fixed63_ulps": 2,
+    "fixed_point_fractional_bits": 63,
+    "bit_factor_intervals": "for each s=1..64, POW2NEG_LO[s] <= floor(2^(-2^-s)*2^63) and POW2NEG_HI[s] >= ceil(2^(-2^-s)*2^63); observed lower padding exactly 2 ulps and upper padding 0 or 1 ulp",
+    "multiplication_rounding": "lower products round down and upper products round up after the 2^-63 fixed-point scaling",
+    "memory_terms": "each rotation term uses the upper endpoint of 2^-fraction and ceiling division by 3; block prefix sums are exact 128-bit integer sums",
+    "terminal_gap": "the complement modulo 2^256 gives the fractional gap; delta=(1-u)/u is evaluated using an upper endpoint u_hi and rounded down",
+    "quotient": "the upper memory sum divided by the lower terminal gap is ceiled to an integer; quotient overflow and unresolvable gaps saturate to UINT64_MAX rather than being skipped",
+    "floating_point_use_in_certificate": "none in the production decision path"
+  },
+  "implementation_validation": {
+    "exact_integer_comparison": {
+      "weight_range_inclusive": [
+        1,
+        5000
+      ],
+      "block_sizes": [
+        1,
+        7,
+        16,
+        4096
+      ],
+      "rows_per_block_size": 5000,
+      "underestimates": 0,
+      "missing_weights": 0,
+      "note": "Every fixed-point interval upper integer was greater than or equal to the exact integer ceiling of q0/D for all 5000 weights and all four block decompositions."
+    },
+    "bit_factor_constant_check": "all 64 lower/upper endpoint pairs verified conservative at 90-digit mpmath precision",
+    "race_regression_note": "block prefix sums are computed in a separate race-free pass after term generation; this defect was found and fixed before certification"
+  },
+  "files": {
+    "cst_roof_interval_scan.cpp": {
+      "sha256": "f9ebe80fc3a0ed24ca3bd7a3083949c946909cdf9678e6aec675d0bad002f426"
+    },
+    "cst_roof_interval_constants.inc": {
+      "sha256": "62f0199a3df5f0d7d5eecbf5dd95ca6756160460d9bdcfcf1e289fed4e867976"
+    },
+    "cst_inverse_layer_scan_fast.cpp": {
+      "sha256": "7abe3c13a862b3c4cf0250e2c7fb7813914148191a7e5b25d13f2f3a3299f1a3"
+    },
+    "cst_inverse_layer_certificate.py": {
+      "sha256": "c7f2b68969ddcbe8dc5d2435927cc0cd7a3582a4a06ab418c35c60ad3728e2d0"
+    }
+  },
+  "supersedes": "The numerical padded C++/Rust scans remain independent corroboration but are no longer the definitive tail check."
+}

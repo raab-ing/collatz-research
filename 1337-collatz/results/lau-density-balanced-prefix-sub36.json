@@ -1,0 +1,19 @@
+{
+  "n_min": 60129542144,
+  "old_min": 68719476736,
+  "cover_blocks": 128,
+  "cover_C_cond_max_upper": "1.997817",
+  "upper_bound_all_n_ge_n_min": "2",
+  "endpoint": {
+    "c_q": 46,
+    "c_r": "47/20",
+    "eps": "3/10000",
+    "RN_ub": "1.0341056",
+    "p_max_ub": "0.5000457",
+    "rho_max_ub": "0.9659495",
+    "t2_plus_t3_ub": "1.353e-3",
+    "C_cond_ub": "1.997775",
+    "target_C_cond": "2",
+    "decimal_outward_crosscheck_passed": true
+  }
+}

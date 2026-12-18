@@ -1,0 +1,91 @@
+{
+  "max_odd": 14,
+  "representatives": 254646,
+  "rows": [
+    {
+      "colliding_residues": 0,
+      "odds": 1,
+      "residues": 1,
+      "words": 1
+    },
+    {
+      "colliding_residues": 0,
+      "odds": 2,
+      "residues": 3,
+      "words": 3
+    },
+    {
+      "colliding_residues": 0,
+      "odds": 3,
+      "residues": 4,
+      "words": 4
+    },
+    {
+      "colliding_residues": 4,
+      "odds": 4,
+      "residues": 11,
+      "words": 15
+    },
+    {
+      "colliding_residues": 5,
+      "odds": 5,
+      "residues": 16,
+      "words": 21
+    },
+    {
+      "colliding_residues": 22,
+      "odds": 6,
+      "residues": 57,
+      "words": 84
+    },
+    {
+      "colliding_residues": 85,
+      "odds": 7,
+      "residues": 206,
+      "words": 330
+    },
+    {
+      "colliding_residues": 121,
+      "odds": 8,
+      "residues": 325,
+      "words": 495
+    },
+    {
+      "colliding_residues": 494,
+      "odds": 9,
+      "residues": 1215,
+      "words": 2002
+    },
+    {
+      "colliding_residues": 714,
+      "odds": 10,
+      "residues": 1915,
+      "words": 3003
+    },
+    {
+      "colliding_residues": 2963,
+      "odds": 11,
+      "residues": 7317,
+      "words": 12376
+    },
+    {
+      "colliding_residues": 11982,
+      "odds": 12,
+      "residues": 27469,
+      "words": 50388
+    },
+    {
+      "colliding_residues": 18120,
+      "odds": 13,
+      "residues": 44802,
+      "words": 77520
+    },
+    {
+      "colliding_residues": 74000,
+      "odds": 14,
+      "residues": 171305,
+      "words": 319770
+    }
+  ],
+  "total_words": 466012
+}

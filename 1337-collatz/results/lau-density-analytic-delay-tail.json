@@ -1,0 +1,10 @@
+{
+  "finite_upper": "123553687/1048576",
+  "analytic_tail_upper": "353/10000",
+  "total_upper": "294663/2500",
+  "shell_cube_factor": "3*(294663/2500)^3",
+  "weak_K_upper": "(2110281/500000)*2^33",
+  "coefficient_at_first_hit_67_over_2": 91713,
+  "coefficient_at_first_hit_403_over_10": 39167,
+  "log2_addend": 158
+}

@@ -1,0 +1,71 @@
+{
+  "shells": [
+    {
+      "k": 12,
+      "input_count": 62,
+      "distinct_outputs": 48,
+      "maximum_multiplicity": 3
+    },
+    {
+      "k": 13,
+      "input_count": 124,
+      "distinct_outputs": 96,
+      "maximum_multiplicity": 3
+    },
+    {
+      "k": 14,
+      "input_count": 248,
+      "distinct_outputs": 192,
+      "maximum_multiplicity": 3
+    },
+    {
+      "k": 15,
+      "input_count": 496,
+      "distinct_outputs": 384,
+      "maximum_multiplicity": 3
+    },
+    {
+      "k": 16,
+      "input_count": 992,
+      "distinct_outputs": 768,
+      "maximum_multiplicity": 3
+    },
+    {
+      "k": 17,
+      "input_count": 1984,
+      "distinct_outputs": 1536,
+      "maximum_multiplicity": 3
+    },
+    {
+      "k": 18,
+      "input_count": 3968,
+      "distinct_outputs": 3072,
+      "maximum_multiplicity": 3
+    },
+    {
+      "k": 19,
+      "input_count": 7936,
+      "distinct_outputs": 6144,
+      "maximum_multiplicity": 3
+    },
+    {
+      "k": 20,
+      "input_count": 15872,
+      "distinct_outputs": 12288,
+      "maximum_multiplicity": 3
+    },
+    {
+      "k": 21,
+      "input_count": 31744,
+      "distinct_outputs": 24576,
+      "maximum_multiplicity": 3
+    },
+    {
+      "k": 22,
+      "input_count": 63488,
+      "distinct_outputs": 49152,
+      "maximum_multiplicity": 3
+    }
+  ],
+  "total_inputs": 126914
+}

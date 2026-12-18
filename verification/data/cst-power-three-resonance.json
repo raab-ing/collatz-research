@@ -1,0 +1,32 @@
+{
+  "schema": "cst-power-three-resonance/v1",
+  "identity": "if 3^w x+q=2^k z and a=3^(w-r), then a x/2^k = z/3^r-q/(3^r 2^k)",
+  "rows": [
+    {
+      "length": 27,
+      "target_weight": 18,
+      "shift": 3,
+      "frequency": 14348907,
+      "frequency_over_modulus": 0.1069076880812645,
+      "population": 312455,
+      "termwise_max_error": 1.4901161344840107e-08,
+      "direct_population_normalized": 0.3049331714893852,
+      "direct_critical_normalized": 170.45055124594424,
+      "decomposed_population_normalized": 0.30493317148592913,
+      "aggregate_difference": 0.00031211525239862263,
+      "memory_min": 3.3835778906941414,
+      "memory_max": 12.758595325052738,
+      "memory_width_over_3_shift": 0.3472228679392073,
+      "endpoint_mod_counts": {
+        "2": 57932,
+        "8": 24522,
+        "11": 8762,
+        "17": 109067,
+        "20": 69490,
+        "26": 42682
+      }
+    }
+  ],
+  "failures": [],
+  "seconds": 11.205082416534424
+}

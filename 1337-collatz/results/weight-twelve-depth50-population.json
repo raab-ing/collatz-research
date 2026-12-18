@@ -1,0 +1,36 @@
+{
+  "first": 50,
+  "population_clock": 841,
+  "rows": {
+    "2": {
+      "below_floor_clock": 317,
+      "below_floor_count": 44940,
+      "below_floor_witness": 721666655930810439,
+      "roots": 214
+    },
+    "3": {
+      "below_floor_clock": 425,
+      "below_floor_count": 1150450,
+      "below_floor_witness": 73949603410435112987,
+      "roots": 865
+    },
+    "4": {
+      "below_floor_clock": 447,
+      "below_floor_count": 8043840,
+      "below_floor_witness": 149308578417539547163,
+      "roots": 1344
+    },
+    "5": {
+      "below_floor_clock": 459,
+      "below_floor_count": 20206557,
+      "below_floor_witness": 5846938955869585511,
+      "roots": 993
+    },
+    "6": {
+      "below_floor_clock": 421,
+      "below_floor_count": 6620208,
+      "below_floor_witness": 159394775711617128475,
+      "roots": 122
+    }
+  }
+}

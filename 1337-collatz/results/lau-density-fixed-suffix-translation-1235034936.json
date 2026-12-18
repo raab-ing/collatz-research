@@ -1,0 +1,13 @@
+{
+  "k": 450073607137,
+  "ell": 1235034936,
+  "Q": 555856628131955226287,
+  "Q_floor": 881011911366453528723,
+  "R": 881011911816527135857,
+  "old_R_minus_R": 1957483728,
+  "selector_mass_units": "539/100000",
+  "shifted_suffix_width_factor": "539/50000",
+  "after_deletion_factor": "46/25",
+  "annular_factor": "88/25",
+  "count_numerator": 550
+}

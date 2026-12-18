@@ -1,0 +1,13 @@
+{
+  "period": 206900000000,
+  "width": 629261000,
+  "threshold": "-91/65536",
+  "result": "no candidate depth crossed the exact floored gate",
+  "crossing_k": 163860178308,
+  "report_J": 503408753,
+  "report_G": 421880549,
+  "reported_unfloored_margin": "-1630349612996816199279323609275/1208925819614629174706176",
+  "best_cutoff_at_crossing": 503408753,
+  "depth_cap_unfloored_threshold_excess": "-1805252109119729841406656331275/1208925819614629174706176",
+  "crossing_unfloored_threshold_excess": "-1630387780064594584775205681187/1208925819614629174706176"
+}

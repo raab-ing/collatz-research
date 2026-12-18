@@ -1,0 +1,13 @@
+{
+  "k": 450073607137,
+  "ell": 1235034936,
+  "Q_prime": 555856628131955226287,
+  "Q_prime_floor": 881011911366453528723,
+  "R_prime": 881011911816527135857,
+  "selector_lower": "27127/5000000",
+  "old_H_scale": "539/50000",
+  "new_H_scale": "27127/2500000",
+  "H_scale_improvement": "177/2500000",
+  "retained_seed_coefficient": "923/500",
+  "count_numerator": 552
+}

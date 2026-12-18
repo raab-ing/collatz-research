@@ -1,0 +1,11 @@
+{
+  "scale": 18014398509481984,
+  "cap": 24,
+  "leaf_modulus": 729,
+  "leaf_depth": 13,
+  "edge_depth": 22,
+  "root_modulus": 14348907,
+  "minimum": 18062390360989027,
+  "residue": 9380563,
+  "gain_floor_trillionths": 8239
+}

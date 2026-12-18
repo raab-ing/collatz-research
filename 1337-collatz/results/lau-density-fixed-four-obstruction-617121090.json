@@ -1,0 +1,6 @@
+{
+  "first_factor": "18910425688436424797235/302231454903657293676544",
+  "fixed4_min_lost_saving": ">1/4",
+  "exact_common_discrepancy_at_q_floor": ">39/50",
+  "required_selector_mass_gain_relaxed": ">21/20"
+}

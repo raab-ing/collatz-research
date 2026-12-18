@@ -1,0 +1,41 @@
+{
+  "reference": "Kenny Lau, hexagon:2610.00249v2 (Sections 6.3-6.4, Prop. 6.9, Prop. 6.11, Section 8; M_b unchanged)",
+  "lau_baseline": {
+    "j_0": 9853,
+    "J_c": 23000,
+    "reachability_B_upper": "2^352 (tight 2^349.59)",
+    "d_0": "5 * 2^160 (2^162.32)",
+    "D_A": "2^(2^(2^163))"
+  },
+  "lau_unchanged_schedule_with_Mb_and_shifted_histogram": {
+    "j_0": 9853,
+    "J_c": 9853,
+    "reachability_B_upper": "2^161 (exact log2 B = 160.8585)",
+    "eliminates_lemma_6_10": true,
+    "telescoping_absorption": "T_j < E_j for all j >= 9853"
+  },
+  "ramp_schedule_D3_M3_preserving_t_ge_16_16544": {
+    "g": "113/100",
+    "j_0": 707,
+    "J_c": 707,
+    "reachability_B_upper": "2^141 (exact log2 B = 140.52651)",
+    "d_0_upper": "2^142 (exact log2 d_0 = 141.77625)",
+    "D_A": "2^(2^(2^143))"
+  },
+  "one_warmup_schedule_D3_M1": {
+    "g": "113/100",
+    "delta_1": "23 * 2^128",
+    "delta_0": "207 * 2^127",
+    "j_0": 1,
+    "J_c": 1,
+    "Z_term_lower_all_j_ge_1": "> 1/40 > 2^-6 (exact >= 0.02598588)",
+    "reachability_B_upper": "2^134 (exact log2 B = 133.71562)",
+    "d_0_upper": "2^135 (exact log2 d_0 = 134.72520)",
+    "D_A": "2^(2^(2^136))",
+    "step_bounds_verified": {
+      "accelerated": "34761/10000",
+      "ordinary": "104283/10000"
+    }
+  },
+  "all_exact_checks_passed": true
+}

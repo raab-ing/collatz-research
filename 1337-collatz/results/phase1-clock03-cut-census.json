@@ -1,0 +1,1036 @@
+{
+  "v_base": 48427561,
+  "first_modulus": 129140163,
+  "cases": [
+    {
+      "ell": 3,
+      "h": 1,
+      "cuts": [
+        {
+          "j": 2,
+          "D_max": 6,
+          "frontier": []
+        },
+        {
+          "j": 3,
+          "D_max": 13,
+          "frontier": [
+            {
+              "D": 8,
+              "hit": [
+                2,
+                3
+              ],
+              "reachable": false,
+              "paid_count": 0,
+              "front": [
+                "GFFFGGGFGGGGFFFGGGFGGGGFGFG",
+                "GFFFGGGFGGGGFFFGGGFGGGGFGFFFG",
+                "GFFFGGGFGGGGFFFGGGFGGGGFFFGG",
+                "GFFFGGGFGGGGFFFGGGFGGGGFFFGFFG",
+                "GFFFGGGFGGGGFFFGGGFGGGFFGFFGFG",
+                "GFFFGGGFGGGGFFFGGFFGGGGFFGFGG",
+                "GFFFGGGFGGGGFFFGGFFGGGGFFFFGGG",
+                "GFFFGGGFGGGFFGFFGFGFGFFGFGGGGG"
+              ]
+            }
+          ]
+        },
+        {
+          "j": 4,
+          "D_max": 30,
+          "frontier": [
+            {
+              "D": 4,
+              "hit": [
+                0,
+                1
+              ],
+              "reachable": false,
+              "paid_count": 0,
+              "front": [
+                "GGFFFGGGFGGGGFFFGGGFGGGGFG",
+                "GGFFFGGGFGGGGFFFGGGFGGGGFFFG",
+                "GGFFFGGGFGGGGFFFGGGFGGGFFGG",
+                "GGFFFGGGFGGGGFFFGGGFGGGFFGFFG",
+                "GGFFFGGGFGGGGFFFGGFFGGGGFFGFG",
+                "GGFFFGGFFGGGGFFFFGGGFGFGGGFGG"
+              ]
+            },
+            {
+              "D": 8,
+              "hit": [
+                2,
+                3
+              ],
+              "reachable": false,
+              "paid_count": 0,
+              "front": [
+                "FGGGGFFFGGGFGGGGFGFGFFFFGGFGG",
+                "FGGGGFFFGGGFGGGGFFFGGGFGGG",
+                "FGGGGFFFGGGFGGGGFFFGGGFGGFFG",
+                "FGGGGFFFGGGFGGGGFFFGGFFGGGG",
+                "FGGGGFFFGGGFGGGGFFFGGFFGGGFFG",
+                "FGGGGFFFGGFFGGGGFFFFGGGFGFGGG"
+              ]
+            },
+            {
+              "D": 22,
+              "hit": null,
+              "reachable": false,
+              "paid_count": 0,
+              "front": [
+                "GGGFFFGGGFGGGGFGFGFFFFGGFGGFG",
+                "GGGFFFGGGFGGGGFFFGGGFGGGG",
+                "GGGFFFGGGFGGGGFFFGGGFGGGFFG",
+                "GGGFFFGGGFGGGGFFFGGGFGGGFFFFG",
+                "GGGFFFGGGFGGGGFFFGGFFGGGGG",
+                "GGGFFFGGGFGGGGFFFGGFFGGGGFFG",
+                "GGGFFFGGFFGGGGFFFFGGGFGFGGGFG"
+              ]
+            },
+            {
+              "D": 28,
+              "hit": null,
+              "reachable": false,
+              "paid_count": 0,
+              "front": [
+                "GFGGGGFFFGGGFGGGGFGFGFFFFGGFG",
+                "GFGGGGFFFGGGFGGGGFFFGGGFGG",
+                "GFGGGGFFFGGGFGGGGFFFGGGFGFFG",
+                "GFGGGGFFFGGGFGGGGFFFGGFFGGG",
+                "GFGGGGFFFGGGFGGGGFFFGGFFGGFFG",
+                "GFGGGGFFFGGGFGGFFFFGFGFGGGGFG",
+                "GFGGGGFFFGGFFGGGGFFFFGGGFGFGG",
+                "FFGGGGFFFFGGGFGFGGFFGGGFGGFGG"
+              ]
+            }
+          ]
+        },
+        {
+          "j": 5,
+          "D_max": 68,
+          "frontier": [
+            {
+              "D": 26,
+              "hit": [
+                3,
+                2
+              ],
+              "reachable": false,
+              "paid_count": 0,
+              "front": [
+                "GGFGGGGFFFGGGFGGGGFGFGFFGFG",
+                "GGFGGGGFFFGGGFGGGGFGFGFFFFGG",
+                "GGFGGGGFFFGGGFGGGGFFFGGGFG",
+                "GGFGGGGFFFGGGFGGGGFFFGGGFFFG",
+                "GGFGGGGFFFGGGFGGGGFFFGGFFGG",
+                "GGFGGGGFFFGGGFGGGFFGFFGFGFGG",
+                "GGFGGGGFFFGGGFGGFFFFGFGFGGGG"
+              ]
+            }
+          ]
+        },
+        {
+          "j": 6,
+          "D_max": 153,
+          "frontier": []
+        },
+        {
+          "j": 7,
+          "D_max": 345,
+          "frontier": []
+        },
+        {
+          "j": 8,
+          "D_max": 778,
+          "frontier": []
+        },
+        {
+          "j": 9,
+          "D_max": 1751,
+          "frontier": [
+            {
+              "D": 726,
+              "hit": null,
+              "reachable": false,
+              "paid_count": 0,
+              "front": [
+                "FGFFGFGFGGGGFGGGGGGGGFGG"
+              ]
+            },
+            {
+              "D": 944,
+              "hit": [
+                10,
+                5
+              ],
+              "reachable": false,
+              "paid_count": 0,
+              "front": [
+                "GFGFGFFGFGFGGGGFGGGGGGGG"
+              ]
+            },
+            {
+              "D": 1310,
+              "hit": null,
+              "reachable": false,
+              "paid_count": 0,
+              "front": [
+                "FFGFGFGGGGFGGGGGGGGFGGG",
+                "FFGFGFGGGGFGGGGGGGFFGGGG"
+              ]
+            }
+          ]
+        },
+        {
+          "j": 10,
+          "D_max": 3941,
+          "frontier": [
+            {
+              "D": 286,
+              "hit": [
+                10,
+                8
+              ],
+              "reachable": false,
+              "paid_count": 0,
+              "front": [
+                "FFGFGFGGGGFGGGGGGGGFGGG"
+              ]
+            }
+          ]
+        },
+        {
+          "j": 11,
+          "D_max": 8867,
+          "frontier": []
+        },
+        {
+          "j": 12,
+          "D_max": 19951,
+          "frontier": []
+        },
+        {
+          "j": 13,
+          "D_max": 44890,
+          "frontier": [
+            {
+              "D": 22982,
+              "hit": [
+                21,
+                16
+              ],
+              "reachable": false,
+              "paid_count": 0,
+              "front": [
+                "GGGGGGGGGFGFGFGGGGGG"
+              ]
+            }
+          ]
+        },
+        {
+          "j": 14,
+          "D_max": 101004,
+          "frontier": []
+        },
+        {
+          "j": 15,
+          "D_max": 227260,
+          "frontier": []
+        },
+        {
+          "j": 16,
+          "D_max": 511336,
+          "frontier": []
+        }
+      ],
+      "tail_selectors": [],
+      "common_k_mod": 1,
+      "min_remaining_even_offset_counts": {},
+      "uncovered_count": 1
+    },
+    {
+      "ell": 4,
+      "h": 2,
+      "cuts": [
+        {
+          "j": 2,
+          "D_max": 6,
+          "frontier": []
+        },
+        {
+          "j": 3,
+          "D_max": 13,
+          "frontier": [
+            {
+              "D": 4,
+              "hit": [
+                0,
+                2
+              ],
+              "reachable": false,
+              "paid_count": 0,
+              "front": [
+                "GGFFFGGGFGGGGFFFGGGFGGGGFG",
+                "GGFFFGGGFGGGGFFFGGGFGGGGFFFG",
+                "GGFFFGGGFGGGGFFFGGGFGGGFFGG",
+                "GGFFFGGGFGGGGFFFGGGFGGGFFGFFG",
+                "GGFFFGGGFGGGGFFFGGFFGGGGFFGFG",
+                "GGFFFGGFFGGGGFFFFGGGFGFGGGFGG"
+              ]
+            },
+            {
+              "D": 8,
+              "hit": [
+                2,
+                4
+              ],
+              "reachable": false,
+              "paid_count": 0,
+              "front": [
+                "FGGGGFFFGGGFGGGGFGFGFFFFGGFGG",
+                "FGGGGFFFGGGFGGGGFFFGGGFGGG",
+                "FGGGGFFFGGGFGGGGFFFGGGFGGFFG",
+                "FGGGGFFFGGGFGGGGFFFGGFFGGGG",
+                "FGGGGFFFGGGFGGGGFFFGGFFGGGFFG",
+                "FGGGGFFFGGFFGGGGFFFFGGGFGFGGG"
+              ]
+            }
+          ]
+        },
+        {
+          "j": 4,
+          "D_max": 30,
+          "frontier": [
+            {
+              "D": 26,
+              "hit": [
+                2,
+                1
+              ],
+              "reachable": true,
+              "paid_count": 0,
+              "front": [
+                "GGFGGGGFFFGGGFGGGGFGFGFFGFG",
+                "GGFGGGGFFFGGGFGGGGFGFGFFFFGG",
+                "GGFGGGGFFFGGGFGGGGFFFGGGFG",
+                "GGFGGGGFFFGGGFGGGGFFFGGGFFFG",
+                "GGFGGGGFFFGGGFGGGGFFFGGFFGG",
+                "GGFGGGGFFFGGGFGGGFFGFFGFGFGG",
+                "GGFGGGGFFFGGGFGGFFFFGFGFGGGG"
+              ]
+            }
+          ]
+        },
+        {
+          "j": 5,
+          "D_max": 68,
+          "frontier": []
+        },
+        {
+          "j": 6,
+          "D_max": 153,
+          "frontier": []
+        },
+        {
+          "j": 7,
+          "D_max": 345,
+          "frontier": []
+        },
+        {
+          "j": 8,
+          "D_max": 778,
+          "frontier": [
+            {
+              "D": 726,
+              "hit": null,
+              "reachable": false,
+              "paid_count": 0,
+              "front": [
+                "FGFFGFGFGGGGFGGGGGGGGFGG"
+              ]
+            }
+          ]
+        },
+        {
+          "j": 9,
+          "D_max": 1751,
+          "frontier": [
+            {
+              "D": 286,
+              "hit": [
+                10,
+                9
+              ],
+              "reachable": false,
+              "paid_count": 0,
+              "front": [
+                "FFGFGFGGGGFGGGGGGGGFGGG"
+              ]
+            }
+          ]
+        },
+        {
+          "j": 10,
+          "D_max": 3941,
+          "frontier": []
+        },
+        {
+          "j": 11,
+          "D_max": 8867,
+          "frontier": []
+        },
+        {
+          "j": 12,
+          "D_max": 19951,
+          "frontier": []
+        },
+        {
+          "j": 13,
+          "D_max": 44890,
+          "frontier": []
+        },
+        {
+          "j": 14,
+          "D_max": 101004,
+          "frontier": []
+        },
+        {
+          "j": 15,
+          "D_max": 227260,
+          "frontier": []
+        }
+      ],
+      "tail_selectors": [
+        [
+          4,
+          26,
+          13,
+          9,
+          23,
+          381,
+          729,
+          "GGFGGGGFFFGGGFGGGGFFFGGGFGGGGGGG"
+        ],
+        [
+          4,
+          26,
+          14,
+          10,
+          25,
+          113,
+          6561,
+          "GGFGGGGFFFGGGFGGGGFGFGFFGFGGGGGGGGG"
+        ],
+        [
+          4,
+          26,
+          14,
+          10,
+          25,
+          1110,
+          6561,
+          "GGFGGGGFFFGGGFGGGGFFFGGFFGGGGGGGGGG"
+        ],
+        [
+          4,
+          26,
+          14,
+          10,
+          25,
+          2298,
+          6561,
+          "GGFGGGGFFFGGGFGGGGFFFGGGFGGGGFGGGGG"
+        ],
+        [
+          4,
+          26,
+          14,
+          10,
+          25,
+          2892,
+          6561,
+          "GGFGGGGFFFGGGFGGGGFFFGGGFGGGGGFGGGG"
+        ],
+        [
+          4,
+          26,
+          14,
+          10,
+          25,
+          3783,
+          6561,
+          "GGFGGGGFFFGGGFGGGGFFFGGGFGGGGGGFGGG"
+        ],
+        [
+          4,
+          26,
+          14,
+          10,
+          25,
+          3892,
+          6561,
+          "GGFGGGGFFFGGGFGGGGFFFGGGFGFGGGGGGGG"
+        ],
+        [
+          4,
+          26,
+          14,
+          10,
+          25,
+          4089,
+          6561,
+          "GGFGGGGFFFGGGFGGGGFFFGGGFGGGFGGGGGG"
+        ],
+        [
+          4,
+          26,
+          14,
+          10,
+          25,
+          5283,
+          6561,
+          "GGFGGGGFFFGGGFGGGGFFFGGGFGGFGGGGGGG"
+        ],
+        [
+          4,
+          26,
+          15,
+          11,
+          27,
+          113,
+          59049,
+          "GGFGGGGFFFGGGFGGGGFGFGFFFFGGGGGGGGGGGG"
+        ],
+        [
+          4,
+          26,
+          15,
+          11,
+          27,
+          976,
+          59049,
+          "GGFGGGGFFFGGGFGGGGFFFGGGFGFGGGGGGFGGGG"
+        ],
+        [
+          4,
+          26,
+          15,
+          11,
+          27,
+          1839,
+          59049,
+          "GGFGGGGFFFGGGFGGGGFFFGGGFGGGGGGFFGGGGG"
+        ],
+        [
+          4,
+          26,
+          15,
+          11,
+          27,
+          2101,
+          59049,
+          "GGFGGGGFFFGGGFGGGGFFFGGGFGFGGFGGGGGGGG"
+        ],
+        [
+          4,
+          26,
+          15,
+          11,
+          27,
+          3189,
+          59049,
+          "GGFGGGGFFFGGGFGGGGFFFGGGFGGGGFGFGGGGGG"
+        ],
+        [
+          4,
+          26,
+          15,
+          11,
+          27,
+          4089,
+          59049,
+          "GGFGGGGFFFGGGFGGGGFFFGGGFGGFFGGGGGGGGG"
+        ],
+        [
+          4,
+          26,
+          15,
+          11,
+          27,
+          6537,
+          59049,
+          "GGFGGGGFFFGGGFGGGGFFFGGGFGGGGGFGGFGGGG"
+        ],
+        [
+          4,
+          26,
+          15,
+          11,
+          27,
+          8065,
+          59049,
+          "GGFGGGGFFFGGGFGGGGFGFGFFGFGFGGGGGGGGGG"
+        ],
+        [
+          4,
+          26,
+          15,
+          11,
+          27,
+          8562,
+          59049,
+          "GGFGGGGFFFGGGFGGGGFFFGGFFGGGGGGFGGGGGG"
+        ],
+        [
+          4,
+          26,
+          15,
+          11,
+          27,
+          8928,
+          59049,
+          "GGFGGGGFFFGGGFGGGGFFFGGGFGGFGGGGGFGGGG"
+        ],
+        [
+          4,
+          26,
+          15,
+          11,
+          27,
+          10053,
+          59049,
+          "GGFGGGGFFFGGGFGGGGFFFGGGFGGFGFGGGGGGGG"
+        ],
+        [
+          4,
+          26,
+          15,
+          11,
+          27,
+          11047,
+          59049,
+          "GGFGGGGFFFGGGFGGGGFFFGGGFGFGGGFGGGGGGG"
+        ],
+        [
+          4,
+          26,
+          15,
+          11,
+          27,
+          12041,
+          59049,
+          "GGFGGGGFFFGGGFGGGGFGFGFFGFGGFGGGGGGGGG"
+        ],
+        [
+          4,
+          26,
+          15,
+          11,
+          27,
+          15070,
+          59049,
+          "GGFGGGGFFFGGGFGGGGFFFGGGFGFGGGGGFGGGGG"
+        ],
+        [
+          4,
+          26,
+          15,
+          11,
+          27,
+          16880,
+          59049,
+          "GGFGGGGFFFGGGFGGGGFGFGFFGFGGGGGGGFGGGG"
+        ],
+        [
+          4,
+          26,
+          15,
+          11,
+          27,
+          17607,
+          59049,
+          "GGFGGGGFFFGGGFGGGGFFFGGGFGGGGFGGGGFGGG"
+        ],
+        [
+          4,
+          26,
+          15,
+          11,
+          27,
+          18005,
+          59049,
+          "GGFGGGGFFFGGGFGGGGFGFGFFGFGGGFGGGGGGGG"
+        ],
+        [
+          4,
+          26,
+          15,
+          11,
+          27,
+          18999,
+          59049,
+          "GGFGGGGFFFGGGFGGGGFFFGGGFGGFGGFGGGGGGG"
+        ],
+        [
+          4,
+          26,
+          15,
+          11,
+          27,
+          20631,
+          59049,
+          "GGFGGGGFFFGGGFGGGGFFFGGGFGGGGGFGFGGGGG"
+        ],
+        [
+          4,
+          26,
+          15,
+          11,
+          27,
+          20856,
+          59049,
+          "GGFGGGGFFFGGGFGGGGFFFGGGFGGGFGGGGFGGGG"
+        ],
+        [
+          4,
+          26,
+          15,
+          11,
+          27,
+          21981,
+          59049,
+          "GGFGGGGFFFGGGFGGGGFFFGGGFGGGFFGGGGGGGG"
+        ],
+        [
+          4,
+          26,
+          15,
+          11,
+          27,
+          22787,
+          59049,
+          "GGFGGGGFFFGGGFGGFFFFGFGFGGGGGGGGGGGGGG"
+        ],
+        [
+          4,
+          26,
+          15,
+          11,
+          27,
+          22980,
+          59049,
+          "GGFGGGGFFFGGGFGGGGFFFGGFFGGGGGGGGGFGGG"
+        ],
+        [
+          4,
+          26,
+          15,
+          11,
+          27,
+          23022,
+          59049,
+          "GGFGGGGFFFGGGFGGGGFFFGGGFGGFGGGGFGGGGG"
+        ],
+        [
+          4,
+          26,
+          15,
+          11,
+          27,
+          24466,
+          59049,
+          "GGFGGGGFFFGGGFGGGGFFFGGGFGFGGGGFGGGGGG"
+        ],
+        [
+          4,
+          26,
+          15,
+          11,
+          27,
+          25653,
+          59049,
+          "GGFGGGGFFFGGGFGGGGFFFGGGFGGGGGGFGGFGGG"
+        ],
+        [
+          4,
+          26,
+          15,
+          11,
+          27,
+          26951,
+          59049,
+          "GGFGGGGFFFGGGFGGGGFGFGFFGFGGGGFGGGGGGG"
+        ],
+        [
+          4,
+          26,
+          15,
+          11,
+          27,
+          30027,
+          59049,
+          "GGFGGGGFFFGGGFGGGGFFFGGGFGGGGGFFGGGGGG"
+        ],
+        [
+          4,
+          26,
+          15,
+          11,
+          27,
+          30927,
+          59049,
+          "GGFGGGGFFFGGGFGGGGFFFGGGFGGGFGFGGGGGGG"
+        ],
+        [
+          4,
+          26,
+          15,
+          11,
+          27,
+          30974,
+          59049,
+          "GGFGGGGFFFGGGFGGGGFGFGFFGFGGGGGGFGGGGG"
+        ],
+        [
+          4,
+          26,
+          15,
+          11,
+          27,
+          32418,
+          59049,
+          "GGFGGGGFFFGGGFGGGGFFFGGGFGGFGGGFGGGGGG"
+        ],
+        [
+          4,
+          26,
+          15,
+          11,
+          27,
+          34950,
+          59049,
+          "GGFGGGGFFFGGGFGGGGFFFGGGFGGGFGGGFGGGGG"
+        ],
+        [
+          4,
+          26,
+          15,
+          11,
+          27,
+          35306,
+          59049,
+          "GGFGGGGFFFGGGFGGGGFFFGGFFGGFGGGGGGGGGG"
+        ],
+        [
+          4,
+          26,
+          15,
+          11,
+          27,
+          38748,
+          59049,
+          "GGFGGGGFFFGGGFGGGGFFFGGGFGGGGFGGGFGGGG"
+        ],
+        [
+          4,
+          26,
+          15,
+          11,
+          27,
+          38884,
+          59049,
+          "GGFGGGGFFFGGGFGGGGFFFGGGFGFGGGGGGGFGGG"
+        ],
+        [
+          4,
+          26,
+          15,
+          11,
+          27,
+          39282,
+          59049,
+          "GGFGGGGFFFGGGFGGGGFFFGGFFGGGFGGGGGGGGG"
+        ],
+        [
+          4,
+          26,
+          15,
+          11,
+          27,
+          40370,
+          59049,
+          "GGFGGGGFFFGGGFGGGGFGFGFFGFGGGGGFGGGGGG"
+        ],
+        [
+          4,
+          26,
+          15,
+          11,
+          27,
+          43258,
+          59049,
+          "GGFGGGGFFFGGGFGGGGFFFGGGFFFGGGGGGGGGGG"
+        ],
+        [
+          4,
+          26,
+          15,
+          11,
+          27,
+          44121,
+          59049,
+          "GGFGGGGFFFGGGFGGGGFFFGGFFGGGGGGGGFGGGG"
+        ],
+        [
+          4,
+          26,
+          15,
+          11,
+          27,
+          44346,
+          59049,
+          "GGFGGGGFFFGGGFGGGGFFFGGGFGGGFGGFGGGGGG"
+        ],
+        [
+          4,
+          26,
+          15,
+          11,
+          27,
+          44445,
+          59049,
+          "GGFGGGGFFFGGGFGGGGFFFGGGFGGGGGFGGGFGGG"
+        ],
+        [
+          4,
+          26,
+          15,
+          11,
+          27,
+          45246,
+          59049,
+          "GGFGGGGFFFGGGFGGGGFFFGGFFGGGGFGGGGGGGG"
+        ],
+        [
+          4,
+          26,
+          15,
+          11,
+          27,
+          46794,
+          59049,
+          "GGFGGGGFFFGGGFGGGGFFFGGGFGGGGGGFGFGGGG"
+        ],
+        [
+          4,
+          26,
+          15,
+          11,
+          27,
+          46836,
+          59049,
+          "GGFGGGGFFFGGGFGGGGFFFGGGFGGFGGGGGGFGGG"
+        ],
+        [
+          4,
+          26,
+          15,
+          11,
+          27,
+          48819,
+          59049,
+          "GGFGGGGFFFGGGFGGGGFFFGGGFGGGGFFGGGGGGG"
+        ],
+        [
+          4,
+          26,
+          15,
+          11,
+          27,
+          51210,
+          59049,
+          "GGFGGGGFFFGGGFGGGGFFFGGGFGFFGGGGGGGGGG"
+        ],
+        [
+          4,
+          26,
+          15,
+          11,
+          27,
+          52842,
+          59049,
+          "GGFGGGGFFFGGGFGGGGFFFGGGFGGGGFGGFGGGGG"
+        ],
+        [
+          4,
+          26,
+          15,
+          11,
+          27,
+          54192,
+          59049,
+          "GGFGGGGFFFGGGFGGGGFFFGGFFGGGGGFGGGGGGG"
+        ],
+        [
+          4,
+          26,
+          15,
+          11,
+          27,
+          54595,
+          59049,
+          "GGFGGGGFFFGGGFGGGFFGFFGFGFGGGGGGGGGGGG"
+        ],
+        [
+          4,
+          26,
+          15,
+          11,
+          27,
+          54788,
+          59049,
+          "GGFGGGGFFFGGGFGGGGFGFGFFGFGGGGGGGGFGGG"
+        ],
+        [
+          4,
+          26,
+          15,
+          11,
+          27,
+          55186,
+          59049,
+          "GGFGGGGFFFGGGFGGGGFFFGGGFGFGFGGGGGGGGG"
+        ],
+        [
+          4,
+          26,
+          15,
+          11,
+          27,
+          58215,
+          59049,
+          "GGFGGGGFFFGGGFGGGGFFFGGFFGGGGGGGFGGGGG"
+        ],
+        [
+          4,
+          26,
+          15,
+          11,
+          27,
+          58764,
+          59049,
+          "GGFGGGGFFFGGGFGGGGFFFGGGFGGGFGGGGGFGGG"
+        ]
+      ],
+      "common_k_mod": 59049,
+      "min_remaining_even_offset_counts": {
+        "13": 81,
+        "14": 63,
+        "15": 43
+      },
+      "uncovered_count": 58862
+    }
+  ]
+}

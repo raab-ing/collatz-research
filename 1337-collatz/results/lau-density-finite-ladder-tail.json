@@ -1,0 +1,14 @@
+{
+  "depth": 192,
+  "Bstar": 8000,
+  "entrance_lo": "1/8000",
+  "entrance_hi": "3/16000",
+  "phase_breakpoints": 102,
+  "worst_phase": "8796093022208/50031545098999707",
+  "worst_side": "right",
+  "inverse_overshoot_large_cap_upper": "16851/20000",
+  "middle_cap_ladder_ratio": "951/1000",
+  "weak_K_upper": "(107277/25000)*2^33",
+  "annular_coefficient": "403/5000",
+  "log2_addend": 158
+}

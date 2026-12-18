@@ -1,0 +1,114 @@
+{
+  "propagation": {
+    "name": "H24 Tier 1C with segmented terminal clocks",
+    "D0": "580000000000",
+    "delta_1": "71525600000",
+    "log2_delta_1_enclosure": [
+      "36.057740",
+      "36.057741"
+    ],
+    "d0": "651525600000",
+    "q_sel": 36,
+    "y_sel": 11747609622379394,
+    "log2_d0_enclosure": [
+      "39.245030",
+      "39.245031"
+    ],
+    "log2_1step_enclosure": [
+      "39.909513",
+      "39.909514"
+    ],
+    "E_1step": 43,
+    "M0_eff_lo": "3.64275e-5",
+    "H0_ub": "8.22673e+0",
+    "eps_A3_lo": "2.04081e-10",
+    "fix_4_1_neg_lc_knots_clamped": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "c_final_lo": "0.000115",
+    "Z_final_lo": "1.34155e-8",
+    "Jc": 1431,
+    "log2_d_Jc_enclosure": [
+      "134.8300",
+      "134.8301"
+    ],
+    "fix_4_2_log2_B_true_ub": "140.227310",
+    "B_bits": 141,
+    "fix_4_3_lemma_6_8_ratio_ub": "3.652e-17",
+    "fix_4_4_T_Jc_ub": "9.760e-27",
+    "fix_4_5_C_acc_ub": "169.8073",
+    "C_acc": 170,
+    "fix_4_5_C_ord_ub": "438.9455",
+    "C_ord": 439,
+    "prop_7_1_linear_excess_ub": "4.105e-18"
+  },
+  "seed": {
+    "tier": "3B",
+    "name": "Exact floor scan with explicit multisample-selector reserve",
+    "L": "1305000000",
+    "k": "219328387467",
+    "d_crit_range": [
+      946,
+      1265
+    ],
+    "integer_degree_buckets_including_crossing": 1536,
+    "last_beta_ge_one": "1.000342838901",
+    "first_beta_lt_one": "0.999184014338",
+    "margin_lo": "3.2096e+1",
+    "log2_3_DA_ub": "30.945852",
+    "E_target": 33,
+    "bits_saved_vs_lau": 130,
+    "D_A": "2^(2^(2^33))",
+    "depth_grid": [
+      952649957,
+      978749956,
+      1004849954,
+      1030949953
+    ],
+    "base_unit_crossing_k": "535088270192",
+    "margin_at_chosen_k_lo": "3.20967e+1",
+    "projection": 952649957,
+    "credit": 681341204,
+    "k_scan_start": 129952769957,
+    "start_margin": "-115663357050853778535608498050424661/1208925819614629174706176",
+    "slope_breakpoints": 1312,
+    "top_split_trace_sha256": "e0630e652a3f07921f0b57ade00ed995ac3b2462c66ea2fd8075b05886be047e",
+    "base_crossing_credit": 806331262,
+    "exact_unfloored_margin": "378008388697364075204695/604462909807314587353088",
+    "passing_depths": [
+      [
+        952649957,
+        219328387467,
+        681341204
+      ],
+      [
+        978749956,
+        219334709150,
+        675926018
+      ],
+      [
+        1004849954,
+        219346743973,
+        665616926
+      ],
+      [
+        1030949953,
+        219364229582,
+        650638663
+      ]
+    ],
+    "checked_depth_count": 4
+  },
+  "count": {
+    "uniform_log2_addend": 219,
+    "seed_log2_discount": "347627269478",
+    "terminal_mass_gt": "1/4900000000"
+  }
+}

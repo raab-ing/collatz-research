@@ -1,0 +1,38 @@
+{
+  "first_band_exit_all_binary_classes": {
+    "down": 3736,
+    "stays": 16,
+    "up": 344
+  },
+  "first_band_exit_among_descent_survivors": {
+    "stays": 16,
+    "up": 210
+  },
+  "shortcut_depth": 12,
+  "sparse_merger_survivors": {
+    "first_descent_by_weight": {
+      "6": {
+        "count": 86,
+        "least_maximizer": 2361183241443412541511,
+        "max_steps": 102
+      },
+      "7": {
+        "count": 2007,
+        "least_maximizer": 2361183276619261804615,
+        "max_steps": 200
+      },
+      "8": {
+        "count": 48964,
+        "least_maximizer": 2434988232196889772103,
+        "max_steps": 273
+      }
+    },
+    "interval_convention": "lower included, upper excluded",
+    "max_binary_weight": 8,
+    "start_interval": [
+      2361183241434822606848,
+      4722366482869645213696
+    ]
+  },
+  "start_minimum": 2
+}

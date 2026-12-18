@@ -1,0 +1,9 @@
+{
+  "deletion_debit_pow2": 128,
+  "log2_gain_lower": "1/72",
+  "mantissa_denominator_pow2": 80,
+  "mantissa_numerator": 1537110186367929896248810,
+  "seed_decimal_denominator": 1000000000000,
+  "seed_denominator_pow2": 1573,
+  "seed_numerator": 90885287249650
+}

@@ -1,0 +1,12 @@
+{
+  "reverse_retained_exponents": 4,
+  "cutoff_step": "1/4",
+  "finite_upper": "62442119/524288",
+  "weighted_sum_upper": "60249/500",
+  "inverse_overshoot_breakpoints": 30,
+  "inverse_overshoot_upper": "481/500",
+  "shell_charge": "3*(60249/500)^3",
+  "weak_K_upper": "(221897/50000)*2^33",
+  "annular_coefficient_at_first_hit_151_over_5": 2194,
+  "log2_addend": 158
+}

@@ -1,0 +1,112 @@
+{
+  "propagation": {
+    "name": "H24 Tier 1C with segmented terminal clocks",
+    "D0": "569985000000",
+    "delta_1": "70290550200",
+    "log2_delta_1_enclosure": [
+      "36.032611",
+      "36.032612"
+    ],
+    "d0": "640275550200",
+    "q_sel": 36,
+    "y_sel": 11747609622379394,
+    "log2_d0_enclosure": [
+      "39.219901",
+      "39.219902"
+    ],
+    "log2_1step_enclosure": [
+      "39.884384",
+      "39.884385"
+    ],
+    "E_1step": 43,
+    "M0_eff_lo": "3.64275e-5",
+    "H0_ub": "8.15541e+0",
+    "eps_A3_lo": "2.04081e-10",
+    "fix_4_1_neg_lc_knots_clamped": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "c_final_lo": "0.000000",
+    "Z_final_lo": "1.65993e-15",
+    "Jc": 1431,
+    "log2_d_Jc_enclosure": [
+      "134.8048",
+      "134.8049"
+    ],
+    "fix_4_2_log2_B_true_ub": "140.202178",
+    "B_bits": 141,
+    "fix_4_3_lemma_6_8_ratio_ub": "3.683e-17",
+    "fix_4_4_T_Jc_ub": "9.992e-27",
+    "fix_4_5_C_acc_ub": "169.8073",
+    "C_acc": 170,
+    "fix_4_5_C_ord_ub": "438.9455",
+    "C_ord": 439,
+    "prop_7_1_linear_excess_ub": "4.141e-18"
+  },
+  "seed": {
+    "tier": "3B",
+    "name": "No long anchor; conductor-wise maxima on every shorter window",
+    "L": "1235021000",
+    "k": "450694678024",
+    "d_crit_range": [
+      982,
+      1674
+    ],
+    "integer_degree_buckets_including_crossing": 1587,
+    "last_beta_ge_one": "0.885548245760",
+    "first_beta_lt_one": "0.884557230810",
+    "margin_lo": "2.4607e-4",
+    "log2_3_DA_ub": "30.866338",
+    "E_target": 33,
+    "bits_saved_vs_lau": 130,
+    "D_A": "2^(2^(2^33))",
+    "depth_grid": [
+      827464030,
+      852164449,
+      876864868,
+      901565287,
+      926265706,
+      950966124,
+      963316334,
+      969491438,
+      975666543,
+      981841648,
+      988016753,
+      994191857,
+      1000366962,
+      1006542067,
+      1012717171,
+      1025067381,
+      1049767800,
+      1074468218,
+      1099168637
+    ],
+    "base_unit_crossing_k": "520812132517",
+    "margin_at_chosen_k_lo": "3.20002e+1",
+    "projection": 994191857,
+    "credit": 836894007,
+    "cap9_credit": 836894000,
+    "actual_top_debit": "1760938656428967871286761/604462909807314587353088",
+    "short_window": 1235020936,
+    "trimmed_factors": 450694678023,
+    "untrimmed_factors": 0,
+    "selector_multiplicity_exponent": "881310824648886245901",
+    "low_shell_surplus_units": "2398349635954577416487669708723938128",
+    "raw_gate": "906316620427543994401599/302231454903657293676544",
+    "tail_charged_gate_floor": "297481297592214252751/1208925819614629174706176",
+    "scan_start_crossing": 452092655781,
+    "scan_end": 520812132517,
+    "checked_shell_legal_pieces": 117374
+  },
+  "count": {
+    "uniform_log2_addend": 253,
+    "seed_log2_discount": "714334163942",
+    "terminal_mass_gt": "1/610000000000000"
+  }
+}

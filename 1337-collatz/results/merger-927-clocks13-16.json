@@ -1,0 +1,103 @@
+{
+  "max_clock": 16,
+  "incoming_even_cap": 11,
+  "ternary_precision": 12,
+  "rows": [
+    {
+      "binary_child": 0,
+      "direct_descent": 0,
+      "searched_nodes": 3416474,
+      "smaller_merger": []
+    },
+    {
+      "binary_child": 1,
+      "direct_descent": 721,
+      "searched_nodes": 0,
+      "smaller_merger": []
+    },
+    {
+      "binary_child": 2,
+      "direct_descent": 721,
+      "searched_nodes": 1884022,
+      "smaller_merger": []
+    },
+    {
+      "binary_child": 3,
+      "direct_descent": 721,
+      "searched_nodes": 0,
+      "smaller_merger": []
+    },
+    {
+      "binary_child": 4,
+      "direct_descent": 721,
+      "searched_nodes": 2048166,
+      "smaller_merger": []
+    },
+    {
+      "binary_child": 5,
+      "direct_descent": 721,
+      "searched_nodes": 0,
+      "smaller_merger": []
+    },
+    {
+      "binary_child": 6,
+      "direct_descent": 721,
+      "searched_nodes": 1167731,
+      "smaller_merger": []
+    },
+    {
+      "binary_child": 7,
+      "direct_descent": 721,
+      "searched_nodes": 0,
+      "smaller_merger": []
+    },
+    {
+      "binary_child": 8,
+      "direct_descent": 0,
+      "searched_nodes": 3009353,
+      "smaller_merger": []
+    },
+    {
+      "binary_child": 9,
+      "direct_descent": 721,
+      "searched_nodes": 0,
+      "smaller_merger": []
+    },
+    {
+      "binary_child": 10,
+      "direct_descent": 0,
+      "searched_nodes": 2702695,
+      "smaller_merger": []
+    },
+    {
+      "binary_child": 11,
+      "direct_descent": 721,
+      "searched_nodes": 0,
+      "smaller_merger": []
+    },
+    {
+      "binary_child": 12,
+      "direct_descent": 0,
+      "searched_nodes": 2881980,
+      "smaller_merger": []
+    },
+    {
+      "binary_child": 13,
+      "direct_descent": 721,
+      "searched_nodes": 0,
+      "smaller_merger": []
+    },
+    {
+      "binary_child": 14,
+      "direct_descent": 721,
+      "searched_nodes": 1167731,
+      "smaller_merger": []
+    },
+    {
+      "binary_child": 15,
+      "direct_descent": 721,
+      "searched_nodes": 0,
+      "smaller_merger": []
+    }
+  ]
+}

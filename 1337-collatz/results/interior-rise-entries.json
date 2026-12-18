@@ -1,0 +1,56 @@
+{
+  "replays": [
+    {
+      "original": 149094111,
+      "original_clock": 4,
+      "original_word": "OOOO",
+      "original_odds": 4,
+      "visitor": 130744319,
+      "incoming_clock": 26,
+      "incoming_word": "OOOOOOOOOOOOOOOOEOEEEOEEEE",
+      "incoming_odds": 18,
+      "original_endpoint": 754788941,
+      "incoming_endpoint": 754788941,
+      "earlier_original_sites_on_visitor": [],
+      "minimum_incoming_positive_prefix": [
+        1,
+        1
+      ]
+    },
+    {
+      "original": 9083530735,
+      "original_clock": 7,
+      "original_word": "OOOOEOO",
+      "original_odds": 6,
+      "visitor": 7080509439,
+      "incoming_clock": 32,
+      "incoming_word": "OOOOOOOOOOOOOOOOOOOEOEEOEEEOEEEE",
+      "incoming_odds": 22,
+      "original_endpoint": 51733546145,
+      "incoming_endpoint": 51733546145,
+      "earlier_original_sites_on_visitor": [],
+      "minimum_incoming_positive_prefix": [
+        1,
+        1
+      ]
+    },
+    {
+      "original": 7567010247686673919,
+      "original_clock": 16,
+      "original_word": "OOOOOOOOOEEEEEOO",
+      "original_odds": 11,
+      "visitor": 5172452090500349951,
+      "incoming_clock": 63,
+      "incoming_word": "OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOEEEOOEOEEEOEOEEOOEOOEOEEEEEEEEEE",
+      "incoming_odds": 41,
+      "original_endpoint": 20453997258712024307,
+      "incoming_endpoint": 20453997258712024307,
+      "earlier_original_sites_on_visitor": [],
+      "minimum_incoming_positive_prefix": [
+        1,
+        1
+      ]
+    }
+  ],
+  "shadow_size_at_extra_odds_123_below_2_power_71": true
+}

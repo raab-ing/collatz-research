@@ -1,0 +1,54 @@
+{
+  "source": "https://rstation.ai/problems/collatz/papers/178/v1",
+  "replay": "python3 scripts/replay_visitor_family.py",
+  "start_and_stride": [
+    158079,
+    2259436291848
+  ],
+  "visitor_and_stride": [
+    153851,
+    2199023255552
+  ],
+  "meeting_value_and_stride": [
+    533519,
+    7625597484987
+  ],
+  "arrivals_from_smaller_starts_at_first_four_states": [
+    {
+      "original_clock": 0,
+      "value": 158079,
+      "source_clock_pairs": []
+    },
+    {
+      "original_clock": 1,
+      "value": 237119,
+      "source_clock_pairs": []
+    },
+    {
+      "original_clock": 2,
+      "value": 355679,
+      "source_clock_pairs": []
+    },
+    {
+      "original_clock": 3,
+      "value": 533519,
+      "source_clock_pairs": [
+        [
+          102567,
+          42
+        ],
+        [
+          153851,
+          41
+        ]
+      ]
+    }
+  ],
+  "residual_modulus": 36864,
+  "residual_classes_intersected": 113,
+  "modulus_of_certified_subclasses": 1156831381426176,
+  "first_intersection": {
+    "index": 4,
+    "start": 9037745325471
+  }
+}

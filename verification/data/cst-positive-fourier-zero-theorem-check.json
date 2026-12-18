@@ -1,0 +1,10 @@
+{
+  "alpha": 1.584962500721156,
+  "critical_fraction_threshold": 0.6309297535714575,
+  "verified_lengths": [
+    10,
+    80
+  ],
+  "exceptions": [],
+  "theorem": "for odd frequency a, the positive inverse-residue Fourier coefficient vanishes when fractional part of L/log2(3) exceeds 1/log2(3)"
+}

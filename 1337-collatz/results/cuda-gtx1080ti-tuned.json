@@ -1,0 +1,169 @@
+{
+  "hardware": {
+    "gpu": "NVIDIA GeForce GTX 1080 Ti",
+    "compute_capability": "6.1",
+    "cpu": "Intel Core i7-9700F",
+    "driver": "580.196.07",
+    "cuda": "12.9.86"
+  },
+  "date_utc": "2026-12-07",
+  "source_sha256": {
+    "verification/cuda/verify.cu": "8fdeb66657834c928ca44d20935d2ce0242f6d41b63e4c2c99e0f560f2804614",
+    "verification/cuda/audit.hpp": "14fd122e4d2f88486d177561a1f36b0618d54dbd7c334e8cd041ae5c0e02f4ab"
+  },
+  "timing": "Process start to exit on one GPU. Previous and new binaries alternate order by round (old/new, new/old, old/new). Upstream times are from the published controls.",
+  "comparisons": [
+    {
+      "bits": 50,
+      "scope": "all_positive_below_bound",
+      "cases": 0,
+      "represented_starts": 1125899906842623,
+      "new": {
+        "wall_seconds": [
+          39.21,
+          39.22,
+          39.29
+        ],
+        "median_seconds": 39.22,
+        "final_candidates": 338438304907,
+        "checksum": "C52F0283",
+        "gmp_replays": 0
+      },
+      "previous_upstream_seconds": 236.43986329499967,
+      "speedup_vs_previous_upstream": 6.0286,
+      "previous": {
+        "wall_seconds": [
+          44.47,
+          44.85,
+          44.89
+        ],
+        "median_seconds": 44.85,
+        "final_candidates": 393369434107,
+        "checksum": "622DA198",
+        "gmp_replays": 0
+      },
+      "speedup_vs_paired_previous": 1.1435
+    },
+    {
+      "bits": 54,
+      "scope": "selected_cases",
+      "cases": 32,
+      "represented_starts": 13606456393728,
+      "new": {
+        "wall_seconds": [
+          18.42
+        ],
+        "median_seconds": 18.42,
+        "final_candidates": 148549717810,
+        "checksum": "D0525525",
+        "gmp_replays": 0
+      },
+      "previous_upstream_seconds": 99.67557454500093,
+      "speedup_vs_previous_upstream": 5.4113
+    },
+    {
+      "bits": 60,
+      "scope": "selected_cases",
+      "cases": 64,
+      "represented_starts": 3685081939968,
+      "new": {
+        "wall_seconds": [
+          9.59
+        ],
+        "median_seconds": 9.59,
+        "final_candidates": 48458567511,
+        "checksum": "5447A988",
+        "gmp_replays": 11
+      },
+      "previous_upstream_seconds": 37.603683275998264,
+      "speedup_vs_previous_upstream": 3.9211
+    },
+    {
+      "bits": 72,
+      "scope": "selected_cases",
+      "cases": 24,
+      "represented_starts": 1649267441664,
+      "new": {
+        "wall_seconds": [
+          7.18,
+          7.19,
+          7.19
+        ],
+        "median_seconds": 7.19,
+        "final_candidates": 52934307535,
+        "checksum": "989C2C07",
+        "gmp_replays": 30515
+      },
+      "previous_upstream_seconds": 42.79698830199959,
+      "speedup_vs_previous_upstream": 5.9523,
+      "previous": {
+        "wall_seconds": [
+          9.21,
+          9.22,
+          9.23
+        ],
+        "median_seconds": 9.22,
+        "final_candidates": 55603566048,
+        "checksum": "EE81E255",
+        "gmp_replays": 31982
+      },
+      "speedup_vs_paired_previous": 1.2823
+    }
+  ],
+  "partition50": {
+    "final_candidates": 338438304907,
+    "checksum": "C52F0283",
+    "gmp_replays": 0
+  },
+  "audits": {
+    "40": {
+      "early_mask_classes_checked": 8503056,
+      "additional_representatives_descended": 2649391,
+      "predecessor_scores_checked": 797161,
+      "scalar_lifts_compared": 16777216,
+      "high_start_replay": "high endpoint for 1254251874774375 replayed to strict descent"
+    },
+    "49": {
+      "early_mask_classes_checked": 8503056,
+      "additional_representatives_descended": 2649391,
+      "predecessor_scores_checked": 797161,
+      "scalar_lifts_compared": 16777216,
+      "high_start_replay": "high endpoint for 1254251874774375 replayed to strict descent"
+    },
+    "50": {
+      "early_mask_classes_checked": 8503056,
+      "additional_representatives_descended": 2649391,
+      "predecessor_scores_checked": 797161,
+      "scalar_lifts_compared": 16777216,
+      "high_start_replay": "high endpoint for 1254251874774375 replayed to strict descent"
+    },
+    "51": {
+      "early_mask_classes_checked": 8503056,
+      "additional_representatives_descended": 2649391,
+      "predecessor_scores_checked": 797161,
+      "scalar_lifts_compared": 16777216,
+      "high_start_replay": "high endpoint for 1254251874774375 replayed to strict descent"
+    },
+    "54": {
+      "early_mask_classes_checked": 8503056,
+      "additional_representatives_descended": 2649391,
+      "predecessor_scores_checked": 797161,
+      "scalar_lifts_compared": 16777216,
+      "high_start_replay": "high endpoint for 1254251874774375 replayed to strict descent"
+    },
+    "60": {
+      "early_mask_classes_checked": 8503056,
+      "additional_representatives_descended": 2649391,
+      "predecessor_scores_checked": 797161,
+      "scalar_lifts_compared": 16777216,
+      "high_start_replay": "high endpoint for 1254251874774375 replayed to strict descent"
+    },
+    "72": {
+      "early_mask_classes_checked": 8503056,
+      "additional_representatives_descended": 2649391,
+      "predecessor_scores_checked": 797161,
+      "scalar_lifts_compared": 16777216,
+      "high_start_replay": "high endpoint for 2^71-1 replayed to strict descent"
+    }
+  }
+}

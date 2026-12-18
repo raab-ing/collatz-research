@@ -1,0 +1,5 @@
+Global integer interval: [12691, 139588023]; search cap: 40
+mode: (length, phase, past, future, residue, modulus)
+future: (14, 67, 0, 14, 149130809, 268435456)
+past: (17, 2, 17, 0, 223001741, 258280326)
+two-sided: (14, 67, 1, 13, 149130809, 201326592)

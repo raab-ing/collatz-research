@@ -1,0 +1,25 @@
+{
+  "even_cap": 24,
+  "exponent_floor": 25,
+  "signed_cutoff": 24,
+  "rows": [
+    {
+      "residue": 17,
+      "outgoing_odds": 37,
+      "nodes": 690456,
+      "max_incoming_odds": 51,
+      "ternary_margin": 11,
+      "equal_slope": 0,
+      "adverse_comparisons": 0
+    },
+    {
+      "residue": 25,
+      "outgoing_odds": 37,
+      "nodes": 673738,
+      "max_incoming_odds": 53,
+      "ternary_margin": 9,
+      "equal_slope": 0,
+      "adverse_comparisons": 0
+    }
+  ]
+}

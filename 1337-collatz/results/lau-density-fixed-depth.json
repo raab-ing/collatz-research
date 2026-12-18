@@ -1,0 +1,41 @@
+{
+  "reference": "Kenny Lau, hexagon:2610.00249v2; Idris Ali Shaik, hexagon:2610.00523v1",
+  "fixed_depth_simple": {
+    "j_0": 8231,
+    "sum_E_j_upper": "0.852071",
+    "d_0_approx": "6.1699e41",
+    "tower_bound_D_A": "2^(2^(2^140))",
+    "bits_saved_vs_lau_163": 23,
+    "J_c": 33950,
+    "B_reach_upper": "2^520"
+  },
+  "fixed_depth_tuned": {
+    "j_0": 8192,
+    "sum_E_j_upper": "0.852666",
+    "d_0_approx": "4.1855e41",
+    "tower_bound_D_A": "2^(2^(2^139))",
+    "bits_saved_vs_lau_163": 24,
+    "J_c": 33950,
+    "B_reach_upper": "2^520",
+    "step_excess_acc_upper": "2^-238",
+    "step_excess_ord_upper": "2^-237"
+  },
+  "one_period_seed": {
+    "t_1_upper": "2^(2.0001 * 3^d_0) * t",
+    "lau_baseline_t_1_upper": "2^(5 * 3^d_0) * t",
+    "log2_D_A_reduction_factor_lower": "2.4998"
+  },
+  "census_prefactor": {
+    "prop_7_1_beta_lower": "2^-182 * t^(-14/11)",
+    "lau_prop_7_1_beta_lower": "2^-207 * t^(-14/11)",
+    "prop_7_4_odd_count_lower": "2^-182 * t^(-25/11) * X",
+    "lau_prop_7_4_odd_count_lower": "2^-212 * t^(-25/11) * X",
+    "bits_gained_prop_7_4": 30
+  },
+  "verified_shaik_obstructions": {
+    "app_E_fourier_B2_log2_3_lower": "164.5",
+    "moment_crossover_m_min": 860,
+    "bounded_entropy_D1_16_gives_exponential_in_t": true
+  },
+  "all_exact_checks_passed": true
+}

@@ -1,0 +1,48 @@
+{
+  "schema": "cst-positive-completion-ratio-extended/v1",
+  "definition": "exact ratio C_L(111)/C_L(110), where C_L(p) is the number of positive length-L completions of prefix p",
+  "method": "exact integer backward weight-state recurrence in cst_completion_measure.py; giant counts are not serialized",
+  "rows": [
+    {
+      "length": 500,
+      "ratio": 5.21484497842155
+    },
+    {
+      "length": 1000,
+      "ratio": 5.237421145814024
+    },
+    {
+      "length": 2000,
+      "ratio": 5.249119950982241
+    },
+    {
+      "length": 3000,
+      "ratio": 5.253088753960663
+    },
+    {
+      "length": 5000,
+      "ratio": 5.2562880969546235
+    },
+    {
+      "length": 6000,
+      "ratio": 5.257091091909352
+    },
+    {
+      "length": 8000,
+      "ratio": 5.258097763235766
+    },
+    {
+      "length": 10000,
+      "ratio": 5.258702973715868
+    },
+    {
+      "length": 15000,
+      "ratio": 5.259510870764076
+    },
+    {
+      "length": 20000,
+      "ratio": 5.259915524564501
+    }
+  ],
+  "fit_note": "least-squares fit ratio ~ R_inf + a/L + b/L^2 on lengths >=1000 gives R_inf approximately 5.26113; this is numerical evidence, not proof"
+}

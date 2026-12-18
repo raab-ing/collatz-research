@@ -1,0 +1,141 @@
+{
+  "schema": "cst-terminal-mixed-adic/v1",
+  "theorem": "for backward gaps g1,g2 with s=g1+g2, the terminal three-one memory tail is U=(2^s+3*2^g2+9)/2^(s+1), while 2^(s+1)z is congruent to the same numerator modulo 27; hence (z-U)/27=-m/2^(s+1) for an integer m",
+  "gap_rows_checked": 779,
+  "sample_rows": [
+    {
+      "g1": 1,
+      "g2": 2,
+      "s": 3,
+      "z": 17,
+      "tail_numerator": 29,
+      "tail_denominator": 16,
+      "carry_27_numerator": -243,
+      "carry_m": -9
+    },
+    {
+      "g1": 2,
+      "g2": 1,
+      "s": 3,
+      "z": 20,
+      "tail_numerator": 23,
+      "tail_denominator": 16,
+      "carry_27_numerator": -297,
+      "carry_m": -11
+    },
+    {
+      "g1": 1,
+      "g2": 3,
+      "s": 4,
+      "z": 26,
+      "tail_numerator": 49,
+      "tail_denominator": 32,
+      "carry_27_numerator": -783,
+      "carry_m": -29
+    },
+    {
+      "g1": 2,
+      "g2": 2,
+      "s": 4,
+      "z": 2,
+      "tail_numerator": 37,
+      "tail_denominator": 32,
+      "carry_27_numerator": -27,
+      "carry_m": -1
+    },
+    {
+      "g1": 3,
+      "g2": 1,
+      "s": 4,
+      "z": 17,
+      "tail_numerator": 31,
+      "tail_denominator": 32,
+      "carry_27_numerator": -513,
+      "carry_m": -19
+    },
+    {
+      "g1": 1,
+      "g2": 4,
+      "s": 5,
+      "z": 17,
+      "tail_numerator": 89,
+      "tail_denominator": 64,
+      "carry_27_numerator": -999,
+      "carry_m": -37
+    },
+    {
+      "g1": 2,
+      "g2": 3,
+      "s": 5,
+      "z": 20,
+      "tail_numerator": 65,
+      "tail_denominator": 64,
+      "carry_27_numerator": -1215,
+      "carry_m": -45
+    },
+    {
+      "g1": 3,
+      "g2": 2,
+      "s": 5,
+      "z": 8,
+      "tail_numerator": 53,
+      "tail_denominator": 64,
+      "carry_27_numerator": -459,
+      "carry_m": -17
+    },
+    {
+      "g1": 4,
+      "g2": 1,
+      "s": 5,
+      "z": 2,
+      "tail_numerator": 47,
+      "tail_denominator": 64,
+      "carry_27_numerator": -81,
+      "carry_m": -3
+    },
+    {
+      "g1": 1,
+      "g2": 5,
+      "s": 6,
+      "z": 26,
+      "tail_numerator": 169,
+      "tail_denominator": 128,
+      "carry_27_numerator": -3159,
+      "carry_m": -117
+    },
+    {
+      "g1": 2,
+      "g2": 4,
+      "s": 6,
+      "z": 2,
+      "tail_numerator": 121,
+      "tail_denominator": 128,
+      "carry_27_numerator": -135,
+      "carry_m": -5
+    },
+    {
+      "g1": 3,
+      "g2": 3,
+      "s": 6,
+      "z": 17,
+      "tail_numerator": 97,
+      "tail_denominator": 128,
+      "carry_27_numerator": -2079,
+      "carry_m": -77
+    }
+  ],
+  "brute_terminal_memory_validation": [
+    {
+      "length": 5,
+      "checked": 2,
+      "failures": []
+    },
+    {
+      "length": 8,
+      "checked": 7,
+      "failures": []
+    }
+  ],
+  "failures": [],
+  "seconds": 0.018033266067504883
+}

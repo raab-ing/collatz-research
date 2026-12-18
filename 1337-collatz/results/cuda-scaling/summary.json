@@ -1,0 +1,80 @@
+{
+  "hardware": "homelab NVIDIA GeForce GTX 1080 Ti, sm_61; Intel Core i7-9700F; CUDA 12.9.86; driver 580.196.07",
+  "date_utc": "2026-12-07",
+  "upstream_commit": "414cf394bedfd7739afd2430988b77bb0687fff5",
+  "optimized_base_commit": "349fa8bc18742db0f952f18c9a2e802ea44bb320",
+  "comparisons": [
+    {
+      "bits": 54,
+      "scope": "disjoint residue classes below 2^N",
+      "cases": 32,
+      "starts": 13606456393728,
+      "starts_in_upper_half": 6803228196864,
+      "optimized_wall_seconds": [
+        21.11
+      ],
+      "optimized_median_seconds": 21.11,
+      "optimized_final_candidates": 154666781430,
+      "optimized_checksum": "DCAD7096",
+      "optimized_gmp_replays": 0,
+      "upstream_original_seconds": 106.24592555900017,
+      "speedup_original": 5.032966629985797,
+      "upstream_persistent_seconds": 99.67557454500093,
+      "speedup_persistent": 4.721723095452436,
+      "distinct_upstream_flagged_starts_replayed": 1,
+      "audit": null
+    },
+    {
+      "bits": 60,
+      "scope": "disjoint residue classes below 2^N",
+      "cases": 64,
+      "starts": 3685081939968,
+      "starts_in_upper_half": 1842540969984,
+      "optimized_wall_seconds": [
+        11.2
+      ],
+      "optimized_median_seconds": 11.2,
+      "optimized_final_candidates": 50527902631,
+      "optimized_checksum": "A9743A2B",
+      "optimized_gmp_replays": 12,
+      "upstream_original_seconds": 103.65547969200088,
+      "speedup_original": 9.25495354392865,
+      "upstream_persistent_seconds": 37.603683275998264,
+      "speedup_persistent": 3.3574717210712737,
+      "distinct_upstream_flagged_starts_replayed": 20,
+      "audit": {
+        "inverse_entries": 797161,
+        "scalar_compared_starts": 16777216,
+        "cpu_gpu_residue_classes": 4,
+        "high_start_handoff": "high endpoint for 1254251874774375 replayed to strict descent"
+      }
+    },
+    {
+      "bits": 72,
+      "scope": "disjoint residue classes below 2^N",
+      "cases": 24,
+      "starts": 1649267441664,
+      "starts_in_upper_half": 824633720832,
+      "optimized_wall_seconds": [
+        9.14,
+        9.09,
+        9.13
+      ],
+      "optimized_median_seconds": 9.13,
+      "optimized_final_candidates": 55603566048,
+      "optimized_checksum": "EE81E255",
+      "optimized_gmp_replays": 31982,
+      "upstream_original_seconds": 56.05968088100053,
+      "speedup_original": 6.140162199452413,
+      "upstream_persistent_seconds": 42.79698830199959,
+      "speedup_persistent": 4.687512409857567,
+      "distinct_upstream_flagged_starts_replayed": 87020,
+      "audit": {
+        "inverse_entries": 797161,
+        "scalar_compared_starts": 16777216,
+        "cpu_gpu_residue_classes": 4,
+        "high_start_handoff": "high endpoint for 2^71-1 replayed to strict descent"
+      }
+    }
+  ]
+}

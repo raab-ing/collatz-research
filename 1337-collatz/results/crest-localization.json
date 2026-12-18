@@ -1,0 +1,212 @@
+{
+  "signed_layers": [
+    {
+      "even": 1,
+      "states": 1,
+      "max_odd": 0,
+      "endpoint": 1,
+      "reverse_word": "E"
+    },
+    {
+      "even": 2,
+      "states": 2,
+      "max_odd": 1,
+      "endpoint": 2,
+      "reverse_word": "EEO"
+    },
+    {
+      "even": 3,
+      "states": 2,
+      "max_odd": 1,
+      "endpoint": 5,
+      "reverse_word": "EEOE"
+    },
+    {
+      "even": 4,
+      "states": 3,
+      "max_odd": 1,
+      "endpoint": 10,
+      "reverse_word": "EEEEO"
+    },
+    {
+      "even": 5,
+      "states": 4,
+      "max_odd": 2,
+      "endpoint": 14,
+      "reverse_word": "EEEEOEO"
+    },
+    {
+      "even": 6,
+      "states": 6,
+      "max_odd": 2,
+      "endpoint": 28,
+      "reverse_word": "EEEEEEOO"
+    },
+    {
+      "even": 7,
+      "states": 8,
+      "max_odd": 3,
+      "endpoint": 38,
+      "reverse_word": "EEEEEEOOEO"
+    },
+    {
+      "even": 8,
+      "states": 13,
+      "max_odd": 4,
+      "endpoint": 52,
+      "reverse_word": "EEEEOEEEOEOO"
+    },
+    {
+      "even": 9,
+      "states": 20,
+      "max_odd": 5,
+      "endpoint": 68,
+      "reverse_word": "EEEEEEOEEOOEOO"
+    },
+    {
+      "even": 10,
+      "states": 30,
+      "max_odd": 6,
+      "endpoint": 94,
+      "reverse_word": "EEEEOEEEOEOOEOEO"
+    },
+    {
+      "even": 11,
+      "states": 44,
+      "max_odd": 9,
+      "endpoint": 56,
+      "reverse_word": "EEEEOEEEOEOOEOEOEOOO"
+    },
+    {
+      "even": 12,
+      "states": 66,
+      "max_odd": 9,
+      "endpoint": 112,
+      "reverse_word": "EEEEOEEEOEOOEOEEEOOOO"
+    },
+    {
+      "even": 13,
+      "states": 102,
+      "max_odd": 12,
+      "endpoint": 64,
+      "reverse_word": "EEEEEEOEEOEEOOEEOOEOOOOOO"
+    },
+    {
+      "even": 14,
+      "states": 156,
+      "max_odd": 13,
+      "endpoint": 86,
+      "reverse_word": "EEEEEEOEEOEEOOEEOOEOOOOOOEO"
+    },
+    {
+      "even": 15,
+      "states": 226,
+      "max_odd": 13,
+      "endpoint": 172,
+      "reverse_word": "EEEEEEOEEOEEOOEEOOEOOOOOEEOO"
+    },
+    {
+      "even": 16,
+      "states": 331,
+      "max_odd": 14,
+      "endpoint": 230,
+      "reverse_word": "EEEEEEOEEOEEOOEEOOEOOOOOEEOOEO"
+    },
+    {
+      "even": 17,
+      "states": 489,
+      "max_odd": 15,
+      "endpoint": 308,
+      "reverse_word": "EEEEEEOEEOEEOOEEOOEOOOOOOEEEOEOO"
+    },
+    {
+      "even": 18,
+      "states": 740,
+      "max_odd": 17,
+      "endpoint": 272,
+      "reverse_word": "EEEEEEOEEOOEOEEOEOEEOOEOEEOOOOEOOOO"
+    },
+    {
+      "even": 19,
+      "states": 1116,
+      "max_odd": 17,
+      "endpoint": 544,
+      "reverse_word": "EEEEEEOEEOOEOEEOEOEEOOEOEEOOOEEOOOOO"
+    },
+    {
+      "even": 20,
+      "states": 1676,
+      "max_odd": 19,
+      "endpoint": 484,
+      "reverse_word": "EEEEEEOEEOOEOEEOEOEEOOEOEEOOOEEOOOOOEOO"
+    },
+    {
+      "even": 21,
+      "states": 2504,
+      "max_odd": 20,
+      "endpoint": 646,
+      "reverse_word": "EEEEEEOEEOOEOEEOEOEEOOEOEEOOOEEOOOOOEOOEO"
+    },
+    {
+      "even": 22,
+      "states": 3757,
+      "max_odd": 21,
+      "endpoint": 856,
+      "reverse_word": "EEEEEEOEEOEEOOEEOEEOOOOOEEEEOEOOEOOOEOOEOOO"
+    },
+    {
+      "even": 23,
+      "states": 5613,
+      "max_odd": 22,
+      "endpoint": 1142,
+      "reverse_word": "EEEEEEOEEOEEOOEEOEEOOOOOEEEEOEOOEOOOEOOEOOOEO"
+    },
+    {
+      "even": 24,
+      "states": 8435,
+      "max_odd": 24,
+      "endpoint": 1028,
+      "reverse_word": "EEEEEEOEEOEEOOEEOOEOOOOOOEEEEEOOEEOOOEOEOOEOOEOO"
+    }
+  ],
+  "merger_witnesses": [
+    {
+      "first": [
+        4647,
+        6971
+      ],
+      "smaller": [
+        3263,
+        4895,
+        7343,
+        11015,
+        16523,
+        24785,
+        37178,
+        18589,
+        27884,
+        13942,
+        6971
+      ]
+    },
+    {
+      "first": [
+        2779,
+        4169
+      ],
+      "smaller": [
+        1951,
+        2927,
+        4391,
+        6587,
+        9881,
+        14822,
+        7411,
+        11117,
+        16676,
+        8338,
+        4169
+      ]
+    }
+  ]
+}

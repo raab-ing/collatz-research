@@ -1,0 +1,12 @@
+{
+  "nominal_width": 1235030000,
+  "actual_width": 1235029936,
+  "selector_period": 640284536760,
+  "crossing": 452091629940,
+  "lower_depth": -647419997836,
+  "upper_depth": 520811106676,
+  "checked_shell_legal_pieces": 117373,
+  "certified_envelope_raw_peak": "-3492728929240874812148256008139/1208925819614629174706176",
+  "k_at_peak": 452247649027,
+  "J_at_peak": 1099176647
+}

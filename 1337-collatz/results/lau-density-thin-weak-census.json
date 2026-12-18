@@ -1,0 +1,13 @@
+{
+  "initial_clipping_exponent": 81,
+  "degree_window_U": 25345114391347,
+  "initial_linf_upper": 83233355661185190,
+  "initial_scaled_l3_upper": "7/10",
+  "mixing_sum_l3_upper": "2^31",
+  "clipping_sum_l3_upper": "2^23",
+  "total_scaled_l3_upper": "115973/163840",
+  "weak_endpoint_K_upper": "(9/8)*2^62",
+  "annulus_multiplier": "113/100",
+  "log2_addend": 211,
+  "count_coefficient_gain_vs_previous": ">2^8"
+}

@@ -1,0 +1,596 @@
+{
+  "reserve": 161,
+  "early": [
+    {
+      "clock": 1,
+      "odd_count": 1,
+      "candidates": 1,
+      "earlier_crossing": 0,
+      "odd_underflow": 0,
+      "wrong_start": 1,
+      "match": 0
+    },
+    {
+      "clock": 3,
+      "odd_count": 2,
+      "candidates": 2,
+      "earlier_crossing": 2,
+      "odd_underflow": 0,
+      "wrong_start": 0,
+      "match": 0
+    },
+    {
+      "clock": 6,
+      "odd_count": 4,
+      "candidates": 2,
+      "earlier_crossing": 2,
+      "odd_underflow": 0,
+      "wrong_start": 0,
+      "match": 0
+    },
+    {
+      "clock": 9,
+      "odd_count": 6,
+      "candidates": 2,
+      "earlier_crossing": 2,
+      "odd_underflow": 0,
+      "wrong_start": 0,
+      "match": 0
+    },
+    {
+      "clock": 11,
+      "odd_count": 7,
+      "candidates": 3,
+      "earlier_crossing": 2,
+      "odd_underflow": 1,
+      "wrong_start": 0,
+      "match": 0
+    },
+    {
+      "clock": 14,
+      "odd_count": 9,
+      "candidates": 4,
+      "earlier_crossing": 3,
+      "odd_underflow": 1,
+      "wrong_start": 0,
+      "match": 0
+    },
+    {
+      "clock": 17,
+      "odd_count": 11,
+      "candidates": 4,
+      "earlier_crossing": 4,
+      "odd_underflow": 0,
+      "wrong_start": 0,
+      "match": 0
+    },
+    {
+      "clock": 19,
+      "odd_count": 12,
+      "candidates": 4,
+      "earlier_crossing": 4,
+      "odd_underflow": 0,
+      "wrong_start": 0,
+      "match": 0
+    },
+    {
+      "clock": 22,
+      "odd_count": 14,
+      "candidates": 5,
+      "earlier_crossing": 5,
+      "odd_underflow": 0,
+      "wrong_start": 0,
+      "match": 0
+    },
+    {
+      "clock": 25,
+      "odd_count": 16,
+      "candidates": 5,
+      "earlier_crossing": 5,
+      "odd_underflow": 0,
+      "wrong_start": 0,
+      "match": 0
+    },
+    {
+      "clock": 28,
+      "odd_count": 18,
+      "candidates": 6,
+      "earlier_crossing": 6,
+      "odd_underflow": 0,
+      "wrong_start": 0,
+      "match": 0
+    },
+    {
+      "clock": 30,
+      "odd_count": 19,
+      "candidates": 7,
+      "earlier_crossing": 7,
+      "odd_underflow": 0,
+      "wrong_start": 0,
+      "match": 0
+    },
+    {
+      "clock": 33,
+      "odd_count": 21,
+      "candidates": 7,
+      "earlier_crossing": 7,
+      "odd_underflow": 0,
+      "wrong_start": 0,
+      "match": 0
+    },
+    {
+      "clock": 36,
+      "odd_count": 23,
+      "candidates": 8,
+      "earlier_crossing": 8,
+      "odd_underflow": 0,
+      "wrong_start": 0,
+      "match": 0
+    },
+    {
+      "clock": 38,
+      "odd_count": 24,
+      "candidates": 8,
+      "earlier_crossing": 8,
+      "odd_underflow": 0,
+      "wrong_start": 0,
+      "match": 0
+    },
+    {
+      "clock": 41,
+      "odd_count": 26,
+      "candidates": 8,
+      "earlier_crossing": 8,
+      "odd_underflow": 0,
+      "wrong_start": 0,
+      "match": 0
+    },
+    {
+      "clock": 44,
+      "odd_count": 28,
+      "candidates": 9,
+      "earlier_crossing": 9,
+      "odd_underflow": 0,
+      "wrong_start": 0,
+      "match": 0
+    },
+    {
+      "clock": 47,
+      "odd_count": 30,
+      "candidates": 9,
+      "earlier_crossing": 9,
+      "odd_underflow": 0,
+      "wrong_start": 0,
+      "match": 0
+    },
+    {
+      "clock": 49,
+      "odd_count": 31,
+      "candidates": 10,
+      "earlier_crossing": 10,
+      "odd_underflow": 0,
+      "wrong_start": 0,
+      "match": 0
+    },
+    {
+      "clock": 52,
+      "odd_count": 33,
+      "candidates": 11,
+      "earlier_crossing": 11,
+      "odd_underflow": 0,
+      "wrong_start": 0,
+      "match": 0
+    },
+    {
+      "clock": 55,
+      "odd_count": 35,
+      "candidates": 11,
+      "earlier_crossing": 11,
+      "odd_underflow": 0,
+      "wrong_start": 0,
+      "match": 0
+    },
+    {
+      "clock": 57,
+      "odd_count": 36,
+      "candidates": 12,
+      "earlier_crossing": 12,
+      "odd_underflow": 0,
+      "wrong_start": 0,
+      "match": 0
+    },
+    {
+      "clock": 60,
+      "odd_count": 38,
+      "candidates": 12,
+      "earlier_crossing": 12,
+      "odd_underflow": 0,
+      "wrong_start": 0,
+      "match": 0
+    },
+    {
+      "clock": 63,
+      "odd_count": 40,
+      "candidates": 13,
+      "earlier_crossing": 13,
+      "odd_underflow": 0,
+      "wrong_start": 0,
+      "match": 0
+    },
+    {
+      "clock": 66,
+      "odd_count": 42,
+      "candidates": 13,
+      "earlier_crossing": 13,
+      "odd_underflow": 0,
+      "wrong_start": 0,
+      "match": 0
+    },
+    {
+      "clock": 68,
+      "odd_count": 43,
+      "candidates": 14,
+      "earlier_crossing": 14,
+      "odd_underflow": 0,
+      "wrong_start": 0,
+      "match": 0
+    },
+    {
+      "clock": 71,
+      "odd_count": 45,
+      "candidates": 14,
+      "earlier_crossing": 14,
+      "odd_underflow": 0,
+      "wrong_start": 0,
+      "match": 0
+    },
+    {
+      "clock": 74,
+      "odd_count": 47,
+      "candidates": 14,
+      "earlier_crossing": 14,
+      "odd_underflow": 0,
+      "wrong_start": 0,
+      "match": 0
+    },
+    {
+      "clock": 76,
+      "odd_count": 48,
+      "candidates": 15,
+      "earlier_crossing": 15,
+      "odd_underflow": 0,
+      "wrong_start": 0,
+      "match": 0
+    },
+    {
+      "clock": 79,
+      "odd_count": 50,
+      "candidates": 15,
+      "earlier_crossing": 15,
+      "odd_underflow": 0,
+      "wrong_start": 0,
+      "match": 0
+    },
+    {
+      "clock": 82,
+      "odd_count": 52,
+      "candidates": 16,
+      "earlier_crossing": 16,
+      "odd_underflow": 0,
+      "wrong_start": 0,
+      "match": 0
+    },
+    {
+      "clock": 84,
+      "odd_count": 53,
+      "candidates": 17,
+      "earlier_crossing": 17,
+      "odd_underflow": 0,
+      "wrong_start": 0,
+      "match": 0
+    },
+    {
+      "clock": 87,
+      "odd_count": 55,
+      "candidates": 17,
+      "earlier_crossing": 17,
+      "odd_underflow": 0,
+      "wrong_start": 0,
+      "match": 0
+    },
+    {
+      "clock": 90,
+      "odd_count": 57,
+      "candidates": 18,
+      "earlier_crossing": 18,
+      "odd_underflow": 0,
+      "wrong_start": 0,
+      "match": 0
+    },
+    {
+      "clock": 93,
+      "odd_count": 59,
+      "candidates": 18,
+      "earlier_crossing": 18,
+      "odd_underflow": 0,
+      "wrong_start": 0,
+      "match": 0
+    },
+    {
+      "clock": 95,
+      "odd_count": 60,
+      "candidates": 18,
+      "earlier_crossing": 18,
+      "odd_underflow": 0,
+      "wrong_start": 0,
+      "match": 0
+    },
+    {
+      "clock": 98,
+      "odd_count": 62,
+      "candidates": 19,
+      "earlier_crossing": 19,
+      "odd_underflow": 0,
+      "wrong_start": 0,
+      "match": 0
+    },
+    {
+      "clock": 101,
+      "odd_count": 64,
+      "candidates": 19,
+      "earlier_crossing": 19,
+      "odd_underflow": 0,
+      "wrong_start": 0,
+      "match": 0
+    },
+    {
+      "clock": 103,
+      "odd_count": 65,
+      "candidates": 20,
+      "earlier_crossing": 20,
+      "odd_underflow": 0,
+      "wrong_start": 0,
+      "match": 0
+    },
+    {
+      "clock": 106,
+      "odd_count": 67,
+      "candidates": 21,
+      "earlier_crossing": 21,
+      "odd_underflow": 0,
+      "wrong_start": 0,
+      "match": 0
+    },
+    {
+      "clock": 109,
+      "odd_count": 69,
+      "candidates": 21,
+      "earlier_crossing": 21,
+      "odd_underflow": 0,
+      "wrong_start": 0,
+      "match": 0
+    },
+    {
+      "clock": 112,
+      "odd_count": 71,
+      "candidates": 22,
+      "earlier_crossing": 22,
+      "odd_underflow": 0,
+      "wrong_start": 0,
+      "match": 0
+    },
+    {
+      "clock": 114,
+      "odd_count": 72,
+      "candidates": 22,
+      "earlier_crossing": 22,
+      "odd_underflow": 0,
+      "wrong_start": 0,
+      "match": 0
+    },
+    {
+      "clock": 117,
+      "odd_count": 74,
+      "candidates": 23,
+      "earlier_crossing": 23,
+      "odd_underflow": 0,
+      "wrong_start": 0,
+      "match": 0
+    },
+    {
+      "clock": 120,
+      "odd_count": 76,
+      "candidates": 23,
+      "earlier_crossing": 23,
+      "odd_underflow": 0,
+      "wrong_start": 0,
+      "match": 0
+    },
+    {
+      "clock": 122,
+      "odd_count": 77,
+      "candidates": 24,
+      "earlier_crossing": 24,
+      "odd_underflow": 0,
+      "wrong_start": 0,
+      "match": 0
+    },
+    {
+      "clock": 125,
+      "odd_count": 79,
+      "candidates": 24,
+      "earlier_crossing": 24,
+      "odd_underflow": 0,
+      "wrong_start": 0,
+      "match": 0
+    },
+    {
+      "clock": 128,
+      "odd_count": 81,
+      "candidates": 24,
+      "earlier_crossing": 24,
+      "odd_underflow": 0,
+      "wrong_start": 0,
+      "match": 0
+    },
+    {
+      "clock": 131,
+      "odd_count": 83,
+      "candidates": 25,
+      "earlier_crossing": 25,
+      "odd_underflow": 0,
+      "wrong_start": 0,
+      "match": 0
+    },
+    {
+      "clock": 133,
+      "odd_count": 84,
+      "candidates": 25,
+      "earlier_crossing": 25,
+      "odd_underflow": 0,
+      "wrong_start": 0,
+      "match": 0
+    },
+    {
+      "clock": 136,
+      "odd_count": 86,
+      "candidates": 26,
+      "earlier_crossing": 26,
+      "odd_underflow": 0,
+      "wrong_start": 0,
+      "match": 0
+    },
+    {
+      "clock": 139,
+      "odd_count": 88,
+      "candidates": 27,
+      "earlier_crossing": 27,
+      "odd_underflow": 0,
+      "wrong_start": 0,
+      "match": 0
+    },
+    {
+      "clock": 141,
+      "odd_count": 89,
+      "candidates": 27,
+      "earlier_crossing": 27,
+      "odd_underflow": 0,
+      "wrong_start": 0,
+      "match": 0
+    },
+    {
+      "clock": 144,
+      "odd_count": 91,
+      "candidates": 28,
+      "earlier_crossing": 28,
+      "odd_underflow": 0,
+      "wrong_start": 0,
+      "match": 0
+    },
+    {
+      "clock": 147,
+      "odd_count": 93,
+      "candidates": 28,
+      "earlier_crossing": 28,
+      "odd_underflow": 0,
+      "wrong_start": 0,
+      "match": 0
+    },
+    {
+      "clock": 150,
+      "odd_count": 95,
+      "candidates": 28,
+      "earlier_crossing": 28,
+      "odd_underflow": 0,
+      "wrong_start": 0,
+      "match": 0
+    },
+    {
+      "clock": 152,
+      "odd_count": 96,
+      "candidates": 29,
+      "earlier_crossing": 29,
+      "odd_underflow": 0,
+      "wrong_start": 0,
+      "match": 0
+    },
+    {
+      "clock": 155,
+      "odd_count": 98,
+      "candidates": 29,
+      "earlier_crossing": 29,
+      "odd_underflow": 0,
+      "wrong_start": 0,
+      "match": 0
+    },
+    {
+      "clock": 158,
+      "odd_count": 100,
+      "candidates": 30,
+      "earlier_crossing": 30,
+      "odd_underflow": 0,
+      "wrong_start": 0,
+      "match": 0
+    },
+    {
+      "clock": 160,
+      "odd_count": 101,
+      "candidates": 30,
+      "earlier_crossing": 30,
+      "odd_underflow": 0,
+      "wrong_start": 0,
+      "match": 0
+    }
+  ],
+  "late": [
+    {
+      "u": 1,
+      "status": "earlier_crossing",
+      "reverse_word": "GFGFF",
+      "stop_clock": 156,
+      "odd_count": 99
+    },
+    {
+      "u": 2,
+      "status": "earlier_crossing",
+      "reverse_word": "F",
+      "stop_clock": 160,
+      "odd_count": 101
+    },
+    {
+      "u": 3,
+      "status": "earlier_crossing",
+      "reverse_word": "GGGGGFGGFGFGFGFGFGFF",
+      "stop_clock": 141,
+      "odd_count": 89
+    },
+    {
+      "u": 4,
+      "status": "earlier_crossing",
+      "reverse_word": "F",
+      "stop_clock": 160,
+      "odd_count": 101
+    },
+    {
+      "u": 5,
+      "status": "earlier_crossing",
+      "reverse_word": "GFF",
+      "stop_clock": 158,
+      "odd_count": 100
+    },
+    {
+      "u": 6,
+      "status": "earlier_crossing",
+      "reverse_word": "F",
+      "stop_clock": 160,
+      "odd_count": 101
+    },
+    {
+      "u": 7,
+      "status": "earlier_crossing",
+      "reverse_word": "GGFGGFGFGFGGGFGGGFFGFGFGF",
+      "stop_clock": 136,
+      "odd_count": 86
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "D0": 3534000000000,
+  "prefix_length": 1000,
+  "prefix_mask": 350,
+  "tail_offset_power": 28,
+  "interval": "(23911/32768, 23915/32768]",
+  "prefix_words": 2415,
+  "normalized_prefix_weight": "412338301873101/562949953421312",
+  "max_prefix_deviation": 23,
+  "conditional_tail_degree": 1974,
+  "conditional_tail_cut": 328,
+  "chernoff_exponent_lower": "26896/1151",
+  "continuation_offset_lt": "2^-36",
+  "old_suffix_mask": 5322335,
+  "new_suffix_mask": 5322335,
+  "H0_new": "11162491187067/17179869184",
+  "H0_absolute_saving_gt": "3/20"
+}

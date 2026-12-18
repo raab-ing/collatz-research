@@ -1,0 +1,9 @@
+{
+  "finite_upper": "818855821/1048576",
+  "tail_upper": "8",
+  "sum_upper": "789",
+  "shell_charge": "6*789^3",
+  "weak_K_upper": "(273/100)*2^36",
+  "annular_coefficient": 1145,
+  "log2_addend": 164
+}

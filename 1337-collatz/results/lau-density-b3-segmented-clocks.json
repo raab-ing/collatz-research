@@ -1,0 +1,180 @@
+{
+  "uniform": {
+    "propagation": {
+      "name": "B3 smaller depth with terminal-onset width",
+      "D0": "43980465111040",
+      "delta_1": "5418393301680",
+      "log2_delta_1_enclosure": [
+        "42.301002",
+        "42.301003"
+      ],
+      "d0": "49398858412720",
+      "q_sel": 13,
+      "y_sel": 1205075,
+      "log2_d0_enclosure": [
+        "45.489542",
+        "45.489543"
+      ],
+      "log2_1step_enclosure": [
+        "46.154025",
+        "46.154026"
+      ],
+      "E_1step": 47,
+      "M0_eff_lo": "0.1273893",
+      "H0_ub": "1.31893e+6",
+      "eps_A3_lo": "2.21251e-3",
+      "fix_4_1_neg_lc_knots_clamped": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "c_final_lo": "0.011953",
+      "Z_final_lo": "0.000142892",
+      "Jc": 1241,
+      "log2_d_Jc_enclosure": [
+        "102.7624",
+        "102.7625"
+      ],
+      "fix_4_2_log2_B_true_ub": "108.159744",
+      "B_bits": 109,
+      "fix_4_3_lemma_6_8_ratio_ub": "2.332e-12",
+      "fix_4_4_T_Jc_ub": "9.703e-7",
+      "fix_4_5_C_acc_ub": "169.8077",
+      "C_acc": 170,
+      "segment_clock_acc_upper": [
+        "169.363846",
+        "169.349131",
+        "169.476346",
+        "169.616806",
+        "169.713266",
+        "169.776079",
+        "169.794858",
+        "169.787811",
+        "169.782252",
+        "169.777560",
+        "169.807620"
+      ],
+      "fix_4_5_C_ord_ub": "438.9464",
+      "C_ord": 439,
+      "prop_7_1_linear_excess_ub": "2.417e-13"
+    },
+    "seed": {
+      "tier": "3B",
+      "name": "W2-VMVT 12-phase bound with an L^2 selector gate",
+      "L": "22650000000",
+      "k": "34929932783634",
+      "d_crit_range": [
+        4135,
+        7059
+      ],
+      "reg3b_subintervals": 44,
+      "C_cert_lo": "0.0006164",
+      "margin_lo": "4.3148e+11",
+      "log2_3_DA_ub": "35.063241",
+      "E_target": 36,
+      "bits_saved_vs_lau": 127,
+      "D_A": "2^(2^(2^36))"
+    },
+    "count": {
+      "uniform_log2_addend": 180,
+      "seed_log2_discount": "55362633614770",
+      "terminal_mass_gt": "1/7100"
+    }
+  },
+  "local": {
+    "propagation": {
+      "name": "B3 early terminal with fixed clocks",
+      "D0": "52776558133248",
+      "delta_1": "6502071962016",
+      "log2_delta_1_enclosure": [
+        "42.564036",
+        "42.564037"
+      ],
+      "d0": "59278630095264",
+      "q_sel": 13,
+      "y_sel": 1205075,
+      "log2_d0_enclosure": [
+        "45.752577",
+        "45.752578"
+      ],
+      "log2_1step_enclosure": [
+        "46.417060",
+        "46.417061"
+      ],
+      "E_1step": 47,
+      "M0_eff_lo": "0.1273893",
+      "H0_ub": "1.44481e+6",
+      "eps_A3_lo": "2.28647e-3",
+      "fix_4_1_neg_lc_knots_clamped": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "c_final_lo": "0.093186",
+      "Z_final_lo": "0.008683700",
+      "Jc": 1216,
+      "log2_d_Jc_enclosure": [
+        "102.6665",
+        "102.6666"
+      ],
+      "fix_4_2_log2_B_true_ub": "108.063870",
+      "B_bits": 109,
+      "fix_4_3_lemma_6_8_ratio_ub": "2.415e-12",
+      "fix_4_4_T_Jc_ub": "1.064e-6",
+      "fix_4_5_C_acc_ub": "169.8077",
+      "C_acc": 170,
+      "segment_clock_acc_upper": [
+        "169.390420",
+        "169.349719",
+        "169.476531",
+        "169.616699",
+        "169.713088",
+        "169.775929",
+        "169.794776",
+        "169.787778",
+        "169.782240",
+        "169.777555",
+        "169.807617"
+      ],
+      "fix_4_5_C_ord_ub": "438.9464",
+      "C_ord": 439,
+      "prop_7_1_linear_excess_ub": "2.498e-13"
+    },
+    "seed": {
+      "tier": "3B",
+      "name": "W2-VMVT 12-phase bound with an L^2 selector gate",
+      "L": "25500000000",
+      "k": "41915919340361",
+      "d_crit_range": [
+        4407,
+        7524
+      ],
+      "reg3b_subintervals": 44,
+      "C_cert_lo": "0.0006178",
+      "margin_lo": "2.7101e+10",
+      "log2_3_DA_ub": "35.234227",
+      "E_target": 36,
+      "bits_saved_vs_lau": 127,
+      "D_A": "2^(2^(2^36))"
+    },
+    "count": {
+      "uniform_log2_addend": 168,
+      "seed_log2_discount": "66435160337724",
+      "terminal_mass_gt": "1/120",
+      "local_J": "9086519502435948349928368577381325",
+      "local_A": "18173039004871896700067843387295645",
+      "local_denominator_exponent": "36346078009743793400135686774591458",
+      "target_density_gt": "2^-95"
+    }
+  }
+}

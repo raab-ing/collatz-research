@@ -1,0 +1,14 @@
+{
+  "initial_residual_exponent": 80,
+  "shift": 37,
+  "initial_degree_window": 13128003079078,
+  "initial_linf_upper": 23157797431494474,
+  "initial_scaled_l3_upper": "37/125",
+  "fourier_sum_l3_upper": "2^30",
+  "shifted_clip_sum_l3_upper": "2^33",
+  "scaled_total_l3_upper": "10597/32000",
+  "weak_endpoint_K_upper": "(53/100)*2^62",
+  "annular_seed_coefficient": "68/5",
+  "log2_addend": 211,
+  "denominator_improvement_factor": "680/253"
+}

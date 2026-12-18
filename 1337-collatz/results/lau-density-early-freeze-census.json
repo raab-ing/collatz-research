@@ -1,0 +1,15 @@
+{
+  "initial_residual_exponent": 80,
+  "initial_frozen_prefix": 8100,
+  "initial_degree_window": 17812088369972,
+  "initial_linf_upper": 57782414672190790,
+  "scaled_initial_l3_upper": "68/125",
+  "fourier_sum_l3_upper": "2^30",
+  "clipping_sum_l3_upper": "2^23",
+  "scaled_total_l3_upper": "2244349/4096000",
+  "weak_endpoint_K_upper": "(87/100)*2^62",
+  "seed_factor": "133/50",
+  "annular_seed_coefficient": "253/50",
+  "log2_addend": 211,
+  "count_coefficient_gain_vs_previous": "253/150"
+}

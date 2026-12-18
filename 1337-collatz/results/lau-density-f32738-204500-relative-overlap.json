@@ -1,0 +1,8 @@
+{
+  "width": 624400000,
+  "k": 160870713906,
+  "overlap_units": "65/2^43",
+  "retained_relative_lower": "1/25000",
+  "terminal_length_lower": "floor(Y/12500)",
+  "denominator_log2_saving_in_M": ">237/100"
+}

@@ -1,0 +1,429 @@
+{
+  "schema": "collatz-b5-triangle-exclusion-nested-union-v1",
+  "arithmetic": {
+    "stdlib_only": true,
+    "precision_bits": 192,
+    "working_precision_bits": 224,
+    "float_casts_in_script": 0,
+    "sections_9_to_12_unchanged": true,
+    "audited_fixes_applied": [
+      "Fix 1: l_hi = om_hi (not om_hi - 127) while keeping l_lo = om_lo - 127 in M_l and sqrt(l_lo/(l_lo - 1/2))",
+      "Fix 2: clr_mass uses v1 + 1 (not v1) for Stage-1 departures to cover u_1 = 0 when p + x is black",
+      "Fix 3: zero float() casts anywhere; exact integer floor/ceil and exact integer f_head with earliest-jump assertion f_head(k-1) == prev and prev == K_cap",
+      "Fix 4: explicit Lemma 13.25 verification for b-R3 using actual A_b = 17/10 (and check that coarse A <= 5/2 fails at D_bad < 2^43)",
+      "Parentheses preserved: packing factor rho multiplies entire bracket (4 * QPACK * N + GAMMA_PK)"
+    ],
+    "constants_enclosure_30dp": {
+      "pi": [
+        "3.141592653589793238462643383279",
+        "3.141592653589793238462643383280"
+      ],
+      "ln2": [
+        "0.693147180559945309417232121458",
+        "0.693147180559945309417232121459"
+      ],
+      "lambda_log2_over_log9": [
+        "0.315464876785728718549763557171",
+        "0.315464876785728718549763557172"
+      ],
+      "gamma_max_log9_over_log2": [
+        "3.169925001442312362907477887895",
+        "3.169925001442312362907477887896"
+      ]
+    }
+  },
+  "lau_baseline": {
+    "b": {
+      "p_schedule": [
+        169,
+        15486,
+        514217,
+        63701994
+      ],
+      "V": 514218,
+      "P": 63701995,
+      "R_Om": 23139810,
+      "Om": 535450806836100,
+      "D_bad": 133592900435968,
+      "D_sc": 267725467120047,
+      "D_star": 267725467120047,
+      "D_F": 535450934240100,
+      "log2_BF_enclosure_9dp": [
+        "88.118885117",
+        "88.118885118"
+      ],
+      "log2_BF_6dp": "88.118885"
+    },
+    "o": {
+      "V": 141268071302011590394,
+      "P": 17140454471732661035095372256,
+      "R_Om": 43475248943194066943754,
+      "Om": 1890097270672696834631662319882702018199612516,
+      "D_sc": 1260064847115131240228229351654462380561780602,
+      "D_star": 1260064847115131240228229351654462380561780602,
+      "D_F": 2520129694230262480456458703308924761123561210,
+      "log2_BF_enclosure_9dp": [
+        "325.793955028",
+        "325.793955029"
+      ],
+      "log2_BF_6dp": "325.793955"
+    }
+  },
+  "analytic_lemmas": {
+    "lemma_B5_1_wallis_peak": {
+      "induction_identities_checked": 100,
+      "l_range_checked": [
+        2,
+        200
+      ],
+      "passed": true
+    },
+    "lemma_B5_2_gaussian_envelope": {
+      "l_range_checked": [
+        4,
+        250
+      ],
+      "passed": true
+    },
+    "proposition_B5_0_sharpness_counterexample": {
+      "l": 10000,
+      "N_ratios_6dp": {
+        "5": [
+          "0.998377",
+          "0.998378"
+        ],
+        "10": [
+          "0.993022",
+          "0.993023"
+        ],
+        "20": [
+          "0.973631",
+          "0.973632"
+        ]
+      },
+      "passed": true
+    },
+    "lemma_B5_3_1_brute_force_single": {
+      "l": 400,
+      "N": 5,
+      "d": 40,
+      "wallis_factor_included": true,
+      "exact_worst_6dp": [
+        "0.095827",
+        "0.095828"
+      ],
+      "bound_6dp": [
+        "0.099998",
+        "0.099999"
+      ],
+      "passed": true
+    },
+    "lemma_B5_3_2_brute_force_nested": {
+      "l": 600,
+      "exact_6dp": [
+        "0.093519",
+        "0.093520"
+      ],
+      "bound_6dp": [
+        "0.123645",
+        "0.123646"
+      ],
+      "passed": true
+    },
+    "theorem_B5_4_3_triangle_exclusion_stress": {
+      "cases": [
+        {
+          "G1": 25000,
+          "worst_packed": 8,
+          "m_excl": 8,
+          "mA": 8,
+          "mB": 8
+        },
+        {
+          "G1": 57344,
+          "worst_packed": 2,
+          "m_excl": 2,
+          "mA": 2,
+          "mB": 1
+        },
+        {
+          "G1": 93517,
+          "worst_packed": 1,
+          "m_excl": 1,
+          "mA": 1,
+          "mB": 1
+        },
+        {
+          "G1": 195864,
+          "worst_packed": 0,
+          "m_excl": 0,
+          "mA": 0,
+          "mB": 0
+        },
+        {
+          "G1": 491041,
+          "worst_packed": 0,
+          "m_excl": 0,
+          "mA": 0,
+          "mB": 0
+        }
+      ],
+      "passed": true
+    },
+    "lemma_13_18_2_exact_affine": {
+      "N_min": 4,
+      "passed": true
+    },
+    "lemma_14_3_case2_omega_2p24": {
+      "omega_cutoff": 16777216,
+      "b_omega_upper_7dp": "0.3058273",
+      "case2_lhs_upper_7dp": "0.9952876",
+      "threshold": "999/1000",
+      "passed": true
+    }
+  },
+  "configs": {
+    "b-R1": {
+      "index": "b",
+      "regime": 1,
+      "T": 108,
+      "w_th": 1024,
+      "Xo": 145,
+      "Hpk": 28,
+      "adv_frac": "317/400",
+      "edges": [
+        56320,
+        91665,
+        191604,
+        479716,
+        1781169
+      ],
+      "m12_s4": [
+        2,
+        2,
+        2,
+        3
+      ],
+      "R_Om": 307000,
+      "Om": 94249000000,
+      "P_max": 33853207,
+      "D_sc": 47158353209,
+      "D_bad": null,
+      "D_star": 47158353209,
+      "D_F": 94316706424,
+      "n_horizons": 24,
+      "v1_max": 880,
+      "v2_0_max": 6649,
+      "maxB_zone1_6dp_upper": "0.998381",
+      "maxB_zone2a_6dp_upper": "0.998262",
+      "maxB_zone2b_inf_6dp_upper": "0.663302",
+      "maxB_all_6dp_upper": "0.998381",
+      "maxB_lt_1": true,
+      "clr_mass_upper": "9.293e-12",
+      "dev_mass_upper": "2.848e-03",
+      "lemma_13_25": {
+        "mode": "external_D_sc_only"
+      },
+      "log2_BF_enclosure_9dp": [
+        "66.918264303",
+        "66.918264304"
+      ],
+      "log2_BF_6dp": "66.918264"
+    },
+    "b-R2": {
+      "index": "b",
+      "regime": 2,
+      "T": 112,
+      "w_th": 1024,
+      "Xo": 145,
+      "Hpk": 28,
+      "adv_frac": "397/500",
+      "edges": [
+        57344,
+        93517,
+        195864,
+        491041,
+        1824431
+      ],
+      "m12_s4": [
+        2,
+        2,
+        2,
+        3
+      ],
+      "R_Om": 320000,
+      "Om": 102400000000,
+      "P_max": 2652996,
+      "D_sc": 51202652998,
+      "D_bad": 13266980000,
+      "D_star": 51202652998,
+      "D_F": 102405306002,
+      "n_horizons": 24,
+      "v1_max": 896,
+      "v2_0_max": 6766,
+      "maxB_zone1_6dp_upper": "0.996803",
+      "maxB_zone2a_6dp_upper": "0.996700",
+      "maxB_zone2b_inf_6dp_upper": "0.677568",
+      "maxB_all_6dp_upper": "0.996803",
+      "maxB_lt_1": true,
+      "clr_mass_upper": "9.494e-12",
+      "dev_mass_upper": "2.847e-03",
+      "lemma_13_25": {
+        "mode": "794/1000",
+        "tail_upper": "1.116e-57",
+        "lt_1_8000": true
+      },
+      "log2_BF_enclosure_9dp": [
+        "67.120063183",
+        "67.120063184"
+      ],
+      "log2_BF_6dp": "67.120063"
+    },
+    "b-R3": {
+      "index": "b",
+      "regime": 3,
+      "T": 108,
+      "w_th": 1024,
+      "Xo": 145,
+      "Hpk": 28,
+      "adv_frac": "317/400",
+      "edges": [
+        56320,
+        91665,
+        191604,
+        479716,
+        1781169
+      ],
+      "m12_s4": [
+        2,
+        2,
+        2,
+        3
+      ],
+      "R_Om": 330000,
+      "Om": 108900000000,
+      "P_max": 2593613,
+      "D_sc": 54452593615,
+      "D_bad": 5439334907904,
+      "D_star": 5439334907904,
+      "D_F": 10878669815814,
+      "n_horizons": 24,
+      "v1_max": 880,
+      "v2_0_max": 6649,
+      "maxB_zone1_6dp_upper": "0.975361",
+      "maxB_zone2a_6dp_upper": "0.975322",
+      "maxB_zone2b_inf_6dp_upper": "0.676861",
+      "maxB_all_6dp_upper": "0.975361",
+      "maxB_lt_1": true,
+      "clr_mass_upper": "9.263e-12",
+      "dev_mass_upper": "2.848e-03",
+      "lemma_13_25": {
+        "actual_Ab_17_10_tail_upper": "1.130e-12",
+        "actual_Ab_17_10_lt_1_8000": true,
+        "coarse_A_5_2_tail_lower_6dp": "0.017434",
+        "coarse_A_5_2_fails_verbatim_at_D_bad_lt_2p43": true,
+        "mode": "317/400_with_actual_Ab_17_10"
+      },
+      "log2_BF_enclosure_9dp": [
+        "78.562878585",
+        "78.562878586"
+      ],
+      "log2_BF_6dp": "78.562879"
+    },
+    "o-R1": {
+      "index": "o",
+      "regime": 1,
+      "T": 150,
+      "w_th": 1250,
+      "Xo": 160,
+      "Hpk": 30,
+      "adv_frac": "317/400",
+      "edges1": [
+        62260,
+        155650,
+        389125,
+        972812,
+        2432030,
+        3399000
+      ],
+      "R_Om": 3420000,
+      "Om": 11696400000000,
+      "P_max": 694893816,
+      "D_sc": 7798294893818,
+      "D_bad": null,
+      "D_star": 7798294893818,
+      "D_F": 15596589787642,
+      "n_horizons": 58,
+      "n_triple_terms": 5,
+      "maxB_zone1_6dp_upper": "0.983255",
+      "maxB_zone2a_6dp_upper": "0.985254",
+      "maxB_zone2b_inf_6dp_upper": "0.601838",
+      "maxB_all_6dp_upper": "0.985254",
+      "maxB_lt_1": true,
+      "clr_mass_upper": "6.685e-11",
+      "dev_mass_upper": "4.207e-03",
+      "lemma_13_25": {
+        "mode": "external_D_sc_only"
+      },
+      "log2_BF_enclosure_9dp": [
+        "99.041642034",
+        "99.041642035"
+      ],
+      "log2_BF_6dp": "99.041642"
+    },
+    "o-R2": {
+      "index": "o",
+      "regime": 2,
+      "T": 150,
+      "w_th": 1250,
+      "Xo": 160,
+      "Hpk": 30,
+      "adv_frac": "397/500",
+      "edges1": [
+        62260,
+        155650,
+        389125,
+        972812,
+        2432030,
+        3399000
+      ],
+      "R_Om": 3580000,
+      "Om": 12816400000000,
+      "P_max": 694893816,
+      "D_sc": 8544961560485,
+      "D_bad": 3474471080000,
+      "D_star": 8544961560485,
+      "D_F": 17089923120976,
+      "n_horizons": 58,
+      "n_triple_terms": 5,
+      "maxB_zone1_6dp_upper": "0.982730",
+      "maxB_zone2a_6dp_upper": "0.984808",
+      "maxB_zone2b_inf_6dp_upper": "0.611095",
+      "maxB_all_6dp_upper": "0.984808",
+      "maxB_lt_1": true,
+      "clr_mass_upper": "6.685e-11",
+      "dev_mass_upper": "4.207e-03",
+      "lemma_13_25": {
+        "mode": "794/1000",
+        "tail_upper": "1.116e-57",
+        "lt_1_8000": true
+      },
+      "log2_BF_enclosure_9dp": [
+        "99.321210109",
+        "99.321210110"
+      ],
+      "log2_BF_6dp": "99.321210"
+    }
+  },
+  "headline": {
+    "lau_b_log2_BF_6dp": "88.118885",
+    "lau_o_log2_BF_6dp": "325.793955",
+    "b_R1_log2_BF_6dp": "66.918264",
+    "b_R2_end_to_end_log2_BF_6dp": "67.120063",
+    "b_R3_log2_BF_6dp": "78.562879",
+    "o_R1_log2_BF_6dp": "99.041642",
+    "o_R2_end_to_end_log2_BF_6dp": "99.321210",
+    "all_configs_maxB_lt_1": true,
+    "all_checks_passed": true
+  }
+}

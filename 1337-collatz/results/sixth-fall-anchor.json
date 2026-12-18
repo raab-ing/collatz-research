@@ -1,0 +1,197 @@
+[
+  {
+    "h": 4,
+    "even_cap": 25,
+    "odd_cap": 47,
+    "root_residue": 10557550006143907797806,
+    "visited_prefixes": 240612,
+    "first": null
+  },
+  {
+    "h": 5,
+    "even_cap": 25,
+    "odd_cap": 47,
+    "root_residue": 4740883834194619048508,
+    "visited_prefixes": 221370,
+    "first": null
+  },
+  {
+    "h": 6,
+    "even_cap": 25,
+    "odd_cap": 47,
+    "root_residue": 907590994133383074830,
+    "visited_prefixes": 277780,
+    "first": {
+      "even": 10,
+      "odd": 21,
+      "word": "FGGFGFFGGGFFFFGGGGGGFGGGGFGGGGG",
+      "endpoint": {
+        "coefficient": 8589934592,
+        "subtract": 6995618848,
+        "denominator": 10460353203
+      }
+    }
+  },
+  {
+    "h": 7,
+    "even_cap": 25,
+    "odd_cap": 47,
+    "root_residue": 22074523428234366061637,
+    "visited_prefixes": 218540,
+    "first": null
+  },
+  {
+    "h": 8,
+    "even_cap": 25,
+    "odd_cap": 47,
+    "root_residue": 18759047954431630613702,
+    "visited_prefixes": 250944,
+    "first": null
+  },
+  {
+    "h": 9,
+    "even_cap": 25,
+    "odd_cap": 47,
+    "root_residue": 13068831771342254975252,
+    "visited_prefixes": 271755,
+    "first": null
+  },
+  {
+    "h": 10,
+    "even_cap": 25,
+    "odd_cap": 47,
+    "root_residue": 1206238919931474761111,
+    "visited_prefixes": 268739,
+    "first": null
+  },
+  {
+    "h": 11,
+    "even_cap": 25,
+    "odd_cap": 47,
+    "root_residue": 21541156306928048300126,
+    "visited_prefixes": 259066,
+    "first": null
+  },
+  {
+    "h": 12,
+    "even_cap": 25,
+    "odd_cap": 47,
+    "root_residue": 2777230824703406727242,
+    "visited_prefixes": 269267,
+    "first": null
+  },
+  {
+    "h": 13,
+    "even_cap": 25,
+    "odd_cap": 47,
+    "root_residue": 5968708550439656747756,
+    "visited_prefixes": 272850,
+    "first": null
+  },
+  {
+    "h": 14,
+    "even_cap": 25,
+    "odd_cap": 47,
+    "root_residue": 18560892012681214957766,
+    "visited_prefixes": 281291,
+    "first": null
+  },
+  {
+    "h": 15,
+    "even_cap": 25,
+    "odd_cap": 47,
+    "root_residue": 15327813884051290144712,
+    "visited_prefixes": 271727,
+    "first": null
+  },
+  {
+    "h": 16,
+    "even_cap": 25,
+    "odd_cap": 47,
+    "root_residue": 2840225475896328563123,
+    "visited_prefixes": 282057,
+    "first": null
+  },
+  {
+    "h": 17,
+    "even_cap": 25,
+    "odd_cap": 47,
+    "root_residue": 19063946225733658166993,
+    "visited_prefixes": 282569,
+    "first": null
+  },
+  {
+    "h": 18,
+    "even_cap": 25,
+    "odd_cap": 47,
+    "root_residue": 19137195064815510360596,
+    "visited_prefixes": 279985,
+    "first": {
+      "even": 9,
+      "odd": 19,
+      "word": "FGGFGGFGGFGGFGGFGGFGGFGGFGGG",
+      "endpoint": {
+        "coefficient": 1073741824,
+        "subtract": 2025622088,
+        "denominator": 1162261467
+      }
+    }
+  },
+  {
+    "h": 19,
+    "even_cap": 25,
+    "odd_cap": 47,
+    "root_residue": 7396750631509889983934,
+    "visited_prefixes": 280301,
+    "first": null
+  },
+  {
+    "h": 20,
+    "even_cap": 25,
+    "odd_cap": 47,
+    "root_residue": 24066584930377455963431,
+    "visited_prefixes": 282465,
+    "first": null
+  },
+  {
+    "h": 21,
+    "even_cap": 25,
+    "odd_cap": 47,
+    "root_residue": 9320309036889932131529,
+    "visited_prefixes": 283709,
+    "first": null
+  },
+  {
+    "h": 22,
+    "even_cap": 25,
+    "odd_cap": 47,
+    "root_residue": 20411016860595443609174,
+    "visited_prefixes": 283199,
+    "first": {
+      "even": 11,
+      "odd": 23,
+      "word": "FGGFGGFGGFGGFGGFGGFGGFGGFGGFGGFGGG",
+      "endpoint": {
+        "coefficient": 68719476736,
+        "subtract": 182329000136,
+        "denominator": 94143178827
+      }
+    }
+  },
+  {
+    "h": 23,
+    "even_cap": 25,
+    "odd_cap": 47,
+    "root_residue": 19872672690074659046528,
+    "visited_prefixes": 283838,
+    "first": null
+  },
+  {
+    "h": 23,
+    "even_cap": 32,
+    "odd_cap": 59,
+    "root_residue": 12264323206256710126177102574,
+    "visited_prefixes": 4857051,
+    "first": null
+  }
+]

@@ -1,0 +1,433 @@
+{
+  "rows": [
+    {
+      "length": 10,
+      "zero": false,
+      "scaled": 0.28473415873125,
+      "normalized": 0.03559176984140625
+    },
+    {
+      "length": 11,
+      "zero": true,
+      "scaled": 0.0,
+      "normalized": 0.0
+    },
+    {
+      "length": 12,
+      "zero": false,
+      "scaled": 0.2547421748233031,
+      "normalized": 0.016945197407920356
+    },
+    {
+      "length": 13,
+      "zero": false,
+      "scaled": 0.15781269412582608,
+      "normalized": 0.008237755578310626
+    },
+    {
+      "length": 14,
+      "zero": true,
+      "scaled": 0.0,
+      "normalized": 0.0
+    },
+    {
+      "length": 15,
+      "zero": false,
+      "scaled": 0.0922489209322267,
+      "normalized": 0.0025634592056370657
+    },
+    {
+      "length": 16,
+      "zero": false,
+      "scaled": 0.08799454182653112,
+      "normalized": 0.0019138294924172187
+    },
+    {
+      "length": 17,
+      "zero": true,
+      "scaled": 0.0,
+      "normalized": 0.0
+    },
+    {
+      "length": 18,
+      "zero": false,
+      "scaled": 0.30787600761528466,
+      "normalized": 0.003556231525617078
+    },
+    {
+      "length": 19,
+      "zero": true,
+      "scaled": 0.0,
+      "normalized": 0.0
+    },
+    {
+      "length": 20,
+      "zero": false,
+      "scaled": 0.0960654699185205,
+      "normalized": 0.000581116741122658
+    },
+    {
+      "length": 21,
+      "zero": false,
+      "scaled": 0.006325570359895263,
+      "normalized": 2.929918099161142e-05
+    },
+    {
+      "length": 22,
+      "zero": true,
+      "scaled": 0.0,
+      "normalized": 0.0
+    },
+    {
+      "length": 23,
+      "zero": false,
+      "scaled": 0.14005124014387765,
+      "normalized": 0.0003408723172398064
+    },
+    {
+      "length": 24,
+      "zero": false,
+      "scaled": 0.2909957585432725,
+      "normalized": 0.000543579365048625
+    },
+    {
+      "length": 25,
+      "zero": true,
+      "scaled": 0.0,
+      "normalized": 0.0
+    },
+    {
+      "length": 26,
+      "zero": false,
+      "scaled": 0.2627206931739038,
+      "normalized": 0.0002579446958387235
+    },
+    {
+      "length": 27,
+      "zero": false,
+      "scaled": 0.1174831033671778,
+      "normalized": 8.849859012661345e-05
+    },
+    {
+      "length": 28,
+      "zero": true,
+      "scaled": 0.0,
+      "normalized": 0.0
+    },
+    {
+      "length": 29,
+      "zero": false,
+      "scaled": 0.06358610903670463,
+      "normalized": 2.5162867862360482e-05
+    },
+    {
+      "length": 30,
+      "zero": true,
+      "scaled": 0.0,
+      "normalized": 0.0
+    },
+    {
+      "length": 31,
+      "zero": false,
+      "scaled": 0.03500497738693937,
+      "normalized": 7.199245415779442e-06
+    },
+    {
+      "length": 32,
+      "zero": false,
+      "scaled": 0.12622480944801423,
+      "normalized": 1.96299948242315e-05
+    },
+    {
+      "length": 33,
+      "zero": true,
+      "scaled": 0.0,
+      "normalized": 0.0
+    },
+    {
+      "length": 34,
+      "zero": false,
+      "scaled": 0.05292933671392624,
+      "normalized": 4.294299740985964e-06
+    },
+    {
+      "length": 35,
+      "zero": false,
+      "scaled": 0.09033703096844684,
+      "normalized": 5.561530975522463e-06
+    },
+    {
+      "length": 36,
+      "zero": true,
+      "scaled": 0.0,
+      "normalized": 0.0
+    },
+    {
+      "length": 37,
+      "zero": false,
+      "scaled": 0.08431897801270664,
+      "normalized": 2.71098489710116e-06
+    },
+    {
+      "length": 38,
+      "zero": true,
+      "scaled": 0.0,
+      "normalized": 0.0
+    },
+    {
+      "length": 39,
+      "zero": false,
+      "scaled": 0.34975281356455495,
+      "normalized": 5.819896361726894e-06
+    },
+    {
+      "length": 40,
+      "zero": false,
+      "scaled": 0.1504715388476612,
+      "normalized": 1.8804777852623094e-06
+    },
+    {
+      "length": 41,
+      "zero": true,
+      "scaled": 0.0,
+      "normalized": 0.0
+    },
+    {
+      "length": 42,
+      "zero": false,
+      "scaled": 0.09722829650190772,
+      "normalized": 6.314076172956765e-07
+    },
+    {
+      "length": 43,
+      "zero": false,
+      "scaled": 0.04149444594659061,
+      "normalized": 2.0319747040780002e-07
+    },
+    {
+      "length": 44,
+      "zero": true,
+      "scaled": 0.0,
+      "normalized": 0.0
+    },
+    {
+      "length": 45,
+      "zero": false,
+      "scaled": 0.0028623978081476495,
+      "normalized": 7.294223155749707e-09
+    },
+    {
+      "length": 46,
+      "zero": false,
+      "scaled": 0.028472940505916106,
+      "normalized": 5.48012945862168e-08
+    },
+    {
+      "length": 47,
+      "zero": true,
+      "scaled": 0.0,
+      "normalized": 0.0
+    },
+    {
+      "length": 48,
+      "zero": false,
+      "scaled": 0.02927019821604751,
+      "normalized": 2.9333960595429804e-08
+    },
+    {
+      "length": 49,
+      "zero": true,
+      "scaled": 0.0,
+      "normalized": 0.0
+    },
+    {
+      "length": 50,
+      "zero": false,
+      "scaled": 0.3018876529848874,
+      "normalized": 1.5622231846016258e-07
+    },
+    {
+      "length": 51,
+      "zero": false,
+      "scaled": 1.1242564767514422,
+      "normalized": 4.351963942567809e-07
+    },
+    {
+      "length": 52,
+      "zero": true,
+      "scaled": 0.0,
+      "normalized": 0.0
+    },
+    {
+      "length": 53,
+      "zero": false,
+      "scaled": 0.1342512597088376,
+      "normalized": 2.6938056563586078e-08
+    },
+    {
+      "length": 54,
+      "zero": false,
+      "scaled": 0.052323260113575056,
+      "normalized": 7.884621111961697e-09
+    },
+    {
+      "length": 55,
+      "zero": true,
+      "scaled": 0.0,
+      "normalized": 0.0
+    },
+    {
+      "length": 56,
+      "zero": false,
+      "scaled": 0.19868240323719036,
+      "normalized": 1.5542032420812908e-08
+    },
+    {
+      "length": 57,
+      "zero": true,
+      "scaled": 0.0,
+      "normalized": 0.0
+    },
+    {
+      "length": 58,
+      "zero": false,
+      "scaled": 0.26473364407936106,
+      "normalized": 1.0669983921456978e-08
+    },
+    {
+      "length": 59,
+      "zero": false,
+      "scaled": 0.5047071060436009,
+      "normalized": 1.516199385629429e-08
+    },
+    {
+      "length": 60,
+      "zero": true,
+      "scaled": 0.0,
+      "normalized": 0.0
+    },
+    {
+      "length": 61,
+      "zero": false,
+      "scaled": 0.07707372133234307,
+      "normalized": 1.197653214528483e-09
+    },
+    {
+      "length": 62,
+      "zero": false,
+      "scaled": 0.10544424078668573,
+      "normalized": 1.226351716287319e-09
+    },
+    {
+      "length": 63,
+      "zero": true,
+      "scaled": 0.0,
+      "normalized": 0.0
+    },
+    {
+      "length": 64,
+      "zero": false,
+      "scaled": 0.05621963894272596,
+      "normalized": 3.3875738960496323e-10
+    },
+    {
+      "length": 65,
+      "zero": false,
+      "scaled": 0.1595069690334935,
+      "normalized": 7.207923832409879e-10
+    },
+    {
+      "length": 66,
+      "zero": true,
+      "scaled": 0.0,
+      "normalized": 0.0
+    },
+    {
+      "length": 67,
+      "zero": false,
+      "scaled": 0.022195553980506426,
+      "normalized": 5.200938098056385e-11
+    },
+    {
+      "length": 68,
+      "zero": true,
+      "scaled": 0.0,
+      "normalized": 0.0
+    },
+    {
+      "length": 69,
+      "zero": false,
+      "scaled": 0.0044711835864959075,
+      "normalized": 5.393069644116825e-12
+    },
+    {
+      "length": 70,
+      "zero": false,
+      "scaled": 0.0023091196170866163,
+      "normalized": 2.0723945900467732e-12
+    },
+    {
+      "length": 71,
+      "zero": true,
+      "scaled": 0.0,
+      "normalized": 0.0
+    },
+    {
+      "length": 72,
+      "zero": false,
+      "scaled": 0.011079584293664763,
+      "normalized": 5.137670741727601e-12
+    },
+    {
+      "length": 73,
+      "zero": false,
+      "scaled": 0.10657832609486693,
+      "normalized": 3.6918311809159036e-11
+    },
+    {
+      "length": 74,
+      "zero": true,
+      "scaled": 0.0,
+      "normalized": 0.0
+    },
+    {
+      "length": 75,
+      "zero": false,
+      "scaled": 0.059168481329258414,
+      "normalized": 1.0606011025159639e-11
+    },
+    {
+      "length": 76,
+      "zero": true,
+      "scaled": 0.0,
+      "normalized": 0.0
+    },
+    {
+      "length": 77,
+      "zero": false,
+      "scaled": 0.1284525907407225,
+      "normalized": 1.1834887043015283e-11
+    },
+    {
+      "length": 78,
+      "zero": false,
+      "scaled": 0.006442865224467291,
+      "normalized": 4.4062134868795777e-13
+    },
+    {
+      "length": 79,
+      "zero": true,
+      "scaled": 0.0,
+      "normalized": 0.0
+    },
+    {
+      "length": 80,
+      "zero": false,
+      "scaled": 0.008015661352461841,
+      "normalized": 2.8282958130683174e-13
+    }
+  ],
+  "nonzero_scaled_min": 0.0023091196170866163,
+  "nonzero_scaled_max": 1.1242564767514422,
+  "nonzero_scaled_mean": 0.14619564323894013
+}

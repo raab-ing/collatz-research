@@ -1,0 +1,15 @@
+{
+  "initial_clipping_depth_exponent": 81,
+  "initial_linf_upper": 5912508285351032742,
+  "scaled_initial_l3_upper": "93/125",
+  "scaled_first_difference_l3_upper": "3/4000",
+  "adjacent_geometric_ratio_upper": "6/7",
+  "scaled_l3_total_upper": "3/4",
+  "weak_endpoint_K_upper": "(1191/1000)*2^66",
+  "terminal_mass_lower": "947473/1000000000000000000",
+  "old_annulus_multiplier": "123/100",
+  "old_log2_addend": 234,
+  "new_annulus_multiplier": "203/200",
+  "new_log2_addend": 219,
+  "count_coefficient_gain": ">2^14"
+}

@@ -1,0 +1,54 @@
+{
+  "propagation": {
+    "name": "H24 adaptive 65 weighted slabs",
+    "D0": "3595000000000",
+    "delta_1": "443335400000",
+    "log2_delta_1_enclosure": [
+      "38.689607",
+      "38.689608"
+    ],
+    "d0": "4038335400000",
+    "q_sel": 13,
+    "y_sel": 481580,
+    "log2_d0_enclosure": [
+      "41.876897",
+      "41.876898"
+    ],
+    "log2_1step_enclosure": [
+      "42.541380",
+      "42.541381"
+    ],
+    "E_1step": 43,
+    "M0_eff_lo": "6.69826e-4",
+    "H0_ub": "6.70007e+2",
+    "eps_A3_lo": "6.13496e-10",
+    "fix_4_1_neg_lc_knots_clamped": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "c_final_lo": "0.000106",
+    "Z_final_lo": "1.14038e-8",
+    "Jc": 1281,
+    "log2_d_Jc_enclosure": [
+      "112.2956",
+      "112.2957"
+    ],
+    "fix_4_2_log2_B_true_ub": "117.692957",
+    "B_bits": 118,
+    "fix_4_3_lemma_6_8_ratio_ub": "9.106e-14",
+    "fix_4_4_T_Jc_ub": "5.126e-16",
+    "fix_4_5_C_acc_ub": "169.8076",
+    "C_acc": 170,
+    "fix_4_5_C_ord_ub": "438.9461",
+    "C_ord": 439,
+    "prop_7_1_linear_excess_ub": "9.265e-15"
+  },
+  "lower_terminal_mass": "1/89000000",
+  "conditional_census_addend": 207
+}

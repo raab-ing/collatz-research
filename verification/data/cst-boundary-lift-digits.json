@@ -1,0 +1,77 @@
+{
+  "schema": "cst-boundary-lift-digits/v1",
+  "length": 512,
+  "digit_count": 511,
+  "digit_density": 0.5362035225048923,
+  "boundary_bit_density": 0.6328125,
+  "rows": [
+    {
+      "length": 8,
+      "lift_digit_density": 0.875,
+      "boundary_bit_density": 0.75,
+      "residue_ratio": 0.98046875,
+      "log2_residue_per_length": 1.0
+    },
+    {
+      "length": 16,
+      "lift_digit_density": 0.6875,
+      "boundary_bit_density": 0.6875,
+      "residue_ratio": 0.3592987060546875,
+      "log2_residue_per_length": 0.9375
+    },
+    {
+      "length": 32,
+      "lift_digit_density": 0.6875,
+      "boundary_bit_density": 0.65625,
+      "residue_ratio": 0.7880609023850411,
+      "log2_residue_per_length": 1.0
+    },
+    {
+      "length": 64,
+      "lift_digit_density": 0.515625,
+      "boundary_bit_density": 0.640625,
+      "residue_ratio": 0.6758003634838529,
+      "log2_residue_per_length": 1.0
+    },
+    {
+      "length": 128,
+      "lift_digit_density": 0.546875,
+      "boundary_bit_density": 0.6328125,
+      "residue_ratio": 0.9802612334175488,
+      "log2_residue_per_length": 1.0
+    },
+    {
+      "length": 256,
+      "lift_digit_density": 0.5234375,
+      "boundary_bit_density": 0.6328125,
+      "residue_ratio": 0.6970751429162536,
+      "log2_residue_per_length": 1.0
+    },
+    {
+      "length": 511,
+      "lift_digit_density": 0.5362035225048923,
+      "boundary_bit_density": 0.6320939334637965,
+      "residue_ratio": 0.214277922077564,
+      "log2_residue_per_length": 0.9960861056751468
+    }
+  ],
+  "longest_zero_run": {
+    "start": 414,
+    "length": 13
+  },
+  "factor_complexity": {
+    "2": 4,
+    "3": 8,
+    "4": 16,
+    "5": 32,
+    "6": 64,
+    "8": 220,
+    "10": 387,
+    "12": 462,
+    "16": 493
+  },
+  "low32_final_residue": "0xc9be5bfb",
+  "xor_law_failures": [],
+  "first_128_digits": "10111111101101001111101100100111101010100000010100000001011010101111111001011101100010100001000110011100110011001001111010111111",
+  "seconds": 0.10900235176086426
+}

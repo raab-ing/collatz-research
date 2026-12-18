@@ -1,0 +1,6 @@
+Unequal-clock cuts: all 7 words (5,t,8-t) retain the factor 5.
+r s requested_exponent least_period swaps v19_D v19_b prefix_multiplier_count floor_minimum
+17 27 1 153 1 1 1 9 70
+41 65 2 7011 1 2 2 9 553
+253 401 1 2277 1 1 1 9 12419
+971 1539 1 8739 1 1 1 9 151116

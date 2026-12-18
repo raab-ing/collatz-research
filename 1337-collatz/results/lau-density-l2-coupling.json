@@ -1,0 +1,345 @@
+{
+  "theorem": "A6 L^2 Histogram-Mixing Coupling Theorem (Audited Stdlib-Only Certificate)",
+  "source_baseline": {
+    "paper": "Kenny Lau, Explicit positive lower density for the Collatz Conjecture (hexagon:2610.00249v2)",
+    "fourier_unchanged": true,
+    "seed_unchanged_1_step": true,
+    "DF_b": 535450934240100,
+    "A_b": "17/10",
+    "a_b": "29/20",
+    "DF_o": "2520129694230262480456458703308924761123561210",
+    "A_o": "21193/10000",
+    "a_o": "18693/10000",
+    "log2_BF_b_enclosure": [
+      "88.1188851176",
+      "88.1188851177"
+    ],
+    "d0_lau": "5 * 2^160",
+    "E_lau": 163
+  },
+  "arithmetic_engine": {
+    "stdlib_only": true,
+    "imports": [
+      "bisect",
+      "fractions",
+      "json",
+      "math"
+    ],
+    "third_party_imports": [],
+    "float_assertions": 0,
+    "dyadic_interval_precision_bits": 160,
+    "self_test_passed": true
+  },
+  "audited_fixes_verified": {
+    "fix1_lemma_3_2_globally_nonincreasing_U_fix": true,
+    "fix2_q8_Y0_hi_explicit_D1_init": true,
+    "fix3_full_prephase_deficit_and_direct_j0_boundary": true,
+    "fix4_prop_6_11_full_bound_with_cap_term_Jc_J1_plus_45000": true,
+    "fix5_repaired_lemma_8_1_2_and_section_8_exact_fraction": true,
+    "fix6_rigorous_15knot_phase3_tail_and_ode_tail_induction": true
+  },
+  "lemma_3_2_offset_tail": {
+    "bins": 512,
+    "denominator": "200 * 2^56",
+    "U_fix_0": "1",
+    "U_fix_511": "43/200",
+    "U_fix_8": "43/200",
+    "globally_nonincreasing": true,
+    "tail_bound_x_ge_5": "(43/20)/(x+2)",
+    "global_bound_x_ge_0": "(221/100)/(x+2)",
+    "lau_eq_4_7_verified": true,
+    "min_recursion_slack_ge_0": true
+  },
+  "q8_joint_law_window": {
+    "grid_points": 2325,
+    "scale_pow2": 56,
+    "A_max": 48,
+    "y0_lo_sweeps_to_stationary": 160,
+    "y0_hi_init_D": 1,
+    "y0_hi_sweeps": 120,
+    "certified_for_D_ge": 129,
+    "delta_0": 16544,
+    "dag_lo_nodes_evaluated": 24272,
+    "dag_hi_nodes_evaluated": 22738,
+    "lau_y6275_interval": "[0, 3/4]",
+    "lau_y6275_M0_enclosure_dec": [
+      "0.86915843",
+      "0.89724145"
+    ],
+    "lau_y6275_paper_value_inside_enclosure": true,
+    "track_b_y_star": 4412,
+    "track_b_interval": "(19/32, 20/32]",
+    "track_b_width": "1/32",
+    "track_b_Yq_lo_4412_160": 4879069626141,
+    "track_b_Yq_hi_4412_152": 3943316414543,
+    "track_b_diff": 935753211598,
+    "track_b_M0_lo_exact": "3069738410647239/36028797018963968",
+    "track_b_M0_lo_dec_lo": "0.08520235",
+    "track_b_density_lo_dec_lo": "2.726475"
+  },
+  "lemma_3_4_and_3_5_unit_checks": {
+    "lemma_3_4_bruteforce_n4_n5_n6_checks": 150,
+    "lemma_3_4_all_passed": true,
+    "lemma_3_5_N_range": [
+      1,
+      200
+    ],
+    "lemma_3_5_max_ratio_ub": "0.98001160",
+    "lemma_3_5_all_passed": true
+  },
+  "block0_deficit_ub": "1.7788e-16",
+  "phase3_closed_15knot_C_ret_ub": "2.21673e+27",
+  "section_8_exact_fractions": {
+    "lemma_8_2_1_min_intermediate_log2": 6617,
+    "lemma_8_3_c_src": "28559/100000",
+    "prop_8_4_acc_residual": "25365007801/192000000000000000",
+    "prop_8_4_acc_step_bound": "34881/10000",
+    "prop_8_4_ord_step_bound": "523/50",
+    "census_exact_integer_check": "2^35 > 3^20"
+  },
+  "tracks": {
+    "track_0": {
+      "track": "Track 0 (Fixed-Length + L^2 + Layer-Cake, Lau unmodified g=1.01 & Y_8(6275, [0, 3/4]))",
+      "E_target": 94,
+      "bits_saved_vs_lau": 69,
+      "j0": 553,
+      "D0": "12185972261715462081038254080",
+      "delta_j0": "121859722617154620810382540",
+      "d0": "12307831984332616701848636620",
+      "log2_d0_enclosure": [
+        "93.313563",
+        "93.313564"
+      ],
+      "log2_317_200_d0_enclosure": [
+        "93.978046",
+        "93.978047"
+      ],
+      "headline_inequality_verified": true,
+      "window": {
+        "y_star": 6275,
+        "interval": "[0, 3/4]",
+        "width": "3/4",
+        "M0_eff_lo_dec": "0.87782060"
+      },
+      "fix3_prephase": {
+        "full_pre_def_sum_ub": "3.0075e-19",
+        "def_glob_ub": "1.0246e-11",
+        "loss_M0_ub": "6.7219e-8",
+        "Delta_tot": "1125705593215235",
+        "direct_s_j0_ge_4_pow_delta_j0": true,
+        "direct_16_2_tail_lt_2_neg10000": true
+      },
+      "phase2": {
+        "R_prop_steps": 1400,
+        "g_prop": "101/100",
+        "alpha_0_ub": "0.00678005",
+        "sum_alpha_ub": "1.62649475",
+        "sum_beta_ub": "1.2609e-2",
+        "c_at_J1_lo": "0.06790260",
+        "d_prev_at_J1_ub": "4.4477e-6",
+        "d_J1_bit_length": 107
+      },
+      "fix6_phase3_tail": {
+        "M_Delta": 201,
+        "r_alpha_ub": "0.98823037",
+        "r_beta_ub": "0.99659052",
+        "alpha_tail_sum_ub": "2.1700e-7",
+        "beta_tail_sum_ub": "7.9922e-6",
+        "d_tilde_0_ub": "8.0541e-7",
+        "ode_tail_side_conditions_verified": true,
+        "c_final_lo": "0.06766696",
+        "Z_final_lo": "4.5788e-3",
+        "Z_final_gt_2_neg28": true
+      },
+      "fix4_prop_6_11": {
+        "J1": 1953,
+        "Jc": 46953,
+        "R_Jc": 867,
+        "log2_delta_Jc_lo": "752.7409",
+        "log2_cap_term_ub": "-88.5720",
+        "log2_cap_term_smooth_ub": "-88.0184",
+        "log2_Mo_term_ub": "-252.6434",
+        "log2_deg6_term_ub": "-3620.8477",
+        "log2_total_T_Jc_smooth_ub": "-88.0184",
+        "cap_step_ratio_ub": "0.997605",
+        "Mo_step_ratio_ub": "0.991436",
+        "deg6_step_ratio_ub": "0.951494",
+        "lt_2_neg29_for_all_j_ge_Jc": true
+      },
+      "fix5_section_8_and_downstream": {
+        "repaired_lemma_8_1_2_all_j_ge_Jc": true,
+        "lemma_6_8_ratio_closed_ub": "8.552e-110",
+        "prop_7_4_B_Jc_bit_length": 760,
+        "prop_7_4_verified": true
+      }
+    },
+    "track_A": {
+      "track": "Track A (Full A6 + Lau unmodified Y_8(6275, [0, 3/4]))",
+      "E_target": 87,
+      "bits_saved_vs_lau": 76,
+      "j0": 497,
+      "D0": "58028439341502200385896448",
+      "delta_j0": "7091075287531568887156545",
+      "d0": "65119514629033769273052993",
+      "log2_d0_enclosure": [
+        "85.751292",
+        "85.751293"
+      ],
+      "log2_317_200_d0_enclosure": [
+        "86.415775",
+        "86.415776"
+      ],
+      "headline_inequality_verified": true,
+      "window": {
+        "y_star": 6275,
+        "interval": "[0, 3/4]",
+        "width": "3/4",
+        "M0_eff_lo_dec": "0.87782009"
+      },
+      "fix3_prephase": {
+        "full_pre_def_sum_ub": "3.0075e-19",
+        "def_glob_ub": "8.7912e-11",
+        "loss_M0_ub": "5.7679e-7",
+        "Delta_tot": "74400341732578",
+        "direct_s_j0_ge_4_pow_delta_j0": true,
+        "direct_16_2_tail_lt_2_neg10000": true
+      },
+      "phase2": {
+        "R_prop_steps": 160,
+        "g_prop": "28/25",
+        "alpha_0_ub": "0.10580545",
+        "sum_alpha_ub": "1.42062357",
+        "sum_beta_ub": "2.6701e-4",
+        "c_at_J1_lo": "0.10738065",
+        "d_prev_at_J1_ub": "1.5615e-7",
+        "d_J1_bit_length": 109
+      },
+      "fix6_phase3_tail": {
+        "M_Delta": 201,
+        "r_alpha_ub": "0.98822857",
+        "r_beta_ub": "0.99658931",
+        "alpha_tail_sum_ub": "4.3106e-8",
+        "beta_tail_sum_ub": "5.0122e-6",
+        "d_tilde_0_ub": "3.1896e-7",
+        "ode_tail_side_conditions_verified": true,
+        "c_final_lo": "0.10728725",
+        "Z_final_lo": "1.1510e-2",
+        "Z_final_gt_2_neg28": true
+      },
+      "fix4_prop_6_11": {
+        "J1": 657,
+        "Jc": 45657,
+        "R_Jc": 844,
+        "log2_delta_Jc_lo": "754.7002",
+        "log2_cap_term_ub": "-63.6089",
+        "log2_cap_term_smooth_ub": "-62.9125",
+        "log2_Mo_term_ub": "-254.3391",
+        "log2_deg6_term_ub": "-3630.6405",
+        "log2_total_T_Jc_smooth_ub": "-62.9125",
+        "cap_step_ratio_ub": "0.997605",
+        "Mo_step_ratio_ub": "0.991436",
+        "deg6_step_ratio_ub": "0.951494",
+        "lt_2_neg29_for_all_j_ge_Jc": true
+      },
+      "fix5_section_8_and_downstream": {
+        "repaired_lemma_8_1_2_all_j_ge_Jc": true,
+        "lemma_6_8_ratio_closed_ub": "4.343e-110",
+        "prop_7_4_B_Jc_bit_length": 762,
+        "prop_7_4_verified": true
+      }
+    },
+    "track_B": {
+      "track": "Track B (Full A6 + exact q=8 window y=4412, (19/32, 20/32])",
+      "E_target": 86,
+      "bits_saved_vs_lau": 77,
+      "j0": 493,
+      "D0": "38685626227668133590597632",
+      "delta_j0": "4727383525021045924771030",
+      "d0": "43413009752689179515368662",
+      "log2_d0_enclosure": [
+        "85.166329",
+        "85.166330"
+      ],
+      "log2_317_200_d0_enclosure": [
+        "85.830812",
+        "85.830813"
+      ],
+      "headline_inequality_verified": true,
+      "window": {
+        "y_star": 4412,
+        "interval": "(19/32, 20/32]",
+        "width": "1/32",
+        "M0_eff_lo_dec": "0.08520167"
+      },
+      "fix3_prephase": {
+        "full_pre_def_sum_ub": "3.0075e-19",
+        "def_glob_ub": "1.0348e-10",
+        "loss_M0_ub": "6.7891e-7",
+        "Delta_tot": "60539667491518",
+        "direct_s_j0_ge_4_pow_delta_j0": true,
+        "direct_16_2_tail_lt_2_neg10000": true
+      },
+      "phase2": {
+        "R_prop_steps": 160,
+        "g_prop": "28/25",
+        "alpha_0_ub": "0.03494817",
+        "sum_alpha_ub": "0.46925465",
+        "sum_beta_ub": "1.2779e-5",
+        "c_at_J1_lo": "0.01210210",
+        "d_prev_at_J1_ub": "6.6341e-8",
+        "d_J1_bit_length": 109
+      },
+      "fix6_phase3_tail": {
+        "M_Delta": 201,
+        "r_alpha_ub": "0.98822910",
+        "r_beta_ub": "0.99658967",
+        "alpha_tail_sum_ub": "1.4257e-8",
+        "beta_tail_sum_ub": "2.4007e-7",
+        "d_tilde_0_ub": "1.3549e-7",
+        "ode_tail_side_conditions_verified": true,
+        "c_final_lo": "0.01206241",
+        "Z_final_lo": "1.4550e-4",
+        "Z_final_gt_2_neg28": true
+      },
+      "fix4_prop_6_11": {
+        "J1": 653,
+        "Jc": 45653,
+        "R_Jc": 844,
+        "log2_delta_Jc_lo": "754.1152",
+        "log2_cap_term_ub": "-68.7799",
+        "log2_cap_term_smooth_ub": "-68.0121",
+        "log2_Mo_term_ub": "-258.4178",
+        "log2_deg6_term_ub": "-3632.3018",
+        "log2_total_T_Jc_smooth_ub": "-68.0121",
+        "cap_step_ratio_ub": "0.997605",
+        "Mo_step_ratio_ub": "0.991436",
+        "deg6_step_ratio_ub": "0.951494",
+        "lt_2_neg29_for_all_j_ge_Jc": true
+      },
+      "fix5_section_8_and_downstream": {
+        "repaired_lemma_8_1_2_all_j_ge_Jc": true,
+        "lemma_6_8_ratio_closed_ub": "5.317e-110",
+        "prop_7_4_B_Jc_bit_length": 761,
+        "prop_7_4_verified": true
+      }
+    }
+  },
+  "negative_results": {
+    "M2_exact": {
+      "0": "1",
+      "1": "5/3",
+      "2": "15/7",
+      "3": "177005/67963",
+      "4": "6626070796594781675/2159281421340253987"
+    },
+    "M2_strictly_increasing_0_to_4": true,
+    "young_Lp_exponents": {
+      "2": "-6/5",
+      "5/2": "-69/100",
+      "3": "-7/20",
+      "4": "3/40"
+    },
+    "optimal_p_prime_eq_2": true
+  },
+  "all_verified": true
+}

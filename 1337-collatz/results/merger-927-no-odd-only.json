@@ -1,0 +1,28 @@
+{
+  "n": 180500631575004063,
+  "m": 178071159596635807,
+  "preceding_nodes": 111,
+  "ternary_precision": 1,
+  "maximum_inverse_odds": 29,
+  "first_descent": [
+    111,
+    174035176297383011,
+    70
+  ],
+  "mixed_merge": [
+    42,
+    61,
+    18480143217262756822994,
+    37,
+    49
+  ],
+  "cap9_nodes": 6159,
+  "cap9_ternary_precision": 8,
+  "trimmed_merge": [
+    10,
+    29,
+    385502813725130750,
+    7,
+    19
+  ]
+}

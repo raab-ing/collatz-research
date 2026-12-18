@@ -1,0 +1,65 @@
+[
+  {
+    "q": 163,
+    "clock": 258,
+    "endpoints": 145,
+    "earlier": 145,
+    "under": 0,
+    "wrong": 0,
+    "matches": []
+  },
+  {
+    "q": 165,
+    "clock": 261,
+    "endpoints": 1323,
+    "earlier": 1321,
+    "under": 2,
+    "wrong": 0,
+    "matches": []
+  },
+  {
+    "q": 166,
+    "clock": 263,
+    "endpoints": 4009,
+    "earlier": 4000,
+    "under": 9,
+    "wrong": 0,
+    "matches": []
+  },
+  {
+    "q": 168,
+    "clock": 266,
+    "endpoints": 36450,
+    "earlier": 36414,
+    "under": 36,
+    "wrong": 0,
+    "matches": []
+  },
+  {
+    "q": 170,
+    "clock": 269,
+    "endpoints": 331331,
+    "earlier": 331159,
+    "under": 172,
+    "wrong": 0,
+    "matches": []
+  },
+  {
+    "q": 171,
+    "clock": 271,
+    "endpoints": 1003833,
+    "earlier": 1002945,
+    "under": 888,
+    "wrong": 0,
+    "matches": []
+  },
+  {
+    "q": 173,
+    "clock": 274,
+    "endpoints": 9123071,
+    "earlier": 9119153,
+    "under": 3918,
+    "wrong": 0,
+    "matches": []
+  }
+]

@@ -1,0 +1,21 @@
+{
+  "exact_pair_values": 1021,
+  "first_price_no_higher": true,
+  "largest_pair_times_2_to_80": 7032048711987159228469150,
+  "legal_budget_no_higher": true,
+  "pairs": 159104484298,
+  "rows": [
+    {
+      "log2_denominator_saving_over_M_gt": 33,
+      "overlap_numerator": 157082664355334,
+      "weight_scale": 4194304,
+      "weighted_sum": 34282385598462861
+    },
+    {
+      "log2_denominator_saving_over_M_gt": 34,
+      "overlap_numerator": 157082485069544,
+      "weight_scale": 1099511627776,
+      "weighted_sum": 8986942204746472543246
+    }
+  ]
+}

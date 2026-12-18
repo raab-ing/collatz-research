@@ -1,0 +1,10 @@
+{
+  "H": 4086106961657770689325691706406739,
+  "B": 7516091859567977336810494216217007402229,
+  "legal_power": 127,
+  "beta_units": 786,
+  "beta_power": 103,
+  "prefactor_loss_at_most_bits": 14,
+  "log2_saving_over_M_gt_power": 27,
+  "gain_interval_times_2_to_60": 24023058139
+}

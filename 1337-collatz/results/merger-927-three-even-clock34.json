@@ -1,0 +1,66 @@
+[
+  {
+    "n": 34177951,
+    "m": 29231087,
+    "index": 8344,
+    "initial_crest_run": 3,
+    "descent": [
+      35,
+      31215034,
+      22
+    ],
+    "merger": [
+      34,
+      10,
+      62430068,
+      22,
+      41620045,
+      "EEOOOEOOOO",
+      2153
+    ],
+    "word": "OOOOOEOOEEEOOOOEOOOOOEOOEOOEEEEOEOE",
+    "nodes": [
+      124,
+      4
+    ],
+    "precision": 4,
+    "ladder": [
+      [],
+      []
+    ]
+  },
+  {
+    "n": 1535312799,
+    "m": 1313093935,
+    "index": 374832,
+    "initial_crest_run": 10,
+    "descent": [
+      35,
+      1402215058,
+      22
+    ],
+    "merger": [
+      34,
+      10,
+      2804430116,
+      22,
+      5608860232,
+      "OEOEOEOOOO",
+      650
+    ],
+    "word": "OOOOOEOOEEEOOOOOOOOOOOEOEEOEOEEOEEE",
+    "nodes": [
+      119,
+      6
+    ],
+    "precision": 2,
+    "ladder": [
+      [
+        15,
+        16
+      ],
+      [],
+      []
+    ]
+  }
+]

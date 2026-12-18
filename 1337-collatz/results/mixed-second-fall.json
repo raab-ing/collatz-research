@@ -1,0 +1,215 @@
+{
+  "shadows": [
+    {
+      "second_rise": 2,
+      "last_odd_index_cap": 2,
+      "nodes": 2,
+      "crossing_and_later_odd_indices": [
+        [
+          2
+        ]
+      ]
+    },
+    {
+      "second_rise": 3,
+      "last_odd_index_cap": 3,
+      "nodes": 5,
+      "crossing_and_later_odd_indices": [
+        [
+          2,
+          3
+        ]
+      ]
+    },
+    {
+      "second_rise": 4,
+      "last_odd_index_cap": 5,
+      "nodes": 11,
+      "crossing_and_later_odd_indices": [
+        [
+          2,
+          3,
+          4
+        ]
+      ]
+    },
+    {
+      "second_rise": 5,
+      "last_odd_index_cap": 7,
+      "nodes": 27,
+      "crossing_and_later_odd_indices": [
+        [
+          2,
+          3,
+          4,
+          5
+        ]
+      ]
+    },
+    {
+      "second_rise": 6,
+      "last_odd_index_cap": 9,
+      "nodes": 48,
+      "crossing_and_later_odd_indices": [
+        [
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      ]
+    },
+    {
+      "second_rise": 7,
+      "last_odd_index_cap": 10,
+      "nodes": 74,
+      "crossing_and_later_odd_indices": [
+        [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      ]
+    },
+    {
+      "second_rise": 8,
+      "last_odd_index_cap": 12,
+      "nodes": 122,
+      "crossing_and_later_odd_indices": [
+        [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      ]
+    },
+    {
+      "second_rise": 9,
+      "last_odd_index_cap": 14,
+      "nodes": 172,
+      "crossing_and_later_odd_indices": [
+        [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      ]
+    },
+    {
+      "second_rise": 10,
+      "last_odd_index_cap": 15,
+      "nodes": 237,
+      "crossing_and_later_odd_indices": [
+        [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      ]
+    },
+    {
+      "second_rise": 11,
+      "last_odd_index_cap": 17,
+      "nodes": 464,
+      "crossing_and_later_odd_indices": [
+        [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ]
+      ]
+    },
+    {
+      "second_rise": 12,
+      "last_odd_index_cap": 18,
+      "nodes": 846,
+      "crossing_and_later_odd_indices": [
+        [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        [
+          2,
+          4,
+          5,
+          7,
+          8,
+          10,
+          11,
+          15,
+          18
+        ]
+      ]
+    }
+  ],
+  "formal_example": {
+    "start": 10862032111,
+    "clock": 24,
+    "endpoint": 83608901351,
+    "word": "OOOOEOOOOOOOOOOOOEEEEEEO",
+    "odds": 17,
+    "minimum_positive_prefix": [
+      1,
+      1
+    ]
+  },
+  "meeting": [
+    {
+      "start": 10862032111,
+      "clock": 23,
+      "endpoint": 55739267567,
+      "word": "OOOOEOOOOOOOOOOOOEEEEEE",
+      "odds": 16,
+      "minimum_positive_prefix": [
+        1,
+        1
+      ]
+    },
+    {
+      "start": 7628752319,
+      "clock": 32,
+      "endpoint": 55739267567,
+      "word": "OOOOOOEOOOOOOEOOEOOEOOEOOEEEOEEO",
+      "odds": 22,
+      "minimum_positive_prefix": [
+        1,
+        1
+      ]
+    }
+  ]
+}

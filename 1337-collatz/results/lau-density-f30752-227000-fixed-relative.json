@@ -1,0 +1,13 @@
+{
+  "ell": 676999936,
+  "k": 123382845122,
+  "Q": 83530178126355066992,
+  "R": 132392200132214192273,
+  "selector_relative_lower": "2158/10000",
+  "overlap_relative_upper": "2072/10000",
+  "terminal_relative_upper": "23/10000",
+  "legal_relative_lower": "3/500",
+  "count_numerator": 286,
+  "exponent_ratio_upper": "2^-633433",
+  "tower_ceiling": 30
+}

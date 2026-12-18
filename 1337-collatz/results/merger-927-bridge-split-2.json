@@ -1,0 +1,10 @@
+{
+  "n": 10573308525478815,
+  "first_descent": 165,
+  "tail_split": 34,
+  "initial_roots": 185,
+  "short_nodes": 6169,
+  "long_sources": 1230885,
+  "long_bridge_odd_steps": 614960,
+  "first": null
+}

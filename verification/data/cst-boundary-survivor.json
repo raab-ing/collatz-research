@@ -1,0 +1,16 @@
+{
+  "schema": "cst-boundary-survivor/v1",
+  "theorem": "the mechanical word with w_t=ceil(t/log2(3)) is coefficient-positive for every positive t",
+  "row": {
+    "length": 20000,
+    "bits_prefix_256": "1101101101011011010110110110101101101011011011010110110101101101101011011010110110101101101101011011010110110110101101101011011011010110110101101101101011011010110110101101101101011011010110110110101101101011011011010110110101101101101011011010110110101101",
+    "final_weight": 12619,
+    "expected_final_weight": 12619,
+    "positive": true,
+    "minimum_coefficient_ratio": 1.0000436550634433,
+    "minimum_ratio_position": 1054,
+    "failures": [],
+    "failure_count": 0
+  },
+  "seconds": 2.408477306365967
+}

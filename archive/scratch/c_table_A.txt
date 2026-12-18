@@ -1,0 +1,12 @@
+k=5 d=3 s=3: U_s=1.0000 V=2.4768 c=0.40375
+k=8 d=5 s=3: U_s=2.0000 V=2.4768 c=0.80749
+k=27 d=17 s=3: U_s=2.3939 V=2.4768 c=0.96652
+k=27 d=17 s=8: U_s=11.2500 V=13.2931 c=0.84630
+Traceback (most recent call last):
+  File "F:\.dev\math\scratch\c_table.py", line 34, in <module>
+    r=bridge_surv(k,d,s)
+      ^^^^^^^^^^^^^^^^^^
+  File "F:\.dev\math\scratch\c_table.py", line 21, in bridge_surv
+    lp=lgamma(L+1)-lgamma(w0+1)-lgamma(L-w0+1)+w0*np.log(sig)+(L-w0)*np.log(qs)
+                                ^^^^^^^^^^^^^^
+ValueError: math domain error

@@ -1,0 +1,62 @@
+{
+  "marks": [
+    [
+      7,
+      8
+    ],
+    [
+      4089,
+      4096
+    ]
+  ],
+  "parity_words": [
+    "111",
+    "101101101101"
+  ],
+  "surviving_class_counts_depths_1_to_29": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0
+  ],
+  "surviving_minima_at_selected_depths": {
+    "12": [
+      3067,
+      4091
+    ],
+    "28": [
+      163470331
+    ]
+  },
+  "original_depth_12_survivors_containing_111": 224,
+  "sharpness_witness": 431905787,
+  "witness_first_event_time_and_value": [
+    29,
+    311674835
+  ]
+}

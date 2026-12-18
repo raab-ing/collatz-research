@@ -1,0 +1,14 @@
+{
+  "width": 617163536,
+  "k": 158816597970,
+  "delta_lower": "17/10000",
+  "pair_overlap_scale": "7*2^-30",
+  "end_strip_scale": "1/100000",
+  "legal_mass_lower": "q/2048",
+  "Q": 98015813018604696672,
+  "R": 155351388271001553944,
+  "height_log2_discount": 251718352274,
+  "annular_multiplier": 1280,
+  "log2_addend": 168,
+  "denominator_log2_ratio_vs_353": "<2^-3010"
+}

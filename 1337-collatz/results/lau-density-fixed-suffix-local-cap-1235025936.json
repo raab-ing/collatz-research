@@ -1,0 +1,13 @@
+{
+  "k": 450265448846,
+  "ell": 1235025936,
+  "pairs": 450265448841,
+  "top_cap": "3521891623023781281059871/1208925819614629174706176",
+  "cap_gap": 104885835820106243058657,
+  "new_shift_fraction": "9/2147483648",
+  "union_debit_upper": "13312097994984165/4611686018427387904",
+  "union_debit_threshold": "289/100000",
+  "retained_relative": "1/5000",
+  "height_shift_gap": 320844418149,
+  "effective_exponent_saving_in_units_M": 3767
+}

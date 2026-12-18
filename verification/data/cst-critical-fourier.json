@@ -1,0 +1,137 @@
+{
+  "schema": "cst-critical-fourier/v2",
+  "validation_rows": [
+    {
+      "length": 2,
+      "crossing_weight": 1,
+      "count": 1,
+      "abs_difference": 0.0
+    },
+    {
+      "length": 5,
+      "crossing_weight": 3,
+      "count": 2,
+      "abs_difference": 5.721958498152797e-16
+    },
+    {
+      "length": 8,
+      "crossing_weight": 5,
+      "count": 7,
+      "abs_difference": 1.3699703393889085e-15
+    }
+  ],
+  "validation_failures": [],
+  "rows": [
+    {
+      "length": 2,
+      "crossing_weight": 1,
+      "frequency": 1,
+      "critical_population": "1",
+      "coefficient": "(-1.8369701987210297e-16-1j)",
+      "magnitude": 1.0,
+      "critical_normalized": 1.0,
+      "population_normalized": 1.0
+    },
+    {
+      "length": 5,
+      "crossing_weight": 3,
+      "frequency": 1,
+      "critical_population": "2",
+      "coefficient": "(0.7506605550357307+0.1493156681006851j)",
+      "magnitude": 0.7653668647301798,
+      "critical_normalized": 0.5411961001461971,
+      "population_normalized": 0.3826834323650899
+    },
+    {
+      "length": 8,
+      "crossing_weight": 5,
+      "frequency": 1,
+      "critical_population": "7",
+      "coefficient": "(1.0851547591169823+0.09059845558207193j)",
+      "magnitude": 1.0889301774623075,
+      "critical_normalized": 0.4115769206683853,
+      "population_normalized": 0.1555614539231868
+    },
+    {
+      "length": 27,
+      "crossing_weight": 17,
+      "frequency": 1,
+      "critical_population": "312455",
+      "coefficient": "(152.82556400022597+31.11282163732019j)",
+      "magnitude": 155.96044589004887,
+      "critical_normalized": 0.2790106165366998,
+      "population_normalized": 0.0004991453037718996
+    },
+    {
+      "length": 46,
+      "crossing_weight": 29,
+      "frequency": 1,
+      "critical_population": "38036848410",
+      "coefficient": "(1381.0892355936576+14728.989938256229j)",
+      "magnitude": 14793.598347864048,
+      "critical_normalized": 0.0758527901473919,
+      "population_normalized": 3.8892807806797073e-07
+    },
+    {
+      "length": 65,
+      "crossing_weight": 41,
+      "frequency": 1,
+      "critical_population": "6113392816333320",
+      "coefficient": "(-35191104.30513488+2743986.2347743404j)",
+      "magnitude": 35297921.789696254,
+      "critical_normalized": 0.4514482619444911,
+      "population_normalized": 5.773867776889753e-09
+    },
+    {
+      "length": 149,
+      "crossing_weight": 94,
+      "frequency": 1,
+      "critical_population": "1851651965537096155939804262166579952960",
+      "coefficient": "(9.905328676488695e+17-6.915803920578052e+17j)",
+      "magnitude": 1.208072349063383e+18,
+      "critical_normalized": 0.028074579740061646,
+      "population_normalized": 6.524294908265688e-22
+    },
+    {
+      "length": 233,
+      "crossing_weight": 147,
+      "frequency": 1,
+      "critical_population": "993635499326765498246069027087455786762500240652152536226007160",
+      "coefficient": "(9.918799927274938e+27+1.961214080434052e+29j)",
+      "magnitude": 1.9637206849479677e+29,
+      "critical_normalized": 0.006229686117479895,
+      "population_normalized": 1.976298840247234e-34
+    },
+    {
+      "length": 317,
+      "crossing_weight": 200,
+      "frequency": 1,
+      "critical_population": "656806675415484094200100898233709221596805033311728420917526057942832163142676382702260",
+      "coefficient": "(-1.0179694146269248e+40+9.661850795897404e+39j)",
+      "magnitude": 1.4034868496490151e+40,
+      "critical_normalized": 0.0005476329472569787,
+      "population_normalized": 2.1368340216109933e-47
+    },
+    {
+      "length": 401,
+      "crossing_weight": 253,
+      "frequency": 1,
+      "critical_population": "484191448994484140914487401835997466375231964300210692319031468405637828920909218877274033366812531028910004800",
+      "coefficient": "(-2.2711980421229237e+52+1.413273644929772e+52j)",
+      "magnitude": 2.675010830257718e+52,
+      "critical_normalized": 0.001215673604168459,
+      "population_normalized": 5.52469655507731e-59
+    },
+    {
+      "length": 485,
+      "crossing_weight": 306,
+      "frequency": 1,
+      "critical_population": "381768687590501342719113296902203476284823783911185165650970497613109977075495867013208702756690177216983766251062051490153778562647128",
+      "coefficient": "(1.0372051965043044e+62+2.476683937753603e+61j)",
+      "magnitude": 1.066364971729098e+62,
+      "critical_normalized": 5.457650470847591e-06,
+      "population_normalized": 2.7932227193889693e-73
+    }
+  ],
+  "seconds": 21.630568265914917
+}

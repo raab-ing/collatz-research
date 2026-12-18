@@ -1,0 +1,150 @@
+{
+  "schema": "cst-roof-first-crossing-certificate/v1",
+  "created_utc": "2026-12-11T01:41:17.774294+00:00",
+  "result": "certified_first_roof_crossing_at_weight_10781274",
+  "theorem": {
+    "statement": "The exact roof quotient q0(d)/(2^k-3^d) is below X for every weight 1 <= d <= 10781273 and exceeds X at weight d=10781274. Thus the first roof crossing at radius X occurs exactly at weight 10781274.",
+    "radius_X": 710220447738,
+    "first_crossing_weight": 10781274,
+    "first_crossing_layer_if_weight_minus_one": 10781273,
+    "crossing_length": 17087915,
+    "prior_noncrossing_certificate": "data/cst-roof-interval-certificate-10781273.json"
+  },
+  "crossing_point_interval": {
+    "weight": 10781274,
+    "radius": 710220447738,
+    "memory_lo": "23910194863291445091071890",
+    "memory_hi": "23910194863291445510018454",
+    "delta_lo": 112589544275,
+    "delta_hi": 112589544375,
+    "lower_exceeds_radius_exact_integer": 1,
+    "upper_below_radius_exact_integer": 0,
+    "lower_real_approx": 212366000000000.0,
+    "upper_real_approx": 212366000000000.0,
+    "exact_lower_comparison": "memory_lo > radius_X * delta_hi",
+    "exact_lower_margin_fixed63_numerator_units": "23830231466674815171698140",
+    "lower_real_minus_radius_approximate": 211655812260007.78,
+    "interval_width_approximate": 188619.6875,
+    "meaning": "Since memory_lo/delta_hi is a rigorous lower bound for q0/D, the exact integer inequality proves q0/D > X. No floating-point rounding enters this comparison."
+  },
+  "implementation_validation": {
+    "selected_exact_enclosures": [
+      {
+        "weight": 1,
+        "valid": true,
+        "lower": "1.0",
+        "exact": "1.0",
+        "upper": "1.0",
+        "width": 0.0
+      },
+      {
+        "weight": 2,
+        "valid": true,
+        "lower": "0.7142857142857143",
+        "exact": "0.7142857142857143",
+        "upper": "0.7142857142857143",
+        "width": 0.0
+      },
+      {
+        "weight": 3,
+        "valid": true,
+        "lower": "4.6",
+        "exact": "4.6",
+        "upper": "4.6000000000000005",
+        "width": 8.881784197001252e-16
+      },
+      {
+        "weight": 4,
+        "valid": true,
+        "lower": "1.8085106382978722",
+        "exact": "1.8085106382978724",
+        "upper": "1.8085106382978724",
+        "width": 2.220446049250313e-16
+      },
+      {
+        "weight": 5,
+        "valid": true,
+        "lower": "24.538461538461533",
+        "exact": "24.53846153846154",
+        "upper": "24.538461538461544",
+        "width": 1.0658141036401503e-14
+      },
+      {
+        "weight": 10,
+        "valid": true,
+        "lower": "22.940188068444577",
+        "exact": "22.94018806844458",
+        "upper": "22.940188068444584",
+        "width": 7.105427357601002e-15
+      },
+      {
+        "weight": 17,
+        "valid": true,
+        "lower": "108.01245695525313",
+        "exact": "108.01245695525316",
+        "upper": "108.01245695525319",
+        "width": 5.684341886080802e-14
+      },
+      {
+        "weight": 51,
+        "valid": true,
+        "lower": "100.91657176985137",
+        "exact": "100.91657176985137",
+        "upper": "100.91657176985139",
+        "width": 1.4210854715202004e-14
+      },
+      {
+        "weight": 85,
+        "valid": true,
+        "lower": "97.06095518646103",
+        "exact": "97.06095518646103",
+        "upper": "97.06095518646103",
+        "width": 0.0
+      },
+      {
+        "weight": 100,
+        "valid": true,
+        "lower": "57.72927100510318",
+        "exact": "57.729271005103186",
+        "upper": "57.729271005103186",
+        "width": 7.105427357601002e-15
+      },
+      {
+        "weight": 345,
+        "valid": true,
+        "lower": "597.236128692668",
+        "exact": "597.236128692668",
+        "upper": "597.2361286926681",
+        "width": 1.1368683772161603e-13
+      },
+      {
+        "weight": 1000,
+        "valid": true,
+        "lower": "9138.82749643903",
+        "exact": "9138.827496439033",
+        "upper": "9138.827496439035",
+        "width": 5.4569682106375694e-12
+      },
+      {
+        "weight": 5000,
+        "valid": true,
+        "lower": "8666.403793285197",
+        "exact": "8666.403793285197",
+        "upper": "8666.403793285199",
+        "width": 1.8189894035458565e-12
+      }
+    ],
+    "note": "Each selected exact big-integer quotient lies inside the corresponding fixed63 lower/upper enclosure. The production tail scanner was separately validated at every weight 1..5000 for four block decompositions."
+  },
+  "files": {
+    "cst_roof_interval_point.cpp": {
+      "sha256": "cebef4fe9cfd60dd54834956a626b1c3167b031fc0391f1ce5e627e28e866fc2"
+    },
+    "cst_roof_interval_constants.inc": {
+      "sha256": "62f0199a3df5f0d7d5eecbf5dd95ca6756160460d9bdcfcf1e289fed4e867976"
+    },
+    "cst_roof_interval_scan.cpp": {
+      "sha256": "f9ebe80fc3a0ed24ca3bd7a3083949c946909cdf9678e6aec675d0bad002f426"
+    }
+  }
+}

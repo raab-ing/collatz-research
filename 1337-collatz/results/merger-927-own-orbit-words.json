@@ -1,0 +1,80 @@
+[
+  {
+    "n": 1289946015,
+    "first_descent": 54,
+    "first_one": 235,
+    "first_one_odds": 129,
+    "cycle_odd_cap": 3,
+    "checked_segments": 29646,
+    "legal_comparisons": 37885,
+    "sufficient_ternary_precision": 3,
+    "pre_descent_visitors": [
+      [
+        48,
+        15,
+        23,
+        994038207,
+        "OOOOOOEO"
+      ],
+      [
+        48,
+        127,
+        135,
+        994038207,
+        "OOOOOOEO"
+      ],
+      [
+        48,
+        136,
+        144,
+        994038207,
+        "OOOOOOEO"
+      ],
+      [
+        49,
+        136,
+        145,
+        994038207,
+        "OOOOOOEOO"
+      ]
+    ],
+    "strict_slope_words": [
+      [
+        48,
+        15,
+        23,
+        994038207
+      ],
+      [
+        48,
+        127,
+        135,
+        994038207
+      ],
+      [
+        48,
+        136,
+        144,
+        994038207
+      ],
+      [
+        49,
+        136,
+        145,
+        994038207
+      ]
+    ]
+  },
+  {
+    "n": 180500631575004063,
+    "first_descent": 111,
+    "first_one": 430,
+    "first_one_odds": 235,
+    "cycle_odd_cap": 4,
+    "checked_segments": 97020,
+    "legal_comparisons": 151078,
+    "sufficient_ternary_precision": 6,
+    "pre_descent_visitors": [],
+    "strict_slope_words": []
+  }
+]

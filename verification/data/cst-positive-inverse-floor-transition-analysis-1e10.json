@@ -1,0 +1,218 @@
+{
+  "rows": [
+    {
+      "length": 1,
+      "floor": 1,
+      "survivors_below_bound": 5000000000,
+      "log2_floor_per_length": 0.0,
+      "mean_spacing": 2.0,
+      "odd_index_mean_spacing": 1.0,
+      "floor_over_mean": 0.5
+    },
+    {
+      "length": 2,
+      "floor": 3,
+      "survivors_below_bound": 2500000000,
+      "log2_floor_per_length": 0.792481250360578,
+      "mean_spacing": 4.0,
+      "odd_index_mean_spacing": 2.0,
+      "floor_over_mean": 0.75
+    },
+    {
+      "length": 4,
+      "floor": 7,
+      "survivors_below_bound": 1875000000,
+      "log2_floor_per_length": 0.701838730514401,
+      "mean_spacing": 5.333333333333333,
+      "odd_index_mean_spacing": 2.6666666666666665,
+      "floor_over_mean": 1.3125
+    },
+    {
+      "length": 7,
+      "floor": 27,
+      "survivors_below_bound": 1015625000,
+      "log2_floor_per_length": 0.6792696431662097,
+      "mean_spacing": 9.846153846153847,
+      "odd_index_mean_spacing": 4.923076923076923,
+      "floor_over_mean": 2.7421875
+    },
+    {
+      "length": 59,
+      "floor": 703,
+      "survivors_below_bound": 19223847,
+      "log2_floor_per_length": 0.16029459117072092,
+      "mean_spacing": 520.239756755345,
+      "odd_index_mean_spacing": 260.1198783776725,
+      "floor_over_mean": 1.3513000320938608
+    },
+    {
+      "length": 81,
+      "floor": 10087,
+      "survivors_below_bound": 5980842,
+      "log2_floor_per_length": 0.1642001178053377,
+      "mean_spacing": 1672.20043509716,
+      "odd_index_mean_spacing": 836.10021754858,
+      "floor_over_mean": 6.032171615488137
+    },
+    {
+      "length": 105,
+      "floor": 35655,
+      "survivors_below_bound": 1946804,
+      "log2_floor_per_length": 0.14401730270048527,
+      "mean_spacing": 5137.562640954362,
+      "odd_index_mean_spacing": 2568.781320477181,
+      "floor_over_mean": 6.940061366020964
+    },
+    {
+      "length": 135,
+      "floor": 270271,
+      "survivors_below_bound": 486704,
+      "log2_floor_per_length": 0.1336596088433625,
+      "mean_spacing": 20458.88138470662,
+      "odd_index_mean_spacing": 10229.44069235331,
+      "floor_over_mean": 13.210448553752915
+    },
+    {
+      "length": 164,
+      "floor": 362343,
+      "survivors_below_bound": 142383,
+      "log2_floor_per_length": 0.11260363718304223,
+      "mean_spacing": 69584.88690890565,
+      "odd_index_mean_spacing": 34792.44345445283,
+      "floor_over_mean": 5.2072082904201205
+    },
+    {
+      "length": 165,
+      "floor": 381727,
+      "survivors_below_bound": 130150,
+      "log2_floor_per_length": 0.11237685883707617,
+      "mean_spacing": 76146.3490415858,
+      "odd_index_mean_spacing": 38073.1745207929,
+      "floor_over_mean": 5.013070289049939
+    },
+    {
+      "length": 173,
+      "floor": 626331,
+      "survivors_below_bound": 94149,
+      "log2_floor_per_length": 0.11130962867488609,
+      "mean_spacing": 105432.8294103975,
+      "odd_index_mean_spacing": 52716.41470519875,
+      "floor_over_mean": 5.940569019180973
+    },
+    {
+      "length": 176,
+      "floor": 1027431,
+      "survivors_below_bound": 81299,
+      "log2_floor_per_length": 0.11346937544470027,
+      "mean_spacing": 122354.69643148592,
+      "odd_index_mean_spacing": 61177.34821574296,
+      "floor_over_mean": 8.397152132001105
+    },
+    {
+      "length": 183,
+      "floor": 1126015,
+      "survivors_below_bound": 64096,
+      "log2_floor_per_length": 0.10985133669652876,
+      "mean_spacing": 155536.15749995006,
+      "odd_index_mean_spacing": 77768.07874997503,
+      "floor_over_mean": 7.2395706445323595
+    },
+    {
+      "length": 224,
+      "floor": 8088063,
+      "survivors_below_bound": 11496,
+      "log2_floor_per_length": 0.10244358394701372,
+      "mean_spacing": 870292.6586385864,
+      "odd_index_mean_spacing": 435146.3293192932,
+      "floor_over_mean": 9.293497905236032
+    },
+    {
+      "length": 246,
+      "floor": 13421671,
+      "survivors_below_bound": 4618,
+      "log2_floor_per_length": 0.09625228033607715,
+      "mean_spacing": 2133085.458978402,
+      "odd_index_mean_spacing": 1066542.729489201,
+      "floor_over_mean": 6.2921393718693475
+    },
+    {
+      "length": 287,
+      "floor": 20638335,
+      "survivors_below_bound": 945,
+      "log2_floor_per_length": 0.08466488937310959,
+      "mean_spacing": 11121725.516924359,
+      "odd_index_mean_spacing": 5560862.758462179,
+      "floor_over_mean": 1.8556774278050514
+    },
+    {
+      "length": 292,
+      "floor": 26716671,
+      "survivors_below_bound": 804,
+      "log2_floor_per_length": 0.08449053738996362,
+      "mean_spacing": 13207845.779266223,
+      "odd_index_mean_spacing": 6603922.889633112,
+      "floor_over_mean": 2.0227879282130954
+    },
+    {
+      "length": 298,
+      "floor": 56924955,
+      "survivors_below_bound": 633,
+      "log2_floor_per_length": 0.08645153661108254,
+      "mean_spacing": 17326840.655867074,
+      "odd_index_mean_spacing": 8663420.327933537,
+      "floor_over_mean": 3.285362642307473
+    },
+    {
+      "length": 308,
+      "floor": 63728127,
+      "survivors_below_bound": 454,
+      "log2_floor_per_length": 0.0841734640392546,
+      "mean_spacing": 24865950.724624265,
+      "odd_index_mean_spacing": 12432975.362312132,
+      "floor_over_mean": 2.5628670991007505
+    },
+    {
+      "length": 376,
+      "floor": 217740015,
+      "survivors_below_bound": 27,
+      "log2_floor_per_length": 0.07366497691791617,
+      "mean_spacing": 346713804.42563903,
+      "odd_index_mean_spacing": 173356902.21281952,
+      "floor_over_mean": 0.6280108037829786
+    },
+    {
+      "length": 395,
+      "floor": 1200991791,
+      "survivors_below_bound": 18,
+      "log2_floor_per_length": 0.07635842821260076,
+      "mean_spacing": 721357659.9134847,
+      "odd_index_mean_spacing": 360678829.95674235,
+      "floor_over_mean": 1.6649047452328152
+    },
+    {
+      "length": 398,
+      "floor": 1827397567,
+      "survivors_below_bound": 16,
+      "log2_floor_per_length": 0.0773043803858235,
+      "mean_spacing": 820255289.8201011,
+      "odd_index_mean_spacing": 410127644.9100506,
+      "floor_over_mean": 2.227840026975975
+    },
+    {
+      "length": 433,
+      "floor": 2788008987,
+      "survivors_below_bound": 4,
+      "log2_floor_per_length": 0.07246325188372171,
+      "mean_spacing": 3079566877.6812696,
+      "odd_index_mean_spacing": 1539783438.8406348,
+      "floor_over_mean": 0.905325033596674
+    }
+  ],
+  "slope_length_at_least_100": 0.047525005490235236,
+  "final_row": [
+    446,
+    2788008987,
+    1
+  ],
+  "note": "exact transitions below 1e10; integer-coordinate spacing 2^L/A_L"
+}

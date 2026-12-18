@@ -1,0 +1,18 @@
+--- a/opt60.cu
++++ b/opt60.cu
+@@ -35,2 +35,2 @@
+-static_assert(N >= 40 && N <= 54 && D >= 12 && M >= 5 && M <= 16 && A >= 5 && A <= 15);
+-static_assert(pow3(D) * (width + 1) < (wide(1) << 64) && pow3(M) < (wide(1) << 32));
++static_assert(N == 60 && D >= 12 && M >= 5 && M <= 16 && A >= 5 && A <= 15);
++static_assert(2 * pow3(D) < (wide(1) << 64) && pow3(M) < (wide(1) << 32));
+@@ -330 +330 @@
+-        u64 high = (seed.value + p.first_power * lift) >> M;
++        u64 high = (seed.value + wide(p.first_power) * lift) >> M;
+@@ -480 +480 @@
+-#include "audit.hpp"
++#include "audit60.hpp"
+--- a/audit60.hpp
++++ b/audit60.hpp
+@@ -143 +143 @@
+-    prefixes(2, {3, 9}, {2, 1, 0}, groups);
++    prefixes(24, {(u64(1) << 24) - 1, u64(pow3(24))}, {24, 1, 0}, groups);

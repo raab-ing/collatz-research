@@ -1,0 +1,18 @@
+[
+  {
+    "residue": 17,
+    "rows": 30,
+    "total_nodes": 14200941,
+    "max_incoming_odds": 81,
+    "min_ternary_margin": 11,
+    "adverse_comparisons": 0
+  },
+  {
+    "residue": 25,
+    "rows": 30,
+    "total_nodes": 14155522,
+    "max_incoming_odds": 81,
+    "min_ternary_margin": 11,
+    "adverse_comparisons": 0
+  }
+]

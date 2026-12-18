@@ -1,0 +1,36 @@
+{
+  "max_power": 500,
+  "reflection_steps": 259346,
+  "seeds": [
+    {
+      "magnitude": 10,
+      "head": "GFFFFF"
+    },
+    {
+      "magnitude": 3,
+      "head": "GFFFFG"
+    },
+    {
+      "magnitude": 4,
+      "head": "GFFGFF"
+    },
+    {
+      "magnitude": 1,
+      "head": "GFFGFG"
+    }
+  ],
+  "zero_words": [
+    {
+      "power": 2,
+      "restart_odds": 12,
+      "reflection_steps": 13,
+      "word": "GFFGFFFGGFGGFGGFGGF"
+    },
+    {
+      "power": 3,
+      "restart_odds": 12,
+      "reflection_steps": 13,
+      "word": "GFFGFFFGGFGGFGGFGFF"
+    }
+  ]
+}

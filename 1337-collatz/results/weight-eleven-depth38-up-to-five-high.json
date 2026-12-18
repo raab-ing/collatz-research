@@ -1,0 +1,101 @@
+{
+  "cap": 2000,
+  "floor": 2361183241434822606848,
+  "input_sha256": "8190cf2ceb54a1873b7337dec89b03f1923508adfb3cf83c93f1f78828babbf5",
+  "parents": {
+    "27": {
+      "1": {
+        "below_floor": 0,
+        "bound": 0,
+        "completed": 0,
+        "literal_max": 0,
+        "literal_witness": null,
+        "prefixes": 0,
+        "seeds": 0
+      },
+      "2": {
+        "below_floor": 0,
+        "bound": 0,
+        "completed": 0,
+        "literal_max": 0,
+        "literal_witness": null,
+        "prefixes": 0,
+        "seeds": 0
+      },
+      "3": {
+        "below_floor": 1290,
+        "bound": 284,
+        "completed": 2019,
+        "literal_max": 284,
+        "literal_witness": 158456929491438553128117469211,
+        "prefixes": 173,
+        "seeds": 1
+      },
+      "4": {
+        "below_floor": 17649,
+        "bound": 451,
+        "completed": 59636,
+        "literal_max": 451,
+        "literal_witness": 1303144817034619825372152931024923,
+        "prefixes": 5143,
+        "seeds": 4
+      },
+      "5": {
+        "below_floor": 295456,
+        "bound": 707,
+        "completed": 25899056,
+        "literal_max": 707,
+        "literal_witness": 279968092772225526319680292315128500356581438445850944908464552514487189083342762344116933589280489499,
+        "prefixes": 1199491,
+        "seeds": 6
+      }
+    },
+    "71": {
+      "1": {
+        "below_floor": 0,
+        "bound": 0,
+        "completed": 0,
+        "literal_max": 0,
+        "literal_witness": null,
+        "prefixes": 0,
+        "seeds": 0
+      },
+      "2": {
+        "below_floor": 0,
+        "bound": 0,
+        "completed": 0,
+        "literal_max": 0,
+        "literal_witness": null,
+        "prefixes": 0,
+        "seeds": 0
+      },
+      "3": {
+        "below_floor": 2860,
+        "bound": 337,
+        "completed": 6885,
+        "literal_max": 337,
+        "literal_witness": 41538374868278621316475703995138119,
+        "prefixes": 533,
+        "seeds": 1
+      },
+      "4": {
+        "below_floor": 60040,
+        "bound": 552,
+        "completed": 1191340,
+        "literal_max": 552,
+        "literal_witness": 121416805764108066932466369176661493607758663548053513456632064404212316593880825927,
+        "prefixes": 61634,
+        "seeds": 4
+      },
+      "5": {
+        "below_floor": 478981,
+        "bound": 593,
+        "completed": 13087055,
+        "literal_max": 593,
+        "literal_witness": 2521728396569246669590130540481033103689893356722127690977896186916439498915715562346157499571236510678318185447424071,
+        "prefixes": 750440,
+        "seeds": 6
+      }
+    }
+  }
+}

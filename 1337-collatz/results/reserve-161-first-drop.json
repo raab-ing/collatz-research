@@ -1,0 +1,346 @@
+{
+  "C": 161,
+  "L": 163,
+  "needed_odd_count": 101,
+  "per_entrance_node_cap": 1000000,
+  "rows": [
+    {
+      "k": 116,
+      "form": 2,
+      "j": 0,
+      "score_admissible_u": [
+        1
+      ],
+      "visited_nodes": 1261,
+      "highest_odd_count": 18,
+      "status": "excluded"
+    },
+    {
+      "k": 116,
+      "form": 2,
+      "j": 1,
+      "score_admissible_u": [
+        1
+      ],
+      "visited_nodes": 1077,
+      "highest_odd_count": 16,
+      "status": "excluded"
+    },
+    {
+      "k": 120,
+      "form": 1,
+      "j": 2,
+      "score_admissible_u": [
+        1
+      ],
+      "visited_nodes": 9168,
+      "highest_odd_count": 24,
+      "status": "excluded"
+    },
+    {
+      "k": 120,
+      "form": 2,
+      "j": 0,
+      "score_admissible_u": [
+        1
+      ],
+      "visited_nodes": 4131,
+      "highest_odd_count": 19,
+      "status": "excluded"
+    },
+    {
+      "k": 122,
+      "form": 2,
+      "j": 0,
+      "score_admissible_u": [
+        1
+      ],
+      "visited_nodes": 14907,
+      "highest_odd_count": 28,
+      "status": "excluded"
+    },
+    {
+      "k": 126,
+      "form": 1,
+      "j": 2,
+      "score_admissible_u": [
+        1,
+        2
+      ],
+      "visited_nodes": 173251,
+      "highest_odd_count": 40,
+      "status": "excluded"
+    },
+    {
+      "k": 126,
+      "form": 1,
+      "j": 3,
+      "score_admissible_u": [
+        1,
+        2
+      ],
+      "visited_nodes": 73961,
+      "highest_odd_count": 33,
+      "status": "excluded"
+    },
+    {
+      "k": 126,
+      "form": 2,
+      "j": 0,
+      "score_admissible_u": [
+        1
+      ],
+      "visited_nodes": 41820,
+      "highest_odd_count": 30,
+      "status": "excluded"
+    },
+    {
+      "k": 128,
+      "form": 2,
+      "j": 0,
+      "score_admissible_u": [
+        1,
+        2
+      ],
+      "visited_nodes": 59490,
+      "highest_odd_count": 30,
+      "status": "excluded"
+    },
+    {
+      "k": 128,
+      "form": 2,
+      "j": 1,
+      "score_admissible_u": [
+        1,
+        2
+      ],
+      "visited_nodes": 116426,
+      "highest_odd_count": 36,
+      "status": "excluded"
+    },
+    {
+      "k": 132,
+      "form": 2,
+      "j": 0,
+      "score_admissible_u": [
+        1,
+        2
+      ],
+      "visited_nodes": 1000000,
+      "highest_odd_count": 44,
+      "status": "cap"
+    },
+    {
+      "k": 134,
+      "form": 2,
+      "j": 0,
+      "score_admissible_u": [
+        1,
+        2
+      ],
+      "visited_nodes": 1000000,
+      "highest_odd_count": 40,
+      "status": "cap"
+    },
+    {
+      "k": 134,
+      "form": 2,
+      "j": 1,
+      "score_admissible_u": [
+        1,
+        2
+      ],
+      "visited_nodes": 1000000,
+      "highest_odd_count": 55,
+      "status": "cap"
+    },
+    {
+      "k": 138,
+      "form": 1,
+      "j": 2,
+      "score_admissible_u": [
+        1,
+        2,
+        3
+      ],
+      "visited_nodes": 1000000,
+      "highest_odd_count": 47,
+      "status": "cap"
+    },
+    {
+      "k": 138,
+      "form": 2,
+      "j": 0,
+      "score_admissible_u": [
+        1,
+        2,
+        3
+      ],
+      "visited_nodes": 1000000,
+      "highest_odd_count": 47,
+      "status": "cap"
+    },
+    {
+      "k": 140,
+      "form": 2,
+      "j": 0,
+      "score_admissible_u": [
+        1,
+        2,
+        3
+      ],
+      "visited_nodes": 1000000,
+      "highest_odd_count": 51,
+      "status": "cap"
+    },
+    {
+      "k": 144,
+      "form": 1,
+      "j": 2,
+      "score_admissible_u": [
+        1,
+        2,
+        3
+      ],
+      "visited_nodes": 1000000,
+      "highest_odd_count": 53,
+      "status": "cap"
+    },
+    {
+      "k": 144,
+      "form": 2,
+      "j": 0,
+      "score_admissible_u": [
+        1,
+        2,
+        3
+      ],
+      "visited_nodes": 1000000,
+      "highest_odd_count": 49,
+      "status": "cap"
+    },
+    {
+      "k": 146,
+      "form": 2,
+      "j": 0,
+      "score_admissible_u": [
+        1,
+        2,
+        3
+      ],
+      "visited_nodes": 1000000,
+      "highest_odd_count": 51,
+      "status": "cap"
+    },
+    {
+      "k": 146,
+      "form": 2,
+      "j": 1,
+      "score_admissible_u": [
+        1,
+        2,
+        3
+      ],
+      "visited_nodes": 1000000,
+      "highest_odd_count": 57,
+      "status": "cap"
+    },
+    {
+      "k": 146,
+      "form": 2,
+      "j": 2,
+      "score_admissible_u": [
+        1,
+        2,
+        3
+      ],
+      "visited_nodes": 1000000,
+      "highest_odd_count": 57,
+      "status": "cap"
+    },
+    {
+      "k": 150,
+      "form": 2,
+      "j": 0,
+      "score_admissible_u": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "visited_nodes": 1000000,
+      "highest_odd_count": 64,
+      "status": "cap"
+    },
+    {
+      "k": 152,
+      "form": 2,
+      "j": 0,
+      "score_admissible_u": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "visited_nodes": 1000000,
+      "highest_odd_count": 54,
+      "status": "cap"
+    },
+    {
+      "k": 152,
+      "form": 2,
+      "j": 1,
+      "score_admissible_u": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "visited_nodes": 1000000,
+      "highest_odd_count": 51,
+      "status": "cap"
+    },
+    {
+      "k": 156,
+      "form": 1,
+      "j": 2,
+      "score_admissible_u": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "visited_nodes": 1000000,
+      "highest_odd_count": 60,
+      "status": "cap"
+    },
+    {
+      "k": 156,
+      "form": 2,
+      "j": 0,
+      "score_admissible_u": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "visited_nodes": 1000000,
+      "highest_odd_count": 63,
+      "status": "cap"
+    },
+    {
+      "k": 158,
+      "form": 2,
+      "j": 0,
+      "score_admissible_u": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "visited_nodes": 1000000,
+      "highest_odd_count": 55,
+      "status": "cap"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "propagation": {
+    "name": "B3 early terminal with fixed clocks",
+    "D0": "48378511622144",
+    "delta_1": "5960232631848",
+    "log2_delta_1_enclosure": [
+      "42.438505",
+      "42.438506"
+    ],
+    "d0": "54338744253992",
+    "q_sel": 13,
+    "y_sel": 1205075,
+    "log2_d0_enclosure": [
+      "45.627046",
+      "45.627047"
+    ],
+    "log2_1step_enclosure": [
+      "46.291529",
+      "46.291530"
+    ],
+    "E_1step": 47,
+    "M0_eff_lo": "0.1273893",
+    "H0_ub": "1.38330e+6",
+    "eps_A3_lo": "2.25369e-3",
+    "fix_4_1_neg_lc_knots_clamped": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "c_final_lo": "0.058144",
+    "Z_final_lo": "0.003380772",
+    "Jc": 1181,
+    "log2_d_Jc_enclosure": [
+      "102.0385",
+      "102.0386"
+    ],
+    "fix_4_2_log2_B_true_ub": "107.435854",
+    "B_bits": 108,
+    "fix_4_3_lemma_6_8_ratio_ub": "2.993e-12",
+    "fix_4_4_T_Jc_ub": "1.913e-6",
+    "fix_4_5_C_acc_ub": "186.8492",
+    "C_acc": 187,
+    "fix_4_5_C_ord_ub": "482.9980",
+    "C_ord": 483,
+    "prop_7_1_linear_excess_ub": "3.406e-13"
+  },
+  "seed": {
+    "tier": "3B",
+    "name": "W2-VMVT 12-phase bound with an L^2 selector gate",
+    "L": "24100000000",
+    "k": "38422986001902",
+    "d_crit_range": [
+      4274,
+      7297
+    ],
+    "reg3b_subintervals": 44,
+    "C_cert_lo": "0.0006171",
+    "margin_lo": "2.5870e+11",
+    "log2_3_DA_ub": "35.152763",
+    "E_target": 36,
+    "bits_saved_vs_lau": 127,
+    "D_A": "2^(2^(2^36))"
+  },
+  "count": {
+    "uniform_log2_addend": 171,
+    "seed_log2_discount": "60898991978748",
+    "terminal_mass_gt": "1/300"
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "depth": 16,
+  "covered_residues": 6882,
+  "total_residues": 65536,
+  "first_arrivals": [
+    {
+      "clock": 6,
+      "first_cylinders": 1,
+      "example_residue_and_words": [
+        46,
+        "EOOOEE",
+        "EEEEEO",
+        20
+      ]
+    },
+    {
+      "clock": 7,
+      "first_cylinders": 2,
+      "example_residue_and_words": [
+        30,
+        "EOOOOEE",
+        "EEEEOEO",
+        20
+      ]
+    },
+    {
+      "clock": 8,
+      "first_cylinders": 3,
+      "example_residue_and_words": [
+        118,
+        "EOOEOOEE",
+        "EEEOEEEO",
+        38
+      ]
+    },
+    {
+      "clock": 9,
+      "first_cylinders": 6,
+      "example_residue_and_words": [
+        66,
+        "EOEOEOOEE",
+        "EEOEEEEEO",
+        11
+      ]
+    },
+    {
+      "clock": 10,
+      "first_cylinders": 10,
+      "example_residue_and_words": [
+        194,
+        "EOEOEOOOEE",
+        "EEOEEEEOEO",
+        47
+      ]
+    },
+    {
+      "clock": 11,
+      "first_cylinders": 17,
+      "example_residue_and_words": [
+        105,
+        "OEOOOOEEOEE",
+        "OOEEOEEEEEO",
+        38
+      ]
+    },
+    {
+      "clock": 12,
+      "first_cylinders": 31,
+      "example_residue_and_words": [
+        210,
+        "EOEOOOOEEOEE",
+        "EEOEOOEEEEEO",
+        38
+      ]
+    },
+    {
+      "clock": 13,
+      "first_cylinders": 56,
+      "example_residue_and_words": [
+        420,
+        "EEOEOOOOEEOEE",
+        "EOOEEEEEOEEEO",
+        38
+      ]
+    },
+    {
+      "clock": 14,
+      "first_cylinders": 105,
+      "example_residue_and_words": [
+        345,
+        "OEOOEEEOEOOOEE",
+        "OOEEEEOEEEEOEO",
+        47
+      ]
+    },
+    {
+      "clock": 15,
+      "first_cylinders": 194,
+      "example_residue_and_words": [
+        157,
+        "OEEOOEOOEEEOOEE",
+        "OOOEOEEEEEEEEEO",
+        11
+      ]
+    },
+    {
+      "clock": 16,
+      "first_cylinders": 362,
+      "example_residue_and_words": [
+        199,
+        "OOOEOEOEEOOOOOEE",
+        "OEOEOEOEEEEOOOEO",
+        182
+      ]
+    }
+  ],
+  "unequal_phase": {
+    "ternary_digits": 6,
+    "tail_length": 28,
+    "lift_offset": 3,
+    "start": 10573308525478815,
+    "v": 120280438372476856529,
+    "nine_v_plus_two": 1082523945352291708763,
+    "cap": 2000,
+    "first_one": [
+      352,
+      395
+    ]
+  }
+}

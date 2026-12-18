@@ -1,0 +1,87 @@
+{
+  "propagation": {
+    "name": "B3 smaller depth with terminal-onset width",
+    "D0": "40407052320768",
+    "delta_1": "4978148845918",
+    "log2_delta_1_enclosure": [
+      "42.178746",
+      "42.178747"
+    ],
+    "d0": "45385201166686",
+    "q_sel": 13,
+    "y_sel": 1205075,
+    "log2_d0_enclosure": [
+      "45.367287",
+      "45.367288"
+    ],
+    "log2_1step_enclosure": [
+      "46.031770",
+      "46.031771"
+    ],
+    "E_1step": 47,
+    "M0_eff_lo": "0.1252223",
+    "H0_ub": "9.99452e+5",
+    "eps_A3_lo": "1.08899e-3",
+    "fix_4_1_neg_lc_knots_clamped": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "c_final_lo": "0.001545",
+    "Z_final_lo": "0.000002389",
+    "Jc": 1241,
+    "log2_d_Jc_enclosure": [
+      "102.6401",
+      "102.6402"
+    ],
+    "fix_4_2_log2_B_true_ub": "108.037488",
+    "B_bits": 109,
+    "fix_4_3_lemma_6_8_ratio_ub": "2.419e-12",
+    "fix_4_4_T_Jc_ub": "1.082e-6",
+    "fix_4_5_C_acc_ub": "169.8077",
+    "C_acc": 170,
+    "segment_clock_acc_upper": [
+      "169.355418",
+      "169.348805",
+      "169.476260",
+      "169.616856",
+      "169.713349",
+      "169.776149",
+      "169.794896",
+      "169.787826",
+      "169.782258",
+      "169.777562",
+      "169.807621"
+    ],
+    "fix_4_5_C_ord_ub": "438.9464",
+    "C_ord": 439,
+    "prop_7_1_linear_excess_ub": "2.521e-13"
+  },
+  "seed": {
+    "tier": "3B",
+    "name": "W2-VMVT 12-phase bound with an L^2 selector gate",
+    "L": "21240000000",
+    "k": "32091875744963",
+    "d_crit_range": [
+      4051,
+      6916
+    ],
+    "reg3b_subintervals": 43,
+    "C_cert_lo": "0.0006304",
+    "margin_lo": "3.5255e+11",
+    "log2_3_DA_ub": "34.970514",
+    "E_target": 35,
+    "bits_saved_vs_lau": 128,
+    "D_A": "2^(2^(2^35))"
+  },
+  "count": {
+    "uniform_log2_addend": 194,
+    "seed_log2_discount": "50864419633569",
+    "terminal_mass_gt": "1/800000"
+  }
+}

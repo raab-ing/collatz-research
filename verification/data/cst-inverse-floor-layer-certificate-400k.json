@@ -1,0 +1,33 @@
+{
+  "radius": 710220447738,
+  "positive_prefix_max_length": 546,
+  "inverse_floor_length": 548,
+  "positive_scan": "data/cst-positive-prefix-extremum-q0max400k.json",
+  "positive_scan_source": "cst_positive_prefix_sieve.cpp",
+  "positive_sieve_metadata": "data/cst-positive-sieve32.json",
+  "champion": {
+    "seed": 12235060455,
+    "positive_prefix_length": 546,
+    "first_crossing_length": 547,
+    "weight": 345,
+    "endpoint": 10740669913,
+    "bits": "data/cst-positive-prefix-champion-q0max400k-bits.txt"
+  },
+  "low_layers_directly_verified": {
+    "layer_start": 1,
+    "layer_stop": 10000,
+    "bad_total": 0,
+    "artifacts": [
+      "data/cst-small-seed-verification-1-1000.json",
+      "data/cst-small-seed-verification-1001-10000.json"
+    ],
+    "reproduction_script": "verify_small_seed_range.py"
+  },
+  "high_layer_start": 10001,
+  "high_layer_stop_inclusive": 399999,
+  "minimum_high_layer_length": 15853,
+  "roof_scan": "data/cst-inverse-layer-scan-400000.json",
+  "roof_scan_sharpness_check": "data/cst-inverse-layer-scan-400000-floorcheck.json",
+  "roof_scan_source": "cst_inverse_layer_scan.cpp",
+  "theorem": "For every layer 10001<=n<=399999 (weight n+1<=400000), exact recurrence evaluation gives q0/D < 710220447738. Every least realizer there is odd and, because its crossing length is at least 15853 > 548, is at least 710220447738 by the exhaustive positive-prefix scan. Hence no non-descending least realizer exists in these layers. Together with direct verification through layer 10000, this certifies coefficient-stopping descent through layer n=399999 (weight 400000)."
+}

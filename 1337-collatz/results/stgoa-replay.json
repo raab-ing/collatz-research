@@ -1,0 +1,40 @@
+{
+  "cycle_corpus": {
+    "seeds": 832500,
+    "parameters": 333,
+    "cycles": 2459,
+    "primitive_cycles": 1184
+  },
+  "finite_current": {
+    "rows": 95,
+    "unit_sources": 55
+  },
+  "near_critical_word": {
+    "minimum": 737,
+    "addend": 295,
+    "gcd": 1753,
+    "minimum_rotation_distance": 4
+  },
+  "inverse_coding": {
+    "words_including_empty": 32767,
+    "maximum_word_length": 14
+  },
+  "two_late_arms": {
+    "72073382": [
+      324,
+      305
+    ],
+    "108110074": [
+      323,
+      304
+    ],
+    "108110075": [
+      304,
+      323
+    ],
+    "121623835": [
+      301,
+      320
+    ]
+  }
+}

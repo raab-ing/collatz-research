@@ -1,0 +1,13 @@
+{
+  "width": 1235030000,
+  "k": 450208492557,
+  "compressed_spacings": 450208492553,
+  "selector_relative_lower": "27/10000",
+  "bad_pairs_relative_upper": "26/10000",
+  "bad_pairs_bound_numerator": 1569779953083401498730,
+  "bad_pairs_bound_denominator": 604462909807314587353088,
+  "remaining_selector_lower": "1/10000",
+  "new_weight_window_factor": "1/5000",
+  "R": 881272425728246499279,
+  "count_factor": "5/2"
+}

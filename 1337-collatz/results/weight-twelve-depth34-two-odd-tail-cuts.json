@@ -1,0 +1,120 @@
+{
+  "cap": 2000,
+  "certificates": [
+    {
+      "best_cut": {
+        "a": 64,
+        "b": 2,
+        "q": 41,
+        "r": 2,
+        "seed": 987788379,
+        "target": 2222523854
+      },
+      "descent": 65,
+      "extra_slots": 1,
+      "one_cut": null,
+      "root": 1124073499
+    },
+    {
+      "best_cut": {
+        "a": 42,
+        "b": 2,
+        "q": 27,
+        "r": 2,
+        "seed": 1137716695,
+        "target": 2559862565
+      },
+      "descent": 45,
+      "extra_slots": 3,
+      "one_cut": null,
+      "root": 1476395079
+    },
+    {
+      "best_cut": {
+        "a": 58,
+        "b": 2,
+        "q": 37,
+        "r": 2,
+        "seed": 1514354063,
+        "target": 3407296643
+      },
+      "descent": 62,
+      "extra_slots": 4,
+      "one_cut": null,
+      "root": 2181038183
+    },
+    {
+      "best_cut": {
+        "a": 56,
+        "b": 2,
+        "q": 36,
+        "r": 2,
+        "seed": 3976155679,
+        "target": 8946350279
+      },
+      "descent": 65,
+      "extra_slots": 9,
+      "one_cut": null,
+      "root": 4294973467
+    },
+    {
+      "best_cut": {
+        "a": 42,
+        "b": 2,
+        "q": 27,
+        "r": 2,
+        "seed": 3310327215,
+        "target": 7448236235
+      },
+      "descent": 48,
+      "extra_slots": 6,
+      "one_cut": null,
+      "root": 4295753799
+    },
+    {
+      "best_cut": {
+        "a": 85,
+        "b": 2,
+        "q": 54,
+        "r": 2,
+        "seed": 2902921371,
+        "target": 6531573086
+      },
+      "descent": 86,
+      "extra_slots": 1,
+      "one_cut": null,
+      "root": 4345299015
+    },
+    {
+      "best_cut": {
+        "a": 50,
+        "b": 2,
+        "q": 32,
+        "r": 2,
+        "seed": 3338002507,
+        "target": 7510505642
+      },
+      "descent": 51,
+      "extra_slots": 1,
+      "one_cut": null,
+      "root": 4563402843
+    },
+    {
+      "best_cut": {
+        "a": 58,
+        "b": 2,
+        "q": 37,
+        "r": 2,
+        "seed": 6338445135,
+        "target": 14261501555
+      },
+      "descent": 62,
+      "extra_slots": 4,
+      "one_cut": null,
+      "root": 9128902683
+    }
+  ],
+  "extra_slots": 29,
+  "first": 34,
+  "roots": 493
+}

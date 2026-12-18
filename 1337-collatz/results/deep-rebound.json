@@ -1,0 +1,40 @@
+[
+  {
+    "k": 3088343,
+    "period": 3188646,
+    "r": 2,
+    "two_to_k_mod_3_14": 1985711,
+    "witness_word": "FFFFGFFFGGFGGGGGGGGGGGGG",
+    "witness_evens": 8,
+    "witness_odds": 16,
+    "earlier_cap_7": [
+      {
+        "nodes": 43,
+        "first_passages": []
+      },
+      {
+        "nodes": 117,
+        "first_passages": []
+      }
+    ]
+  },
+  {
+    "k": 778493,
+    "period": 3188646,
+    "r": 3,
+    "two_to_k_mod_3_14": 4114958,
+    "witness_word": "FFFFFFGGFGFGGGGGGGGGGGGGG",
+    "witness_evens": 8,
+    "witness_odds": 17,
+    "earlier_cap_7": [
+      {
+        "nodes": 44,
+        "first_passages": []
+      },
+      {
+        "nodes": 119,
+        "first_passages": []
+      }
+    ]
+  }
+]

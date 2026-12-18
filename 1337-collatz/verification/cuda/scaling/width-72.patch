@@ -1,0 +1,119 @@
+--- a/opt72.cu
++++ b/opt72.cu
+@@ -33 +33 @@
+-constexpr int cap = 4096;
++constexpr int cap = 131072;
+@@ -35,2 +35,2 @@
+-static_assert(N >= 40 && N <= 54 && D >= 12 && M >= 5 && M <= 16 && A >= 5 && A <= 15);
+-static_assert(pow3(D) * (width + 1) < (wide(1) << 64) && pow3(M) < (wide(1) << 32));
++static_assert(N == 72 && P == 63 && D == 50 && D >= 12 && M >= 5 && M <= 16 && A >= 5 && A <= 15);
++static_assert(pow3(P) * ((1u << A) + 1) < (wide(1) << 122) && pow3(M) < (wide(1) << 32));
+@@ -48 +48 @@
+-    u64 base, value;
++    u64 base; wide value;
+@@ -62 +62 @@
+-    u64 high[cap];
++    wide high[cap];
+@@ -123 +123 @@
+-int gain_at(u64 x, int odds) {
++int gain_at(wide x, int odds) {
+@@ -131 +131 @@
+-bool advance(int k, State &s, u64 &x) {
++template<class T> bool advance(int k, State &s, T &x) {
+@@ -155 +155 @@
+-        u64 x = seed.value + bit * u64(pow3(s.q));
++        wide x = seed.value + bit * pow3(s.q);
+@@ -256,2 +256,2 @@
+-__device__ __noinline__ u64 reduce_wide(u64 base, wide x, Result *result) {
+-    while (x >> 64) {
++__device__ __forceinline__ u32 jump_walk(wide base, wide x, Result *result) {
++    while (x > base) {
+@@ -262 +262 @@
+-            return base;
++            return u32(base);
+@@ -266,13 +265,0 @@
+-    }
+-    return u64(x);
+-}
+-__device__ __forceinline__ u32 jump_walk(u64 base, wide initial, Result *result) {
+-    constexpr u64 safe = (~u64(0) - u64(pow3(J))) / u64(pow3(J)) * (u64(1) << J);
+-    u64 x = initial >> 64 ? reduce_wide(base, initial, result) : u64(initial);
+-    while (x > base) {
+-        uint2 a = __ldg(&jumps[u32(x) & ((1u << J) - 1)]);
+-        if (x >= safe) {
+-            wide next = wide(x >> J) * a.x + a.y;
+-            x = next >> 64 ? reduce_wide(base, next, result) : u64(next);
+-        } else
+-            x = (x >> J) * a.x + a.y;
+@@ -302 +289 @@
+-    u64 first_power, middle_power, last_power_lo, last_power_hi;
++    wide first_power; u64 middle_power, last_power_lo, last_power_hi;
+@@ -330 +317 @@
+-        u64 high = (seed.value + p.first_power * lift) >> M;
++        wide high = (seed.value + p.first_power * lift) >> M;
+@@ -389 +376 @@
+-        u64 base = bases[src] + (u64(a) << P);
++        wide base = bases[src] + (wide(a) << P);
+@@ -408,2 +395,4 @@
+-void replay(u64 n) {
+-    mpz_class x(n);
++void replay(wide n) {
++    mpz_class start;
++    mpz_import(start.get_mpz_t(), 1, 1, sizeof(n), 0, 0, &n);
++    mpz_class x(start);
+@@ -416 +405 @@
+-    } while (x >= n);
++    } while (x >= start);
+@@ -446 +435 @@
+-            Params p{u64(pow3(q)), u64(pow3(j)),    u64(power),     u64(power >> 64),
++            Params p{pow3(q), u64(pow3(j)),    u64(power),     u64(power >> 64),
+@@ -480 +469 @@
+-#include "audit.hpp"
++#include "audit72.hpp"
+@@ -498 +487 @@
+-        u64 x = ((base >> 2) * 9) + 9;
++        wide x = (wide(base >> 2) * 9) + 9;
+@@ -521 +510 @@
+-        if (argc != 1 && !audit && !partial)
++        if (!audit && !partial)
+--- a/audit72.hpp
++++ b/audit72.hpp
+@@ -68 +68 @@
+-    for (u64 n = seed.base; n < (u64(1) << N); n += u64(1) << D) {
++    for (wide n = seed.base; n < (wide(1) << N); n += u64(1) << D) {
+@@ -115 +115 @@
+-__global__ void audit_high_endpoint(u64 base, wide shifted, Result *result) {
++__global__ void audit_high_endpoint(wide base, wide shifted, Result *result) {
+@@ -120 +120 @@
+-    constexpr u64 n = 1254251874774375ull;
++    constexpr wide n = (wide(1) << 71) - 1;
+@@ -137 +137 @@
+-    printf("high endpoint for %llu replayed to strict descent\n", (unsigned long long)n);
++    printf("high endpoint for 2^71-1 replayed to strict descent\n");
+@@ -143 +143,25 @@
+-    prefixes(2, {3, 9}, {2, 1, 0}, groups);
++    if (groups.size() < 4) prefixes(36, {63702421407ull, 261809987589ull}, {24, 1, 0}, groups);
++    if (groups.size() < 4) prefixes(36, {52957622975ull, 217650040734ull}, {24, 0, 0}, groups);
++    if (groups.size() < 4) prefixes(36, {12031660699ull, 148346430285ull}, {25, 0, 0}, groups);
++    if (groups.size() < 4) prefixes(36, {21858079387ull, 89834316611ull}, {24, 0, 1}, groups);
++    if (groups.size() < 4) prefixes(36, {35302579199ull, 435269222948ull}, {25, 0, 1}, groups);
++    if (groups.size() < 4) prefixes(36, {50635032423ull, 1872940027341ull}, {26, 0, 0}, groups);
++    if (groups.size() < 4) prefixes(36, {61652409343ull, 20524157631909ull}, {28, 0, 0}, groups);
++    if (groups.size() < 4) prefixes(36, {10256891239ull, 42154701644ull}, {24, 0, 1}, groups);
++    if (groups.size() < 4) prefixes(36, {67811604199ull, 278698279619ull}, {24, 0, 1}, groups);
++    if (groups.size() < 4) prefixes(36, {53840399903ull, 221278157393ull}, {24, 0, 1}, groups);
++    if (groups.size() < 4) prefixes(36, {46471662719ull, 1718941078497ull}, {26, 0, 2}, groups);
++    if (groups.size() < 4) prefixes(36, {40185490171ull, 165157971249ull}, {24, 0, 0}, groups);
++    if (groups.size() < 4) prefixes(36, {10931489531ull, 404345041878ull}, {26, 0, 0}, groups);
++    if (groups.size() < 4) prefixes(36, {36639322363ull, 451750827744ull}, {25, 0, 0}, groups);
++    if (groups.size() < 4) prefixes(36, {25414341275ull, 8460463297770ull}, {28, 0, 0}, groups);
++    if (groups.size() < 4) prefixes(36, {61620524447ull, 253253618688ull}, {24, 0, 2}, groups);
++    if (groups.size() < 4) prefixes(36, {53264392219ull, 656732486354ull}, {25, 0, 1}, groups);
++    if (groups.size() < 4) prefixes(36, {40442767131ull, 55405117142ull}, {23, 0, 1}, groups);
++    if (groups.size() < 4) prefixes(36, {43811606271ull, 4861644623514ull}, {27, 0, 0}, groups);
++    if (groups.size() < 4) prefixes(36, {30051216623ull, 10004084407883ull}, {28, 0, 1}, groups);
++    if (groups.size() < 4) prefixes(36, {9349057275ull, 1037437289208ull}, {27, 0, 0}, groups);
++    if (groups.size() < 4) prefixes(36, {43929892775ull, 1624923509265ull}, {26, 0, 0}, groups);
++    if (groups.size() < 4) prefixes(36, {45441017703ull, 560272844487ull}, {25, 0, 0}, groups);
++    if (groups.size() < 4) prefixes(36, {22689245927ull, 839252881992ull}, {26, 0, 0}, groups);
++    if (groups.size() < 4) throw std::runtime_error("too few live replay groups");

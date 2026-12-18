@@ -1,0 +1,9 @@
+{
+  "compatible_delta_cutoff": "-1483/1000000",
+  "selector_floor_at_cutoff": "1/1000000",
+  "face_slack_stays_negative": true,
+  "overlap_units": "197/2^45",
+  "pair_budget": "966/1000000",
+  "retained_budget": "4/1000000",
+  "exponent_gain_in_M": ">1/25"
+}

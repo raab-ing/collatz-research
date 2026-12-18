@@ -1,0 +1,69 @@
+{
+  "rows": {
+    "1": {
+      "exponents": [
+        4,
+        8,
+        10,
+        14
+      ],
+      "after_possible_deletion": "39177/268435456",
+      "all_nonperiodic": "9476361/268435456"
+    },
+    "2": {
+      "exponents": [
+        3,
+        7,
+        9,
+        13
+      ],
+      "after_possible_deletion": "39177/67108864",
+      "all_nonperiodic": "9476361/67108864"
+    },
+    "4": {
+      "exponents": [
+        6,
+        8,
+        12,
+        14
+      ],
+      "after_possible_deletion": "37017/268435456",
+      "all_nonperiodic": "626841/268435456"
+    },
+    "5": {
+      "exponents": [
+        3,
+        5,
+        9,
+        11
+      ],
+      "after_possible_deletion": "37017/4194304",
+      "all_nonperiodic": "626841/4194304"
+    },
+    "7": {
+      "exponents": [
+        4,
+        6,
+        10,
+        12
+      ],
+      "after_possible_deletion": "37017/16777216",
+      "all_nonperiodic": "626841/16777216"
+    },
+    "8": {
+      "exponents": [
+        5,
+        7,
+        11,
+        13
+      ],
+      "after_possible_deletion": "37017/67108864",
+      "all_nonperiodic": "626841/67108864"
+    }
+  },
+  "uniform_sibling_gain": "37017/268435456",
+  "base_annular_coefficient": "257569/5000000",
+  "uniform_augmented_coefficient": "515209/10000000",
+  "clock_log_lower": "31/108",
+  "short_witness_height_lt_multiple_of_t": 65536
+}

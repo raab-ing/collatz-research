@@ -1,0 +1,43 @@
+{
+  "range": "25..27",
+  "rows": [
+    {
+      "length": 25,
+      "word_count": 0,
+      "seconds": 9.599985787644982e-06
+    },
+    {
+      "length": 26,
+      "word_count": 108950,
+      "separation_certified": true,
+      "words_with_negative_rotations": 0,
+      "negative_rotation_total": 0,
+      "negative_initial_words": 0,
+      "max_negative_run": 0,
+      "minimum_margin": 76,
+      "negative_examples": [],
+      "seconds": 1.4672137000015937
+    },
+    {
+      "length": 27,
+      "word_count": 312455,
+      "separation_certified": true,
+      "words_with_negative_rotations": 25,
+      "negative_rotation_total": 50,
+      "negative_initial_words": 0,
+      "max_negative_run": 5,
+      "minimum_margin": -26,
+      "negative_examples": [
+        "111110101101111110001010010",
+        "111110101101111101110100000",
+        "111110101101110111110100000",
+        "111110101101110111101100000",
+        "111110101101110111101001000"
+      ],
+      "seconds": 3.073267100000521
+    }
+  ],
+  "total_words": 421405,
+  "total_words_with_negative_rotations": 25,
+  "total_negative_rotations": 50
+}

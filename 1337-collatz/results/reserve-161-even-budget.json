@@ -1,0 +1,583 @@
+{
+  "C": 161,
+  "needed_odd_count": 84,
+  "per_entrance_node_cap": 1000000,
+  "rows": [
+    {
+      "k": 86,
+      "form": 2,
+      "j": 0,
+      "status": "forced-even"
+    },
+    {
+      "k": 86,
+      "form": 2,
+      "j": 1,
+      "status": "locked"
+    },
+    {
+      "k": 88,
+      "form": 2,
+      "j": 0,
+      "status": "locked"
+    },
+    {
+      "k": 90,
+      "form": 1,
+      "j": 2,
+      "initial_evens": 5,
+      "visited_nodes": 29,
+      "highest_odd_count": 7,
+      "status": "excluded"
+    },
+    {
+      "k": 90,
+      "form": 1,
+      "j": 3,
+      "status": "locked"
+    },
+    {
+      "k": 90,
+      "form": 2,
+      "j": 0,
+      "initial_evens": 4,
+      "visited_nodes": 24,
+      "highest_odd_count": 7,
+      "status": "excluded"
+    },
+    {
+      "k": 92,
+      "form": 2,
+      "j": 0,
+      "initial_evens": 6,
+      "visited_nodes": 23,
+      "highest_odd_count": 5,
+      "status": "excluded"
+    },
+    {
+      "k": 92,
+      "form": 2,
+      "j": 1,
+      "initial_evens": 6,
+      "visited_nodes": 46,
+      "highest_odd_count": 8,
+      "status": "excluded"
+    },
+    {
+      "k": 92,
+      "form": 2,
+      "j": 2,
+      "initial_evens": 6,
+      "visited_nodes": 99,
+      "highest_odd_count": 12,
+      "status": "excluded"
+    },
+    {
+      "k": 94,
+      "form": 2,
+      "j": 0,
+      "status": "locked"
+    },
+    {
+      "k": 96,
+      "form": 1,
+      "j": 2,
+      "status": "locked"
+    },
+    {
+      "k": 96,
+      "form": 2,
+      "j": 0,
+      "initial_evens": 10,
+      "visited_nodes": 330,
+      "highest_odd_count": 14,
+      "status": "excluded"
+    },
+    {
+      "k": 98,
+      "form": 2,
+      "j": 0,
+      "initial_evens": 12,
+      "visited_nodes": 844,
+      "highest_odd_count": 21,
+      "status": "excluded"
+    },
+    {
+      "k": 98,
+      "form": 2,
+      "j": 1,
+      "initial_evens": 12,
+      "visited_nodes": 406,
+      "highest_odd_count": 13,
+      "status": "excluded"
+    },
+    {
+      "k": 100,
+      "form": 2,
+      "j": 0,
+      "status": "locked"
+    },
+    {
+      "k": 102,
+      "form": 1,
+      "j": 2,
+      "initial_evens": 17,
+      "visited_nodes": 3348,
+      "highest_odd_count": 22,
+      "status": "excluded"
+    },
+    {
+      "k": 102,
+      "form": 2,
+      "j": 0,
+      "initial_evens": 16,
+      "visited_nodes": 5640,
+      "highest_odd_count": 23,
+      "status": "excluded"
+    },
+    {
+      "k": 104,
+      "form": 2,
+      "j": 0,
+      "initial_evens": 18,
+      "visited_nodes": 7008,
+      "highest_odd_count": 24,
+      "status": "excluded"
+    },
+    {
+      "k": 104,
+      "form": 2,
+      "j": 1,
+      "status": "locked"
+    },
+    {
+      "k": 106,
+      "form": 2,
+      "j": 0,
+      "status": "locked"
+    },
+    {
+      "k": 108,
+      "form": 1,
+      "j": 2,
+      "initial_evens": 23,
+      "visited_nodes": 20731,
+      "highest_odd_count": 28,
+      "status": "excluded"
+    },
+    {
+      "k": 108,
+      "form": 1,
+      "j": 3,
+      "initial_evens": 23,
+      "visited_nodes": 99511,
+      "highest_odd_count": 38,
+      "status": "excluded"
+    },
+    {
+      "k": 108,
+      "form": 1,
+      "j": 4,
+      "initial_evens": 23,
+      "visited_nodes": 37537,
+      "highest_odd_count": 30,
+      "status": "excluded"
+    },
+    {
+      "k": 108,
+      "form": 2,
+      "j": 0,
+      "initial_evens": 22,
+      "visited_nodes": 20309,
+      "highest_odd_count": 26,
+      "status": "excluded"
+    },
+    {
+      "k": 110,
+      "form": 2,
+      "j": 0,
+      "initial_evens": 24,
+      "visited_nodes": 28847,
+      "highest_odd_count": 29,
+      "status": "excluded"
+    },
+    {
+      "k": 110,
+      "form": 2,
+      "j": 1,
+      "initial_evens": 24,
+      "visited_nodes": 36529,
+      "highest_odd_count": 27,
+      "status": "excluded"
+    },
+    {
+      "k": 110,
+      "form": 2,
+      "j": 2,
+      "initial_evens": 24,
+      "visited_nodes": 81297,
+      "highest_odd_count": 35,
+      "status": "excluded"
+    },
+    {
+      "k": 110,
+      "form": 2,
+      "j": 3,
+      "status": "locked"
+    },
+    {
+      "k": 112,
+      "form": 2,
+      "j": 0,
+      "status": "locked"
+    },
+    {
+      "k": 114,
+      "form": 1,
+      "j": 2,
+      "status": "locked"
+    },
+    {
+      "k": 114,
+      "form": 2,
+      "j": 0,
+      "initial_evens": 28,
+      "visited_nodes": 797837,
+      "highest_odd_count": 43,
+      "status": "excluded"
+    },
+    {
+      "k": 116,
+      "form": 2,
+      "j": 0,
+      "initial_evens": 30,
+      "visited_nodes": 1000000,
+      "highest_odd_count": 45,
+      "status": "capped"
+    },
+    {
+      "k": 116,
+      "form": 2,
+      "j": 1,
+      "initial_evens": 30,
+      "visited_nodes": 1000000,
+      "highest_odd_count": 43,
+      "status": "capped"
+    },
+    {
+      "k": 118,
+      "form": 2,
+      "j": 0,
+      "status": "locked"
+    },
+    {
+      "k": 120,
+      "form": 1,
+      "j": 2,
+      "initial_evens": 35,
+      "visited_nodes": 1000000,
+      "highest_odd_count": 46,
+      "status": "capped"
+    },
+    {
+      "k": 120,
+      "form": 2,
+      "j": 0,
+      "initial_evens": 34,
+      "visited_nodes": 1000000,
+      "highest_odd_count": 46,
+      "status": "capped"
+    },
+    {
+      "k": 122,
+      "form": 2,
+      "j": 0,
+      "initial_evens": 36,
+      "visited_nodes": 1000000,
+      "highest_odd_count": 49,
+      "status": "capped"
+    },
+    {
+      "k": 122,
+      "form": 2,
+      "j": 1,
+      "status": "locked"
+    },
+    {
+      "k": 124,
+      "form": 2,
+      "j": 0,
+      "status": "locked"
+    },
+    {
+      "k": 126,
+      "form": 1,
+      "j": 2,
+      "initial_evens": 41,
+      "visited_nodes": 1000000,
+      "highest_odd_count": 54,
+      "status": "capped"
+    },
+    {
+      "k": 126,
+      "form": 1,
+      "j": 3,
+      "initial_evens": 41,
+      "visited_nodes": 1000000,
+      "highest_odd_count": 50,
+      "status": "capped"
+    },
+    {
+      "k": 126,
+      "form": 2,
+      "j": 0,
+      "initial_evens": 40,
+      "visited_nodes": 1000000,
+      "highest_odd_count": 51,
+      "status": "capped"
+    },
+    {
+      "k": 128,
+      "form": 2,
+      "j": 0,
+      "initial_evens": 42,
+      "visited_nodes": 1000000,
+      "highest_odd_count": 50,
+      "status": "capped"
+    },
+    {
+      "k": 128,
+      "form": 2,
+      "j": 1,
+      "initial_evens": 42,
+      "visited_nodes": 1000000,
+      "highest_odd_count": 54,
+      "status": "capped"
+    },
+    {
+      "k": 128,
+      "form": 2,
+      "j": 2,
+      "status": "locked"
+    },
+    {
+      "k": 130,
+      "form": 2,
+      "j": 0,
+      "status": "locked"
+    },
+    {
+      "k": 132,
+      "form": 1,
+      "j": 2,
+      "status": "locked"
+    },
+    {
+      "k": 132,
+      "form": 2,
+      "j": 0,
+      "initial_evens": 46,
+      "visited_nodes": 1000000,
+      "highest_odd_count": 55,
+      "status": "capped"
+    },
+    {
+      "k": 134,
+      "form": 2,
+      "j": 0,
+      "initial_evens": 48,
+      "visited_nodes": 1000000,
+      "highest_odd_count": 48,
+      "status": "capped"
+    },
+    {
+      "k": 134,
+      "form": 2,
+      "j": 1,
+      "initial_evens": 48,
+      "visited_nodes": 1000000,
+      "highest_odd_count": 52,
+      "status": "capped"
+    },
+    {
+      "k": 136,
+      "form": 2,
+      "j": 0,
+      "status": "locked"
+    },
+    {
+      "k": 138,
+      "form": 1,
+      "j": 2,
+      "initial_evens": 53,
+      "visited_nodes": 1000000,
+      "highest_odd_count": 68,
+      "status": "capped"
+    },
+    {
+      "k": 138,
+      "form": 2,
+      "j": 0,
+      "initial_evens": 52,
+      "visited_nodes": 1000000,
+      "highest_odd_count": 65,
+      "status": "capped"
+    },
+    {
+      "k": 140,
+      "form": 2,
+      "j": 0,
+      "initial_evens": 54,
+      "visited_nodes": 1000000,
+      "highest_odd_count": 60,
+      "status": "capped"
+    },
+    {
+      "k": 140,
+      "form": 2,
+      "j": 1,
+      "status": "locked"
+    },
+    {
+      "k": 142,
+      "form": 2,
+      "j": 0,
+      "status": "locked"
+    },
+    {
+      "k": 144,
+      "form": 1,
+      "j": 2,
+      "initial_evens": 59,
+      "visited_nodes": 1000000,
+      "highest_odd_count": 66,
+      "status": "capped"
+    },
+    {
+      "k": 144,
+      "form": 1,
+      "j": 3,
+      "status": "locked"
+    },
+    {
+      "k": 144,
+      "form": 2,
+      "j": 0,
+      "initial_evens": 58,
+      "visited_nodes": 1000000,
+      "highest_odd_count": 71,
+      "status": "capped"
+    },
+    {
+      "k": 146,
+      "form": 2,
+      "j": 0,
+      "initial_evens": 60,
+      "visited_nodes": 1000000,
+      "highest_odd_count": 68,
+      "status": "capped"
+    },
+    {
+      "k": 146,
+      "form": 2,
+      "j": 1,
+      "initial_evens": 60,
+      "visited_nodes": 1000000,
+      "highest_odd_count": 68,
+      "status": "capped"
+    },
+    {
+      "k": 146,
+      "form": 2,
+      "j": 2,
+      "initial_evens": 60,
+      "visited_nodes": 1000000,
+      "highest_odd_count": 68,
+      "status": "capped"
+    },
+    {
+      "k": 148,
+      "form": 2,
+      "j": 0,
+      "status": "locked"
+    },
+    {
+      "k": 150,
+      "form": 1,
+      "j": 2,
+      "status": "locked"
+    },
+    {
+      "k": 150,
+      "form": 2,
+      "j": 0,
+      "initial_evens": 64,
+      "visited_nodes": 1000000,
+      "highest_odd_count": 61,
+      "status": "capped"
+    },
+    {
+      "k": 152,
+      "form": 2,
+      "j": 0,
+      "initial_evens": 66,
+      "visited_nodes": 1000000,
+      "highest_odd_count": 65,
+      "status": "capped"
+    },
+    {
+      "k": 152,
+      "form": 2,
+      "j": 1,
+      "initial_evens": 66,
+      "visited_nodes": 1000000,
+      "highest_odd_count": 70,
+      "status": "capped"
+    },
+    {
+      "k": 154,
+      "form": 2,
+      "j": 0,
+      "status": "locked"
+    },
+    {
+      "k": 156,
+      "form": 1,
+      "j": 2,
+      "initial_evens": 71,
+      "visited_nodes": 1000000,
+      "highest_odd_count": 72,
+      "status": "capped"
+    },
+    {
+      "k": 156,
+      "form": 2,
+      "j": 0,
+      "initial_evens": 70,
+      "visited_nodes": 1000000,
+      "highest_odd_count": 80,
+      "status": "capped"
+    },
+    {
+      "k": 158,
+      "form": 2,
+      "j": 0,
+      "initial_evens": 72,
+      "visited_nodes": 1000000,
+      "highest_odd_count": 71,
+      "status": "capped"
+    },
+    {
+      "k": 158,
+      "form": 2,
+      "j": 1,
+      "status": "locked"
+    },
+    {
+      "k": 160,
+      "form": 2,
+      "j": 0,
+      "status": "locked"
+    }
+  ]
+}

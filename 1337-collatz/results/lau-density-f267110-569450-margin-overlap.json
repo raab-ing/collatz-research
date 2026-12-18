@@ -1,0 +1,11 @@
+{
+  "width": 1234300000,
+  "R": 864394499913969212745,
+  "selector_relative_lower": "11/18",
+  "overlap_loss_upper": "604/1000",
+  "retained_relative_lower": "7/1000",
+  "overlap_fraction": "37/2^38",
+  "terminal_factor": "7/500",
+  "extra_exponent_gain_in_M": ">47",
+  "count_factor": "29/10"
+}

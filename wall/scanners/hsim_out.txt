@@ -1,0 +1,61 @@
+trajs 1000000 meanA 7.3821
+linear tail: a-bin : survival P(A>a) : incr bits per unit
+  a= 0  P(A>a)=1.000e+00  incr=0.000 bits/unit
+  a= 1  P(A>a)=9.117e-01  incr=0.133 bits/unit
+  a= 2  P(A>a)=7.899e-01  incr=0.207 bits/unit
+  a= 3  P(A>a)=6.692e-01  incr=0.239 bits/unit
+  a= 4  P(A>a)=5.639e-01  incr=0.247 bits/unit
+  a= 5  P(A>a)=4.745e-01  incr=0.249 bits/unit
+  a= 6  P(A>a)=3.983e-01  incr=0.253 bits/unit
+  a= 7  P(A>a)=3.344e-01  incr=0.252 bits/unit
+  a= 8  P(A>a)=2.808e-01  incr=0.252 bits/unit
+  a= 9  P(A>a)=2.357e-01  incr=0.253 bits/unit
+  a=10  P(A>a)=1.978e-01  incr=0.253 bits/unit
+  a=11  P(A>a)=1.662e-01  incr=0.251 bits/unit
+  a=12  P(A>a)=1.394e-01  incr=0.254 bits/unit
+  a=13  P(A>a)=1.170e-01  incr=0.252 bits/unit
+  a=14  P(A>a)=9.817e-02  incr=0.254 bits/unit
+  a=15  P(A>a)=8.211e-02  incr=0.258 bits/unit
+  a=16  P(A>a)=6.893e-02  incr=0.252 bits/unit
+  a=17  P(A>a)=5.770e-02  incr=0.256 bits/unit
+  a=18  P(A>a)=4.838e-02  incr=0.254 bits/unit
+  a=19  P(A>a)=4.036e-02  incr=0.261 bits/unit
+  a=20  P(A>a)=3.377e-02  incr=0.257 bits/unit
+  a=21  P(A>a)=2.834e-02  incr=0.253 bits/unit
+  a=22  P(A>a)=2.364e-02  incr=0.262 bits/unit
+  a=23  P(A>a)=1.982e-02  incr=0.254 bits/unit
+  a=24  P(A>a)=1.660e-02  incr=0.256 bits/unit
+  a=25  P(A>a)=1.392e-02  incr=0.254 bits/unit
+  a=26  P(A>a)=1.164e-02  incr=0.258 bits/unit
+  a=27  P(A>a)=9.740e-03  incr=0.257 bits/unit
+  a=28  P(A>a)=8.112e-03  incr=0.264 bits/unit
+  a=29  P(A>a)=6.758e-03  incr=0.263 bits/unit
+  a=30  P(A>a)=5.650e-03  incr=0.258 bits/unit
+  a=31  P(A>a)=4.701e-03  incr=0.265 bits/unit
+  a=32  P(A>a)=3.947e-03  incr=0.252 bits/unit
+  a=33  P(A>a)=3.295e-03  incr=0.260 bits/unit
+  a=34  P(A>a)=2.730e-03  incr=0.271 bits/unit
+  a=35  P(A>a)=2.288e-03  incr=0.255 bits/unit
+  a=36  P(A>a)=1.932e-03  incr=0.244 bits/unit
+  a=37  P(A>a)=1.615e-03  incr=0.259 bits/unit
+  a=38  P(A>a)=1.360e-03  incr=0.248 bits/unit
+  a=39  P(A>a)=1.134e-03  incr=0.262 bits/unit
+  a=40  P(A>a)=9.530e-04  incr=0.251 bits/unit
+  a=41  P(A>a)=8.130e-04  incr=0.229 bits/unit
+  a=42  P(A>a)=6.720e-04  incr=0.275 bits/unit
+  a=43  P(A>a)=5.690e-04  incr=0.240 bits/unit
+  a=44  P(A>a)=4.930e-04  incr=0.207 bits/unit
+  a=45  P(A>a)=3.940e-04  incr=0.323 bits/unit
+  a=46  P(A>a)=3.150e-04  incr=0.323 bits/unit
+  a=47  P(A>a)=2.560e-04  incr=0.299 bits/unit
+  a=48  P(A>a)=2.110e-04  incr=0.279 bits/unit
+  a=49  P(A>a)=1.730e-04  incr=0.286 bits/unit
+  a=50  P(A>a)=1.300e-04  incr=0.412 bits/unit
+  a=51  P(A>a)=1.010e-04  incr=0.364 bits/unit
+  a=52  P(A>a)=7.300e-05  incr=0.468 bits/unit
+  a=53  P(A>a)=4.600e-05  incr=0.666 bits/unit
+  a=54  P(A>a)=3.500e-05  incr=0.394 bits/unit
+  a=55  P(A>a)=2.300e-05  incr=0.606 bits/unit
+  a=56  P(A>a)=1.400e-05  incr=0.716 bits/unit
+  a=57  P(A>a)=6.000e-06  incr=1.222 bits/unit
+  a=58  P(A>a)=2.000e-06  incr=1.585 bits/unit

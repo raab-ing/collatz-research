@@ -1,0 +1,52 @@
+{
+  "even_cap": 24,
+  "exponent_floor": 25,
+  "signed_cutoff": 24,
+  "rows": [
+    {
+      "residue": 5,
+      "outgoing_odds": 36,
+      "nodes": 771523,
+      "max_incoming_odds": 56,
+      "ternary_margin": 5,
+      "equal_slope": 1,
+      "adverse_comparisons": 0
+    },
+    {
+      "residue": 9,
+      "outgoing_odds": 38,
+      "nodes": 890214,
+      "max_incoming_odds": 62,
+      "ternary_margin": 1,
+      "equal_slope": 1,
+      "adverse_comparisons": 0
+    },
+    {
+      "residue": 17,
+      "outgoing_odds": 37,
+      "nodes": 836319,
+      "max_incoming_odds": 58,
+      "ternary_margin": 4,
+      "equal_slope": 1,
+      "adverse_comparisons": 0
+    },
+    {
+      "residue": 21,
+      "outgoing_odds": 37,
+      "nodes": 831107,
+      "max_incoming_odds": 58,
+      "ternary_margin": 4,
+      "equal_slope": 1,
+      "adverse_comparisons": 0
+    },
+    {
+      "residue": 25,
+      "outgoing_odds": 37,
+      "nodes": 850165,
+      "max_incoming_odds": 58,
+      "ternary_margin": 4,
+      "equal_slope": 1,
+      "adverse_comparisons": 0
+    }
+  ]
+}

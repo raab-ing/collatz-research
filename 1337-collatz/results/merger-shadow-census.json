@@ -1,0 +1,78 @@
+{
+  "limit": 40959,
+  "cap": 2000,
+  "fixtures": [
+    {
+      "initial_odds": 2,
+      "shadow": 27,
+      "clock": 4,
+      "site": 47
+    },
+    {
+      "initial_odds": 3,
+      "shadow": 327,
+      "clock": 5,
+      "site": 830
+    },
+    {
+      "initial_odds": 4,
+      "shadow": 495,
+      "clock": 6,
+      "site": 1883
+    },
+    {
+      "initial_odds": 5,
+      "shadow": 927,
+      "clock": 7,
+      "site": 5285
+    },
+    {
+      "initial_odds": 6,
+      "shadow": 447,
+      "clock": 8,
+      "site": 3827
+    },
+    {
+      "initial_odds": 7,
+      "shadow": 639,
+      "clock": 9,
+      "site": 8201
+    },
+    {
+      "initial_odds": 8,
+      "shadow": 1791,
+      "clock": 10,
+      "site": 34445
+    },
+    {
+      "initial_odds": 9,
+      "shadow": 2559,
+      "clock": 11,
+      "site": 73811
+    },
+    {
+      "initial_odds": 10,
+      "shadow": 7167,
+      "clock": 12,
+      "site": 310007
+    },
+    {
+      "initial_odds": 11,
+      "shadow": 10239,
+      "clock": 13,
+      "site": 664301
+    },
+    {
+      "initial_odds": 12,
+      "shadow": 28671,
+      "clock": 14,
+      "site": 2790065
+    },
+    {
+      "initial_odds": 13,
+      "shadow": 40959,
+      "clock": 15,
+      "site": 5978711
+    }
+  ]
+}

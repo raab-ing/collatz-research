@@ -1,0 +1,146 @@
+{
+  "start": 2361183242331496853503,
+  "binary_modulus": 1073741824,
+  "binary_residue": 99823615,
+  "ternary_modulus": 2187,
+  "ternary_residue": 1,
+  "target_input_word": "11111111111101010101010101010",
+  "rows": [
+    {
+      "target_clock": 13,
+      "target": 153177439390611940835329,
+      "target_odds": 12,
+      "incoming_clock_cap": 24,
+      "inverse_nodes": 6928,
+      "first_smaller_visitor_clock": null
+    },
+    {
+      "target_clock": 14,
+      "target": 229766159085917911252994,
+      "target_odds": 13,
+      "incoming_clock_cap": 25,
+      "inverse_nodes": 13813,
+      "first_smaller_visitor_clock": null
+    },
+    {
+      "target_clock": 15,
+      "target": 114883079542958955626497,
+      "target_odds": 13,
+      "incoming_clock_cap": 26,
+      "inverse_nodes": 13814,
+      "first_smaller_visitor_clock": null
+    },
+    {
+      "target_clock": 16,
+      "target": 172324619314438433439746,
+      "target_odds": 14,
+      "incoming_clock_cap": 27,
+      "inverse_nodes": 22203,
+      "first_smaller_visitor_clock": null
+    },
+    {
+      "target_clock": 17,
+      "target": 86162309657219216719873,
+      "target_odds": 14,
+      "incoming_clock_cap": 28,
+      "inverse_nodes": 22204,
+      "first_smaller_visitor_clock": null
+    },
+    {
+      "target_clock": 18,
+      "target": 129243464485828825079810,
+      "target_odds": 15,
+      "incoming_clock_cap": 29,
+      "inverse_nodes": 37049,
+      "first_smaller_visitor_clock": null
+    },
+    {
+      "target_clock": 19,
+      "target": 64621732242914412539905,
+      "target_odds": 15,
+      "incoming_clock_cap": 30,
+      "inverse_nodes": 37050,
+      "first_smaller_visitor_clock": null
+    },
+    {
+      "target_clock": 20,
+      "target": 96932598364371618809858,
+      "target_odds": 16,
+      "incoming_clock_cap": 31,
+      "inverse_nodes": 63982,
+      "first_smaller_visitor_clock": null
+    },
+    {
+      "target_clock": 21,
+      "target": 48466299182185809404929,
+      "target_odds": 16,
+      "incoming_clock_cap": 32,
+      "inverse_nodes": 63983,
+      "first_smaller_visitor_clock": null
+    },
+    {
+      "target_clock": 22,
+      "target": 72699448773278714107394,
+      "target_odds": 17,
+      "incoming_clock_cap": 33,
+      "inverse_nodes": 113278,
+      "first_smaller_visitor_clock": null
+    },
+    {
+      "target_clock": 23,
+      "target": 36349724386639357053697,
+      "target_odds": 17,
+      "incoming_clock_cap": 34,
+      "inverse_nodes": 113279,
+      "first_smaller_visitor_clock": null
+    },
+    {
+      "target_clock": 24,
+      "target": 54524586579959035580546,
+      "target_odds": 18,
+      "incoming_clock_cap": 35,
+      "inverse_nodes": 198845,
+      "first_smaller_visitor_clock": null
+    },
+    {
+      "target_clock": 25,
+      "target": 27262293289979517790273,
+      "target_odds": 18,
+      "incoming_clock_cap": 36,
+      "inverse_nodes": 198846,
+      "first_smaller_visitor_clock": null
+    },
+    {
+      "target_clock": 26,
+      "target": 40893439934969276685410,
+      "target_odds": 19,
+      "incoming_clock_cap": 37,
+      "inverse_nodes": 349816,
+      "first_smaller_visitor_clock": null
+    },
+    {
+      "target_clock": 27,
+      "target": 20446719967484638342705,
+      "target_odds": 19,
+      "incoming_clock_cap": 38,
+      "inverse_nodes": 349817,
+      "first_smaller_visitor_clock": null
+    },
+    {
+      "target_clock": 28,
+      "target": 30670079951226957514058,
+      "target_odds": 20,
+      "incoming_clock_cap": 39,
+      "inverse_nodes": 618836,
+      "first_smaller_visitor_clock": null
+    },
+    {
+      "target_clock": 29,
+      "target": 15335039975613478757029,
+      "target_odds": 20,
+      "incoming_clock_cap": 40,
+      "inverse_nodes": 618837,
+      "first_smaller_visitor_clock": null
+    }
+  ]
+}

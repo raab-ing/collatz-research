@@ -1,0 +1,686 @@
+[
+  {
+    "h": 4,
+    "even_cap": 23,
+    "surplus_odd_cap": 45,
+    "prefix_nodes": 16909,
+    "cuts": 5612,
+    "maximum_cut_depth": 22,
+    "cuts_by_depth": {
+      "1": 11,
+      "2": 40,
+      "3": 103,
+      "4": 205,
+      "5": 333,
+      "6": 468,
+      "7": 575,
+      "8": 634,
+      "9": 644,
+      "10": 602,
+      "11": 516,
+      "12": 411,
+      "13": 329,
+      "14": 243,
+      "15": 178,
+      "16": 123,
+      "17": 81,
+      "18": 55,
+      "19": 31,
+      "20": 18,
+      "21": 9,
+      "22": 3
+    },
+    "rays": [
+      {
+        "k": 0,
+        "suffix_nodes": 201178,
+        "crossings": []
+      },
+      {
+        "k": 1,
+        "suffix_nodes": 178222,
+        "crossings": []
+      },
+      {
+        "k": 2,
+        "suffix_nodes": 171273,
+        "crossings": []
+      },
+      {
+        "k": 3,
+        "suffix_nodes": 188315,
+        "crossings": []
+      }
+    ],
+    "anchors": [
+      {
+        "k": 0,
+        "nodes": 28503,
+        "crossings": []
+      },
+      {
+        "k": 1,
+        "nodes": 24,
+        "crossings": []
+      },
+      {
+        "k": 2,
+        "nodes": 106705,
+        "crossings": []
+      },
+      {
+        "k": 3,
+        "nodes": 24,
+        "crossings": []
+      }
+    ]
+  },
+  {
+    "h": 7,
+    "even_cap": 23,
+    "surplus_odd_cap": 45,
+    "prefix_nodes": 16909,
+    "cuts": 5612,
+    "maximum_cut_depth": 22,
+    "cuts_by_depth": {
+      "1": 11,
+      "2": 40,
+      "3": 103,
+      "4": 205,
+      "5": 333,
+      "6": 468,
+      "7": 575,
+      "8": 634,
+      "9": 644,
+      "10": 602,
+      "11": 516,
+      "12": 411,
+      "13": 329,
+      "14": 243,
+      "15": 178,
+      "16": 123,
+      "17": 81,
+      "18": 55,
+      "19": 31,
+      "20": 18,
+      "21": 9,
+      "22": 3
+    },
+    "rays": [
+      {
+        "k": 0,
+        "suffix_nodes": 207561,
+        "crossings": []
+      },
+      {
+        "k": 1,
+        "suffix_nodes": 178037,
+        "crossings": []
+      },
+      {
+        "k": 2,
+        "suffix_nodes": 173492,
+        "crossings": []
+      },
+      {
+        "k": 3,
+        "suffix_nodes": 193898,
+        "crossings": []
+      }
+    ],
+    "anchors": [
+      {
+        "k": 0,
+        "nodes": 25688,
+        "crossings": []
+      },
+      {
+        "k": 1,
+        "nodes": 24,
+        "crossings": []
+      },
+      {
+        "k": 2,
+        "nodes": 97233,
+        "crossings": []
+      },
+      {
+        "k": 3,
+        "nodes": 24,
+        "crossings": []
+      }
+    ]
+  },
+  {
+    "h": 8,
+    "even_cap": 23,
+    "surplus_odd_cap": 45,
+    "prefix_nodes": 16909,
+    "cuts": 5612,
+    "maximum_cut_depth": 22,
+    "cuts_by_depth": {
+      "1": 11,
+      "2": 40,
+      "3": 103,
+      "4": 205,
+      "5": 333,
+      "6": 468,
+      "7": 575,
+      "8": 634,
+      "9": 644,
+      "10": 602,
+      "11": 516,
+      "12": 411,
+      "13": 329,
+      "14": 243,
+      "15": 178,
+      "16": 123,
+      "17": 81,
+      "18": 55,
+      "19": 31,
+      "20": 18,
+      "21": 9,
+      "22": 3
+    },
+    "rays": [
+      {
+        "k": 0,
+        "suffix_nodes": 208353,
+        "crossings": []
+      },
+      {
+        "k": 1,
+        "suffix_nodes": 181766,
+        "crossings": []
+      },
+      {
+        "k": 2,
+        "suffix_nodes": 172117,
+        "crossings": []
+      },
+      {
+        "k": 3,
+        "suffix_nodes": 193748,
+        "crossings": []
+      }
+    ],
+    "anchors": [
+      {
+        "k": 0,
+        "nodes": 26030,
+        "crossings": []
+      },
+      {
+        "k": 1,
+        "nodes": 24,
+        "crossings": []
+      },
+      {
+        "k": 2,
+        "nodes": 111687,
+        "crossings": []
+      },
+      {
+        "k": 3,
+        "nodes": 24,
+        "crossings": []
+      }
+    ]
+  },
+  {
+    "h": 10,
+    "even_cap": 23,
+    "surplus_odd_cap": 45,
+    "prefix_nodes": 16909,
+    "cuts": 5612,
+    "maximum_cut_depth": 22,
+    "cuts_by_depth": {
+      "1": 11,
+      "2": 40,
+      "3": 103,
+      "4": 205,
+      "5": 333,
+      "6": 468,
+      "7": 575,
+      "8": 634,
+      "9": 644,
+      "10": 602,
+      "11": 516,
+      "12": 411,
+      "13": 329,
+      "14": 243,
+      "15": 178,
+      "16": 123,
+      "17": 81,
+      "18": 55,
+      "19": 31,
+      "20": 18,
+      "21": 9,
+      "22": 3
+    },
+    "rays": [
+      {
+        "k": 0,
+        "suffix_nodes": 208016,
+        "crossings": []
+      },
+      {
+        "k": 1,
+        "suffix_nodes": 178007,
+        "crossings": []
+      },
+      {
+        "k": 2,
+        "suffix_nodes": 173007,
+        "crossings": []
+      },
+      {
+        "k": 3,
+        "suffix_nodes": 193431,
+        "crossings": []
+      }
+    ],
+    "anchors": [
+      {
+        "k": 0,
+        "nodes": 25177,
+        "crossings": []
+      },
+      {
+        "k": 1,
+        "nodes": 24,
+        "crossings": []
+      },
+      {
+        "k": 2,
+        "nodes": 119467,
+        "crossings": []
+      },
+      {
+        "k": 3,
+        "nodes": 24,
+        "crossings": []
+      }
+    ]
+  },
+  {
+    "h": 11,
+    "even_cap": 23,
+    "surplus_odd_cap": 45,
+    "prefix_nodes": 16909,
+    "cuts": 5612,
+    "maximum_cut_depth": 22,
+    "cuts_by_depth": {
+      "1": 11,
+      "2": 40,
+      "3": 103,
+      "4": 205,
+      "5": 333,
+      "6": 468,
+      "7": 575,
+      "8": 634,
+      "9": 644,
+      "10": 602,
+      "11": 516,
+      "12": 411,
+      "13": 329,
+      "14": 243,
+      "15": 178,
+      "16": 123,
+      "17": 81,
+      "18": 55,
+      "19": 31,
+      "20": 18,
+      "21": 9,
+      "22": 3
+    },
+    "rays": [
+      {
+        "k": 0,
+        "suffix_nodes": 213371,
+        "crossings": []
+      },
+      {
+        "k": 1,
+        "suffix_nodes": 178400,
+        "crossings": []
+      },
+      {
+        "k": 2,
+        "suffix_nodes": 173531,
+        "crossings": []
+      },
+      {
+        "k": 3,
+        "suffix_nodes": 193765,
+        "crossings": []
+      }
+    ],
+    "anchors": [
+      {
+        "k": 0,
+        "nodes": 25346,
+        "crossings": []
+      },
+      {
+        "k": 1,
+        "nodes": 24,
+        "crossings": []
+      },
+      {
+        "k": 2,
+        "nodes": 115312,
+        "crossings": []
+      },
+      {
+        "k": 3,
+        "nodes": 24,
+        "crossings": []
+      }
+    ]
+  },
+  {
+    "h": 12,
+    "even_cap": 23,
+    "surplus_odd_cap": 45,
+    "prefix_nodes": 16909,
+    "cuts": 5612,
+    "maximum_cut_depth": 22,
+    "cuts_by_depth": {
+      "1": 11,
+      "2": 40,
+      "3": 103,
+      "4": 205,
+      "5": 333,
+      "6": 468,
+      "7": 575,
+      "8": 634,
+      "9": 644,
+      "10": 602,
+      "11": 516,
+      "12": 411,
+      "13": 329,
+      "14": 243,
+      "15": 178,
+      "16": 123,
+      "17": 81,
+      "18": 55,
+      "19": 31,
+      "20": 18,
+      "21": 9,
+      "22": 3
+    },
+    "rays": [
+      {
+        "k": 0,
+        "suffix_nodes": 214758,
+        "crossings": []
+      },
+      {
+        "k": 1,
+        "suffix_nodes": 178743,
+        "crossings": []
+      },
+      {
+        "k": 2,
+        "suffix_nodes": 173881,
+        "crossings": []
+      },
+      {
+        "k": 3,
+        "suffix_nodes": 193417,
+        "crossings": []
+      }
+    ],
+    "anchors": [
+      {
+        "k": 0,
+        "nodes": 25748,
+        "crossings": []
+      },
+      {
+        "k": 1,
+        "nodes": 24,
+        "crossings": []
+      },
+      {
+        "k": 2,
+        "nodes": 119613,
+        "crossings": []
+      },
+      {
+        "k": 3,
+        "nodes": 24,
+        "crossings": []
+      }
+    ]
+  },
+  {
+    "h": 14,
+    "even_cap": 23,
+    "surplus_odd_cap": 45,
+    "prefix_nodes": 16909,
+    "cuts": 5612,
+    "maximum_cut_depth": 22,
+    "cuts_by_depth": {
+      "1": 11,
+      "2": 40,
+      "3": 103,
+      "4": 205,
+      "5": 333,
+      "6": 468,
+      "7": 575,
+      "8": 634,
+      "9": 644,
+      "10": 602,
+      "11": 516,
+      "12": 411,
+      "13": 329,
+      "14": 243,
+      "15": 178,
+      "16": 123,
+      "17": 81,
+      "18": 55,
+      "19": 31,
+      "20": 18,
+      "21": 9,
+      "22": 3
+    },
+    "rays": [
+      {
+        "k": 0,
+        "suffix_nodes": 212764,
+        "crossings": []
+      },
+      {
+        "k": 1,
+        "suffix_nodes": 177866,
+        "crossings": []
+      },
+      {
+        "k": 2,
+        "suffix_nodes": 172852,
+        "crossings": []
+      },
+      {
+        "k": 3,
+        "suffix_nodes": 193078,
+        "crossings": []
+      }
+    ],
+    "anchors": [
+      {
+        "k": 0,
+        "nodes": 25352,
+        "crossings": []
+      },
+      {
+        "k": 1,
+        "nodes": 24,
+        "crossings": []
+      },
+      {
+        "k": 2,
+        "nodes": 124918,
+        "crossings": []
+      },
+      {
+        "k": 3,
+        "nodes": 24,
+        "crossings": []
+      }
+    ]
+  },
+  {
+    "h": 15,
+    "even_cap": 23,
+    "surplus_odd_cap": 45,
+    "prefix_nodes": 16909,
+    "cuts": 5612,
+    "maximum_cut_depth": 22,
+    "cuts_by_depth": {
+      "1": 11,
+      "2": 40,
+      "3": 103,
+      "4": 205,
+      "5": 333,
+      "6": 468,
+      "7": 575,
+      "8": 634,
+      "9": 644,
+      "10": 602,
+      "11": 516,
+      "12": 411,
+      "13": 329,
+      "14": 243,
+      "15": 178,
+      "16": 123,
+      "17": 81,
+      "18": 55,
+      "19": 31,
+      "20": 18,
+      "21": 9,
+      "22": 3
+    },
+    "rays": [
+      {
+        "k": 0,
+        "suffix_nodes": 214867,
+        "crossings": []
+      },
+      {
+        "k": 1,
+        "suffix_nodes": 177921,
+        "crossings": []
+      },
+      {
+        "k": 2,
+        "suffix_nodes": 173015,
+        "crossings": []
+      },
+      {
+        "k": 3,
+        "suffix_nodes": 192771,
+        "crossings": []
+      }
+    ],
+    "anchors": [
+      {
+        "k": 0,
+        "nodes": 25377,
+        "crossings": []
+      },
+      {
+        "k": 1,
+        "nodes": 24,
+        "crossings": []
+      },
+      {
+        "k": 2,
+        "nodes": 120768,
+        "crossings": []
+      },
+      {
+        "k": 3,
+        "nodes": 24,
+        "crossings": []
+      }
+    ]
+  },
+  {
+    "h": 16,
+    "even_cap": 23,
+    "surplus_odd_cap": 45,
+    "prefix_nodes": 16909,
+    "cuts": 5612,
+    "maximum_cut_depth": 22,
+    "cuts_by_depth": {
+      "1": 11,
+      "2": 40,
+      "3": 103,
+      "4": 205,
+      "5": 333,
+      "6": 468,
+      "7": 575,
+      "8": 634,
+      "9": 644,
+      "10": 602,
+      "11": 516,
+      "12": 411,
+      "13": 329,
+      "14": 243,
+      "15": 178,
+      "16": 123,
+      "17": 81,
+      "18": 55,
+      "19": 31,
+      "20": 18,
+      "21": 9,
+      "22": 3
+    },
+    "rays": [
+      {
+        "k": 0,
+        "suffix_nodes": 215153,
+        "crossings": []
+      },
+      {
+        "k": 1,
+        "suffix_nodes": 177943,
+        "crossings": []
+      },
+      {
+        "k": 2,
+        "suffix_nodes": 173065,
+        "crossings": []
+      },
+      {
+        "k": 3,
+        "suffix_nodes": 193069,
+        "crossings": []
+      }
+    ],
+    "anchors": [
+      {
+        "k": 0,
+        "nodes": 25309,
+        "crossings": []
+      },
+      {
+        "k": 1,
+        "nodes": 24,
+        "crossings": []
+      },
+      {
+        "k": 2,
+        "nodes": 125263,
+        "crossings": []
+      },
+      {
+        "k": 3,
+        "nodes": 24,
+        "crossings": []
+      }
+    ]
+  }
+]

@@ -1,0 +1,15 @@
+{
+  "width": 617162867,
+  "k": 159295245521,
+  "pair_bins": 1005,
+  "weighted_bin_sum": 6203456642331666,
+  "min_weight": 1751,
+  "max_weight": 488240,
+  "lambda_overlap": "214819/256",
+  "legal_mass_lower": "q/2^24",
+  "H": 0,
+  "R": 155819423333075305010,
+  "annular_coefficient": "44045/10",
+  "log2_addend": 158,
+  "log2_denominator_drop_vs_379": ">8060*M"
+}

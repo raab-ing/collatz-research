@@ -1,0 +1,326 @@
+{
+  "schema": "cst-memory-family-scan/v1",
+  "warning": "numerical dynamic-programming evidence only; not an interval certificate",
+  "max_length": 15243,
+  "max_weight": 9618,
+  "valid_rows": 580,
+  "validation_rows": [
+    {
+      "length": 149,
+      "gap_sum": 3,
+      "python_abs": 0.645344702986015,
+      "scan_abs": 0.6453447029860151,
+      "complex_error": 4.775249788392736e-16
+    },
+    {
+      "length": 149,
+      "gap_sum": 4,
+      "python_abs": 0.6504333438030943,
+      "scan_abs": 0.6504333438030948,
+      "complex_error": 5.117875266520903e-16
+    },
+    {
+      "length": 149,
+      "gap_sum": 5,
+      "python_abs": 0.6647555124286639,
+      "scan_abs": 0.6647555124286639,
+      "complex_error": 1.1102230246251565e-16
+    },
+    {
+      "length": 149,
+      "gap_sum": 10,
+      "python_abs": 0.7644666526172752,
+      "scan_abs": 0.7644666526172748,
+      "complex_error": 4.449557262054371e-16
+    },
+    {
+      "length": 485,
+      "gap_sum": 3,
+      "python_abs": 0.5104293749733496,
+      "scan_abs": 0.5104293749733498,
+      "complex_error": 4.440892098500626e-16
+    },
+    {
+      "length": 485,
+      "gap_sum": 4,
+      "python_abs": 0.5150002813461707,
+      "scan_abs": 0.5150002813461704,
+      "complex_error": 4.440892098500626e-16
+    },
+    {
+      "length": 485,
+      "gap_sum": 5,
+      "python_abs": 0.5275576343267593,
+      "scan_abs": 0.5275576343267591,
+      "complex_error": 2.220446049250313e-16
+    },
+    {
+      "length": 485,
+      "gap_sum": 10,
+      "python_abs": 0.6125240250158746,
+      "scan_abs": 0.612524025015875,
+      "complex_error": 5.775561153410717e-16
+    }
+  ],
+  "summaries": [
+    {
+      "gap_sum": 3,
+      "selected": [
+        {
+          "length": 485,
+          "char_abs": 0.51042937497335,
+          "phase_over_pi": -0.823197393685325
+        },
+        {
+          "length": 1539,
+          "char_abs": 0.467895037874229,
+          "phase_over_pi": -0.838123363078902
+        },
+        {
+          "length": 2593,
+          "char_abs": 0.46016193906414,
+          "phase_over_pi": -0.840629804204653
+        },
+        {
+          "length": 4701,
+          "char_abs": 0.455159174554193,
+          "phase_over_pi": -0.842211833491394
+        },
+        {
+          "length": 15241,
+          "char_abs": 0.45102594791369,
+          "phase_over_pi": -0.843450199684546
+        }
+      ],
+      "last_increment_abs": -0.00012903578686002115,
+      "last_increment_phase_over_pi": -3.4257375960078384e-05
+    },
+    {
+      "gap_sum": 4,
+      "selected": [
+        {
+          "length": 485,
+          "char_abs": 0.515000281346171,
+          "phase_over_pi": -0.797803241584319
+        },
+        {
+          "length": 1539,
+          "char_abs": 0.472143321270734,
+          "phase_over_pi": -0.812814550006287
+        },
+        {
+          "length": 2593,
+          "char_abs": 0.464341556427428,
+          "phase_over_pi": -0.815340080820395
+        },
+        {
+          "length": 4701,
+          "char_abs": 0.459292325070349,
+          "phase_over_pi": -0.816936315563589
+        },
+        {
+          "length": 15241,
+          "char_abs": 0.455116788775095,
+          "phase_over_pi": -0.81819586858965
+        }
+      ],
+      "last_increment_abs": -0.00013061661629903965,
+      "last_increment_phase_over_pi": -3.568375730700346e-05
+    },
+    {
+      "gap_sum": 5,
+      "selected": [
+        {
+          "length": 485,
+          "char_abs": 0.527557634326759,
+          "phase_over_pi": -0.756353463275235
+        },
+        {
+          "length": 1539,
+          "char_abs": 0.483702853311945,
+          "phase_over_pi": -0.771730331805752
+        },
+        {
+          "length": 2593,
+          "char_abs": 0.475693385601067,
+          "phase_over_pi": -0.774329072146861
+        },
+        {
+          "length": 4701,
+          "char_abs": 0.470504437208395,
+          "phase_over_pi": -0.775975717733203
+        },
+        {
+          "length": 15241,
+          "char_abs": 0.466202860203137,
+          "phase_over_pi": -0.777292014678112
+        }
+      ],
+      "last_increment_abs": -0.00013526442471700761,
+      "last_increment_phase_over_pi": -3.8674288258988554e-05
+    },
+    {
+      "gap_sum": 6,
+      "selected": [
+        {
+          "length": 485,
+          "char_abs": 0.542994320927534,
+          "phase_over_pi": -0.71748387782596
+        },
+        {
+          "length": 1539,
+          "char_abs": 0.497778375565392,
+          "phase_over_pi": -0.733491256771605
+        },
+        {
+          "length": 2593,
+          "char_abs": 0.489482817713713,
+          "phase_over_pi": -0.736212415228761
+        },
+        {
+          "length": 4701,
+          "char_abs": 0.484101267486441,
+          "phase_over_pi": -0.737941208708359
+        },
+        {
+          "length": 15241,
+          "char_abs": 0.479626873817679,
+          "phase_over_pi": -0.739339328437241
+        }
+      ],
+      "last_increment_abs": -0.00014155312682700982,
+      "last_increment_phase_over_pi": -4.235097450799863e-05
+    },
+    {
+      "gap_sum": 10,
+      "selected": [
+        {
+          "length": 485,
+          "char_abs": 0.612524025015875,
+          "phase_over_pi": -0.60902647279501
+        },
+        {
+          "length": 1539,
+          "char_abs": 0.558660080027808,
+          "phase_over_pi": -0.62992307202931
+        },
+        {
+          "length": 2593,
+          "char_abs": 0.548541108899607,
+          "phase_over_pi": -0.633566733984238
+        },
+        {
+          "length": 4701,
+          "char_abs": 0.541934285854787,
+          "phase_over_pi": -0.635901456714498
+        },
+        {
+          "length": 15241,
+          "char_abs": 0.536376461874332,
+          "phase_over_pi": -0.637839908533844
+        }
+      ],
+      "last_increment_abs": -0.00017973961396700044,
+      "last_increment_phase_over_pi": -6.239606601399217e-05
+    },
+    {
+      "gap_sum": 15,
+      "selected": [
+        {
+          "length": 485,
+          "char_abs": 0.674288905831871,
+          "phase_over_pi": -0.548387074596133
+        },
+        {
+          "length": 1539,
+          "char_abs": 0.607897545496692,
+          "phase_over_pi": -0.577401171037429
+        },
+        {
+          "length": 2593,
+          "char_abs": 0.595036398886384,
+          "phase_over_pi": -0.582586451555896
+        },
+        {
+          "length": 4701,
+          "char_abs": 0.586576955321396,
+          "phase_over_pi": -0.585929470593584
+        },
+        {
+          "length": 15241,
+          "char_abs": 0.579394657851023,
+          "phase_over_pi": -0.588732540631369
+        }
+      ],
+      "last_increment_abs": -0.00023542282604005482,
+      "last_increment_phase_over_pi": -9.178001306109351e-05
+    },
+    {
+      "gap_sum": 20,
+      "selected": [
+        {
+          "length": 485,
+          "char_abs": 0.716667393729303,
+          "phase_over_pi": -0.515423543900335
+        },
+        {
+          "length": 1539,
+          "char_abs": 0.638160258364276,
+          "phase_over_pi": -0.552884055549797
+        },
+        {
+          "length": 2593,
+          "char_abs": 0.622488909835718,
+          "phase_over_pi": -0.55971125898243
+        },
+        {
+          "length": 4701,
+          "char_abs": 0.612111354162312,
+          "phase_over_pi": -0.564131557358493
+        },
+        {
+          "length": 15241,
+          "char_abs": 0.603244567377908,
+          "phase_over_pi": -0.567853499524761
+        }
+      ],
+      "last_increment_abs": -0.00029258581268298833,
+      "last_increment_phase_over_pi": -0.00012245692865608948
+    },
+    {
+      "gap_sum": 30,
+      "selected": [
+        {
+          "length": 485,
+          "char_abs": 0.776026641861551,
+          "phase_over_pi": -0.473212441149705
+        },
+        {
+          "length": 1539,
+          "char_abs": 0.676068092465382,
+          "phase_over_pi": -0.526966924150194
+        },
+        {
+          "length": 2593,
+          "char_abs": 0.654893321482252,
+          "phase_over_pi": -0.53709947488849
+        },
+        {
+          "length": 4701,
+          "char_abs": 0.640690244209907,
+          "phase_over_pi": -0.543704108281419
+        },
+        {
+          "length": 15241,
+          "char_abs": 0.628433941754512,
+          "phase_over_pi": -0.54929333799893
+        }
+      ],
+      "last_increment_abs": -0.000407388388520058,
+      "last_increment_phase_over_pi": -0.00018456341780404006
+    }
+  ],
+  "csv_path": "data\\cst-memory-family-scan.csv",
+  "failures": [],
+  "seconds": 14.619829416275024
+}

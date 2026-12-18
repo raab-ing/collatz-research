@@ -1,0 +1,152 @@
+{
+  "schema": "cst-inverse-residue-rotation-law/v1",
+  "law": "if W has first bit b and inverse residue x=-q3^-w mod 2^L, then the left rotation W' with inverse residue x' satisfies 2x' == 3^b x+b mod 2^L",
+  "lengths": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "rows": [
+    {
+      "length": 2,
+      "checked_seeds": 4,
+      "inverse_word_failures": 0,
+      "rotation_congruence_failures": 0,
+      "lift_counts": {
+        "b0_high0": 2,
+        "b1_high1": 2
+      }
+    },
+    {
+      "length": 3,
+      "checked_seeds": 8,
+      "inverse_word_failures": 0,
+      "rotation_congruence_failures": 0,
+      "lift_counts": {
+        "b0_high0": 3,
+        "b1_high1": 3,
+        "b0_high1": 1,
+        "b1_high0": 1
+      }
+    },
+    {
+      "length": 4,
+      "checked_seeds": 16,
+      "inverse_word_failures": 0,
+      "rotation_congruence_failures": 0,
+      "lift_counts": {
+        "b0_high0": 7,
+        "b1_high0": 1,
+        "b1_high1": 7,
+        "b0_high1": 1
+      }
+    },
+    {
+      "length": 5,
+      "checked_seeds": 32,
+      "inverse_word_failures": 0,
+      "rotation_congruence_failures": 0,
+      "lift_counts": {
+        "b0_high0": 11,
+        "b1_high1": 11,
+        "b0_high1": 5,
+        "b1_high0": 5
+      }
+    },
+    {
+      "length": 6,
+      "checked_seeds": 64,
+      "inverse_word_failures": 0,
+      "rotation_congruence_failures": 0,
+      "lift_counts": {
+        "b0_high0": 23,
+        "b1_high0": 9,
+        "b1_high1": 23,
+        "b0_high1": 9
+      }
+    },
+    {
+      "length": 7,
+      "checked_seeds": 128,
+      "inverse_word_failures": 0,
+      "rotation_congruence_failures": 0,
+      "lift_counts": {
+        "b0_high0": 41,
+        "b1_high1": 41,
+        "b0_high1": 23,
+        "b1_high0": 23
+      }
+    },
+    {
+      "length": 8,
+      "checked_seeds": 256,
+      "inverse_word_failures": 0,
+      "rotation_congruence_failures": 0,
+      "lift_counts": {
+        "b0_high0": 81,
+        "b1_high0": 47,
+        "b1_high1": 81,
+        "b0_high1": 47
+      }
+    },
+    {
+      "length": 9,
+      "checked_seeds": 512,
+      "inverse_word_failures": 0,
+      "rotation_congruence_failures": 0,
+      "lift_counts": {
+        "b0_high0": 145,
+        "b1_high1": 145,
+        "b0_high1": 111,
+        "b1_high0": 111
+      }
+    },
+    {
+      "length": 10,
+      "checked_seeds": 1024,
+      "inverse_word_failures": 0,
+      "rotation_congruence_failures": 0,
+      "lift_counts": {
+        "b0_high0": 271,
+        "b1_high0": 241,
+        "b1_high1": 271,
+        "b0_high1": 241
+      }
+    },
+    {
+      "length": 11,
+      "checked_seeds": 2048,
+      "inverse_word_failures": 0,
+      "rotation_congruence_failures": 0,
+      "lift_counts": {
+        "b0_high0": 519,
+        "b1_high1": 519,
+        "b0_high1": 505,
+        "b1_high0": 505
+      }
+    },
+    {
+      "length": 12,
+      "checked_seeds": 4096,
+      "inverse_word_failures": 0,
+      "rotation_congruence_failures": 0,
+      "lift_counts": {
+        "b0_high0": 1043,
+        "b1_high0": 1005,
+        "b1_high1": 1043,
+        "b0_high1": 1005
+      }
+    }
+  ],
+  "total_inverse_word_failures": 0,
+  "total_rotation_congruence_failures": 0,
+  "seconds": 0.09862160682678223
+}

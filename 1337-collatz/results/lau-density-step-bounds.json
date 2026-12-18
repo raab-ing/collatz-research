@@ -1,0 +1,91 @@
+{
+  "reference": "Kenny Lau, hexagon:2610.00249v2 (AxiomMath/CollatzPositiveDensity)",
+  "terminal_mask": "ceil(sqrt(27 * delta_j * ceil(log_2 delta_j)))",
+  "cost_to_D_A": 0,
+  "heuristic_limits": {
+    "accelerated_1_over_log_4_3": "3.47605949678220691037649940164576636874819550517356",
+    "ordinary_3_over_log_4_3": "10.42817849034662073112949820493729910624458651552069"
+  },
+  "master_sublinear_excess_all_N": {
+    "C_acc_integer_upper": 257,
+    "C_ord_integer_upper": 663,
+    "C_acc_certified_upper": "256.226864",
+    "C_ord_certified_upper": "662.336834"
+  },
+  "linear_constants_at_Jc_23000": {
+    "eps_acc_upper_pow2": "2^-162",
+    "eps_ord_upper_pow2": "2^-161",
+    "c_acc_7dec": "3.4760595",
+    "c_ord_7dec": "10.4281785",
+    "c_acc_48dec": "3.476059496782206910376499401645766368748195505174",
+    "c_ord_48dec": "10.428178490346620731129498204937299106244586515522",
+    "lau_baseline_c_acc": "3.4881",
+    "lau_baseline_c_ord": "10.46"
+  },
+  "linear_constants_at_lau_D_A_all_N": {
+    "eps_acc_upper": "2^(-2^161)",
+    "eps_ord_upper": "2^(-2^161)"
+  },
+  "multistep_seed_zero_cost_slope": {
+    "one_step_min_a": 3,
+    "unconditional_K_step": "2.482*K + 1",
+    "large_state_z_ge_100": "2.006*K + 1"
+  },
+  "parametric_table_Jc": [
+    {
+      "J_c": 1000,
+      "delta_floor_log2": 28,
+      "c_src_lower": "0.286103",
+      "C_acc_upper": "256.236182",
+      "C_ord_upper": "662.360920",
+      "eps_acc_upper_pow2": "2^-6",
+      "eps_ord_upper_pow2": "2^-4"
+    },
+    {
+      "J_c": 2000,
+      "delta_floor_log2": 42,
+      "c_src_lower": "0.286103",
+      "C_acc_upper": "256.225277",
+      "C_ord_upper": "662.332732",
+      "eps_acc_upper_pow2": "2^-12",
+      "eps_ord_upper_pow2": "2^-11"
+    },
+    {
+      "J_c": 5000,
+      "delta_floor_log2": 85,
+      "c_src_lower": "0.286103",
+      "C_acc_upper": "256.225244",
+      "C_ord_upper": "662.332646",
+      "eps_acc_upper_pow2": "2^-33",
+      "eps_ord_upper_pow2": "2^-32"
+    },
+    {
+      "J_c": 9853,
+      "delta_floor_log2": 155,
+      "c_src_lower": "0.286103",
+      "C_acc_upper": "256.225244",
+      "C_ord_upper": "662.332646",
+      "eps_acc_upper_pow2": "2^-68",
+      "eps_ord_upper_pow2": "2^-67"
+    },
+    {
+      "J_c": 15000,
+      "delta_floor_log2": 229,
+      "c_src_lower": "0.286103",
+      "C_acc_upper": "256.225244",
+      "C_ord_upper": "662.332646",
+      "eps_acc_upper_pow2": "2^-105",
+      "eps_ord_upper_pow2": "2^-103"
+    },
+    {
+      "J_c": 23000,
+      "delta_floor_log2": 344,
+      "c_src_lower": "0.286103",
+      "C_acc_upper": "256.225244",
+      "C_ord_upper": "662.332646",
+      "eps_acc_upper_pow2": "2^-162",
+      "eps_ord_upper_pow2": "2^-161"
+    }
+  ],
+  "all_exact_checks_passed": true
+}

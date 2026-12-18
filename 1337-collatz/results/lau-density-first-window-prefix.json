@@ -1,0 +1,18 @@
+{
+  "clock_slacks_q_sublinear_linear": [
+    [
+      1,
+      "23223205888/25",
+      "2183621017079902336/7568359375"
+    ],
+    [
+      3,
+      "160038912/5",
+      "4314460159479902336/7568359375"
+    ]
+  ],
+  "debit_comparison_passes": true,
+  "first_window": 803718200004,
+  "periodic_deletion_slack_at_R8": "12951/15625",
+  "seed_depth": 159151879973
+}

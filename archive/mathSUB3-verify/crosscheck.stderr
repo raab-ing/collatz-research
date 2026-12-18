@@ -1,0 +1,2 @@
+F:\.dev\mathSUB3\verify\cert_crosscheck.py:64: RuntimeWarning: invalid value encountered in scalar divide
+  cr=re[w0]/prob; ci=im[w0]/prob

@@ -1,0 +1,20 @@
+--- a/upstream.cu
++++ b/upstream.cu
+@@ -97,6 +96,0 @@
+-    std::getline(std::cin, line);
+-
+-    std::istringstream iss(line);
+-    u64 arg1, arg2, arg3, arg4, arg5, arg6;
+-    iss >> arg1 >> arg2 >> arg3 >> arg4 >> arg5 >> arg6;
+-
+@@ -172,0 +167,7 @@
++    while (std::getline(std::cin, line)) {
++    std::istringstream iss(line);
++    u64 arg1, arg2, arg3, arg4, arg5, arg6;
++    iss >> arg1 >> arg2 >> arg3 >> arg4 >> arg5 >> arg6;
++
++        data.complete_hash = 0;
++        data.spot_check_count = 0;
+@@ -182,0 +184,2 @@
++        std::fflush(stderr);
++    }

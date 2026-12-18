@@ -1,0 +1,10 @@
+{
+  "witness_pairs": 121,
+  "moment_at_135_over_100_upper": "1171/50",
+  "finite_upper": "124612921/1048576",
+  "sum_upper": "60031/500",
+  "shell_charge": "(9/2)*(60031/500)^3",
+  "weak_K_upper": "(123643/25000)*2^33",
+  "annular_coefficient_at_first_hit_55_over_2": 4404,
+  "log2_addend": 158
+}

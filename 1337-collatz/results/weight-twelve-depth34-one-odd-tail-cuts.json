@@ -1,0 +1,1539 @@
+{
+  "cap": 2000,
+  "certificates": [
+    {
+      "a": 52,
+      "descent": 59,
+      "pruned_slots": 7,
+      "q": 33,
+      "root": 1073746087,
+      "seed": 883592391,
+      "target": 1325388587
+    },
+    {
+      "a": 60,
+      "descent": 61,
+      "pruned_slots": 1,
+      "q": 38,
+      "root": 1073759259,
+      "seed": 838732753,
+      "target": 1258099130
+    },
+    {
+      "a": 49,
+      "descent": 51,
+      "pruned_slots": 2,
+      "q": 31,
+      "root": 1074135067,
+      "seed": 785699987,
+      "target": 1178549981
+    },
+    {
+      "a": 106,
+      "descent": 107,
+      "pruned_slots": 1,
+      "q": 67,
+      "root": 1074266159,
+      "seed": 818399137,
+      "target": 1227598706
+    },
+    {
+      "a": 41,
+      "descent": 42,
+      "pruned_slots": 1,
+      "q": 26,
+      "root": 1074298951,
+      "seed": 827859609,
+      "target": 1241789414
+    },
+    {
+      "a": 49,
+      "descent": 54,
+      "pruned_slots": 5,
+      "q": 31,
+      "root": 1074856007,
+      "seed": 786227335,
+      "target": 1179341003
+    },
+    {
+      "a": 52,
+      "descent": 53,
+      "pruned_slots": 1,
+      "q": 33,
+      "root": 1075314759,
+      "seed": 884883261,
+      "target": 1327324892
+    },
+    {
+      "a": 44,
+      "descent": 45,
+      "pruned_slots": 1,
+      "q": 28,
+      "root": 1075839067,
+      "seed": 932677233,
+      "target": 1399015850
+    },
+    {
+      "a": 90,
+      "descent": 96,
+      "pruned_slots": 6,
+      "q": 57,
+      "root": 1077944347,
+      "seed": 911416719,
+      "target": 1367125079
+    },
+    {
+      "a": 49,
+      "descent": 51,
+      "pruned_slots": 2,
+      "q": 31,
+      "root": 1090519131,
+      "seed": 797684475,
+      "target": 1196526713
+    },
+    {
+      "a": 38,
+      "descent": 40,
+      "pruned_slots": 2,
+      "q": 24,
+      "root": 1091567643,
+      "seed": 747703947,
+      "target": 1121555921
+    },
+    {
+      "a": 44,
+      "descent": 45,
+      "pruned_slots": 1,
+      "q": 28,
+      "root": 1107296359,
+      "seed": 959948505,
+      "target": 1439922758
+    },
+    {
+      "a": 36,
+      "descent": 40,
+      "pruned_slots": 4,
+      "q": 23,
+      "root": 1107427355,
+      "seed": 1011423415,
+      "target": 1517135123
+    },
+    {
+      "a": 41,
+      "descent": 43,
+      "pruned_slots": 2,
+      "q": 26,
+      "root": 1108344859,
+      "seed": 854095539,
+      "target": 1281143309
+    },
+    {
+      "a": 52,
+      "descent": 59,
+      "pruned_slots": 7,
+      "q": 33,
+      "root": 1140850779,
+      "seed": 938813263,
+      "target": 1408219895
+    },
+    {
+      "a": 68,
+      "descent": 69,
+      "pruned_slots": 1,
+      "q": 43,
+      "root": 1140916251,
+      "seed": 845934537,
+      "target": 1268901806
+    },
+    {
+      "a": 41,
+      "descent": 48,
+      "pruned_slots": 7,
+      "q": 26,
+      "root": 1141899291,
+      "seed": 879952735,
+      "target": 1319929103
+    },
+    {
+      "a": 38,
+      "descent": 51,
+      "pruned_slots": 13,
+      "q": 24,
+      "root": 1145045019,
+      "seed": 784334975,
+      "target": 1176502463
+    },
+    {
+      "a": 49,
+      "descent": 50,
+      "pruned_slots": 1,
+      "q": 31,
+      "root": 1207959583,
+      "seed": 883588905,
+      "target": 1325383358
+    },
+    {
+      "a": 36,
+      "descent": 37,
+      "pruned_slots": 1,
+      "q": 23,
+      "root": 1207959655,
+      "seed": 1103240473,
+      "target": 1654860710
+    },
+    {
+      "a": 44,
+      "descent": 45,
+      "pruned_slots": 1,
+      "q": 28,
+      "root": 1224736839,
+      "seed": 1061761189,
+      "target": 1592641784
+    },
+    {
+      "a": 36,
+      "descent": 37,
+      "pruned_slots": 1,
+      "q": 23,
+      "root": 1342177383,
+      "seed": 1225822737,
+      "target": 1838734106
+    },
+    {
+      "a": 41,
+      "descent": 42,
+      "pruned_slots": 1,
+      "q": 26,
+      "root": 1346371611,
+      "seed": 1037520025,
+      "target": 1556280038
+    },
+    {
+      "a": 36,
+      "descent": 39,
+      "pruned_slots": 3,
+      "q": 23,
+      "root": 1358954567,
+      "seed": 1241145491,
+      "target": 1861718237
+    },
+    {
+      "a": 60,
+      "descent": 61,
+      "pruned_slots": 1,
+      "q": 38,
+      "root": 1409286215,
+      "seed": 1100818921,
+      "target": 1651228382
+    },
+    {
+      "a": 38,
+      "descent": 43,
+      "pruned_slots": 5,
+      "q": 24,
+      "root": 1610612767,
+      "seed": 1103240399,
+      "target": 1654860599
+    },
+    {
+      "a": 44,
+      "descent": 45,
+      "pruned_slots": 1,
+      "q": 28,
+      "root": 1610612783,
+      "seed": 1396288645,
+      "target": 2094432968
+    },
+    {
+      "a": 41,
+      "descent": 42,
+      "pruned_slots": 1,
+      "q": 26,
+      "root": 1610612839,
+      "seed": 1241145505,
+      "target": 1861718258
+    },
+    {
+      "a": 52,
+      "descent": 53,
+      "pruned_slots": 1,
+      "q": 33,
+      "root": 1611661339,
+      "seed": 1326246225,
+      "target": 1989369338
+    },
+    {
+      "a": 41,
+      "descent": 50,
+      "pruned_slots": 9,
+      "q": 26,
+      "root": 1627390023,
+      "seed": 1254074079,
+      "target": 1881111119
+    },
+    {
+      "a": 36,
+      "descent": 37,
+      "pruned_slots": 1,
+      "q": 23,
+      "root": 1879048263,
+      "seed": 1716151765,
+      "target": 2574227648
+    },
+    {
+      "a": 47,
+      "descent": 51,
+      "pruned_slots": 4,
+      "q": 30,
+      "root": 2147500199,
+      "seed": 2094449047,
+      "target": 3141673571
+    },
+    {
+      "a": 41,
+      "descent": 42,
+      "pruned_slots": 1,
+      "q": 26,
+      "root": 2147549511,
+      "seed": 1654911321,
+      "target": 2482366982
+    },
+    {
+      "a": 36,
+      "descent": 37,
+      "pruned_slots": 1,
+      "q": 23,
+      "root": 2147614751,
+      "seed": 1961435965,
+      "target": 2942153948
+    },
+    {
+      "a": 36,
+      "descent": 39,
+      "pruned_slots": 3,
+      "q": 23,
+      "root": 2147622939,
+      "seed": 1961443443,
+      "target": 2942165165
+    },
+    {
+      "a": 63,
+      "descent": 65,
+      "pruned_slots": 2,
+      "q": 40,
+      "root": 2147811355,
+      "seed": 1887406027,
+      "target": 2831109041
+    },
+    {
+      "a": 60,
+      "descent": 61,
+      "pruned_slots": 1,
+      "q": 38,
+      "root": 2147876935,
+      "seed": 1677745473,
+      "target": 2516618210
+    },
+    {
+      "a": 38,
+      "descent": 42,
+      "pruned_slots": 4,
+      "q": 24,
+      "root": 2148270151,
+      "seed": 1471525911,
+      "target": 2207288867
+    },
+    {
+      "a": 55,
+      "descent": 56,
+      "pruned_slots": 1,
+      "q": 35,
+      "root": 2148597831,
+      "seed": 1989106461,
+      "target": 2983659692
+    },
+    {
+      "a": 38,
+      "descent": 39,
+      "pruned_slots": 1,
+      "q": 24,
+      "root": 2148663367,
+      "seed": 1471795257,
+      "target": 2207692886
+    },
+    {
+      "a": 47,
+      "descent": 53,
+      "pruned_slots": 6,
+      "q": 30,
+      "root": 2149056583,
+      "seed": 2095966983,
+      "target": 3143950475
+    },
+    {
+      "a": 52,
+      "descent": 59,
+      "pruned_slots": 7,
+      "q": 33,
+      "root": 2149580891,
+      "seed": 1768903599,
+      "target": 2653355399
+    },
+    {
+      "a": 44,
+      "descent": 45,
+      "pruned_slots": 1,
+      "q": 28,
+      "root": 2150105159,
+      "seed": 1863990805,
+      "target": 2795986208
+    },
+    {
+      "a": 47,
+      "descent": 48,
+      "pruned_slots": 1,
+      "q": 30,
+      "root": 2151677999,
+      "seed": 2098523641,
+      "target": 3147785462
+    },
+    {
+      "a": 36,
+      "descent": 39,
+      "pruned_slots": 3,
+      "q": 23,
+      "root": 2155937863,
+      "seed": 1969037539,
+      "target": 2953556309
+    },
+    {
+      "a": 36,
+      "descent": 39,
+      "pruned_slots": 3,
+      "q": 23,
+      "root": 2160066587,
+      "seed": 1972808339,
+      "target": 2959212509
+    },
+    {
+      "a": 66,
+      "descent": 67,
+      "pruned_slots": 1,
+      "q": 42,
+      "root": 2168455195,
+      "seed": 2143740333,
+      "target": 3215610500
+    },
+    {
+      "a": 41,
+      "descent": 43,
+      "pruned_slots": 2,
+      "q": 26,
+      "root": 2181038111,
+      "seed": 1680717787,
+      "target": 2521076681
+    },
+    {
+      "a": 66,
+      "descent": 70,
+      "pruned_slots": 4,
+      "q": 42,
+      "root": 2181038127,
+      "seed": 2156179851,
+      "target": 3234269777
+    },
+    {
+      "a": 74,
+      "descent": 78,
+      "pruned_slots": 4,
+      "q": 47,
+      "root": 2181169179,
+      "seed": 2046809323,
+      "target": 3070213985
+    },
+    {
+      "a": 41,
+      "descent": 43,
+      "pruned_slots": 2,
+      "q": 26,
+      "root": 2183135259,
+      "seed": 1682333859,
+      "target": 2523500789
+    },
+    {
+      "a": 44,
+      "descent": 45,
+      "pruned_slots": 1,
+      "q": 28,
+      "root": 2214592603,
+      "seed": 1919896909,
+      "target": 2879845364
+    },
+    {
+      "a": 41,
+      "descent": 53,
+      "pruned_slots": 12,
+      "q": 26,
+      "root": 2214592615,
+      "seed": 1706575039,
+      "target": 2559862559
+    },
+    {
+      "a": 44,
+      "descent": 45,
+      "pruned_slots": 1,
+      "q": 28,
+      "root": 2214658075,
+      "seed": 1919953669,
+      "target": 2879930504
+    },
+    {
+      "a": 101,
+      "descent": 102,
+      "pruned_slots": 1,
+      "q": 64,
+      "root": 2218786843,
+      "seed": 2003341849,
+      "target": 3005012774
+    },
+    {
+      "a": 38,
+      "descent": 39,
+      "pruned_slots": 1,
+      "q": 24,
+      "root": 2231369755,
+      "seed": 1528447625,
+      "target": 2292671438
+    },
+    {
+      "a": 38,
+      "descent": 40,
+      "pruned_slots": 2,
+      "q": 24,
+      "root": 2281701467,
+      "seed": 1562923931,
+      "target": 2344385897
+    },
+    {
+      "a": 44,
+      "descent": 46,
+      "pruned_slots": 2,
+      "q": 28,
+      "root": 2282749979,
+      "seed": 1978984587,
+      "target": 2968476881
+    },
+    {
+      "a": 55,
+      "descent": 62,
+      "pruned_slots": 7,
+      "q": 35,
+      "root": 2283798555,
+      "seed": 2114271175,
+      "target": 3171406763
+    },
+    {
+      "a": 36,
+      "descent": 39,
+      "pruned_slots": 3,
+      "q": 23,
+      "root": 2298478619,
+      "seed": 2099221299,
+      "target": 3148831949
+    },
+    {
+      "a": 47,
+      "descent": 50,
+      "pruned_slots": 3,
+      "q": 30,
+      "root": 2415919195,
+      "seed": 2356237107,
+      "target": 3534355661
+    },
+    {
+      "a": 41,
+      "descent": 42,
+      "pruned_slots": 1,
+      "q": 26,
+      "root": 2418016283,
+      "seed": 1863334233,
+      "target": 2795001350
+    },
+    {
+      "a": 44,
+      "descent": 70,
+      "pruned_slots": 26,
+      "q": 28,
+      "root": 2684354651,
+      "seed": 2327147751,
+      "target": 3490721627
+    },
+    {
+      "a": 60,
+      "descent": 61,
+      "pruned_slots": 1,
+      "q": 38,
+      "root": 2685403163,
+      "seed": 2097616917,
+      "target": 3146425376
+    },
+    {
+      "a": 57,
+      "descent": 59,
+      "pruned_slots": 2,
+      "q": 36,
+      "root": 2686451739,
+      "seed": 1865276427,
+      "target": 2797914641
+    },
+    {
+      "a": 74,
+      "descent": 75,
+      "pruned_slots": 1,
+      "q": 47,
+      "root": 2717909019,
+      "seed": 2550486029,
+      "target": 3825729044
+    },
+    {
+      "a": 44,
+      "descent": 48,
+      "pruned_slots": 4,
+      "q": 28,
+      "root": 2818572315,
+      "seed": 2443505079,
+      "target": 3665257619
+    },
+    {
+      "a": 44,
+      "descent": 58,
+      "pruned_slots": 14,
+      "q": 28,
+      "root": 3221225519,
+      "seed": 2792577247,
+      "target": 4188865871
+    },
+    {
+      "a": 66,
+      "descent": 70,
+      "pruned_slots": 4,
+      "q": 42,
+      "root": 3222274119,
+      "seed": 3185548407,
+      "target": 4778322611
+    },
+    {
+      "a": 41,
+      "descent": 42,
+      "pruned_slots": 1,
+      "q": 26,
+      "root": 3223322651,
+      "seed": 2483906945,
+      "target": 3725860418
+    },
+    {
+      "a": 41,
+      "descent": 50,
+      "pruned_slots": 9,
+      "q": 26,
+      "root": 3238002759,
+      "seed": 2495219503,
+      "target": 3742829255
+    },
+    {
+      "a": 44,
+      "descent": 50,
+      "pruned_slots": 6,
+      "q": 28,
+      "root": 3254779931,
+      "seed": 2821666575,
+      "target": 4232499863
+    },
+    {
+      "a": 41,
+      "descent": 42,
+      "pruned_slots": 1,
+      "q": 26,
+      "root": 4294975591,
+      "seed": 3309727525,
+      "target": 4964591288
+    },
+    {
+      "a": 68,
+      "descent": 69,
+      "pruned_slots": 1,
+      "q": 43,
+      "root": 4295229487,
+      "seed": 3184706113,
+      "target": 4777059170
+    },
+    {
+      "a": 57,
+      "descent": 59,
+      "pruned_slots": 2,
+      "q": 36,
+      "root": 4295295003,
+      "seed": 2982340011,
+      "target": 4473510017
+    },
+    {
+      "a": 41,
+      "descent": 42,
+      "pruned_slots": 1,
+      "q": 26,
+      "root": 4295524423,
+      "seed": 3310150457,
+      "target": 4965225686
+    },
+    {
+      "a": 60,
+      "descent": 62,
+      "pruned_slots": 2,
+      "q": 38,
+      "root": 4296081479,
+      "seed": 3355746843,
+      "target": 5033620265
+    },
+    {
+      "a": 38,
+      "descent": 40,
+      "pruned_slots": 2,
+      "q": 24,
+      "root": 4297588807,
+      "seed": 2943770027,
+      "target": 4415655041
+    },
+    {
+      "a": 60,
+      "descent": 61,
+      "pruned_slots": 1,
+      "q": 38,
+      "root": 4299169819,
+      "seed": 3358159201,
+      "target": 5037238802
+    },
+    {
+      "a": 41,
+      "descent": 42,
+      "pruned_slots": 1,
+      "q": 26,
+      "root": 4303421511,
+      "seed": 3316235989,
+      "target": 4974353984
+    },
+    {
+      "a": 60,
+      "descent": 61,
+      "pruned_slots": 1,
+      "q": 38,
+      "root": 4311744543,
+      "seed": 3367981545,
+      "target": 5051972318
+    },
+    {
+      "a": 49,
+      "descent": 51,
+      "pruned_slots": 2,
+      "q": 31,
+      "root": 4312006683,
+      "seed": 3154113195,
+      "target": 4731169793
+    },
+    {
+      "a": 36,
+      "descent": 43,
+      "pruned_slots": 7,
+      "q": 23,
+      "root": 4328521759,
+      "seed": 3953278047,
+      "target": 5929917071
+    },
+    {
+      "a": 36,
+      "descent": 37,
+      "pruned_slots": 1,
+      "q": 23,
+      "root": 4328521831,
+      "seed": 3953278113,
+      "target": 5929917170
+    },
+    {
+      "a": 38,
+      "descent": 40,
+      "pruned_slots": 2,
+      "q": 24,
+      "root": 4328652827,
+      "seed": 2965048315,
+      "target": 4447572473
+    },
+    {
+      "a": 36,
+      "descent": 54,
+      "pruned_slots": 18,
+      "q": 23,
+      "root": 4362076263,
+      "seed": 3983923679,
+      "target": 5975885519
+    },
+    {
+      "a": 36,
+      "descent": 37,
+      "pruned_slots": 1,
+      "q": 23,
+      "root": 4362141723,
+      "seed": 3983983465,
+      "target": 5975975198
+    },
+    {
+      "a": 112,
+      "descent": 119,
+      "pruned_slots": 7,
+      "q": 71,
+      "root": 4362207303,
+      "seed": 4205954911,
+      "target": 6308932367
+    },
+    {
+      "a": 90,
+      "descent": 97,
+      "pruned_slots": 7,
+      "q": 57,
+      "root": 4363124763,
+      "seed": 3689081775,
+      "target": 5533622663
+    },
+    {
+      "a": 41,
+      "descent": 51,
+      "pruned_slots": 10,
+      "q": 26,
+      "root": 4366270491,
+      "seed": 3364667695,
+      "target": 5047001543
+    },
+    {
+      "a": 36,
+      "descent": 37,
+      "pruned_slots": 1,
+      "q": 23,
+      "root": 4429185055,
+      "seed": 4045214745,
+      "target": 6067822118
+    },
+    {
+      "a": 71,
+      "descent": 77,
+      "pruned_slots": 6,
+      "q": 45,
+      "root": 4430233627,
+      "seed": 3695405839,
+      "target": 5543108759
+    },
+    {
+      "a": 38,
+      "descent": 64,
+      "pruned_slots": 26,
+      "q": 24,
+      "root": 4431282203,
+      "seed": 3035347567,
+      "target": 4553021351
+    },
+    {
+      "a": 47,
+      "descent": 48,
+      "pruned_slots": 1,
+      "q": 30,
+      "root": 4462739483,
+      "seed": 4352493405,
+      "target": 6528740108
+    },
+    {
+      "a": 44,
+      "descent": 45,
+      "pruned_slots": 1,
+      "q": 28,
+      "root": 4496293915,
+      "seed": 3897972373,
+      "target": 5846958560
+    },
+    {
+      "a": 38,
+      "descent": 39,
+      "pruned_slots": 1,
+      "q": 24,
+      "root": 4563402783,
+      "seed": 3125847757,
+      "target": 4688771636
+    },
+    {
+      "a": 44,
+      "descent": 48,
+      "pruned_slots": 4,
+      "q": 28,
+      "root": 4563533851,
+      "seed": 3956264695,
+      "target": 5934397043
+    },
+    {
+      "a": 38,
+      "descent": 64,
+      "pruned_slots": 26,
+      "q": 24,
+      "root": 4563533895,
+      "seed": 3125937567,
+      "target": 4688906351
+    },
+    {
+      "a": 41,
+      "descent": 42,
+      "pruned_slots": 1,
+      "q": 26,
+      "root": 4567597083,
+      "seed": 3519810873,
+      "target": 5279716310
+    },
+    {
+      "a": 57,
+      "descent": 58,
+      "pruned_slots": 1,
+      "q": 36,
+      "root": 4697620551,
+      "seed": 3261685569,
+      "target": 4892528354
+    },
+    {
+      "a": 41,
+      "descent": 42,
+      "pruned_slots": 1,
+      "q": 26,
+      "root": 4831838239,
+      "seed": 3723436297,
+      "target": 5585154446
+    },
+    {
+      "a": 36,
+      "descent": 37,
+      "pruned_slots": 1,
+      "q": 23,
+      "root": 4848615451,
+      "seed": 4428284317,
+      "target": 6642426476
+    },
+    {
+      "a": 36,
+      "descent": 48,
+      "pruned_slots": 12,
+      "q": 23,
+      "root": 4966056007,
+      "seed": 4535543839,
+      "target": 6803315759
+    },
+    {
+      "a": 41,
+      "descent": 42,
+      "pruned_slots": 1,
+      "q": 26,
+      "root": 5100273691,
+      "seed": 3930293865,
+      "target": 5895440798
+    },
+    {
+      "a": 41,
+      "descent": 43,
+      "pruned_slots": 2,
+      "q": 26,
+      "root": 5368709167,
+      "seed": 4137151451,
+      "target": 6205727177
+    },
+    {
+      "a": 55,
+      "descent": 59,
+      "pruned_slots": 4,
+      "q": 35,
+      "root": 5368709211,
+      "seed": 4970187543,
+      "target": 7455281315
+    },
+    {
+      "a": 36,
+      "descent": 37,
+      "pruned_slots": 1,
+      "q": 23,
+      "root": 5369757767,
+      "seed": 4904248305,
+      "target": 7356372458
+    },
+    {
+      "a": 41,
+      "descent": 46,
+      "pruned_slots": 5,
+      "q": 26,
+      "root": 5435818055,
+      "seed": 4188865863,
+      "target": 6283298795
+    },
+    {
+      "a": 141,
+      "descent": 143,
+      "pruned_slots": 2,
+      "q": 89,
+      "root": 5637144603,
+      "seed": 3922204179,
+      "target": 5883306269
+    },
+    {
+      "a": 55,
+      "descent": 56,
+      "pruned_slots": 1,
+      "q": 35,
+      "root": 5637144647,
+      "seed": 5218696897,
+      "target": 7828045346
+    },
+    {
+      "a": 38,
+      "descent": 39,
+      "pruned_slots": 1,
+      "q": 24,
+      "root": 6442450991,
+      "seed": 4412961541,
+      "target": 6619442312
+    },
+    {
+      "a": 49,
+      "descent": 50,
+      "pruned_slots": 1,
+      "q": 31,
+      "root": 6442582043,
+      "seed": 4712569929,
+      "target": 7068854894
+    },
+    {
+      "a": 36,
+      "descent": 37,
+      "pruned_slots": 1,
+      "q": 23,
+      "root": 6443499547,
+      "seed": 5884906377,
+      "target": 8827359566
+    },
+    {
+      "a": 57,
+      "descent": 58,
+      "pruned_slots": 1,
+      "q": 36,
+      "root": 6446645275,
+      "seed": 4476080949,
+      "target": 6714121424
+    },
+    {
+      "a": 38,
+      "descent": 39,
+      "pruned_slots": 1,
+      "q": 24,
+      "root": 6459228231,
+      "seed": 4424453645,
+      "target": 6636680468
+    },
+    {
+      "a": 36,
+      "descent": 37,
+      "pruned_slots": 1,
+      "q": 23,
+      "root": 6476005403,
+      "seed": 5914594269,
+      "target": 8871891404
+    },
+    {
+      "a": 38,
+      "descent": 40,
+      "pruned_slots": 2,
+      "q": 24,
+      "root": 6509559879,
+      "seed": 4458929907,
+      "target": 6688394861
+    },
+    {
+      "a": 44,
+      "descent": 45,
+      "pruned_slots": 1,
+      "q": 28,
+      "root": 6576668699,
+      "seed": 5701511817,
+      "target": 8552267726
+    },
+    {
+      "a": 36,
+      "descent": 37,
+      "pruned_slots": 1,
+      "q": 23,
+      "root": 8589939739,
+      "seed": 7845269605,
+      "target": 11767904408
+    },
+    {
+      "a": 38,
+      "descent": 39,
+      "pruned_slots": 1,
+      "q": 24,
+      "root": 8589940763,
+      "seed": 5883952905,
+      "target": 8825929358
+    },
+    {
+      "a": 49,
+      "descent": 50,
+      "pruned_slots": 1,
+      "q": 31,
+      "root": 8589951143,
+      "seed": 6283310817,
+      "target": 9424966226
+    },
+    {
+      "a": 49,
+      "descent": 51,
+      "pruned_slots": 2,
+      "q": 31,
+      "root": 8589967407,
+      "seed": 6283322715,
+      "target": 9424984073
+    },
+    {
+      "a": 41,
+      "descent": 42,
+      "pruned_slots": 1,
+      "q": 26,
+      "root": 8590000455,
+      "seed": 6619493017,
+      "target": 9929239526
+    },
+    {
+      "a": 36,
+      "descent": 37,
+      "pruned_slots": 1,
+      "q": 23,
+      "root": 8590131227,
+      "seed": 7845444493,
+      "target": 11768166740
+    },
+    {
+      "a": 38,
+      "descent": 39,
+      "pruned_slots": 1,
+      "q": 24,
+      "root": 8590196839,
+      "seed": 5884128313,
+      "target": 8826192470
+    },
+    {
+      "a": 49,
+      "descent": 61,
+      "pruned_slots": 12,
+      "q": 31,
+      "root": 8590197787,
+      "seed": 6283491231,
+      "target": 9425236847
+    },
+    {
+      "a": 36,
+      "descent": 37,
+      "pruned_slots": 1,
+      "q": 23,
+      "root": 8590327879,
+      "seed": 7845624097,
+      "target": 11768436146
+    },
+    {
+      "a": 41,
+      "descent": 42,
+      "pruned_slots": 1,
+      "q": 26,
+      "root": 8590458911,
+      "seed": 6619846305,
+      "target": 9929769458
+    },
+    {
+      "a": 36,
+      "descent": 39,
+      "pruned_slots": 3,
+      "q": 23,
+      "root": 8590589979,
+      "seed": 7845863475,
+      "target": 11768795213
+    },
+    {
+      "a": 44,
+      "descent": 48,
+      "pruned_slots": 4,
+      "q": 28,
+      "root": 8590590023,
+      "seed": 7447440759,
+      "target": 11171161139
+    },
+    {
+      "a": 103,
+      "descent": 113,
+      "pruned_slots": 10,
+      "q": 65,
+      "root": 8591048775,
+      "seed": 5817641151,
+      "target": 8726461727
+    },
+    {
+      "a": 44,
+      "descent": 46,
+      "pruned_slots": 2,
+      "q": 28,
+      "root": 8591507527,
+      "seed": 7448236171,
+      "target": 11172354257
+    },
+    {
+      "a": 74,
+      "descent": 75,
+      "pruned_slots": 1,
+      "q": 47,
+      "root": 8594128927,
+      "seed": 8064731229,
+      "target": 12097096844
+    },
+    {
+      "a": 36,
+      "descent": 39,
+      "pruned_slots": 3,
+      "q": 23,
+      "root": 8606711839,
+      "seed": 7860587715,
+      "target": 11790881573
+    },
+    {
+      "a": 41,
+      "descent": 48,
+      "pruned_slots": 7,
+      "q": 26,
+      "root": 8607760411,
+      "seed": 6633178919,
+      "target": 9949768379
+    },
+    {
+      "a": 38,
+      "descent": 40,
+      "pruned_slots": 2,
+      "q": 24,
+      "root": 8623489127,
+      "seed": 5906932923,
+      "target": 8860399385
+    },
+    {
+      "a": 36,
+      "descent": 40,
+      "pruned_slots": 4,
+      "q": 23,
+      "root": 8631877703,
+      "seed": 7883571927,
+      "target": 11825357891
+    },
+    {
+      "a": 74,
+      "descent": 75,
+      "pruned_slots": 1,
+      "q": 47,
+      "root": 8673820699,
+      "seed": 8139513993,
+      "target": 12209270990
+    },
+    {
+      "a": 38,
+      "descent": 39,
+      "pruned_slots": 1,
+      "q": 24,
+      "root": 8724152351,
+      "seed": 5975885397,
+      "target": 8963828096
+    },
+    {
+      "a": 63,
+      "descent": 64,
+      "pruned_slots": 1,
+      "q": 40,
+      "root": 8725200967,
+      "seed": 7667338585,
+      "target": 11501007878
+    },
+    {
+      "a": 60,
+      "descent": 64,
+      "pruned_slots": 4,
+      "q": 38,
+      "root": 8858370095,
+      "seed": 6919432887,
+      "target": 10379149331
+    },
+    {
+      "a": 60,
+      "descent": 61,
+      "pruned_slots": 1,
+      "q": 38,
+      "root": 8858370139,
+      "seed": 6919432921,
+      "target": 10379149382
+    },
+    {
+      "a": 82,
+      "descent": 89,
+      "pruned_slots": 7,
+      "q": 52,
+      "root": 8891924507,
+      "seed": 7920454599,
+      "target": 11880681899
+    },
+    {
+      "a": 44,
+      "descent": 51,
+      "pruned_slots": 7,
+      "q": 28,
+      "root": 9126805595,
+      "seed": 7912302159,
+      "target": 11868453239
+    },
+    {
+      "a": 52,
+      "descent": 65,
+      "pruned_slots": 13,
+      "q": 33,
+      "root": 9126805607,
+      "seed": 7510505575,
+      "target": 11265758363
+    },
+    {
+      "a": 36,
+      "descent": 37,
+      "pruned_slots": 1,
+      "q": 23,
+      "root": 9143582791,
+      "seed": 8350916809,
+      "target": 12526375214
+    },
+    {
+      "a": 49,
+      "descent": 51,
+      "pruned_slots": 2,
+      "q": 31,
+      "root": 9160359963,
+      "seed": 6700549035,
+      "target": 10050823553
+    },
+    {
+      "a": 38,
+      "descent": 40,
+      "pruned_slots": 2,
+      "q": 24,
+      "root": 9261023259,
+      "seed": 6343632187,
+      "target": 9515448281
+    },
+    {
+      "a": 38,
+      "descent": 39,
+      "pruned_slots": 1,
+      "q": 24,
+      "root": 9395240987,
+      "seed": 6435568885,
+      "target": 9653353328
+    },
+    {
+      "a": 49,
+      "descent": 50,
+      "pruned_slots": 1,
+      "q": 31,
+      "root": 9664725019,
+      "seed": 7069478073,
+      "target": 10604217110
+    },
+    {
+      "a": 38,
+      "descent": 42,
+      "pruned_slots": 4,
+      "q": 24,
+      "root": 9664725063,
+      "seed": 6620160567,
+      "target": 9930240851
+    },
+    {
+      "a": 38,
+      "descent": 45,
+      "pruned_slots": 7,
+      "q": 24,
+      "root": 9667870747,
+      "seed": 6622315303,
+      "target": 9933472955
+    },
+    {
+      "a": 38,
+      "descent": 56,
+      "pruned_slots": 18,
+      "q": 24,
+      "root": 9680453703,
+      "seed": 6630934399,
+      "target": 9946401599
+    },
+    {
+      "a": 55,
+      "descent": 56,
+      "pruned_slots": 1,
+      "q": 35,
+      "root": 9797894171,
+      "seed": 9070592133,
+      "target": 13605888200
+    },
+    {
+      "a": 36,
+      "descent": 37,
+      "pruned_slots": 1,
+      "q": 23,
+      "root": 10737418331,
+      "seed": 9806581213,
+      "target": 14709871820
+    },
+    {
+      "a": 95,
+      "descent": 96,
+      "pruned_slots": 1,
+      "q": 60,
+      "root": 10737418343,
+      "seed": 7660097725,
+      "target": 11490146588
+    },
+    {
+      "a": 38,
+      "descent": 39,
+      "pruned_slots": 1,
+      "q": 24,
+      "root": 10738466843,
+      "seed": 7355654121,
+      "target": 11033481182
+    },
+    {
+      "a": 38,
+      "descent": 39,
+      "pruned_slots": 1,
+      "q": 24,
+      "root": 10754195483,
+      "seed": 7366427953,
+      "target": 11049641930
+    },
+    {
+      "a": 76,
+      "descent": 80,
+      "pruned_slots": 4,
+      "q": 48,
+      "root": 10770972699,
+      "seed": 7580611191,
+      "target": 11370916787
+    },
+    {
+      "a": 36,
+      "descent": 39,
+      "pruned_slots": 3,
+      "q": 23,
+      "root": 10871636039,
+      "seed": 9929163459,
+      "target": 14893745189
+    },
+    {
+      "a": 49,
+      "descent": 50,
+      "pruned_slots": 1,
+      "q": 31,
+      "root": 11005853767,
+      "seed": 8050476525,
+      "target": 12075714788
+    },
+    {
+      "a": 36,
+      "descent": 39,
+      "pruned_slots": 3,
+      "q": 23,
+      "root": 11811160091,
+      "seed": 10787239267,
+      "target": 16180858901
+    },
+    {
+      "a": 36,
+      "descent": 43,
+      "pruned_slots": 7,
+      "q": 23,
+      "root": 12884901919,
+      "seed": 11767897383,
+      "target": 17651846075
+    },
+    {
+      "a": 44,
+      "descent": 45,
+      "pruned_slots": 1,
+      "q": 28,
+      "root": 12884901979,
+      "seed": 11170308897,
+      "target": 16755463346
+    },
+    {
+      "a": 49,
+      "descent": 51,
+      "pruned_slots": 2,
+      "q": 31,
+      "root": 13019119643,
+      "seed": 9523124627,
+      "target": 14284686941
+    },
+    {
+      "a": 60,
+      "descent": 62,
+      "pruned_slots": 2,
+      "q": 38,
+      "root": 13019119687,
+      "seed": 10169469547,
+      "target": 15254204321
+    },
+    {
+      "a": 38,
+      "descent": 43,
+      "pruned_slots": 5,
+      "q": 24,
+      "root": 13153337371,
+      "seed": 9009796431,
+      "target": 13514694647
+    },
+    {
+      "a": 38,
+      "descent": 40,
+      "pruned_slots": 2,
+      "q": 24,
+      "root": 13421772827,
+      "seed": 9193669827,
+      "target": 13790504741
+    },
+    {
+      "a": 41,
+      "descent": 42,
+      "pruned_slots": 1,
+      "q": 26,
+      "root": 13958643739,
+      "seed": 10756593697,
+      "target": 16134890546
+    },
+    {
+      "a": 49,
+      "descent": 51,
+      "pruned_slots": 2,
+      "q": 31,
+      "root": 15032385607,
+      "seed": 10995772795,
+      "target": 16493659193
+    }
+  ],
+  "first": 34,
+  "pruned_slots": 586,
+  "retained_weight": 7,
+  "roots": 493
+}

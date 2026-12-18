@@ -1,0 +1,75 @@
+{
+  "track": "Track B with near-Goldie phase-2 head",
+  "E_target": 86,
+  "bits_saved_vs_lau": 77,
+  "j0": 492,
+  "D0": "36721121770794361181700096",
+  "delta_j0": "4487321080391070936403751",
+  "d0": "41208442851185432118103847",
+  "log2_d0_enclosure": [
+    "85.091142",
+    "85.091143"
+  ],
+  "log2_317_200_d0_enclosure": [
+    "85.755625",
+    "85.755626"
+  ],
+  "headline_inequality_verified": true,
+  "window": {
+    "y_star": 4412,
+    "interval": "(19/32, 20/32]",
+    "width": "1/32",
+    "M0_eff_lo_dec": "0.08520166"
+  },
+  "fix3_prephase": {
+    "full_pre_def_sum_ub": "3.0075e-19",
+    "def_glob_ub": "1.0567e-10",
+    "loss_M0_ub": "6.9328e-7",
+    "Delta_tot": "58956408716291",
+    "direct_s_j0_ge_4_pow_delta_j0": true,
+    "direct_16_2_tail_lt_2_neg10000": true
+  },
+  "phase2": {
+    "R_prop_steps": 160,
+    "g_prop": "28/25",
+    "alpha_0_ub": "0.03542091",
+    "sum_alpha_ub": "0.47558120",
+    "sum_beta_ub": "1.3009e-5",
+    "c_at_J1_lo": "0.00568971",
+    "d_prev_at_J1_ub": "1.4363e-7",
+    "d_J1_bit_length": 109
+  },
+  "fix6_phase3_tail": {
+    "M_Delta": 201,
+    "r_alpha_ub": "0.98822917",
+    "r_beta_ub": "0.99658971",
+    "alpha_tail_sum_ub": "1.5169e-8",
+    "beta_tail_sum_ub": "2.4440e-7",
+    "d_tilde_0_ub": "2.9318e-7",
+    "ode_tail_side_conditions_verified": true,
+    "c_final_lo": "0.00560378",
+    "Z_final_lo": "3.1402e-5",
+    "Z_final_gt_2_neg28": true
+  },
+  "fix4_prop_6_11": {
+    "J1": 652,
+    "Jc": 45652,
+    "R_Jc": 844,
+    "log2_delta_Jc_lo": "754.0401",
+    "log2_cap_term_ub": "-68.8553",
+    "log2_cap_term_smooth_ub": "-68.0696",
+    "log2_Mo_term_ub": "-258.3527",
+    "log2_deg6_term_ub": "-3631.9260",
+    "log2_total_T_Jc_smooth_ub": "-68.0696",
+    "cap_step_ratio_ub": "0.997605",
+    "Mo_step_ratio_ub": "0.991436",
+    "deg6_step_ratio_ub": "0.951494",
+    "lt_2_neg29_for_all_j_ge_Jc": true
+  },
+  "fix5_section_8_and_downstream": {
+    "repaired_lemma_8_1_2_all_j_ge_Jc": true,
+    "lemma_6_8_ratio_closed_ub": "5.457e-110",
+    "prop_7_4_B_Jc_bit_length": 761,
+    "prop_7_4_verified": true
+  }
+}

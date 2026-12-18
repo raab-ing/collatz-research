@@ -1,0 +1,494 @@
+{
+  "schema": "cst-critical-spectrum-sample/v1",
+  "seed": 149,
+  "samples_per_length": 30,
+  "rows": [
+    {
+      "length": 27,
+      "crossing_weight": 17,
+      "critical_population": "312455",
+      "samples": [
+        {
+          "frequency": "9543891",
+          "critical_normalized": 0.9701070349383387,
+          "population_normalized": 0.0017355051813301204
+        },
+        {
+          "frequency": "13167775",
+          "critical_normalized": 0.4891861336993743,
+          "population_normalized": 0.0008751457716457809
+        },
+        {
+          "frequency": "33785389",
+          "critical_normalized": 0.5492613900666529,
+          "population_normalized": 0.000982619395627669
+        },
+        {
+          "frequency": "50628735",
+          "critical_normalized": 0.14512423852579337,
+          "population_normalized": 0.0002596248236815554
+        },
+        {
+          "frequency": "18619687",
+          "critical_normalized": 0.056700188200159055,
+          "population_normalized": 0.0001014356837542402
+        },
+        {
+          "frequency": "18173273",
+          "critical_normalized": 0.322700051370234,
+          "population_normalized": 0.0005773049684194223
+        },
+        {
+          "frequency": "7376649",
+          "critical_normalized": 0.35456218132080053,
+          "population_normalized": 0.0006343057834077773
+        },
+        {
+          "frequency": "2885207",
+          "critical_normalized": 0.2558484704842174,
+          "population_normalized": 0.00045770861376030384
+        },
+        {
+          "frequency": "107808579",
+          "critical_normalized": 0.7714091753712073,
+          "population_normalized": 0.0013800380499945767
+        },
+        {
+          "frequency": "23846237",
+          "critical_normalized": 1.4255106031258271,
+          "population_normalized": 0.002550214511044286
+        },
+        {
+          "frequency": "77578565",
+          "critical_normalized": 0.43372284717928805,
+          "population_normalized": 0.0007759228842091129
+        },
+        {
+          "frequency": "5273609",
+          "critical_normalized": 0.04531210863075196,
+          "population_normalized": 8.106260079915998e-05
+        },
+        {
+          "frequency": "53699047",
+          "critical_normalized": 0.054355016125844466,
+          "population_normalized": 9.724021032759675e-05
+        },
+        {
+          "frequency": "6310909",
+          "critical_normalized": 0.6217315393724452,
+          "population_normalized": 0.0011122672747608867
+        },
+        {
+          "frequency": "8219789",
+          "critical_normalized": 0.18468561926982022,
+          "population_normalized": 0.00033039946894139135
+        },
+        {
+          "frequency": "40502219",
+          "critical_normalized": 0.2472861886581444,
+          "population_normalized": 0.0004423908354760726
+        },
+        {
+          "frequency": "108114673",
+          "critical_normalized": 0.9084935739193252,
+          "population_normalized": 0.0016252797350782271
+        },
+        {
+          "frequency": "13070415",
+          "critical_normalized": 0.22927299331633072,
+          "population_normalized": 0.00041016553174964794
+        },
+        {
+          "frequency": "25231287",
+          "critical_normalized": 0.17648832331797396,
+          "population_normalized": 0.00031573464425199005
+        },
+        {
+          "frequency": "66138621",
+          "critical_normalized": 0.7513110465563809,
+          "population_normalized": 0.0013440828353255187
+        },
+        {
+          "frequency": "18372737",
+          "critical_normalized": 0.09750362071961327,
+          "population_normalized": 0.0001744323387656821
+        },
+        {
+          "frequency": "8610657",
+          "critical_normalized": 0.3562582139806645,
+          "population_normalized": 0.0006373399573317774
+        },
+        {
+          "frequency": "51762093",
+          "critical_normalized": 0.0969631925836799,
+          "population_normalized": 0.00017346552191324212
+        },
+        {
+          "frequency": "11961367",
+          "critical_normalized": 0.7776657880606739,
+          "population_normalized": 0.0013912310249438154
+        },
+        {
+          "frequency": "21141193",
+          "critical_normalized": 0.14213386087201305,
+          "population_normalized": 0.0002542750883169423
+        },
+        {
+          "frequency": "4218727",
+          "critical_normalized": 0.48872550834859557,
+          "population_normalized": 0.0008743217206347713
+        },
+        {
+          "frequency": "54378099",
+          "critical_normalized": 0.39176277054636005,
+          "population_normalized": 0.0007008570123178899
+        },
+        {
+          "frequency": "45996253",
+          "critical_normalized": 0.07786715942059666,
+          "population_normalized": 0.000139303039523359
+        },
+        {
+          "frequency": "63536157",
+          "critical_normalized": 1.5681829253774109,
+          "population_normalized": 0.00280545289771959
+        },
+        {
+          "frequency": "61089335",
+          "critical_normalized": 0.4903873324628426,
+          "population_normalized": 0.0008772946960455912
+        }
+      ],
+      "min_normalized": 0.04531210863075196,
+      "median_normalized": 0.3562582139806645,
+      "max_normalized": 1.5681829253774109,
+      "mean_normalized": 0.44935063652737867,
+      "fraction_below_0.1": 0.2
+    },
+    {
+      "length": 65,
+      "crossing_weight": 41,
+      "critical_population": "6113392816333320",
+      "samples": [
+        {
+          "frequency": "9648405315969626845",
+          "critical_normalized": 0.3997255996856496,
+          "population_normalized": 5.112352741556652e-09
+        },
+        {
+          "frequency": "9354455550361911469",
+          "critical_normalized": 0.12300600283851534,
+          "population_normalized": 1.5732044090594817e-09
+        },
+        {
+          "frequency": "17377566465393801971",
+          "critical_normalized": 0.44166532261301333,
+          "population_normalized": 5.648747352400817e-09
+        },
+        {
+          "frequency": "19530389088530610559",
+          "critical_normalized": 0.028916247801519416,
+          "population_normalized": 3.6982884969060064e-10
+        },
+        {
+          "frequency": "1031846370381940985",
+          "critical_normalized": 0.7997639524919634,
+          "population_normalized": 1.0228705487804311e-08
+        },
+        {
+          "frequency": "25072847453017038985",
+          "critical_normalized": 0.050796786329532315,
+          "population_normalized": 6.496734010988466e-10
+        },
+        {
+          "frequency": "17298125533363288033",
+          "critical_normalized": 0.10625490632516152,
+          "population_normalized": 1.3589636542730202e-09
+        },
+        {
+          "frequency": "13749396712332564953",
+          "critical_normalized": 0.3451037340227558,
+          "population_normalized": 4.41375789326513e-09
+        },
+        {
+          "frequency": "5404111257191526859",
+          "critical_normalized": 0.06846898620554688,
+          "population_normalized": 8.756947506359542e-10
+        },
+        {
+          "frequency": "26732021958314976003",
+          "critical_normalized": 0.12120056471994811,
+          "population_normalized": 1.5501134773742789e-09
+        },
+        {
+          "frequency": "10282604031265193387",
+          "critical_normalized": 0.004440950703211086,
+          "population_normalized": 5.679822988703671e-11
+        },
+        {
+          "frequency": "13378329835916193",
+          "critical_normalized": 0.013622457813051799,
+          "population_normalized": 1.7422654341394044e-10
+        },
+        {
+          "frequency": "4723237392932603991",
+          "critical_normalized": 0.29044179515724566,
+          "population_normalized": 3.7146505225146514e-09
+        },
+        {
+          "frequency": "26549947662982838243",
+          "critical_normalized": 0.17266663256726805,
+          "population_normalized": 2.208346758563431e-09
+        },
+        {
+          "frequency": "1028120134607086725",
+          "critical_normalized": 0.703691385802153,
+          "population_normalized": 8.999970450340386e-09
+        },
+        {
+          "frequency": "30482216102739793473",
+          "critical_normalized": 0.5767640741049564,
+          "population_normalized": 7.37661385160395e-09
+        },
+        {
+          "frequency": "34456039217802378985",
+          "critical_normalized": 0.038445823089612474,
+          "population_normalized": 4.917088353314154e-10
+        },
+        {
+          "frequency": "5768273477673917121",
+          "critical_normalized": 0.2843025716542828,
+          "population_normalized": 3.6361319684588598e-09
+        },
+        {
+          "frequency": "8221414124393467881",
+          "critical_normalized": 0.007528136372536581,
+          "population_normalized": 9.628227127113228e-11
+        },
+        {
+          "frequency": "4330767601680709891",
+          "critical_normalized": 0.07798187486564265,
+          "population_normalized": 9.973613200520982e-10
+        },
+        {
+          "frequency": "18814034349998860653",
+          "critical_normalized": 0.4057889537793786,
+          "population_normalized": 5.1899009520002215e-09
+        },
+        {
+          "frequency": "23952879848805081543",
+          "critical_normalized": 0.008367241529559992,
+          "population_normalized": 1.0701413721451075e-10
+        },
+        {
+          "frequency": "22611866112825199915",
+          "critical_normalized": 0.07489655507244895,
+          "population_normalized": 9.579011425810602e-10
+        },
+        {
+          "frequency": "20173649837338834227",
+          "critical_normalized": 0.0962231399536162,
+          "population_normalized": 1.2306608176456997e-09
+        },
+        {
+          "frequency": "29172432627794755155",
+          "critical_normalized": 0.1170457739122397,
+          "population_normalized": 1.4969751339879996e-09
+        },
+        {
+          "frequency": "27127830702983198551",
+          "critical_normalized": 0.3998664010635155,
+          "population_normalized": 5.11415354268301e-09
+        },
+        {
+          "frequency": "9166739311412816487",
+          "critical_normalized": 0.12254717221204783,
+          "population_normalized": 1.5673361233830676e-09
+        },
+        {
+          "frequency": "32222535864907499915",
+          "critical_normalized": 0.05883047707710589,
+          "population_normalized": 7.524215386974267e-10
+        },
+        {
+          "frequency": "1569021066876291077",
+          "critical_normalized": 0.15432703075493426,
+          "population_normalized": 1.9737895681356098e-09
+        },
+        {
+          "frequency": "36581756465644590675",
+          "critical_normalized": 0.29103596512421215,
+          "population_normalized": 3.7222497517408016e-09
+        }
+      ],
+      "min_normalized": 0.004440950703211086,
+      "median_normalized": 0.12254717221204783,
+      "max_normalized": 0.7997639524919634,
+      "mean_normalized": 0.21279055052142085,
+      "fraction_below_0.1": 0.4
+    },
+    {
+      "length": 149,
+      "crossing_weight": 94,
+      "critical_population": "1851651965537096155939804262166579952960",
+      "samples": [
+        {
+          "frequency": "636193211463055156743721307047314864442241327",
+          "critical_normalized": 0.002710081538390843,
+          "population_normalized": 6.298000306903042e-23
+        },
+        {
+          "frequency": "553203027316414983328261186649681762997839755",
+          "critical_normalized": 0.004469844031288018,
+          "population_normalized": 1.0387539519410863e-22
+        },
+        {
+          "frequency": "492821448771432528086792722104569358441103625",
+          "critical_normalized": 0.0003822352702737728,
+          "population_normalized": 8.882824429418365e-24
+        },
+        {
+          "frequency": "80847174643181838970857636643818224051830911",
+          "critical_normalized": 0.02193868051673304,
+          "population_normalized": 5.098363819321583e-22
+        },
+        {
+          "frequency": "388413265233490300124223473245909879029545911",
+          "critical_normalized": 0.002042084950146879,
+          "population_normalized": 4.745632727487453e-23
+        },
+        {
+          "frequency": "376407160340197318682728630583520588355403205",
+          "critical_normalized": 0.09602189157250403,
+          "population_normalized": 2.2314675555928813e-21
+        },
+        {
+          "frequency": "508296100894505895493271227410673210321429101",
+          "critical_normalized": 0.03983270361059236,
+          "population_normalized": 9.25678345874585e-22
+        },
+        {
+          "frequency": "68019699375002109516668026590031575996750155",
+          "critical_normalized": 0.0005837001212925918,
+          "population_normalized": 1.3564697190708362e-23
+        },
+        {
+          "frequency": "305461285059893950018004714746092410743339377",
+          "critical_normalized": 0.0010178562047386019,
+          "population_normalized": 2.3654117409445914e-23
+        },
+        {
+          "frequency": "385168347913666142299457596426853705463026153",
+          "critical_normalized": 0.02512148063756154,
+          "population_normalized": 5.838019650846532e-22
+        },
+        {
+          "frequency": "603925508490644837055903430222541965127108423",
+          "critical_normalized": 0.0326412771672651,
+          "population_normalized": 7.585556770340069e-22
+        },
+        {
+          "frequency": "243451984123956418762479546671122591337956649",
+          "critical_normalized": 0.040458195089197874,
+          "population_normalized": 9.402142388668002e-22
+        },
+        {
+          "frequency": "562270329139562185996072211686663542076852331",
+          "critical_normalized": 0.926015170992936,
+          "population_normalized": 2.1519809454047862e-20
+        },
+        {
+          "frequency": "577040368838323449328882525835926115566974889",
+          "critical_normalized": 0.6485497669020924,
+          "population_normalized": 1.5071748112112362e-20
+        },
+        {
+          "frequency": "647118573876123415167792918445679952485181531",
+          "critical_normalized": 0.0016242782004170218,
+          "population_normalized": 3.7746851745266625e-23
+        },
+        {
+          "frequency": "244377754291892156131960587070515454782931345",
+          "critical_normalized": 0.005204575641846377,
+          "population_normalized": 1.2094993646985e-22
+        },
+        {
+          "frequency": "14264592516928069992009590258076427970791945",
+          "critical_normalized": 0.04241797010872172,
+          "population_normalized": 9.857577529625082e-22
+        },
+        {
+          "frequency": "128257745803010260757475385814636463481663403",
+          "critical_normalized": 0.006316034172386499,
+          "population_normalized": 1.4677929277256863e-22
+        },
+        {
+          "frequency": "431838935466908179909931357111016474834264593",
+          "critical_normalized": 0.07215550677394991,
+          "population_normalized": 1.6768329563873929e-21
+        },
+        {
+          "frequency": "594359732183122499411803721123189393439542703",
+          "critical_normalized": 0.0020301582865571268,
+          "population_normalized": 4.7179161699283804e-23
+        },
+        {
+          "frequency": "270892687192550908498817660294578303362502055",
+          "critical_normalized": 0.3775922899701544,
+          "population_normalized": 8.77492549367455e-21
+        },
+        {
+          "frequency": "612658891781871877471415572464667569389342125",
+          "critical_normalized": 0.2093690869194355,
+          "population_normalized": 4.865560519103642e-21
+        },
+        {
+          "frequency": "330047742191067478426748300269138498810460517",
+          "critical_normalized": 0.00739997894756932,
+          "population_normalized": 1.7196925266883364e-22
+        },
+        {
+          "frequency": "141145620675702002361145928348194314119152219",
+          "critical_normalized": 0.01699913307539288,
+          "population_normalized": 3.950454767109296e-22
+        },
+        {
+          "frequency": "548436757797698084071106290730969036309563253",
+          "critical_normalized": 0.014090457504909278,
+          "population_normalized": 3.2745031628463406e-22
+        },
+        {
+          "frequency": "471994560994932201367527337342622291493386767",
+          "critical_normalized": 0.023546007706099478,
+          "population_normalized": 5.471893065158743e-22
+        },
+        {
+          "frequency": "210279627654989243004930544838869476022489119",
+          "critical_normalized": 0.19012212796454808,
+          "population_normalized": 4.418277469912413e-21
+        },
+        {
+          "frequency": "504486188422098426368165487806391117529370561",
+          "critical_normalized": 0.03196357249418192,
+          "population_normalized": 7.428063935581975e-22
+        },
+        {
+          "frequency": "391430998979630490455455357536855452369757595",
+          "critical_normalized": 0.1150799974951909,
+          "population_normalized": 2.6743618200264944e-21
+        },
+        {
+          "frequency": "442986171945084141580160358929015033898186655",
+          "critical_normalized": 0.007254075015012848,
+          "population_normalized": 1.68578568665412e-22
+        }
+      ],
+      "min_normalized": 0.0003822352702737728,
+      "median_normalized": 0.023546007706099478,
+      "max_normalized": 0.926015170992936,
+      "mean_normalized": 0.09883167396271288,
+      "fraction_below_0.1": 0.8
+    }
+  ],
+  "seconds": 2.7444472312927246
+}

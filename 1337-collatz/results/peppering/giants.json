@@ -1,0 +1,59 @@
+{
+  "selected": {
+    "input": {
+      "generator": "collatz-decimal-v1",
+      "exponent": 3321928095,
+      "bytes": 415241012,
+      "decimal_digits": 1000000001,
+      "low_bits": 2469,
+      "low_hex": "b38237c7401ad82fea2d634f9e7114daa2d2b1c7ec1b9c0b2ca3d847cd2b7bce8819dfd4cc2b7bb7a9f9d40f4589a40390411a0f01ca099ec0a8c5e676b406294c3cf95a1d0c7cfa2af325dbf7d2c1922dc2688c0daed4c60647d7c1045d870671f5e130027195f5eabca108eb7c03197f13feed84fca92f018856bb3504f63f5daea286a5d5f0cb2e8d664096174876942605410780f06f4c5a55db62f53c9c2de0b0d8abb262d3b7b6f279041c62dabab90b8cc41a8d6676e8b3168664f614df2c1371d01fe6436a61a97fd5b5373492b5ee66f1246a623b9f36805bdcd37514dd57cb1c9a98d6ad9e3e538e97943ebcb49d5585214424d85ed6ac0a28474e785c0ded837a3b863d52f0e5d2a40c2eab2346b7e22c7dadb55f9eb04ecb06ca7a5135d52a2f1c98127f97e696969524164401ca7",
+      "sha256": "0f3722ec2b663ead9d3f93f22ab27f21e9514b6b8aee02c0db939c34d37b6409"
+    },
+    "first_descent": 1740,
+    "replay_block_width": 134217728,
+    "outcome": "reached_one",
+    "odds": 8003983956,
+    "halvings": 16007942522,
+    "delay": 24011926478,
+    "final_halvings": 4,
+    "last": "1",
+    "independent_whole_orbit": {
+      "outcome": "reached_one",
+      "odds": 8003983956,
+      "halvings": 16007942522,
+      "ordinary_steps": 24011926478,
+      "final_halvings": 4,
+      "step_cap": 332192819600,
+      "recoveries": 11,
+      "unrecovered_dip": true,
+      "peak_odd_index": 318,
+      "peak_ordinary_step": 785,
+      "peak_bits": 3321928133,
+      "peak_high64_hex": "91bb3f5525b2e4a2",
+      "peak_mod_18446744073709551557": 11015083088145796808,
+      "peak_mod_18446744073709551533": 15547589364101681755,
+      "bounded_block_halvings": 16007941056,
+      "all_rising_halvings": 0,
+      "seconds": 6503.551171064377
+    }
+  },
+  "control": {
+    "input": {
+      "generator": "collatz-decimal-v1",
+      "exponent": 6643856190,
+      "bytes": 830482024,
+      "decimal_digits": 2000000001,
+      "low_bits": 1,
+      "low_hex": "1",
+      "sha256": "ef89adf6e40cd15e409b0cdc5be66a197191edde3b2f559592bfcaf458ec8721"
+    },
+    "first_descent": 3,
+    "replay_block_width": 268435456,
+    "outcome": "reached_one",
+    "odds": 16008324113,
+    "halvings": 32016449609,
+    "delay": 48024773722,
+    "final_halvings": 4,
+    "last": "1"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "source": "https://arxiv.org/pdf/math/0411140v2",
+  "pdf_sha256": "284979b80aee8a86c688a6c604a800ee2e0aea812aea29673a3084d03300d9c3",
+  "rows": 28,
+  "class_bit_strings": 28,
+  "exact_ratios": 56,
+  "four_place_decimals": 56,
+  "shortcut_steps": 202,
+  "multiplications": 22,
+  "discrepancies": [
+    {
+      "class": [
+        255,
+        512
+      ],
+      "field": "path",
+      "previous": 10965,
+      "printed": 16648,
+      "computed": 16448
+    }
+  ]
+}

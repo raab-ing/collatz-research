@@ -1,0 +1,119 @@
+{
+  "C": 161,
+  "limit": 185,
+  "layer_cap": 100000,
+  "rows": [
+    {
+      "q": 163,
+      "clock": 258,
+      "peak": 11,
+      "visits": 567,
+      "stop": 133,
+      "status": "excluded"
+    },
+    {
+      "q": 165,
+      "clock": 261,
+      "peak": 41,
+      "visits": 1589,
+      "stop": 131,
+      "status": "excluded"
+    },
+    {
+      "q": 166,
+      "clock": 263,
+      "peak": 97,
+      "visits": 3271,
+      "stop": 93,
+      "status": "excluded"
+    },
+    {
+      "q": 168,
+      "clock": 266,
+      "peak": 201,
+      "visits": 5595,
+      "stop": 93,
+      "status": "excluded"
+    },
+    {
+      "q": 170,
+      "clock": 269,
+      "peak": 390,
+      "visits": 9970,
+      "stop": 93,
+      "status": "excluded"
+    },
+    {
+      "q": 171,
+      "clock": 271,
+      "peak": 748,
+      "visits": 17355,
+      "stop": 93,
+      "status": "excluded"
+    },
+    {
+      "q": 173,
+      "clock": 274,
+      "peak": 1408,
+      "visits": 31052,
+      "stop": 93,
+      "status": "excluded"
+    },
+    {
+      "q": 175,
+      "clock": 277,
+      "peak": 2642,
+      "visits": 56976,
+      "stop": 93,
+      "status": "excluded"
+    },
+    {
+      "q": 177,
+      "clock": 280,
+      "peak": 4963,
+      "visits": 107072,
+      "stop": 91,
+      "status": "excluded"
+    },
+    {
+      "q": 178,
+      "clock": 282,
+      "peak": 9326,
+      "visits": 203610,
+      "stop": 80,
+      "status": "excluded"
+    },
+    {
+      "q": 180,
+      "clock": 285,
+      "peak": 17500,
+      "visits": 387198,
+      "stop": 23,
+      "status": "excluded"
+    },
+    {
+      "q": 182,
+      "clock": 288,
+      "peak": 32932,
+      "visits": 735826,
+      "stop": 23,
+      "status": "excluded"
+    },
+    {
+      "q": 183,
+      "clock": 290,
+      "peak": 61964,
+      "visits": 1406722,
+      "stop": 23,
+      "status": "excluded"
+    },
+    {
+      "q": 185,
+      "clock": 293,
+      "peak": 116771,
+      "visits": 197857,
+      "stop": 251,
+      "status": "cap"
+    }
+  ]
+}

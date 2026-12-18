@@ -1,0 +1,1 @@
+{"counts": {"contracting": 0, "hit": 436768, "repeat": 896565, "timeout": 0}, "cycle_minimum_labels": [4, 16], "least_slope_hit": {"denominator": 3, "label": 2, "numerator": 4, "odd_inverses": 1, "steps": 2}, "longest": 358, "max_label": 1333334, "max_steps": 4096}

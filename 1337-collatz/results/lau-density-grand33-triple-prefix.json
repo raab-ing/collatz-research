@@ -1,0 +1,88 @@
+{
+  "propagation": {
+    "name": "H24 Tier 1C with segmented terminal clocks",
+    "D0": "4080000000000",
+    "delta_1": "502656000000",
+    "log2_delta_1_enclosure": [
+      "38.870780",
+      "38.870781"
+    ],
+    "d0": "4582656000000",
+    "q_sel": 13,
+    "y_sel": 481580,
+    "log2_d0_enclosure": [
+      "42.059321",
+      "42.059322"
+    ],
+    "log2_1step_enclosure": [
+      "42.723803",
+      "42.723804"
+    ],
+    "E_1step": 43,
+    "M0_eff_lo": "5.54966e-4",
+    "H0_ub": "7.60176e+2",
+    "eps_A3_lo": "4.22094e-6",
+    "fix_4_1_neg_lc_knots_clamped": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "c_final_lo": "0.000158",
+    "Z_final_lo": "2.49929e-8",
+    "Jc": 1326,
+    "log2_d_Jc_enclosure": [
+      "104.3613",
+      "104.3614"
+    ],
+    "fix_4_2_log2_B_true_ub": "109.758767",
+    "B_bits": 110,
+    "fix_4_3_lemma_6_8_ratio_ub": "1.345e-12",
+    "fix_4_4_T_Jc_ub": "8.388e-13",
+    "fix_4_5_C_acc_ub": "169.8077",
+    "C_acc": 170,
+    "fix_4_5_C_ord_ub": "438.9464",
+    "C_ord": 439,
+    "prop_7_1_linear_excess_ub": "1.399e-13"
+  },
+  "seed": {
+    "tier": "3B",
+    "name": "Greedy W1 with three splits and conductor-shell losses",
+    "L": "4579575000",
+    "k": "3208752306675",
+    "d_crit_range": [
+      1897,
+      3225
+    ],
+    "integer_degree_buckets_including_crossing": 2859,
+    "last_beta_ge_one": "1.000617449923",
+    "first_beta_lt_one": "0.999997840414",
+    "max_margin_k": "3235953748599",
+    "max_margin_lo": "1.03624e+8",
+    "margin_lo": "6.1769e-3",
+    "log2_3_DA_ub": "32.757016",
+    "E_target": 33,
+    "bits_saved_vs_lau": 130,
+    "D_A": "2^(2^(2^33))",
+    "prefix_digits": "3022519461",
+    "net_prefix_credit": "2884803720",
+    "middle_split": "2747744965",
+    "middle_factor_debits_lo_hi": [
+      "3/5",
+      "1/8"
+    ],
+    "wide_factor_debits_lo_hi": [
+      "2",
+      "7/20"
+    ]
+  },
+  "count": {
+    "uniform_log2_addend": 205,
+    "seed_log2_discount": "5085752080182",
+    "terminal_mass_gt": "1/41000000"
+  }
+}

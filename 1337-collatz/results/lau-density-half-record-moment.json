@@ -1,0 +1,8 @@
+{
+  "weighted_record_tail": "550*exp(-2*K/5)",
+  "cubic_shell_charge": "227645222475/32",
+  "weak_endpoint_K": "(341/100)*2^36",
+  "annular_coefficient": 744,
+  "log2_addend": 164,
+  "denominator_improvement_vs_354": "93/10"
+}

@@ -1,0 +1,57 @@
+{
+  "schema": "cst-positive-path-realizer/v1",
+  "rows": [
+    {
+      "length": 5,
+      "weight": 4,
+      "realizer": 27,
+      "endpoint": 71,
+      "endpoint_minus_seed": 44,
+      "strict_positive_positions": 5,
+      "bits_match": true,
+      "failures": []
+    },
+    {
+      "length": 10,
+      "weight": 7,
+      "realizer": 1019,
+      "endpoint": 2180,
+      "endpoint_minus_seed": 1161,
+      "strict_positive_positions": 10,
+      "bits_match": true,
+      "failures": []
+    },
+    {
+      "length": 20,
+      "weight": 13,
+      "realizer": 941051,
+      "endpoint": 1430840,
+      "endpoint_minus_seed": 489789,
+      "strict_positive_positions": 20,
+      "bits_match": true,
+      "failures": []
+    },
+    {
+      "length": 40,
+      "weight": 26,
+      "realizer": 737824103419,
+      "endpoint": 1705711725494,
+      "endpoint_minus_seed": 967887622075,
+      "strict_positive_positions": 40,
+      "bits_match": true,
+      "failures": []
+    },
+    {
+      "length": 80,
+      "weight": 51,
+      "realizer": 552492451323951177423867,
+      "endpoint": 984261927204529335672752,
+      "endpoint_minus_seed": 431769475880578158248885,
+      "strict_positive_positions": 80,
+      "bits_match": true,
+      "failures": []
+    }
+  ],
+  "failures": [],
+  "seconds": 0.000982046127319336
+}

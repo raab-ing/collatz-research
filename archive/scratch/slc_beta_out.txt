@@ -1,0 +1,9 @@
+SL-C extraction: W = q_m/F_leading, fit W=A(1+b m^-1/2 + c m^-1)
+  (b ~ beta(zeta); using z/E[H+] leading profile, c_+ folded into b)
+zeta_t=0.15 n=14  A=0.9888 b=3.9722 c=-43.48 res3=6.79e-03 res2=8.92e-03  zact_range=0.13-0.17
+zeta_t=0.30 n=14  A=0.9961 b=1.8421 c=-15.75 res3=7.60e-04 res2=1.82e-03  zact_range=0.28-0.31
+zeta_t=0.45 n=14  A=1.0047 b=0.6160 c=0.97 res3=6.57e-04 res2=6.40e-04  zact_range=0.43-0.47
+zeta_t=0.60 n=14  A=1.0021 b=0.6045 c=-2.33 res3=3.41e-04 res2=4.39e-04  zact_range=0.58-0.61
+zeta_t=0.80 n=14  A=1.0017 b=0.4601 c=-3.39 res3=6.62e-04 res2=7.37e-04  zact_range=0.77-0.82
+zeta_t=1.00 n=14  A=1.0039 b=0.0914 c=2.02 res3=3.60e-04 res2=4.04e-04  zact_range=0.97-1.01
+zeta_t=1.20 n=14  A=1.0036 b=-0.0290 c=1.62 res3=2.33e-04 res2=3.11e-04  zact_range=1.19-1.22

@@ -1,0 +1,8 @@
+{
+  "m": 32,
+  "bytes": 268435456,
+  "population": 41347483,
+  "expected_positive_path_count_A32": 41347483,
+  "sha256": "d1c1a6834ed916c452a8e146a8330c39daa22a016cb8920c60c168cede80d9ad",
+  "meaning": "bit index r>>1 is set exactly when the odd residue r modulo 2^32 has its first 32 accelerated parity prefixes coefficient-positive"
+}

@@ -1,0 +1,36 @@
+{
+  "reference": "Kenny Lau, hexagon:2610.00249v2 (Section 13 Case 3 & Appendix A.1-A.2; Sections 9-12 unchanged)",
+  "white_survival_operator_W_star": {
+    "H_max_5_39_cells": "767/1000",
+    "H_max_7_142_cells": "608/1000",
+    "H_max_9_431_cells": "586/1000",
+    "H_max_10_1032_cells": "11/20"
+  },
+  "case1_case2_threshold_verified": "m >= 2^35",
+  "index_b_A_17_10": {
+    "lau_D_F": "535450934240100",
+    "lau_log2_BF_upper": "88.11888512",
+    "gamma_mono_only_D_F": "337831973164452",
+    "gamma_mono_only_log2_BF_upper": "86.98932266",
+    "config_B_1D_D_F": "423529004048",
+    "config_B_1D_log2_BF_upper": "70.60195270",
+    "config_B_1D_budget_B": "0.99997233",
+    "config_B_headline_D_F": "323646479220",
+    "config_B_headline_log2_BF_upper": "69.94228136",
+    "config_B_headline_budget_B": "0.99998947",
+    "bits_saved_vs_lau": "18.176604"
+  },
+  "index_o_A_21193_10000": {
+    "lau_D_F": "2520129694230262480456458703308924761123561210",
+    "lau_log2_BF_upper": "325.79395503",
+    "gamma_mono_only_D_F": "1192518605754203578296406041903109726491516634",
+    "gamma_mono_only_log2_BF_upper": "323.50619991",
+    "config_O_10stage_D_F": "6515711644727583023768534875381361252172536",
+    "config_O_10stage_log2_BF_upper": "307.57780962",
+    "config_O_headline_D_F": "234991073073972",
+    "config_O_headline_log2_BF_upper": "107.33510599",
+    "config_O_headline_budget_B": "0.99999112",
+    "bits_saved_vs_lau": "218.458849"
+  },
+  "all_exact_checks_passed": true
+}

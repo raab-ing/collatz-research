@@ -1,0 +1,52 @@
+{
+  "range": "39..42",
+  "rows": [
+    {
+      "length": 39,
+      "word_count": 257978502,
+      "words_with_negative_rotations": 0,
+      "negative_rotation_total": 0,
+      "negative_initial_words": 0,
+      "max_negative_run": 0,
+      "minimum_margin": 83,
+      "prefixes": 734,
+      "examples": []
+    },
+    {
+      "length": 40,
+      "word_count": 820236724,
+      "words_with_negative_rotations": 0,
+      "negative_rotation_total": 0,
+      "negative_initial_words": 0,
+      "max_negative_run": 0,
+      "minimum_margin": 33,
+      "prefixes": 734,
+      "examples": []
+    },
+    {
+      "length": 41,
+      "word_count": 0,
+      "words_with_negative_rotations": 0,
+      "negative_rotation_total": 0,
+      "negative_initial_words": 0,
+      "max_negative_run": 0,
+      "minimum_margin": 0,
+      "prefixes": 734,
+      "examples": []
+    },
+    {
+      "length": 42,
+      "word_count": 1899474678,
+      "words_with_negative_rotations": 0,
+      "negative_rotation_total": 0,
+      "negative_initial_words": 0,
+      "max_negative_run": 0,
+      "minimum_margin": 42,
+      "prefixes": 734,
+      "examples": []
+    }
+  ],
+  "total_words": 2977689904,
+  "total_negative_rotations": 0,
+  "scanner": "cst_negative_beta_fast.rs"
+}

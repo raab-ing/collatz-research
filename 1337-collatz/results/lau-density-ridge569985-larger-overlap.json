@@ -1,0 +1,12 @@
+{
+  "ell": 1235019936,
+  "k": 452104744976,
+  "old_R": 884977083226095149678,
+  "new_R": 884977083226095149670,
+  "overlap_units": "23/2^30",
+  "terminal_units": "1/250000",
+  "pair_gap": 1936107329469315616,
+  "height_gain_gap": 416059469,
+  "exponent_saving_in_M": ">5893",
+  "count_numerator": 341
+}

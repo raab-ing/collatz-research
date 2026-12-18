@@ -1,0 +1,38 @@
+{
+  "seed_interval": [
+    2,
+    50000
+  ],
+  "shortcut_cap": 200,
+  "coefficient_crossings": 49997,
+  "latest_crossing_clock": 126,
+  "latest_crossing_seeds": [
+    21657
+  ],
+  "expanding_first_hits": [],
+  "capped_seeds": [
+    5,
+    17
+  ],
+  "cycles": {
+    "5": [
+      5,
+      7,
+      10
+    ],
+    "17": [
+      17,
+      25,
+      37,
+      55,
+      82,
+      41,
+      61,
+      91,
+      136,
+      68,
+      34
+    ]
+  },
+  "unresolved_after_cycle_check": []
+}

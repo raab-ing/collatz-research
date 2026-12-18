@@ -1,0 +1,109 @@
+{
+  "propagation": {
+    "name": "H24 Tier 1C with segmented terminal clocks",
+    "D0": "3980000000000",
+    "delta_1": "490336000000",
+    "log2_delta_1_enclosure": [
+      "38.834979",
+      "38.834980"
+    ],
+    "d0": "4470336000000",
+    "q_sel": 13,
+    "y_sel": 481580,
+    "log2_d0_enclosure": [
+      "42.023520",
+      "42.023521"
+    ],
+    "log2_1step_enclosure": [
+      "42.688003",
+      "42.688004"
+    ],
+    "E_1step": 43,
+    "M0_eff_lo": "5.53877e-4",
+    "H0_ub": "7.10201e+2",
+    "eps_A3_lo": "4.24114e-6",
+    "fix_4_1_neg_lc_knots_clamped": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "c_final_lo": "0.000132",
+    "Z_final_lo": "1.76523e-8",
+    "Jc": 1326,
+    "log2_d_Jc_enclosure": [
+      "104.3255",
+      "104.3256"
+    ],
+    "fix_4_2_log2_B_true_ub": "109.722967",
+    "B_bits": 110,
+    "fix_4_3_lemma_6_8_ratio_ub": "1.388e-12",
+    "fix_4_4_T_Jc_ub": "8.845e-13",
+    "fix_4_5_C_acc_ub": "169.8077",
+    "C_acc": 170,
+    "fix_4_5_C_ord_ub": "438.9464",
+    "C_ord": 439,
+    "prop_7_1_linear_excess_ub": "1.417e-13"
+  },
+  "seed": {
+    "tier": "3B",
+    "name": "Shifted bucket search with shared greedy W1 paths",
+    "L": "4504270000",
+    "k": "3135235555989",
+    "d_crit_range": [
+      1881,
+      3201
+    ],
+    "integer_degree_buckets_including_crossing": 2836,
+    "last_beta_ge_one": "1.000117782642",
+    "first_beta_lt_one": "0.999493421107",
+    "margin_lo": "9.2210e-1",
+    "log2_3_DA_ub": "32.733095",
+    "E_target": 33,
+    "bits_saved_vs_lau": 130,
+    "D_A": "2^(2^(2^33))",
+    "depth_grid": [
+      1936836075,
+      2026921474,
+      2117006872,
+      2207092271,
+      2297177670,
+      2387263069,
+      2477348468,
+      2567433866,
+      2657519265,
+      2747604664,
+      2837690063,
+      2927775462,
+      3017860860,
+      3107946259,
+      3198031658,
+      3288117057,
+      3378202456,
+      3468287854,
+      3558373253,
+      3648458652,
+      3738544051,
+      3828629450
+    ],
+    "base_unit_crossing_k": "3157939727800",
+    "margin_at_chosen_k_lo": "9.22108e-1",
+    "projection": 3828629450,
+    "credit": 3636129400,
+    "k_scan_start": 2883061820856,
+    "start_margin": "-3093805812535989373094727904432483/302231454903657293676544",
+    "slope_breakpoints": 3696,
+    "top_split_trace_sha256": "d2718fc12fd25c991f5697be1e5bb70fc6dc71a47cccbc53f18f92275b9e35dc",
+    "base_crossing_credit": 3641500017,
+    "exact_unfloored_margin": "1215617751168009040375181/1208925819614629174706176"
+  },
+  "count": {
+    "uniform_log2_addend": 206,
+    "seed_log2_discount": "4969230787170",
+    "terminal_mass_gt": "1/57000000"
+  }
+}

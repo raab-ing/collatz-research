@@ -1,0 +1,13 @@
+{
+  "width": 617163036,
+  "nonempty_pair_debit_bins": 267,
+  "direct_pair_cap_per_pair": "89991/1000",
+  "conditional_last_cap": 26,
+  "pair_overlap_scale": "34828*2^-41",
+  "end_strip_scale": "1/700000000",
+  "legal_mass_lower": "7*q/2^25",
+  "R": 155816294806794960842,
+  "annular_coefficient": 3604,
+  "log2_addend": 160,
+  "effective_denominator_ratio_vs_365": "<2^(-2490*M)"
+}

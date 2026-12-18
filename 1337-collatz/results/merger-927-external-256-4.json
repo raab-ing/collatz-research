@@ -1,0 +1,43 @@
+{
+  "n": 180500631575004063,
+  "first_descent": 111,
+  "external_seed_cap": 256,
+  "external_states": 395,
+  "maximum_transient": 81,
+  "segment_cap": 4,
+  "height_caps": [
+    180500631575004062,
+    28518739532812896215,
+    4505903926449498446767,
+    711923827174504835762888
+  ],
+  "cycle_odd_cap": 49,
+  "uniform_odd_cap_for_N_ge_n": 400,
+  "single_window_gain_upper": "5559060566555523/35184372088832",
+  "single_window_offset_upper": 526,
+  "comparisons": 302020,
+  "first": [
+    10,
+    385502813725130750,
+    178071159596635807,
+    [
+      [
+        159,
+        9
+      ],
+      [
+        206,
+        8
+      ],
+      [
+        118,
+        9
+      ],
+      [
+        4,
+        3
+      ]
+    ],
+    "OOOOOEOOOEOOOEOOOEOOEOOEEEEEO"
+  ]
+}

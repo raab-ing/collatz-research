@@ -1,0 +1,12 @@
+input: maxLen 24729 maxWeight 15603 rows 34
+  pos 5000 (1s)
+  pos 10000 (3s)
+  pos 15000 (5s)
+  pos 20000 (7s)
+DP complete in 9s — 868 output rows
+compared 868 rows (0 missing in reference)
+max |dreal| 1.388e-15   max |dimag| 2.331e-15   max |dprob| 5.829e-16
+worst row k=2593 s=16 pos=2576: numpy (-1.4360469487e-01,-5.8420537398e-01) prob 2.118163e-02
+                          scan (-1.4360469487e-01,-5.8420537398e-01) prob 2.118163e-02
+rows disagreeing beyond 1e-9: 0
+CROSSCHECK: PASS

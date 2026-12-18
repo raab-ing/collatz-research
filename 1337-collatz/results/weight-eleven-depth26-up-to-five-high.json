@@ -1,0 +1,101 @@
+{
+  "cap": 2000,
+  "floor": 2361183241434822606848,
+  "input_sha256": "ad3c6c685ffd9b092dc13bd9183fffef953254242fb891ecf4079a56fa5c21a5",
+  "parents": {
+    "27": {
+      "1": {
+        "below_floor": 0,
+        "bound": 0,
+        "completed": 0,
+        "literal_max": 0,
+        "literal_witness": null,
+        "prefixes": 0,
+        "seeds": 0
+      },
+      "2": {
+        "below_floor": 0,
+        "bound": 0,
+        "completed": 0,
+        "literal_max": 0,
+        "literal_witness": null,
+        "prefixes": 0,
+        "seeds": 0
+      },
+      "3": {
+        "below_floor": 5290,
+        "bound": 508,
+        "completed": 123508,
+        "literal_max": 508,
+        "literal_witness": 220855883097298041197912187604363636221427839666806724499535086626013211,
+        "prefixes": 5155,
+        "seeds": 1
+      },
+      "4": {
+        "below_floor": 164228,
+        "bound": 520,
+        "completed": 971972,
+        "literal_max": 520,
+        "literal_witness": 293567822846729153486185074598667128421960318613539983838412832943164139606978100994759796762193564555804699,
+        "prefixes": 60444,
+        "seeds": 4
+      },
+      "5": {
+        "below_floor": 977637,
+        "bound": 712,
+        "completed": 8718584,
+        "literal_max": 712,
+        "literal_witness": 112472844863579909570263462692149546471742427957547915827518889315295939516787196758439185509546536210442306705872774009493286590049919825754295670889626126516251,
+        "prefixes": 515730,
+        "seeds": 6
+      }
+    },
+    "71": {
+      "1": {
+        "below_floor": 0,
+        "bound": 0,
+        "completed": 0,
+        "literal_max": 0,
+        "literal_witness": null,
+        "prefixes": 0,
+        "seeds": 0
+      },
+      "2": {
+        "below_floor": 0,
+        "bound": 0,
+        "completed": 0,
+        "literal_max": 0,
+        "literal_witness": null,
+        "prefixes": 0,
+        "seeds": 0
+      },
+      "3": {
+        "below_floor": 0,
+        "bound": 0,
+        "completed": 0,
+        "literal_max": 0,
+        "literal_witness": null,
+        "prefixes": 0,
+        "seeds": 0
+      },
+      "4": {
+        "below_floor": 0,
+        "bound": 0,
+        "completed": 0,
+        "literal_max": 0,
+        "literal_witness": null,
+        "prefixes": 0,
+        "seeds": 0
+      },
+      "5": {
+        "below_floor": 531020,
+        "bound": 612,
+        "completed": 6336574,
+        "literal_max": 612,
+        "literal_witness": 615656346818663737691860001564743965704370926101022604186692084629142363250889512656041904529866973918460534325319,
+        "prefixes": 356918,
+        "seeds": 4
+      }
+    }
+  }
+}

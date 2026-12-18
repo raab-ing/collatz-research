@@ -1,0 +1,13 @@
+{
+  "width": 617165900,
+  "k": 159155332506,
+  "delta_lower": "6927/10000",
+  "overlap_coefficient": "135544/5",
+  "overlap_scale": "2^-47",
+  "selector_reserve_lower": "1/40000",
+  "rejected_overlap_coefficient": 27110,
+  "seed_factor_after_deletion": "133/50",
+  "annular_coefficient": 3,
+  "denominator_addend": 211,
+  "denominator_log2_saving_in_M": ">63/10000"
+}

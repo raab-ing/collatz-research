@@ -1,0 +1,177 @@
+{
+  "grade": 7,
+  "modulus": 2187,
+  "clock_bound": 24,
+  "first_excess_odd_clocks_by_leading_even_count": [
+    15,
+    13,
+    13,
+    11,
+    9,
+    null,
+    4,
+    5,
+    4,
+    6,
+    2,
+    3,
+    1,
+    5
+  ],
+  "candidate_right_words": 1890,
+  "affine_offset_pass": 362,
+  "rows": [
+    {
+      "clock": 16,
+      "target": 404,
+      "start": 12089,
+      "left_offset": 37901,
+      "left_word": "1011010110000001",
+      "right_word": "0000000010111111"
+    },
+    {
+      "clock": 16,
+      "target": 26,
+      "start": 777,
+      "left_offset": 4637,
+      "left_word": "1011101011000000",
+      "right_word": "0000100001011111"
+    },
+    {
+      "clock": 17,
+      "target": 890,
+      "start": 53305,
+      "left_offset": 76045,
+      "left_word": "10110101000100001",
+      "right_word": "00000000010111111"
+    },
+    {
+      "clock": 17,
+      "target": 107,
+      "start": 6409,
+      "left_offset": 8221,
+      "left_word": "10111010100010000",
+      "right_word": "00001000001011111"
+    },
+    {
+      "clock": 17,
+      "target": 998,
+      "start": 59809,
+      "left_offset": 7573,
+      "left_word": "10101101011000000",
+      "right_word": "00010000001011111"
+    },
+    {
+      "clock": 17,
+      "target": 26,
+      "start": 1555,
+      "left_offset": 7087,
+      "left_word": "11001101011000000",
+      "right_word": "01000000001011111"
+    },
+    {
+      "clock": 17,
+      "target": 1637,
+      "start": 98105,
+      "left_offset": 9229,
+      "left_word": "10110101100010000",
+      "right_word": "00000000101101111"
+    },
+    {
+      "clock": 17,
+      "target": 394,
+      "start": 23609,
+      "left_offset": 9485,
+      "left_word": "10110101001100000",
+      "right_word": "00000000011111011"
+    },
+    {
+      "clock": 18,
+      "target": 593,
+      "start": 71073,
+      "left_offset": 14741,
+      "left_word": "101011010100010000",
+      "right_word": "000100000001011111"
+    },
+    {
+      "clock": 18,
+      "target": 269,
+      "start": 32237,
+      "left_offset": 14417,
+      "left_word": "100101101011000000",
+      "right_word": "001000000001011111"
+    },
+    {
+      "clock": 18,
+      "target": 107,
+      "start": 12819,
+      "left_offset": 14255,
+      "left_word": "110011010100010000",
+      "right_word": "010000000001011111"
+    },
+    {
+      "clock": 18,
+      "target": 26,
+      "start": 3110,
+      "left_offset": 14174,
+      "left_word": "011001101011000000",
+      "right_word": "100000000001011111"
+    },
+    {
+      "clock": 18,
+      "target": 323,
+      "start": 38713,
+      "left_offset": 7181,
+      "left_word": "101101011001000000",
+      "right_word": "000000001010011111"
+    },
+    {
+      "clock": 18,
+      "target": 1880,
+      "start": 225337,
+      "left_offset": 18701,
+      "left_word": "101101010001010000",
+      "right_word": "000000000101101111"
+    },
+    {
+      "clock": 19,
+      "target": 1322,
+      "start": 316909,
+      "left_offset": 28753,
+      "left_word": "1001011010100010000",
+      "right_word": "0010000000001011111"
+    },
+    {
+      "clock": 19,
+      "target": 107,
+      "start": 25638,
+      "left_offset": 28510,
+      "left_word": "0110011010100010000",
+      "right_word": "1000000000001011111"
+    },
+    {
+      "clock": 19,
+      "target": 1538,
+      "start": 368697,
+      "left_offset": 14605,
+      "left_word": "1011010100011000000",
+      "right_word": "0000000001010011111"
+    },
+    {
+      "clock": 19,
+      "target": 1442,
+      "start": 345657,
+      "left_offset": 71437,
+      "left_word": "1011010101000000100",
+      "right_word": "0000000000011110111"
+    },
+    {
+      "clock": 19,
+      "target": 1852,
+      "start": 443961,
+      "left_offset": 38669,
+      "left_word": "1011010101000001000",
+      "right_word": "0000000000011111011"
+    }
+  ]
+}

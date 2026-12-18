@@ -1,0 +1,61 @@
+{
+  "schema": "cst-positive-fourier-scaling-analysis-81-300/v1",
+  "created_utc": "2026-12-11T01:52:07.722198+00:00",
+  "fits": {
+    "1": {
+      "81-150": {
+        "intercept_log-natural": -0.5310946406809762,
+        "beta_exponent": 0.45899115895202164,
+        "rmse_log-natural": 1.2369979750501172,
+        "points": 44
+      },
+      "151-300": {
+        "intercept_log-natural": 0.1530811612775409,
+        "beta_exponent": 0.4595022727037827,
+        "rmse_log-natural": 1.8008024321695617,
+        "points": 95
+      },
+      "81-300": {
+        "intercept_log-natural": -0.836523617434338,
+        "beta_exponent": 0.46600008757005623,
+        "rmse_log-natural": 1.6554467177452186,
+        "points": 139
+      }
+    },
+    "3": {
+      "81-150": {
+        "intercept_log-natural": -0.5717196503359361,
+        "beta_exponent": 0.4601308100379111,
+        "rmse_log-natural": 1.3000184882448673,
+        "points": 44
+      },
+      "151-300": {
+        "intercept_log-natural": 0.7827904494924667,
+        "beta_exponent": 0.45360130708497187,
+        "rmse_log-natural": 1.6572570297218339,
+        "points": 95
+      },
+      "81-300": {
+        "intercept_log-natural": -0.4929531635553488,
+        "beta_exponent": 0.4620294125803489,
+        "rmse_log-natural": 1.5720624601061686,
+        "points": 139
+      }
+    }
+  },
+  "extension_summary": {
+    "length_range": [
+      151,
+      300
+    ],
+    "nonzero_lengths": 95,
+    "exact_zero_lengths": 55,
+    "scaled_max": [
+      0.18950759298131806,
+      186,
+      1
+    ],
+    "scaled_mean": 0.01658298603373904,
+    "seconds": 57.207210063934326
+  }
+}

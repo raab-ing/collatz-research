@@ -1,0 +1,20 @@
+{
+  "range": "31",
+  "rows": [
+    {
+      "length": 31,
+      "word_count": 1900470,
+      "separation_certified": true,
+      "words_with_negative_rotations": 0,
+      "negative_rotation_total": 0,
+      "negative_initial_words": 0,
+      "max_negative_run": 0,
+      "minimum_margin": 50,
+      "negative_examples": [],
+      "seconds": 16.75213020000956
+    }
+  ],
+  "total_words": 1900470,
+  "total_words_with_negative_rotations": 0,
+  "total_negative_rotations": 0
+}
