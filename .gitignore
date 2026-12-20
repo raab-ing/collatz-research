@@ -50,3 +50,4 @@ verification/**/*.npz
 verification/**/*.npy
 certificate/**/*.npz
 wall/chim_verify/**/*.out
+AGENTS.md
