@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+type: software
+title: "Collatz — a research record: exact combinatorics, certified computation, and a precise map of the wall"
+authors:
+  - name: "Raab"
+url: "https://github.com/raab-ing/collatz-research"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-20"
+keywords:
+  - Collatz conjecture
+  - random walks
+  - local limit theorems
+  - experimental mathematics
+  - number theory

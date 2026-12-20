@@ -1,0 +1,32 @@
+name: verification
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test-suite:
+    name: Combinatorial verification suite (338 tests)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r requirements.txt
+      - working-directory: verification
+        run: python -m unittest discover -s tests -q
+
+  certificate:
+    name: Certificate reproduction (rebuild + scan + crosscheck + verdict)
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r requirements.txt
+      - working-directory: certificate
+        run: python reproduce_certificate.py

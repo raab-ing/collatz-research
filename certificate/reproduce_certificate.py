@@ -29,13 +29,15 @@ src, bin_ = "cst_memory_family_scan.cpp", "cst_memory_family_scan_cert.exe"
 if not os.path.exists(bin_) or os.path.getmtime(src) > os.path.getmtime(bin_):
     sh(f"g++ -O2 -static -o {bin_} {src}")
 print("       scanner ready")
+# POSIX shells do not search the working directory for executables
+exe = bin_ if os.name == "nt" else f"./{bin_}"
 
 step(2, "scan input + memory-family scan (upper records, k <= 24727)")
 import cst_scan_extend as ext
 records = ext.upper_records(20000, 24727)
 ext.write_input("data/memory-family-input-cert.txt", records)
 csv_path = "data/cst-memory-family-scan-cert.csv"
-sh(f"{bin_} data/memory-family-input-cert.txt {csv_path}")
+sh(f"{exe} data/memory-family-input-cert.txt {csv_path}")
 print(f"       scan complete ({len(records)} record rows)")
 
 step(3, "independent cross-validation of scan rows (numpy DP vs scanner)")

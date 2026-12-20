@@ -1,4 +1,20 @@
+<div align="center">
+
 # Collatz — a research record
+
+**Exact combinatorics · certified large-scale computation · a precise map of the wall**
+
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![Verification](https://github.com/raab-ing/collatz-research/actions/workflows/verification.yml/badge.svg)](https://github.com/raab-ing/collatz-research/actions/workflows/verification.yml)
+[![Tests](https://img.shields.io/badge/tests-338%20passing-brightgreen)](verification/)
+[![Certificate](https://img.shields.io/badge/stochastic%20certificate-VALID%20·%20193×%20margin-brightgreen)](certificate/)
+[![Final assembly](https://img.shields.io/badge/final%20assembly-PASS%20·%2017.5×%20margin-brightgreen)](archive/scratch/assemble_final.py)
+
+[**The Paper**](PAPER.md) · [**Result Inventory**](SPINE.md) · [**Certificate**](certificate/) · [**The Wall**](wall/) · [**Verification Suite**](verification/) · [**Conjectures**](CONJECTURES.md)
+
+</div>
+
+---
 
 **This is research, not a result.** This repository is the complete working
 record of a sustained attack on the Collatz conjecture — exact combinatorics,
@@ -8,6 +24,23 @@ conjecture, and no document claims one.** What it contains instead is
 something rarer in this problem's long history: honest partial progress with
 exact status labels, several results that stand on their own as mathematics,
 and a verified account of *why* the problem resists every natural method.
+
+![The wall, measured: growth of the least coefficient-surviving seed](assets/hero-minr.png)
+
+## Contents
+
+* [What we actually discovered](#what-we-actually-discovered)
+  * [1. Rigorous results about the real Collatz map](#1-rigorous-results-about-the-real-collatz-map)
+  * [2. The stochastic model, nearly tamed](#2-the-stochastic-model-nearly-tamed)
+  * [3. Negative results of unusual precision — the map of the wall](#3-negative-results-of-unusual-precision--the-map-of-the-wall)
+  * [4. The empirical core, unified and mechanized](#4-the-empirical-core-unified-and-mechanized)
+  * [5. A numerics discovery independent of Collatz](#5-a-numerics-discovery-independent-of-collatz)
+* [What we learned — the honest big picture](#what-we-learned--the-honest-big-picture)
+* [Where we're headed — open problems and ideas](#where-were-headed--open-problems-and-ideas)
+* [Orientation](#orientation)
+* [Reproduction](#reproduction)
+* [Related external projects](#related-external-projects)
+* [Provenance and license](#provenance-and-license)
 
 If you are looking for the sensational claim, it is not here — and part of
 what this program established is a rigorous understanding of why claims of
@@ -325,5 +358,22 @@ possible, a machine-checked verification script; documents labeled SKETCH or
 NUMERICAL should be treated accordingly — the labeling itself is part of the
 record.
 
+## Citing this work
+
+If you build on this repository, please cite it — see `CITATION.cff`
+(GitHub renders a citation widget from it automatically):
+
+```bibtex
+@software{raab_collatz_research_2026,
+  title  = {Collatz — a research record: exact combinatorics, certified
+            computation, and a precise map of the wall},
+  author = {Raab},
+  year   = {2026},
+  url    = {https://github.com/raab-ing/collatz-research},
+  license = {MIT}
+}
+```
+
 MIT — see `LICENSE`. Build on anything here freely; attribution appreciated.
-If you extend or correct something, we would genuinely like to know.
+If you extend or correct something, we would genuinely like to know — see
+`CONTRIBUTING.md`.
