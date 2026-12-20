@@ -29,6 +29,11 @@ statement, unproved) · **REFUTED** (argument known false, kept for record) ·
 
 ## A. PROVED results (real theorems)
 
+Rows marked **[EXTERNAL]** are third-party theorems this program uses as
+inputs/constraints — they are **not** results of this repository and their
+documents are not redistributed here; they are cited with their upstream
+sources. Everything unmarked is this program's own work.
+
 | # | Result | Where | Verification |
 |---|--------|-------|--------------|
 | A1 | Route A′ two-term asymptotic: `c_{L,y} = L^{−3/2}[F(y,θ_L) + r]`, `|r| ≤ M_r L^{−1/2}` | `certificate/routeA_two_term_proof.md` | Cauchy argument; `c_S` cancels on θ-fibers |
@@ -39,11 +44,11 @@ statement, unproved) · **REFUTED** (argument known false, kept for record) ·
 | A7 | Record freezing: `L_s = phase·ET_∞(θ_{*,s},y_{*,s})` per `s` | `certificate/routeA_record_writeup.md` | empirical table recorded |
 | A8 | Base-case tables reproduced exactly (`sup=0.8255`, `inf=0.7666`) | `certificate/routeA_basecase_writeup.md`, `routeA_basecase.py` | script, permanent |
 | A9 | **Certificate closes**: `C(0.49) ≈ 3.3`, margin ~4–7× at proof-loose `M_r` | `certificate/routeA_induction.md`, `C8_ROUTE_A_PRIME_PROOF.md` | full chain; **COND on A3's `C_M` only** |
-| A10 | 81-run theorem: counterexample needs ≥82 maximal odd runs | `literature/cst-2026/terras-first-crossing-repo/research/EIGHTYONE_AUDIT.md` | independent reconstruction, 31-check verifier `verify_81_runs.py` |
-| A11 | **J\* exhaustiveness — `K < J*` PROVED** (582 shells unconditional) | same repo, `research/JSTAR_C6_CLOSURE.md`, `danger_direct.py` | direct finite enumeration; margin spectrum gap verified exactly |
+| A10 | **[EXTERNAL — de Jesús]** 81-run theorem: counterexample needs ≥82 maximal odd runs | Elias De Jesús, *terras-first-crossing* (CC BY 4.0; Zenodo 10.5281/zenodo.24247351) — upstream documents `research/EIGHTYONE_AUDIT.md` etc.; not in this repo | published theorem; its companion verifier (`verify_81_runs.py`, 31/31 checks) was run locally as corroboration — **not** an independent reconstruction |
+| A11 | **[EXTERNAL — de Jesús]** J\* exhaustiveness — `K < J*` (582 shells unconditional) | same upstream project, `research/JSTAR_C6_CLOSURE.md` | direct finite enumeration reported upstream; not independently reconstructed in this repository |
 | A12 | Mechanical boundary word exists, coefficient-positive forever | `archive/EXCEPTIONAL_CYLINDER_SURVIVAL.md` | one-line proof (`3^{w_t} > 2^t`) |
 | A13 | Carry recurrence exact + endpoint/memory asymptotics (`M_t/w_t → 1/(6 log 2)`) | `archive/BOUNDARY_LIFT_ANALYSIS.md`, `cst_boundary_carry.py` | validated to length 512, zero failures |
-| A14 | Density literature ceiling: density-1 results cannot reach all nonconvergent starts | `archive/scratch/ref_forward-density.md` | MAP — proven ceiling of that approach |
+| A14 | Density literature ceiling: density-1 results cannot reach all nonconvergent starts | analysis per the external 1337-collatz prior-art survey (upstream: github.com/1337isnot1337/collatz `docs/prior-art/forward-density.md`) | MAP — proven ceiling of that approach |
 | A15 | **`c_t` non-vanishing lemma — CLOSED, verified** | `archive/CT_NONVANISHING_CLOSURE.md` + `archive/WEAVER84_INDEPENDENT_CHECK.md` | `b` Sturmian slope `log_3 2` + Weaver's uniform prefix-source bound `m(w) ≥ 2^{N/2−7}` ⟹ no positive integer realizes `b`; Weaver Thm 1 line-by-line verified 2026-12-17 |
 | A16 | **Lemma BC — boundary coincidence at records**: at every certificate record `(k,d)`, irrational boundary `wα>n` and rational `wk>nd` have *identical* integer solutions `∀n≤k` ⟹ `A(k)=A_rat(k;d/k)` **exactly** | `archive/RATIONAL_EXACT_C8.md` §2–3 | proved for convergents (best-approximation argument, self-contained); **0 mismatches to k=301994** incl. semiconvergents (empirical; three-distance remark) — dissolves the `(h,a)` lattice obstruction, DTW applies verbatim, effective `C` trackable |
 | A17 | **Unconditional rate floor**: `|A(k)−A_∞| = O(k^{−γ})` at `γ<1/8` via published Grama–Xiao Thm 3.1 | `archive/CST_RATE_PROOF.md`, `archive/GRAMAXIAO_C8.md` | cited theorem, nonconstructive constant — citable unconditional floor independent of Route A′ |
@@ -58,12 +63,12 @@ statement, unproved) · **REFUTED** (argument known false, kept for record) ·
 | B1 | ~~**`c_t` cannot eventually vanish**~~ **CLOSED + VERIFIED** ⟺ `X = −Σ_j 2^{⌊j·log₂3⌋}/3^{j+1} ∉ Z_{≥0}` ⟺ no orbit has parity word `b` | `archive/CT_NONVANISHING_ANALYSIS.md` + `CT_NONVANISHING_CLOSURE.md` + `WEAVER84_INDEPENDENT_CHECK.md` | `b` is literally Weaver's lower mechanical word slope `β=log_3 2`, `ρ=0`; Weaver rStation-84 Thm 1 `|Φ(s)−y|₂ ≥ 2^{−14}y^{−2}` ⟹ no positive integer realizes `b`. **Independently verified 2026-12-17**: Lemmas 2–4 checked line-by-line (sound), residue formula `q_t=B(v)` matches exactly, rStation reviewer Accept + Fourier Wren no-gap inspection agree |
 | B2 | **Realizer floor** `r_W > q_W/D_W` (pointwise) | `archive/INVERSE_RENEWAL_BRIDGE.md`, `archive/CST_ATTACK.md` §8.2/§9.24, `archive/REALIZER_FLOOR_B2_ANALYSIS.md`, **`archive/B2_MINR_REDUCTION.md`** (2026-12-17) | **OPEN** — reduced to **(★) `min_r(N)` super-polynomial** (see D.5). Proved bridges: `r_W ≥ min_r(k−1)`; threshold `= M_k/(3^{{kγ}}−1) = O(k^{C+1})` (`M_k=O(k)` via `α_i≤i/γ`, `{kγ}≥k^{−C}` Baker). Bubble premise refuted (audit k≤26: tall bubbles safe, argmin = small-realizer words). Prior structure: rigid word class (`d=⌊kγ⌋`), dangerous = `log₂3` approximants (J*), Weaver Cor-6 `D_word=o(√k)`, §10 corridor `W_t ≥ tγ − O(log(t/n))`, λ≈1.92<2 |
 | B3 | **Pointwise bridge (Q1)**: distributional Fourier nonvanishing ⇒ extremal realizer floors | `archive/QUESTIONS_LANDSCAPE.md` Q1 | **OPEN** — "THE wall"; no document derives descent from it |
-| B4 | Harmonic-mass upper bound: "conflicting upper bound or new restriction on paired marks" | `archive/scratch/ref_left-to-solve-hypotheses.md` (2880 lines) | **OPEN** — conditional lower bound proved (`c·log₂N` divergence if counterexample exists) |
+| B4 | Harmonic-mass upper bound: "conflicting upper bound or new restriction on paired marks" | external 1337-collatz analysis (upstream: github.com/1337isnot1337/collatz `research/left-to-solve-hypotheses.md`) | **OPEN** — conditional lower bound proved (`c·log₂N` divergence if counterexample exists) |
 | B5 | Route A′ residual: display the classical constant `C_M` in the `κ_q ≤ C(θ)/q^{3/2}` survival bound | `certificate/routeA_kappaq_writeup.md` §3 | **ESSENTIALLY CLOSED 2026-12-17**: `C_M(C_g)` existence as finite `q`-independent constant is rigorous classical fluctuation theory (`P(bridge min≥−h)=C_M(h)/q·(1+o(1))`, `C_M=U(h)`·CLT-normalization, Feller/Spitzer/Baxter) → `κ_q≤C(θ,s)/q^{3/2}` unconditional, `ΣB_q` converges. Literal "O(1) good cyclic arrangements" claim was FALSE for real increments; correct object = expected bridge local time near min (`#good=#{S_k≤minS+C_g}`, `E[#good]→~12` for `C_g=1`). Only remaining refinement: displayed numerical `C_M` via Spitzer series (not a proof gap) |
 
 ## C. REFUTED / dead ends (kept for record — do not retry)
 
-- `j − aα ≥ 1/a` argument — **REFUTED** (`RESEARCH_STATUS.md` §8, retained).
+- `j − aα ≥ 1/a` argument — **REFUTED** (documented in the external de Jesús project's `research/RESEARCH_STATUS.md` §8 — upstream, not in this repo).
 - Subadditivity of `T` (`cap(t) = 7/3 + 0.94⌊(t−8)/8⌋` step function) — **REFUTED**; bypassed by direct enumeration (A11).
 - Memory-growth magnitude obstruction — **dead** (§5 of `BOUNDARY_LIFT_ANALYSIS.md`: critical rate is self-consistent).
 - Lattice-cylinder extinction — **impossible** (A12: survivor exists).
@@ -158,9 +163,10 @@ source including the workspace's own honest-status notes.
 `routeA_basecase_writeup.md`, `routeA_constants.md`,
 `C8_ROUTE_A_PRIME_PROOF.md` (consolidated).
 
-**Realizer-floor:** `literature/cst-2026/terras-first-crossing-repo/research/`
-→ `RESEARCH_STATUS.md`, `TRANSFER_THEOREM.md`, `EIGHTYONE_AUDIT.md`,
-`JSTAR_C6_CLOSURE.md`, `SECOND_SHELL_THEOREM.md`.
+**Realizer-floor (external — de Jesús, terras-first-crossing, CC BY 4.0):**
+`RESEARCH_STATUS.md`, `TRANSFER_THEOREM.md`, `EIGHTYONE_AUDIT.md`,
+`JSTAR_C6_CLOSURE.md`, `SECOND_SHELL_THEOREM.md` — documents of the upstream
+project consulted as constraints; not redistributed in this repository.
 
 **Divergence/boundary:** `archive/EXCEPTIONAL_CYLINDER_SURVIVAL.md`,
 `archive/BOUNDARY_LIFT_ANALYSIS.md`, `archive/CT_NONVANISHING_ANALYSIS.md`,

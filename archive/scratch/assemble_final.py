@@ -29,7 +29,7 @@ def psi_exact(s):
     return tot/(s-1)
 
 def weights():
-    ratios=json.load(open('data/cst-harmonic-ratios-exact.json'))
+    ratios=json.load(open(os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))), 'certificate', 'data', 'cst-harmonic-ratios-exact.json')))
     w={}
     for s in range(3,16):
         R=rho**2*(1-rho)**(s-2)*ratios[str(s)]
@@ -63,4 +63,4 @@ def main(path='scratch/rate_bounds.json'):
     return tail<SLACK
 
 if __name__=='__main__':
-    main(sys.argv[1] if len(sys.argv)>1 else 'scratch/rate_bounds.json')
+    main(sys.argv[1] if len(sys.argv)>1 else os.path.join(os.path.dirname(os.path.abspath(__file__)), 'rate_bounds.json'))

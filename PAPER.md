@@ -347,8 +347,10 @@ holds with $\Lambda_L=\sum_p 3^{-S_p}$ a finite boundary local time
 - Vatutin–Wachtel fluctuation identities (arXiv:0711.1302);
   Petrov Edgeworth expansions; Bertoin–Doney renewal harmonic functions.
 
-*Reproducibility:* `python -m unittest discover -s tests -q` (338 tests),
-`python reproduce_certificate.py`, `python archive/scratch/assemble_final.py`.
-Companion analytic derivations and audits are in `mathSUB/` and `mathSUB2/`
-(merged into this workspace) and `../mathSUB3/` (external re-verification
-mirror, outside this tree), plus `scratch/`.
+*Reproducibility:* `cd verification && python -m unittest discover -s tests -q`
+(338 tests), `cd certificate && python reproduce_certificate.py`,
+`python archive/scratch/assemble_final.py`.
+Companion analytic derivations and audits are in `certificate/` (the
+irrational-bridge memos, `SL-E.md`), `verification/` (the Lean projects), and
+`archive/scratch/` (the proof-development workspace); the parallel-track
+re-verification material is in `wall/` and `archive/mathSUB3-verify/`.
