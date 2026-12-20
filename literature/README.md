@@ -1,22 +1,32 @@
 # literature/ — reviews and source analyses
 
 Our own literature notes only. Third-party manuscripts, preprint sources, and
-external project trees are **not redistributed** here (they were removed in
-the December 2026 wind-down; they remain in git history and at their public
-sources).
+external project trees are **not redistributed** here (removed in the December
+2026 wind-down; they remain in git history and at their public sources).
 
 ## What's here
 
-- `LITERATURE_SWEEP_2026-12.md` — the literature sweep
-- `PRIOR_ART_STRUCTURED_PARITY.md` — structured-parity prior art
-- `ref_stopping-times.md` — Terras/Everett/Lagarias/Winkler/Elsenhans ledger
-- `ref_forward-density.md` — density survey incl. the ceiling argument [key]
-- `ref_left-to-solve-hypotheses.md` — harmonic-mass track mirror [key]
-- `ref_transfer-operator.md` — falsifies an external spectral-gap claim
-- `ref_cycle-dispersion.md` — demolishes a false cycle-exclusion claim
-- `ref_modular-determinants.md` — corrected Karras–de Weger determinant formula
-- `ref_finite-orbit-statistics.md` — orbit-statistics transfer
-- `collatz_STATE_ref.md` — external state digest
+- `LITERATURE_SWEEP_2026-12.md` — the literature sweep (our notes)
+- `PRIOR_ART_STRUCTURED_PARITY.md` — structured-parity prior art (our notes)
+
+## External analyses consulted during the program
+
+During the wind-down audit, a set of documents previously held here under
+`ref_*.md` / `collatz_STATE_ref.md` was identified as **verbatim copies of
+third-party documents** from Cinna Davis's independent 1337-collatz project
+(MIT license, <https://github.com/1337isnot1337/collatz>) — specifically its
+`docs/STATE.md`, `docs/prior-art/stopping-times.md`,
+`docs/prior-art/forward-density.md`, and `research/` analyses (transfer
+operator, cycle dispersion, modular determinants, finite orbit statistics,
+left-to-solve hypotheses). They are **not this repository's work** and were
+removed. Readers interested in those analyses — which are genuinely excellent,
+including a falsification of an external spectral-gap claim and a demolition
+of a false cycle-exclusion claim — should read them at the source, where they
+are maintained by their author.
+
+The same applies to Elias De Jesús's **terras-first-crossing** realizer-bounds
+project (81-run theorem; Zenodo DOI 10.5281/zenodo.24231555, CC BY 4.0),
+previously vendored here as a nested clone.
 
 ## Key external sources cited in the program
 
@@ -27,3 +37,7 @@ sources).
 - Denisov & Wachtel — random walks in cones (the killed-walk framework)
 - Terras, Everett, Lagarias — the classical stopping-time/density tradition
 - Tao 2019 — almost-all-orbits logarithmic-density result
+- Chim, arXiv:2509.07617 — the divisibility-certificate theorem cited as a
+  black box in the wall-side density pipeline
+- OpenAI's Collatz preprint series (Witt-jet/adelic machinery) — assessed in
+  `wall/OPENAI_MACHINERY.md`

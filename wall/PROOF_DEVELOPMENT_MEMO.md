@@ -84,7 +84,7 @@ The last inequality uses \(s\le d<k\).  Thus only polynomially large least reali
 
 ## 2. External constraints now available
 
-The external De Jesús manuscript in `wall/terras-first-crossing` was inspected.  Its companion verifier was run locally:
+The external De Jesús manuscript (terras-first-crossing, CC BY 4.0 — consulted as a local copy, since removed; not redistributed) was inspected.  Its companion verifier was run locally:
 
 ```text
 python scripts/verify_81_runs.py

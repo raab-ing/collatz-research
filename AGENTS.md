@@ -94,9 +94,9 @@ topic layout (certificate/, wall/, verification/, archive/). Key entry points:
 - archive/session-notes/INVENTORY.md — hand-verified file-by-file inventory of
   the pre-reorganization tree (2026-12-16); flags the missing
   assembly-positivity-to-descent implication
-- 1337-collatz/ — original parallel research project (first-descent certs,
-  CUDA verifier, Lau density constants); has own AGENTS.md conventions
-  (no tests/lean until proof; research/ layout)
+- 1337-collatz is an EXTERNAL third-party project (Cinna Davis, MIT license,
+  github.com/1337isnot1337/collatz) consulted during research — not part of
+  this repository; our analysis of it is wall/SIBLING_PROJECT_1337.md
 - wall/chim_verify/ — chimera verification suite; large scan .txt outputs on
   disk untracked; analysis code/docs tracked
 - wall/OPENAI_MACHINERY.md — Witt-jet/adelic machinery assessment

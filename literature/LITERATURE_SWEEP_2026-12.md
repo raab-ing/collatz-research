@@ -3,7 +3,8 @@
 External check for anything new or missed: arXiv, GitHub, Research Station,
 Left to Solve, ProofAtlas/Hexagon/Zenodo, OpenAI.  Cross-checked against our
 own documents and against the sibling project's prior-art audit
-(`mathSUB3\external\1337-collatz\docs\prior-art\`, snapshot Dec 6–16).
+(the external 1337-collatz repository by Cinna Davis — MIT license,
+github.com/1337isnot1337/collatz — `docs/prior-art/`, snapshot Dec 6–16).
 
 ## 0. Process note (why this file exists)
 
@@ -14,8 +15,8 @@ dedicated analysis doc (as `CT_NONVANISHING_CLOSURE.md` was).
 
 ## 1. Sibling project discovered (was invisible to SPINE.md)
 
-`mathSUB3\external\1337-collatz\` — a full research repo (not a git
-clone; extracted copy) with ~20 `research/*.md` threads on
+1337-collatz (Cinna Davis's external research repo — consulted then as a
+local extracted copy, upstream at github.com/1337isnot1337/collatz) with ~20 `research/*.md` threads on
 descent/merger/first-descent/density and a serious `docs/prior-art/`
 operation: stgoa/collatz audited result-by-result (305 main results, 200 PRs,
 independent Python replay), Left-to-Solve tree inventory (240 hypotheses,

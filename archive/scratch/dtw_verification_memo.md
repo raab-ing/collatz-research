@@ -1,5 +1,5 @@
 # DTW Thm 3 (arXiv:2401.09929) verification for CF-record two-valued walk
-(Agent bb2c1de9 findings — condensed; full reasoning in dtw.txt line refs)
+(Agent bb2c1de9 findings — condensed; originally cross-referenced against a local text extract of the Denisov-Tarasov-Wachtel paper arXiv:2401.09929, no longer redistributed here)
 
 ## HEADLINE
 Thm 3 r=1 gives P(Z_n=y,tau>n)=U_1(y)a_n^{(2)}+O((1+y)^2/n^2), relative

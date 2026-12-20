@@ -91,14 +91,20 @@ hard, but exactly where every natural method dies.
 * **Exact combinatorial machinery** — the parity-word/inverse-residue
   framework (`cst_*.py`) underlying the realizer-floor results
 
-### 4. The sibling project — `1337-collatz/`
+### 4. Related external projects
 
-A coherent independent research project preserved as a unit: first-descent
-certificates, a CUDA exhaustive verifier (every start below 2⁵⁰ in 39 seconds
-on a GTX 1080 Ti), merger-criterion analysis, and refined explicit
-positive-density constants. It has its own conventions and state documents —
-start with its README. Our mining analysis of how it relates to the main
-program is `wall/SIBLING_PROJECT_1337.md`.
+Two independent third-party projects informed this work and are cited
+throughout, but **not redistributed here** (they are their authors' work,
+available at their public sources):
+
+* **1337-collatz** — Cinna Davis's first-descent research program:
+  first-descent certificates, a CUDA exhaustive verifier (every start below
+  2⁵⁰ in 39 seconds on a GTX 1080 Ti), merger-criterion analysis, and refined
+  explicit positive-density constants. MIT-licensed at
+  <https://github.com/1337isnot1337/collatz>. Our analysis of how it relates
+  to this program is `wall/SIBLING_PROJECT_1337.md`.
+* **terras-first-crossing** — Elias De Jesús's realizer-bounds manuscript
+  project (81-run theorem; Zenodo DOI 10.5281/zenodo.24231555), CC BY 4.0.
 
 ---
 
@@ -137,8 +143,7 @@ is required reading before trusting any long scan in this repo.
 certificate/     the stochastic certificate program (docs, pipeline, data, extraction frontier)
 wall/            the direct attack: obstructions, hardness results, parallel track, scanners
 verification/    combinatorial machinery, tests, Lean projects, verification scanners
-1337-collatz/    the independent sibling project (first-descent, CUDA verifier, density)
-literature/      our literature reviews and source analyses (third-party material not redistributed)
+literature/      our literature reviews (third-party projects cited, not redistributed)
 archive/         derivation history: superseded iterations, scratch workspace, session notes
 PAPER.md         the publication-facing writeup of the main line
 SPINE.md         the status-tagged inventory of everything

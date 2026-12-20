@@ -1,7 +1,7 @@
 # OPENAI MACHINERY — comb-through of the openai/math release for transferable tools
 
 **Status:** survey complete. Source: github.com/openai/math (752 manuscripts, ~380 families, Nov–Dec 2026).
-Local copies of the four core papers in `openai_src/` (LaTeX). Full catalog in `openai_contents.md`.
+The four core papers are OpenAI's preprints (public at OpenAI's math-research repositories); local copies are not redistributed in this repository.
 
 ---
 

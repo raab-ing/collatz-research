@@ -1,6 +1,13 @@
-# Sibling project mining — `1337-collatz` vs our floor obligation
+# External sibling project analysis — 1337-collatz vs our floor obligation
 
-Date: 2026-12-17.  Source: `mathSUB3\external\1337-collatz\`
+> **Attribution.** 1337-collatz is a third-party research project by
+> **Cinna Davis**, MIT-licensed, at <https://github.com/1337isnot1337/collatz>.
+> It is **not** part of this repository and is not redistributed here; this
+> document is our own analysis *about* that external project. Files it
+> references (`STATE.md`, `research/*.md`, `docs/prior-art/`) live in the
+> upstream repository.
+
+Date: 2026-12-17.  Source: the upstream 1337-collatz repository
 (read-only mining; STATE.md + research threads + prior-art index).
 Purpose: determine whether their pointwise (descent/merger/realizer-floor)
 program closes, subsumes, or illuminates our open obligation

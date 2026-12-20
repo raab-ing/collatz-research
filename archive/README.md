@@ -12,8 +12,9 @@ current canonical statement of anything — consult the topic directories.
   tree whose audit findings (notably the unproved assembly-positivity-to-descent
   implication) are part of the public record
 - `mathSUB3-verify/` — the parallel track's copy of the certificate pipeline
-- `openai_src/` — OpenAI preprint LaTeX sources referenced by the
-  Witt-jet/adelic machinery assessment (`wall/OPENAI_MACHINERY.md`)
+(OpenAI preprint LaTeX sources referenced by the Witt-jet/adelic machinery
+assessment `wall/OPENAI_MACHINERY.md` were held here as `openai_src/` and
+removed in the final audit — third-party material is cited, not redistributed.)
 - `checkpoints/` — timestamped snapshot zips of the proof spine (+ opentimestamps proofs)
 - `external-clones/` — third-party repo clones on disk (untracked)
 - the pre-existing archive of older exploration documents (obstruction

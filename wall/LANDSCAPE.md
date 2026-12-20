@@ -37,8 +37,8 @@ ternary/binary reserves, S-unit arguments, carry-back height ceilings.
 Parity-word realizers; at first crossing ρ_j = 3^{q_j}/2^j < 1, descent iff
 n(ρ_j^{−1}−1) > M_w with M_w < (#odd runs). Published: descent at crossing for ≤81 runs
 (Thm 8, Zenodo 10.5281/zenodo.24247351); Weaver RS-143 extends to 86. A failure needs ≥87 runs
-and ≥10.4 billion shortcut steps. Two copies already in `math/literature/` (current with
-upstream, HEAD 784c551).
+and ≥10.4 billion shortcut steps. (Consulted as a local copy at upstream HEAD 784c551;
+not redistributed here — external third-party project, CC BY 4.0.)
 
 **Track 3 — Lau density constants.** Refines Kenny Lau's explicit positive-density theorem
 (arXiv 2610.02635, $2^{2^{2^{163}}}$) down to $2^{2^{2^{32}}}$ in the repo — density only,

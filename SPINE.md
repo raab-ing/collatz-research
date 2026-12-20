@@ -7,9 +7,11 @@
 > `wall/`; `scratch/` is now `archive/scratch/`; `tests/` is `verification/tests/`;
 > `mathSUB/` memos are in `certificate/` and its Lean project in
 > `verification/collatz-verify/`; `mathSUB2/SL-E.md` is `certificate/SL-E.md`;
-> `mathSUB3` is dissolved — its documents are in `wall/` (parallel track),
-> `1337-collatz/` (sibling project), `archive/` (process material);
-> `literature/cst-2026` third-party trees were removed (see git history).
+> `mathSUB3` is dissolved — its documents are in `wall/` (parallel track) and
+> `archive/` (process material); all third-party material (the 1337-collatz and
+> terras-first-crossing external projects, paper copies, preprint sources) was
+> removed in the final audit — those works are cited at their public sources
+> (see `literature/README.md`).
 > The status labels and mathematical content below remain accurate.
 
 
@@ -168,14 +170,15 @@ source including the workspace's own honest-status notes.
 **External/sibling:** `LITERATURE_SWEEP_2026-12.md` (dated sweep log),
 `SIBLING_PROJECT_1337.md` (1337-collatz mining vs our floor obligation).
 
-**Landscape:** `archive/QUESTIONS_LANDSCAPE.md`, `archive/INVERSE_RENEWAL_BRIDGE.md`,
-`archive/scratch/ref_forward-density.md`, `archive/scratch/ref_left-to-solve-hypotheses.md`,
-`archive/scratch/ref_stopping-times.md`.
+**Landscape:** `archive/QUESTIONS_LANDSCAPE.md`, `archive/INVERSE_RENEWAL_BRIDGE.md`;
+the external 1337-collatz density/hypothesis/stopping-time analyses consulted
+are upstream at github.com/1337isnot1337/collatz (see `literature/README.md`).
 
-**Companions:** `mathSUB/` (irrational-bridge method), `mathSUB2/` (SL-E
-lattice proof).  **Sibling project:** `wall/1337-collatz`
-— descent/merger/density research repo with its own prior-art audit
-(docs/prior-art/, STATE.md); see `LITERATURE_SWEEP_2026-12.md` §1.
+**Companions:** the irrational-bridge method memos (`certificate/irrational-bridge-*.md`)
+and the SL-E lattice proof (`certificate/SL-E.md`).  **External sibling project:**
+Cinna Davis's 1337-collatz — descent/merger/density research repo with its own
+prior-art audit — upstream at github.com/1337isnot1337/collatz;
+see `wall/SIBLING_PROJECT_1337.md` and `literature/LITERATURE_SWEEP_2026-12.md` §1.
 **External mirror:** `mathSUB3` (re-verification copy —
 not part of this tree).
 

@@ -3,7 +3,7 @@
 Follow-up to ASTRA_ROUND4_BANKED.md. Reading of arXiv:2610.33612 (Tarasov,
 "Asymptotic expansions for random walks conditioned to stay positive with
 arbitrary endpoints", Oct 2026) plus its predecessor arXiv:2401.09929
-(Denisov-Tarasov-Wachtel). Full text cached at archive/scratch/tarasov2026.html.
+(Denisov-Tarasov-Wachtel, arXiv:2401.09929; the Tarasov endpoint-expansion preprint is arXiv:2610.33612).
 
 ## What Tarasov Theorem 1 states (the both-endpoints-near-boundary regime)
 
