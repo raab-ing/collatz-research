@@ -33,7 +33,24 @@ on.
 * **An exact extremal theorem.** The exact stratum minimum ratio for the
   one-defect realizer problem is ρ\* = log₂(4095)/21 = 0.5714117969775414,
   with unique minimizer — a small but complete theorem of the kind this
-  problem rarely yields (`wall/LANDSCAPE.md`, track 6).
+  problem rarely yields (`wall/chim_verify/STRATUM_MINIMUM.md`).
+* **No divergent orbit has eventually periodic parity** — a rigorous,
+  self-contained obstruction theorem: structured/compressible exponent
+  configurations cannot sustain divergence (`wall/PERIODIC_PARITY_OBSTRUCTION.md`).
+* **The critical mechanical word is excluded from real orbits.** The Sturmian
+  word of slope log₃2 — the extremal laminar candidate any proof must confront
+  — cannot be the parity word of any positive Collatz orbit, closed via
+  Weaver's uniform prefix-source bound (itself line-by-line verified here)
+  modulo that published theorem (`archive/CT_NONVANISHING_CLOSURE.md`). The
+  same input yields the first proved stratum floor: least realizers in the
+  height-1 stratum satisfy minr(1,N) ≥ 2^(N/2−7)
+  (`wall/REALIZER_STRATIFICATION.md`).
+* **The first non-circular integrality constraints.** Valuation-run laws are
+  exact arithmetic: the initial fast-run length is v₂(x₀+1) − 1, the fast step
+  is exactly x+1 → 3(x+1)/2, and post-run drops are governed by
+  Lifting-the-Exponent — the first exact theorems in the program that use
+  integer magnitude essentially, hence the correct *kind* of tool
+  (`wall/VALUATION_RUN_THEOREM.md`).
 
 ### 2. The stochastic model, nearly tamed
 
@@ -65,6 +82,31 @@ took it apart:
   upper record families approaching from opposite sides. This interaction of
   renewal theory with irrational rotation appears to be undocumented in the
   literature.
+* **Lemma BC — the boundary-coincidence miracle.** At each continued-fraction
+  record length k, the irrational positivity staircase coincides *exactly*
+  with a rational one (⌊jq/k⌋ = ⌊jγ⌋ for all j < k, verified exactly): every
+  record-layer pinned walk is an honest integer-lattice killed walk, so the
+  irrational-slope problem reduces at each record to a finite rational one —
+  the arithmetic fact that makes the entire certificate tractable
+  (`certificate/EXACT_RECORD_ENUMERATION.md`). Relatedly, the irrational-slope
+  lattice-path problem in general is a *marked open problem* in the
+  lattice-path literature (Banderier–Wallner solve rational slopes and flag
+  the irrational case) — part of this program's machinery is new mathematics
+  in that direction.
+* **The s¹-cancellation theorem** — universal n^(−5/2) defect decay for the
+  frequency family, proved, with closed-form amplitudes
+  (`archive/S1_CANCELLATION_THEOREM.md`).
+* **A wider exact-theorem base**, proved and machine-verified along the way:
+  the endpoint-gap limit theorem and nonzero endpoint-residue Fourier
+  coefficient mod 27 (`archive/ENDPOINT_GAP_LIMIT.md`,
+  `archive/ENDPOINT_RESONANCE_POSITIVITY.md`), the exact invariant orbit of
+  the period-2 lattice (`archive/ALTERNATING_ORBIT_THEOREM.md`), the discrete
+  resolvent theorem with its exact Θ(n^(−5/2)) decay law
+  (`archive/DISCRETE_RESOLVENT_THEOREM.md`), the weight-state Fourier phase
+  reduction (`archive/GROWING_CYLINDER_AUDIT.md`), and the exact fiber
+  structure — realizers of expanding words are doubling orbits, reducing the
+  obstruction to one rigid congruence per fiber (`wall/FIBER_ORBIT.md`).
+  `SPINE.md` inventories all of it with status tags.
 
 ### 3. Negative results of unusual precision — the map of the wall
 
@@ -94,16 +136,33 @@ conjecture is hard, with theorem-grade precision rather than folklore:
 * **An exploit ledger** — every attack tried, with rigorous verdicts
   (`wall/EXPLOIT_LEDGER.md`). Dead ends mapped are years saved.
 
-### 4. The empirical core, explained
+### 4. The empirical core, unified and mechanized
 
-The pointwise heart of the conjecture is the growth of min_r(N), the least
-seed surviving N steps without coefficient-crossing. It is super-polynomial —
-record seeds fit τ(m) ~ 0.45·(log₂m)² — and for the first time the *mechanism*
-is explained rather than curve-fit: dangerous-visit rates decay ~a/√t under
-meander inflation, so survival is ~2^(−c√t) and the stretched growth law
-follows (`wall/STAR_MINR.md`, `wall/COLLATZ_MASTER.md`). Proving min_r grows
-super-polynomially is now identifiable as *the* single statement the whole
-conjecture reduces to.
+The pointwise heart of the conjecture is now unified into a single extremal
+statement: the growth of min_r(N), the least seed surviving N steps without
+coefficient-crossing (`wall/STAR_MINR.md`). Both open cases of the conjecture
+— never-crossing divergence and crossing-without-descent — reduce to it, and
+the reduction is proved. Three further findings sharpen what must be proved:
+
+* **A fixed polynomial bound suffices.** The full conjecture follows from
+  min_r(N) > N^(C+1) for one explicit constant (the B2 descent threshold,
+  C+1 ≈ 8.62) — super-polynomial growth is overkill; the target is barely
+  more than polynomial (`wall/TAU_CHI_REDUCTION.md`).
+* **Empirically the growth is far faster.** Record seeds through N = 549 are
+  consistent with *exponential* growth ~e^{0.0347N} — the prediction of the
+  large-deviation cone count (λ = 1.9318 exactly, the KL divergence of the
+  critical density) under equidistribution. A competing analysis of the
+  meander death mechanism — death exactly localized at floor-grazing events,
+  P(die | height ≥ 2) = 0 exactly — derives a stretched law ~2^(−c√N) for
+  survival. The scan range does not separate the two; what is robust is that
+  every candidate law vastly exceeds the polynomial requirement. The
+  obstruction is not the growth rate — it is the extreme-value step from
+  ensemble statistics to the minimum (`wall/MINR_GROWTH_SHAPE.md`,
+  `wall/MEANDER_DEATH_MECHANISM.md`).
+* **The single-orbit condition has real leverage.** Contrary to a first
+  reviewer's suspicion, conditioning on one orbit is *not* illusory: the
+  coupling mechanism (Garcia–Tal type) supplies provable structure for the
+  never-crossing tail (`wall/COUPLING_LEVERAGE.md`).
 
 ### 5. A numerics discovery independent of Collatz
 
@@ -132,11 +191,18 @@ not implementation care, is what certifies long scans. The postmortem in
    A proof must overpower an object that passes every statistical test, which
    is why the difficulty resembles lower-bound complexity more than classical
    number theory.
-3. **Hardness is conserved.** Every reformulation we executed — affine
-   decomposition, verification polynomials, congruential compression, Witt
-   jets — relocated the difficulty without reducing it, invariably onto a
-   dimension-uniform lower bound. The problem has a hard kernel that does not
-   spread out.
+3. **Hardness is conserved — and self-reference is the trap.** Every
+   reformulation we executed — affine decomposition, verification polynomials,
+   congruential compression, Witt jets — relocated the difficulty without
+   reducing it, invariably onto a dimension-uniform lower bound. Worse, there
+   is a **circularity meta-theorem** (`wall/TRACK_A_PROGRAM.md`): every
+   necessary condition derivable from the orbit itself is automatically
+   satisfied by the orbit — so no proof can close from inside; an *external*
+   theorem using integer magnitude essentially is required. Even the abc-type
+   route turns self-referential: the abc-quality of Collatz first-crossing
+   tuples *is* the min_r landscape repackaged (`wall/ABC_LINEAR_LOSS_OBSTRUCTION.md`).
+   The few genuine leads respect this: valuation-run/LTE integrality and
+   Garcia–Tal coupling are the rare tools that are not circular.
 4. **The gap nobody closed.** The implication "assembly positivity ⇒ descent"
   — the link that would connect the certificate to Collatz — is asserted in
    the main-line documents but proved nowhere in this tree. We document this
@@ -168,9 +234,18 @@ Everything below is precisely stated in the tree, with measured targets.
 
 **Deep, open-ended:**
 
-* **Prove min_r(N) super-polynomial.** Now the crispest form of the whole
-  problem, with a mechanism explanation in hand. Ideas sketched: dangerous-visit
-  counting with arithmetic input, martingale methods on the meander height.
+* **Prove min_r(N) > N^(C+1)** — the full conjecture reduced to one explicit
+  *polynomial* lower bound (C+1 ≈ 8.62). Empirically min_r dwarfs this; the
+  entire difficulty is the extreme-value step from ensemble equidistribution
+  to control of the minimum. Ideas banked: dangerous-visit counting with
+  arithmetic input, height-stratified floors (the H=1 stratum is already
+  proved, one stratum at a time), valuation-run/LTE integrality constraints,
+  Garcia–Tal single-orbit coupling.
+* **The compressibility frontier.** Periodic parity configurations are now
+  excluded — the method is extensible: exclude increasingly compressible
+  exponent-word classes and measure where the frontier stalls against the
+  measured fact that real orbit words have linear complexity exactly
+  ~0.503·n, indistinguishable from random (`wall/REDUCTION_STRUCTURE.md`).
 * **The assembly ⇒ descent link** — the missing reduction; either a proof, a
   counterexample to the implication, or a precise understanding of why it is
   equivalent to the full conjecture.
