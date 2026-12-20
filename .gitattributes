@@ -1,12 +1,17 @@
 # Line-ending policy for hash-certified implementation files.
 #
 # The roof/first-crossing certificate manifests in verification/data/ pin
-# sha256 hashes of these five implementation files. The certified hashes were
-# computed on CRLF (Windows) byte content, and the verification tests re-hash
-# working-tree bytes directly. Pinning eol=crlf makes checkout byte-identical
-# on every platform, so the certificates verify everywhere.
-verification/cst_inverse_layer_certificate.py text eol=crlf
-verification/cst_inverse_layer_scan_fast.cpp text eol=crlf
-verification/cst_roof_interval_constants.inc   text eol=crlf
-verification/cst_roof_interval_point.cpp       text eol=crlf
+# sha256 hashes of these five implementation files, and the verification
+# tests re-hash working-tree bytes directly. The original certifications were
+# computed on Windows working-tree bytes in MIXED line-ending states: three
+# files were CRLF when certified, two were LF. Since git normalizes blobs to
+# LF, per-file eol pinning is the only way to make checkout byte-identical
+# to the certified bytes on every platform.
+#
+# CRLF when certified (pinned hash = CRLF reconstruction of the LF blob):
 verification/cst_roof_interval_scan.cpp        text eol=crlf
+verification/cst_roof_interval_constants.inc   text eol=crlf
+verification/cst_inverse_layer_scan_fast.cpp   text eol=crlf
+# LF when certified (pinned hash = LF blob):
+verification/cst_inverse_layer_certificate.py  text eol=lf
+verification/cst_roof_interval_point.cpp       text eol=lf
